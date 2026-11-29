@@ -1340,7 +1340,16 @@ export function stone_glyph_image() {
 
 export function remembered_glyph_image(x, y) {
     const memory = game.level.at(x, y).remembered_glyph;
-    return memory ? stored_glyph_image(memory) : stone_glyph_image();
+    if (!memory) return stone_glyph_image();
+    const image = stored_glyph_image(memory);
+    // API.md:1581-1611,2054-2061: cleanup restores this square's landmark.
+    const style = map_description_style(x, y, memory.glyph);
+    if (style) {
+        if (style.ch !== undefined) image.disp_ch = style.ch;
+        if (style.decgfx !== undefined) image.disp_decgfx = style.decgfx;
+        if (style.color !== undefined) image.disp_color = style.color;
+    }
+    return image;
 }
 
 export function show_glyph_image(x, y, image) {

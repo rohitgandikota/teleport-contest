@@ -3,24 +3,73 @@ import { game } from './gstate.js';
 import { DEADMONSTER } from './monst.js';
 import { NUMMONS } from './monst_data.js';
 import { IS_DOOR } from './const.js';
-import { monsndx, goodpos, remove_monster, place_monster } from './makemon.js';
+import { monsndx, goodpos, remove_monster, place_monster, set_malign } from './makemon.js';
 import { newsym } from './display.js';
 import { monsterView } from './extension-queries.js';
 import { mapPoint } from './extension-map.js';
 import { rloc_to } from './teleport.js';
+import { monflee } from './monmove.js';
+import { freeinv, obj_extract_self } from './invent.js';
+import { mpickobj } from './steal.js';
+import { OBJ_INVENT, OBJ_FLOOR } from './obj.js';
 
 function liveMonster(mid) {
     return game.level.monsters.find(mon => mon.m_id === mid && !DEADMONSTER(mon));
 }
 
+function ownedMonster(mid, owner) {
+    const mon = liveMonster(mid);
+    if (!mon) return null;
+    const type = game.extensionHost.types.monsters[monsndx(mon.data) - NUMMONS];
+    return type?.owners.includes(owner) ? mon : null;
+}
+
+function findObject(chain, oid) {
+    for (const obj of chain || []) {
+        if (obj.o_id === oid) return obj;
+        const found = findObject(obj.cobj, oid);
+        if (found) return found;
+    }
+    return null;
+}
+
 export function createMonsterAPI(owner) {
-    return { current(mid) {
-        const mon = liveMonster(mid);
-        if (!mon) return null;
-        const type = game.extensionHost.types.monsters[monsndx(mon.data) - NUMMONS];
-        if (!type?.owners.includes(owner)) return null;
-        return { ...monsterView(mon), hp: mon.mhp, max_hp: mon.mhpmax };
-    } };
+    return {
+        current(mid) {
+            const mon = ownedMonster(mid, owner);
+            return mon ? { ...monsterView(mon), hp: mon.mhp, max_hp: mon.mhpmax } : null;
+        },
+        // API.md:2112-2119; invent.c freeinv, mkobj.c obj_extract_self,
+        // steal.c:618 mpickobj. Only the hero and active floor are reachable.
+        async take(mid, oid) {
+            const mon = ownedMonster(mid, owner);
+            if (!mon) return false;
+            const obj = findObject(game.invent, oid)
+                || findObject(game.level.objects.filter(o => o.where === OBJ_FLOOR), oid);
+            if (!obj || obj.owornmask) return false;
+            if (obj.where === OBJ_INVENT) await freeinv(obj);
+            else await obj_extract_self(obj);
+            await mpickobj(mon, obj);
+            return true;
+        },
+        // API.md:2121-2125; src/makemon.c:2321 set_malign().
+        async anger(mid) {
+            const mon = ownedMonster(mid, owner);
+            if (!mon || mon.mtame || !mon.mpeaceful) return false;
+            mon.mpeaceful = 0;
+            set_malign(mon);
+            return true;
+        },
+        // API.md:2127-2128; src/monmove.c:462 monflee().
+        async flee(mid, turns) {
+            if (!Number.isInteger(turns) || turns < 1 || turns > 127)
+                throw new TypeError('flee turns must be an integer from 1 to 127');
+            const mon = ownedMonster(mid, owner);
+            if (!mon) return false;
+            await monflee(mon, turns, true, false);
+            return true;
+        },
+    };
 }
 
 export async function step(mid, x, y) {

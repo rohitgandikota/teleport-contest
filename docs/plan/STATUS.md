@@ -2,6 +2,17 @@
 
 ## Phase Two is now the ranking target
 
+Remembered landmark painting now uses the shared style when combat cleanup
+restores a square. The unchanged Quendor continuation improves from 69/85 to
+80/85 matching screens; all 1,163 RNG calls remain exact. Five color differences
+still fail the strict `--reference` diagnostic. Fifteen focused image checks
+pass without memory or RNG mutation. Extension monsters now implement native
+`take`, `anger` and `flee`, with 21 focused and three ordinary controls passing.
+All 27 selected suites and 3,658 maintained C boundaries pass on restricted
+Node 25. The seven-fixture timeout gate and actual 843-boundary worker also
+pass. Receipts: p2ref/js-checks/actions-landmark-current-result.json,
+actions-landmark-hang-current-result.json and actions-landmark-reference-result.json.
+
 The public adapter now imports portable saves into a fresh native host without
 startup replay, level generation, gameplay callbacks or RNG. Both supplied records
 re-export every saved field exactly. Forty fresh imports preserve 134 ordinary,

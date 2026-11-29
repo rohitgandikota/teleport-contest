@@ -20,6 +20,8 @@ node tools/phase2-import-test.mjs
 node tools/phase2-vision-derivation-test.mjs
 node tools/phase2-host-bootstrap-test.mjs
 node tools/phase2-extension-attacks-test.mjs
+node tools/phase2-extension-monster-actions-test.mjs
+node tools/phase2-landmark-paint-test.mjs
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
@@ -56,9 +58,20 @@ disabled code and large host sequence counters. Forty fresh imports preserve
 134 observations. The supplied base continuation matches its four reference
 screens and 62 calls. The supplied Quendor continuation matches all 1,163
 reference calls and the native port's 31 observations and 54 animation frames.
-Its later landmark-painting mismatch with reference screens remains a separate
-gameplay defect, shared by native and imported play. The vision suite covers
+Remembered-landmark cleanup now repairs all 11 disappearing-landmark screens,
+raising the full continuation from 69/85 to 80/85 exact screens. Five color-only
+differences remain, shared by native and imported play. Run
+`node tools/phase2-landmark-paint-test.mjs --reference` for the strict diagnostic;
+it currently exits unsuccessfully on those five screens without exclusions.
+The default landmark suite checks 15 focused native image and memory cases. The vision suite covers
 21 cache derivation groups without drawing or changing remembered state.
+
+The monster-actions suite checks module-owned `take`, `anger` and `flee`
+against their native owners, including nested container weights, merging,
+wear restrictions, actor ownership and flight timers. All 21 focused cases
+and three ordinary controls pass. Two native effects consume RNG despite the
+API's zero-RNG summary: releasing a held hero and restarting a cursed figurine
+timer. Tests keep those native calls visible rather than suppressing them.
 
 The public export suite validates complete records through `exportLivesnap()`.
 It checks the ordinary base reference, neutral continuation, detached returned

@@ -1,0 +1,83 @@
+{
+  "inputs": {
+    "ordinary": [
+      {
+        "name": "native-actions",
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n",
+        "keys": "s",
+        "withModule": true,
+        "expectAction": true
+      },
+      {
+        "name": "unused-module-inventory",
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n",
+        "keys": "i\u001b",
+        "withModule": true,
+        "expectAction": false
+      },
+      {
+        "name": "unmodified-command-flow",
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n",
+        "keys": "2sF\u001bi\u001b",
+        "withModule": false,
+        "expectAction": false
+      }
+    ],
+    "negativeIndexes": [
+      1,
+      2
+    ],
+    "limits": {
+      "memoryMiB": 512,
+      "totalSeconds": 55
+    },
+    "note": "Constructed native records are separate from these ordinary inputs; no compiled C execution or fixture changes."
+  },
+  "moduleSource": "export const content = {\n    namespace: 'actions', objects: [],\n    monsters: [\n        { id: 'actions:courier', like: 'human', name: 'actions courier', alignment: 0 },\n        { id: 'actions:holder', like: 'owlbear', name: 'actions holder' },\n        { id: 'actions:vrock', like: 'vrock', name: 'actions vrock' },\n    ],\n};\n\n// A fixed real keyboard source control. Native des.monster chooses an adjacent\n// valid square; no seed search or test mutation supplies the actor or object.\nexport function install(api) {\n    api.on('cmd_before', async ({ commandName }) => {\n        if (commandName !== 'search' || api.state.get('done')) return;\n        const hero = api.hero();\n        const mon = await api.des.monster({ id: 'actions:courier', x: hero.x, y: hero.y,\n            adjacentok: true, peaceful: true, keep_default_invent: false });\n        if (!mon) throw new Error('ordinary actor producer failed');\n        const obj = await api.createObject({ id: 'apple' });\n        if (!obj) throw new Error('ordinary object producer failed');\n        api.state.set('producer', { mon, obj, carried: api.hero(obj.oid).carries, turn: api.moves() });\n        api.state.set('results', [await api.monster.take(mon.mid, obj.oid),\n            await api.monster.anger(mon.mid), await api.monster.flee(mon.mid, 8)]);\n        api.state.set('done', true);\n        return false;\n    });\n}\n",
+  "baselineOrdinary": [
+    {
+      "name": "native-actions",
+      "pass": false,
+      "error": "TypeError: api.monster.take is not a function\n    at data:text/javascript;base64,ZXhwb3J0IGNvbnN0IGNvbnRlbnQgPSB7CiAgICBuYW1lc3BhY2U6ICdhY3Rpb25zJywgb2JqZWN0czogW10sCiAgICBtb25zdGVyczogWwogICAgICAgIHsgaWQ6ICdhY3Rpb25zOmNvdXJpZXInLCBsaWtlOiAnaHVtYW4nLCBuYW1lOiAnYWN0aW9ucyBjb3VyaWVyJywgYWxpZ25tZW50OiAwIH0sCiAgICAgICAgeyBpZDogJ2FjdGlvbnM6aG9sZGVyJywgbGlrZTogJ293bGJlYXInLCBuYW1lOiAnYWN0aW9ucyBob2xkZXInIH0sCiAgICAgICAgeyBpZDogJ2FjdGlvbnM6dnJvY2snLCBsaWtlOiAndnJvY2snLCBuYW1lOiAnYWN0aW9ucyB2cm9jaycgfSwKICAgIF0sCn07CgovLyBBIGZpeGVkIHJlYWwga2V5Ym9hcmQgc291cmNlIGNvbnRyb2wuIE5hdGl2ZSBkZXMubW9uc3RlciBjaG9vc2VzIGFuIGFkamFjZW50Ci8vIHZhbGlkIHNxdWFyZTsgbm8gc2VlZCBzZWFyY2ggb3IgdGVzdCBtdXRhdGlvbiBzdXBwbGllcyB0aGUgYWN0b3Igb3Igb2JqZWN0LgpleHBvcnQgZnVuY3Rpb24gaW5zdGFsbChhcGkpIHsKICAgIGFwaS5vbignY21kX2JlZm9yZScsIGFzeW5jICh7IGNvbW1hbmROYW1lIH0pID0+IHsKICAgICAgICBpZiAoY29tbWFuZE5hbWUgIT09ICdzZWFyY2gnIHx8IGFwaS5zdGF0ZS5nZXQoJ2RvbmUnKSkgcmV0dXJuOwogICAgICAgIGNvbnN0IGhlcm8gPSBhcGkuaGVybygpOwogICAgICAgIGNvbnN0IG1vbiA9IGF3YWl0IGFwaS5kZXMubW9uc3Rlcih7IGlkOiAnYWN0aW9uczpjb3VyaWVyJywgeDogaGVyby54LCB5OiBoZXJvLnksCiAgICAgICAgICAgIGFkamFjZW50b2s6IHRydWUsIHBlYWNlZnVsOiB0cnVlLCBrZWVwX2RlZmF1bHRfaW52ZW50OiBmYWxzZSB9KTsKICAgICAgICBpZiAoIW1vbikgdGhyb3cgbmV3IEVycm9yKCdvcmRpbmFyeSBhY3RvciBwcm9kdWNlciBmYWlsZWQnKTsKICAgICAgICBjb25zdCBvYmogPSBhd2FpdCBhcGkuY3JlYXRlT2JqZWN0KHsgaWQ6ICdhcHBsZScgfSk7CiAgICAgICAgaWYgKCFvYmopIHRocm93IG5ldyBFcnJvcignb3JkaW5hcnkgb2JqZWN0IHByb2R1Y2VyIGZhaWxlZCcpOwogICAgICAgIGFwaS5zdGF0ZS5zZXQoJ3Byb2R1Y2VyJywgeyBtb24sIG9iaiwgY2FycmllZDogYXBpLmhlcm8ob2JqLm9pZCkuY2FycmllcywgdHVybjogYXBpLm1vdmVzKCkgfSk7CiAgICAgICAgYXBpLnN0YXRlLnNldCgncmVzdWx0cycsIFthd2FpdCBhcGkubW9uc3Rlci50YWtlKG1vbi5taWQsIG9iai5vaWQpLAogICAgICAgICAgICBhd2FpdCBhcGkubW9uc3Rlci5hbmdlcihtb24ubWlkKSwgYXdhaXQgYXBpLm1vbnN0ZXIuZmxlZShtb24ubWlkLCA4KV0pOwogICAgICAgIGFwaS5zdGF0ZS5zZXQoJ2RvbmUnLCB0cnVlKTsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9KTsKfQo=#extension=actions&graph=22&file=index.mjs:22:53\n    at async Object.dispatch (file:///Users/rohit/research/code/contest/.cache/phase2-extension-monster-actions/baseline/js/extensions.js:256:36)\n    at async can_do_extcmd (file:///Users/rohit/research/code/contest/.cache/phase2-extension-monster-actions/baseline/js/cmd.js:4701:23)\n    at async rhack (file:///Users/rohit/research/code/contest/.cache/phase2-extension-monster-actions/baseline/js/cmd.js:2454:23)\n    at async moveloop_command (file:///Users/rohit/research/code/contest/.cache/phase2-extension-monster-actions/baseline/js/allmain.js:1237:5)\n    at async moveloop_core_turn (file:///Users/rohit/research/code/contest/.cache/phase2-extension-monster-actions/baseline/js/allmain.js:1225:5)\n    at async moveloop_core (file:///Users/rohit/research/code/contest/.cache/phase2-extension-monster-actions/baseline/js/allmain.js:753:13)\n    at async PhaseTwoSession._drive (file:///Users/rohit/research/code/contest/.cache/phase2-extension-monster-actions/baseline/js/phase2_session.js:95:17)"
+    },
+    {
+      "name": "unused-module-inventory",
+      "pass": true,
+      "observations": 3,
+      "wholeSha256": "ccd4b7e439f7d955809937c48545b829cfa09ccb9e4b21dd3981a29d3ba249e0",
+      "state": {
+        "__host_enabled": true
+      },
+      "streams": {
+        "screen": "676e993e253418e815806f0751e3c2523dd831d2904c3ececd774d3ebf042590",
+        "cursor": "b936c3edfd9f036b052ef28e613a1027eb9721e011c5707423eb7d463b69db8f",
+        "rng": "3a213e73326658270c68b15fea3326ec2be17a655491ac1f7af60ea9bdd28304",
+        "slices": "77a85fc50fd07856f7a7944d0b2b7192e7760c78c89a5cfefde7933c0d73c199",
+        "frames": "5ae1625b488b3935122d8dd627fe575b388a5aa360378fa4407aad08baaed1e2"
+      }
+    },
+    {
+      "name": "unmodified-command-flow",
+      "pass": true,
+      "observations": 7,
+      "wholeSha256": "25f6fc92b207cc43f2539f140c83f8ec539a3ba1bc83215a7fa849212fd5e26f",
+      "state": null,
+      "streams": {
+        "screen": "3d9e15f04b4991a7aa262bbecd89c2fead4073a3411d190cb8deeebf23fe59fb",
+        "cursor": "89202a14ef24db62915bd77de587928e8a5c5c9045a4b2324cf6761d780d7f1c",
+        "rng": "59476a4f723357a1343acb8a9c45814764722f4126ac48804c613a3596515986",
+        "slices": "15b47806851ee5501d7b32b6012a9d9bebdba01e6ce210af9f2ff90bc420f8c0",
+        "frames": "00e149988c6d9b583355eaac4ee9f9a95b1794b4e5b889f19d75312769656cb3"
+      }
+    }
+  ]
+}

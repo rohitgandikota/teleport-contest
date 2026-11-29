@@ -25,8 +25,9 @@ const jsModules = await Promise.all(segment.config.jsModules.map(async mod => ({
 })));
 const config = { ...segment.config, jsModules };
 // The supplied example flattens its streams. Segment 3 starts at screen 11
-// and RNG call 2907. This prefix stops after arrival on the first branch level.
-const keys = segment.keys.slice(0, 23);
+// and RNG call 2907. This prefix reaches the first lever approach after level
+// adjustment, wizard teleport and movement outside the Mirror Box.
+const keys = segment.keys.slice(0, 57);
 // The worked example uses its own Reference banner. The pinned C build's
 // banner has separate exact recordings. Do not replace it with example text.
 const bannerRows = new Map([[0, 6], [2, 6], [3, 6], [4, 6], [15, 0]]);
@@ -47,8 +48,8 @@ async function enterBranch() {
             cursors++;
         }
         const rng = observations.flatMap(observation => observation.rng);
-        assert.equal(rng.length, 2490);
-        assert.deepEqual(rng, example.reference.rng.slice(2907, 5397));
+        assert.equal(rng.length, 2523);
+        assert.deepEqual(rng, example.reference.rng.slice(2907, 5430));
         assert.equal(observations.at(-1).phase, 'command');
         assert.deepEqual(game.u.uz, { dnum: game.sokoban_dnum, dlevel: 5 });
         assert.equal(game.extensionHost.apis.get('quendor').hero().level, 'colossal-cave');
@@ -75,6 +76,6 @@ const first = await enterBranch();
     } finally { await session.close(); }
 }
 assert.deepEqual(await enterBranch(), first, 'fresh enabled game after disabled game');
-console.log(JSON.stringify({ passed: true, boundaries: 48, exactScreens: referenceScreens,
-    exactCursors: cursors, rngCallsPerEnabledGame: 2490, sequentialGames: 3,
-    bannerRowsExcluded: 10, scope: 'Public startup and first branch entry; gameplay hooks, saves and undo pending.' }, null, 2));
+console.log(JSON.stringify({ passed: true, boundaries: 116, exactScreens: referenceScreens,
+    exactCursors: cursors, rngCallsPerEnabledGame: 2523, sequentialGames: 3,
+    bannerRowsExcluded: 10, scope: 'Public startup through first lever approach; box movement, saves and undo pending.' }, null, 2));

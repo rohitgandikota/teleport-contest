@@ -60,8 +60,12 @@ recorder patches. The normative contracts are in `phase2/`.
    109 startup/RC checks passing, including the complete official Quendor
    selector page. Selected modules now install into actual startup, and all
    five Quendor level builders run through native generation. Public branch
-   entry matches the supplied 2,490-call RNG prefix. Gameplay hook callsites,
-   further runtime operations and module saves remain unfinished; static import
+   entry and the first lever approach match the supplied 2,523-call RNG prefix.
+   Native command, movement
+   and completed-turn hooks now run; map/actor operations and reflections pass
+   49 groups, including actual Quendor callbacks and native level travel.
+   Further hooks, rectangle permutation, runtime operations and module saves
+   remain unfinished; static import
    cycles are an explicit loader limitation.
 
 Run the worked example and additional source-derived cases under the declared

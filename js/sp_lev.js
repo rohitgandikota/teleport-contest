@@ -218,6 +218,16 @@ function splev_chr2typ(c) {
     return (t === undefined) ? INVALID_TYPE : t;
 }
 
+// src/nhlua.c:397 splev_typ2chr(). The repeated '-' entries precede 'B'.
+export function splev_typ2chr(typ) {
+    if (typ >= HWALL && typ <= DBWALL) return '-';
+    for (const [ch, value] of Object.entries(CHAR2TYP)) {
+        if (value === MAX_TYPE) break;
+        if (value === typ) return ch;
+    }
+    return 'x';
+}
+
 // src/sp_lev.c:227 mapfrag_fromstr() — width is the longest line, height the
 // line count. The generated table already carries both.
 function mapfrag_get(mf, x, y) {

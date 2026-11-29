@@ -29,6 +29,7 @@ import { PICK_NONE } from './const.js';
 // Command bindings, input queues, movement and extended command dispatch.
 
 import { game } from './gstate.js';
+import { currentExtensionLevel, extension_water_support_at } from './extension-queries.js';
 import { CLICK_1, CLICK_2, CMDQ_USER_INPUT, IS_SINK, IS_THRONE, W_SADDLE, SUPPRESS_SADDLE, VIBRATING_SQUARE, TEST_MOVE, D_ISOPEN, has_mgivenname, M_AP_MONSTER, MOVEMENTCMD } from './const.js';
 import { sgn, next2u } from './hacklib.js';
 import { upstart, mon_nam } from './do_name.js';
@@ -1188,8 +1189,11 @@ export async function doextcmd() {
         if (name === null)
             return ECMD_OK; /* quit */
         const entry = extcmdlist.find(e => e.ef_txt === name);
-        if (!(await can_do_extcmd(entry)))
+        const admission = await can_do_extcmd(entry);
+        if (admission === false) {
+            reset_cmd_vars(true);
             return ECMD_OK;
+        }
         if (game.iflags.menu_requested && !accept_menu_prefix(entry)) {
             await pline(`'${visctrl(cmd_from_func('reqmenu'))}' prefix has no effect for the ${name} command.`);
             game.iflags.menu_requested = false;
@@ -1199,6 +1203,10 @@ export async function doextcmd() {
            identity, then replay it without asking for the extended name
            again. */
         game._last_extcmd_name = name;
+        if (admission === 'handled') {
+            game.extensionHost.handledCommand = true;
+            return ECMD_TIME;
+        }
         retval = await execute_extcmd(name);
     } while (name === '?'); /* func == doextlist */
     return retval;
@@ -2443,7 +2451,8 @@ export async function rhack(key, resumeAtInput = false) {
         await bad_command(parsedKey);
         return;
     }
-    if (!(await can_do_extcmd(tlist))) {
+    const admission = await can_do_extcmd(tlist);
+    if (admission === false) {
         reset_cmd_vars(true);
         return;
     }
@@ -2482,7 +2491,7 @@ export async function rhack(key, resumeAtInput = false) {
     }
 
     const func = tlist.ef_funct;
-    if (tlist.f_text && !game.occupation && game.multi) {
+    if (admission !== 'handled' && tlist.f_text && !game.occupation && game.multi) {
         const { set_occupation } = await import('./allmain.js');
         const name = tlist.ef_txt;
         set_occupation(() => execute_extcmd(name), tlist.f_text, game.multi);
@@ -2498,9 +2507,12 @@ export async function rhack(key, resumeAtInput = false) {
         game.iflags.sanity_no_check = game.iflags.sanity_check;
 
     game._last_extcmd_name = null;
-    const res = (queuedFunction ? await queuedFunction()
+    if (game.extensionHost) game.extensionHost.handledCommand = false;
+    const res = admission === 'handled' ? ECMD_TIME : (queuedFunction ? await queuedFunction()
         : await execute_extcmd(tlist.ef_txt)) ?? ECMD_OK;
     game.context.move = (res & ECMD_TIME) ? 1 : 0;
+    const handled = admission === 'handled' || game.extensionHost?.handledCommand;
+    if (game.extensionHost) game.extensionHost.handledCommand = false;
 
     // doextcmd reports the actual command after executing it.
     if (game._last_extcmd_name) {
@@ -2508,6 +2520,13 @@ export async function rhack(key, resumeAtInput = false) {
         game._last_extcmd_name = null;
         cmdq_add_ec(CQ_REPEAT, tlist);
         cmdq_shift(CQ_REPEAT);
+    }
+    if (handled) {
+        // API.md cmd_before: the intercepted command cannot start a native
+        // prefix or movement. Keep its repeat identity, but spend one turn.
+        reset_cmd_vars(false);
+        game.context.move = 1;
+        return;
     }
     if (tlist.flags & PREFIXCMD) {
         if (res & ECMD_CANCEL) {
@@ -2822,15 +2841,26 @@ async function domove_core() {
                 return;
         }
 
+        const step = { from: { x: u.ux, y: u.uy }, to: { x: newx, y: newy },
+            level: currentExtensionLevel()?.level.id ?? null };
         if (!(await test_move(u.ux, u.uy, newx - u.ux, newy - u.uy, DO_MOVE))) {
-            if (!game.context.door_opened) {
+            await game.extensionHost?.dispatch('hero_bump', step);
+            if (!game.context.door_opened && !u.utotype) {
                 game.context.move = 0;
                 nomul(0);
             }
             return;
         }
+        // API.md hero_step: admission follows the real boulder/trap checks.
+        if (await game.extensionHost?.dispatch('hero_step', step) === false) {
+            game.context.move = 0;
+            nomul(0);
+            return;
+        }
+        if (u.ux !== step.from.x || u.uy !== step.from.y)
+            return;
         const { swim_move_danger } = await import('./hack.js');
-        if (await swim_move_danger(newx, newy)) {
+        if (!extension_water_support_at(newx, newy) && await swim_move_danger(newx, newy)) {
             game.context.move = 0;
             nomul(0);
             return;
@@ -4660,6 +4690,11 @@ async function can_do_extcmd(extcmd) {
         if (!nh_callback_run('cmd_before', extcmd.ef_txt))
             return false;
     }
+    // API.md cmd_before: native callbacks precede module admission, which
+    // precedes the native wizard, buried and fuzzer refusals.
+    const admission = await game.extensionHost?.dispatch('cmd_before',
+        { commandName: extcmd.ef_txt });
+    if (admission === false || admission === 'handled') return admission;
     if (!game.wizard && (ecflags & WIZMODECMD)) {
         await pline(`Unavailable command '${extcmd.ef_txt}'.`);
         return false;

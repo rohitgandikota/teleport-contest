@@ -203,7 +203,7 @@ function altar_to_glyph(amsk) {
 
 // include/display.h:621 cmap_to_glyph(). Special effects carry their own
 // numeric glyph because a symbol alone does not identify their variation.
-function cmap_to_glyph(cmap) {
+export function cmap_to_glyph(cmap) {
     if (cmap === CM.S_stone)
         return GLYPH_CMAP_STONE_OFF;
     if (cmap <= CM.S_trwall) {
@@ -1036,6 +1036,8 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
     if (x === 0) return;
     const loc = game.level?.at(x, y);
     if (!loc) return;
+    const reflection = game.extensionHost?.reflections?.get(`${x},${y}`);
+    if (reflection) reflection.base = [ch, color, decgfx, attr, glyph];
     // Phase2 API: module monsters keep their native type identity but use
     // their prototype's glyph slot. Hallucinated and hero glyphs stay native.
     const moduleMonster = glyph?.kind === 'mon' && !Hallucination()
@@ -1170,7 +1172,17 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
         else if (glyph?.kind === 'unexplored')
             glyphnum = GLYPH_UNEXPLORED_OFF;
     }
+    const targetMap = glyphnum === undefined ? null : glyphmap()[glyphnum];
+    const reflected = reflection ? reflection_glyph(reflection.sx, reflection.sy) : null;
+    if (reflection) reflection.present = !!reflected;
+    if (reflected) {
+        ch = reflected.ch;
+        decgfx = !!reflected.dec;
+        glyph = reflected.glyph;
+        glyphnum = glyph.glyphnum;
+    }
     const gm = glyphnum === undefined ? null : glyphmap()[glyphnum];
+    const colorMap = reflected ? targetMap : gm;
     // Unresolved descriptors retain their existing tame hint until their
     // producer supplies an identity. Capture it here, never during repaint.
     const glyphflags = gm?.glyphflags ?? (glyph?.mon?.mtame ? MG_PET : 0);
@@ -1186,7 +1198,7 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
     if (glyphnum === undefined || old.disp_glyphnum !== glyphnum
         || old.disp_ch !== ch || old.disp_color !== color
         || old.disp_decgfx !== !!decgfx || old.disp_attr !== (attr | 0)
-        || old.disp_customcolor !== (gm?.customcolor ?? 0)
+        || old.disp_customcolor !== (colorMap?.customcolor ?? 0)
         || old.disp_glyphflags !== glyphflags
         || old.disp_tileidx !== (gm?.tileidx ?? 0)
         || game.iflags?.use_background_glyph) {
@@ -1198,10 +1210,10 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
             disp_attr: attr | 0,
             disp_glyph: glyph,
             disp_glyphnum: glyphnum,
-            disp_customcolor: gm?.customcolor ?? 0,
+            disp_customcolor: colorMap?.customcolor ?? 0,
             disp_glyphflags: glyphflags,
             disp_tileidx: gm?.tileidx ?? 0,
-            disp_color256idx: gm?.color256idx ?? 0,
+            disp_color256idx: colorMap?.color256idx ?? 0,
             disp_u: gm?.u ?? null,
             gnew: 1,
         };
@@ -1304,7 +1316,7 @@ export function vobj_at(x, y) {
 }
 
 function floor_object_glyph(obj, x, y, piletop = true,
-                            suppressHallucination = false) {
+                            suppressHallucination = false, observe = true) {
     if (!suppressHallucination && Hallucination()) {
         /* include/display.h statue_to_glyph(): hallucinated statues sample
            a monster and then its gender. Retain both values because custom
@@ -1339,7 +1351,7 @@ function floor_object_glyph(obj, x, y, piletop = true,
     const recognizedGeneric = generic
         && glyphOtyp > ONAMES.STRANGE_OBJECT
         && glyphOtyp < ONAMES.FIRST_OBJECT - 1;
-    if (x !== undefined && recognizedGeneric && cansee(x, y)
+    if (observe && x !== undefined && recognizedGeneric && cansee(x, y)
         && !Hallucination()) {
         const r = ((game.u?.xray_range ?? -1) > 2) ? game.u.xray_range : 2;
         const neardist = r * r * 2 - r;
@@ -1411,6 +1423,48 @@ function floor_object_glyph(obj, x, y, piletop = true,
     }
     return { ch: sym, color, dec: false, glyph: gdesc,
              attr: pile_attr(gdesc) };
+}
+
+// API.md reflect: unlike map_object, a reflection never observes an object or
+// writes hero memory. Monster sources use their real species, including tails.
+function reflection_glyph(x, y) {
+    let mnum, female;
+    if (game.u.ux === x && game.u.uy === y) {
+        // include/display.h hero_glyph, with the API's display-RNG substitute.
+        mnum = Hallucination() ? rn2_on_display_rng(NUMMONS)
+            : Upolyd(game.u) || !game.flags.showrace ? game.u.umonnum : game.urace.mnum;
+        female = !!(Upolyd(game.u) ? game.u.mfemale : game.flags.female);
+    } else {
+        const mon = m_at(x, y);
+        if (!mon) {
+            const obj = game.level.objectAt(x, y);
+            return obj ? floor_object_glyph(obj, x, y, true, false, false) : null;
+        }
+        mnum = Hallucination() ? rn2_on_display_rng(NUMMONS) : monsndx(mon.data);
+        female = !!mon.female;
+    }
+    const type = !Hallucination() && game.extensionHost.types.monsters[mnum - NUMMONS];
+    if (type) mnum = type.like;
+    return { ch: showsym_mon(game.mons[mnum].mlet), dec: false,
+        glyph: { kind: 'mon', mnum, female,
+            glyphnum: mnum + (female ? GLYPH_MON_FEM_OFF : GLYPH_MON_MALE_OFF) } };
+}
+
+// API.md:1981-1996. Callers validate coordinates before touching the overlay.
+export function reflect_glyph(sx, sy, x, y) {
+    const overlays = game.extensionHost.reflections, key = `${x},${y}`;
+    const old = overlays.get(key), cell = gbuf_at(x, y) ?? nul_gbuf;
+    const entry = { sx, sy, x, y, base: old?.base
+        ?? [cell.disp_ch, cell.disp_color, cell.disp_decgfx, cell.disp_attr, cell.disp_glyph] };
+    overlays.set(key, entry);
+    show_glyph_cell(x, y, ...entry.base);
+    return entry.present;
+}
+
+export function unreflect_glyph(x, y) {
+    game.extensionHost.reflections.delete(`${x},${y}`);
+    newsym(x, y);
+    return true;
 }
 
 /* include/display.h random_obj_to_glyph(). This deliberately bypasses the
@@ -2484,6 +2538,11 @@ export async function flush_screen(cursor_on_u) {
     if (game._flushing)
         return;
     game._flushing = true;
+
+    // API.md reflect: a moving source changes the overlay even when nothing
+    // redrew its target. A restore builds coordinates first; docrt seeds bases.
+    for (const entry of game.extensionHost?.reflections?.values() ?? [])
+        if (entry.base) show_glyph_cell(entry.x, entry.y, ...entry.base);
 
     /* src/display.c:2236: a message does not refresh unchanged status.
        Object removal and polymorph can change live values before C marks

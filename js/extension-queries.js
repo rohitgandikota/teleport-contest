@@ -21,6 +21,17 @@ export function currentExtensionLevel() {
     return null;
 }
 
+// API.md:919-939. The module state remains the sole persistent owner.
+export function extension_water_support_at(x, y) {
+    const current = currentExtensionLevel();
+    if (!current?.level.floatState) return false;
+    const point = game.extensionHost.states.get(current.owner).api.get(current.level.floatState);
+    return Array.isArray(point) && point.length === 2
+        && Number.isInteger(point[0]) && Number.isInteger(point[1])
+        && point[0] >= 1 && point[0] <= 79 && point[1] >= 0 && point[1] <= 20
+        && point[0] === x && point[1] === y;
+}
+
 export function hero(oid) {
     const u = game.u, level = currentExtensionLevel()?.level.id ?? null;
     const result = { x: u.ux, y: u.uy, blind: !!Blind(), hallucinating: !!Hallucination(),

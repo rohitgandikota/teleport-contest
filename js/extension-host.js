@@ -6,8 +6,10 @@ import { createExtensionRegistry, registerExtensionModule } from './extension-de
 import { buildExtensionTypes } from './extension-types.js';
 import * as core from './extension-core.js';
 import { createObject, objects_at } from './extension-objects.js';
-import { hero, monsters, monsterAt } from './extension-queries.js';
+import { hero, monsters, monsterAt, currentExtensionLevel } from './extension-queries.js';
 import { createBuilders } from './extension-builders.js';
+import { getmap, canSee, isLit, setStructure, reflect, unreflect } from './extension-map.js';
+import { createMonsterAPI, step } from './extension-actors.js';
 
 // Parent startup calls after chargen and before the native table resets.
 // Restore calls before installing saved native state, then restores state maps.
@@ -16,6 +18,7 @@ export async function installGameExtensions() {
     const choices = game.extensionChoices ?? [];
     const registry = createExtensionRegistry(), hooks = createModuleHooks(choices);
     const host = { registry, hooks, states: new Map(), apis: new Map(), builders: new Map(),
+        reflections: new Map(),
         types: { objects: [], monsters: [], artifacts: [] }, building: false,
         dispatch: hooks.dispatch };
     game.extensionHost = host;
@@ -23,7 +26,9 @@ export async function installGameExtensions() {
         const state = createModuleState(choice.id, choice.version);
         const api = { ...core, state: state.api,
             on: (event, callback) => hooks.on(choice.id, event, callback),
-            hero, monsters, monsterAt, createObject, objects_at, ...createBuilders() };
+            hero, monsters, monsterAt, createObject, objects_at, ...createBuilders(),
+            map: { getmap, canSee, isLit, setStructure, reflect, unreflect },
+            monster: createMonsterAPI(choice.id), step };
         host.states.set(choice.id, state);
         host.apis.set(choice.id, api);
         registerExtensionModule(registry, choice, namespace, api);
@@ -52,4 +57,22 @@ export async function buildExtensionLevel(name) {
     host.building = true;
     try { await builder.build(host.apis.get(builder.owner)); }
     finally { host.building = previous; }
+}
+
+// API.md:941-949. Restore native state and each module state before this call;
+// the subsequent native redraw seeds paint bases. No callbacks, paint or RNG.
+export function restoreExtensionReflections() {
+    const host = game.extensionHost;
+    if (!host) return;
+    host.reflections.clear();
+    const current = currentExtensionLevel();
+    if (!current?.level.reflectionState) return;
+    const entries = host.states.get(current.owner).api.get(current.level.reflectionState);
+    if (!Array.isArray(entries)) return;
+    for (const point of entries) {
+        if (!Array.isArray(point) || point.length !== 4 || !point.every(Number.isInteger)) continue;
+        const [sx, sy, x, y] = point;
+        if (sx < 1 || sx > 79 || sy < 0 || sy > 20 || x < 1 || x > 79 || y < 0 || y > 20) continue;
+        host.reflections.set(`${x},${y}`, { sx, sy, x, y });
+    }
 }

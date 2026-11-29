@@ -1,4 +1,6 @@
 import { getlev } from './restore.js';
+import { restoreExtensionReflections } from './extension-host.js';
+import { nh_callback_run } from './nhlua.js';
 import { savelev } from './save.js';
 import { assign_graphics, PRIMARYSET, ROGUESET } from './symbols.js';
 import { check_gold_symbol } from './botl.js';
@@ -1100,6 +1102,12 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
     if (on_level(newlevel, game.u.uz))
         return;
 
+    // API.md level_leave: the old level remains live for every listener.
+    const extensionFrom = { ...game.u.uz };
+    if (game.nhcb?.level_leave?.length) nh_callback_run('level_leave');
+    await game.extensionHost?.dispatch('level_leave', undefined);
+    game.extensionHost?.reflections.clear();
+
     /* src/do.c:1499 — level temperature before the change, for
        temperature_change_msg() at the tail */
     const prev_temperature = game.level?.flags?.temperature | 0;
@@ -1241,6 +1249,7 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
         familiar = bones_include_name(game.plname);
     }
 
+    restoreExtensionReflections();
     reglyph_darkroom(); /* src/do.c:1715 */
     /* src/do.c:1716-1720 — do this prior to level-change pline messages:
        clear the old level's line-of-sight and POSTPONE all map flushes.
@@ -1593,6 +1602,11 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
         const { pickup } = await import('./pickup.js');
         await pickup(1);
     }
+    if (!game.program_state?.gameover && !game.program_state_gameover)
+        await game.extensionHost?.dispatch('level_travel', {
+            from: extensionFrom, to: { ...game.u.uz, x: game.u.ux, y: game.u.uy },
+            new_level: !familiar_level,
+        });
 }
 
 // src/do.c:2003 hellish_smoke_mesg()

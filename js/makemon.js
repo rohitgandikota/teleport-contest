@@ -13,7 +13,7 @@ import { is_sword } from './wield.js';
 import { is_mplayer, set_mon_data } from './mondata.js';
 import { game } from './gstate.js';
 import { shkname } from './shknam.js';
-import { BILLSZ } from './const.js';
+import { BILLSZ, MON_OFF_MAP_BITS } from './const.js';
 import { tamedog } from './dog.js';
 import { def_monsyms } from './drawing_data.js';
 import { new_light_source, LS_OBJECT, LS_MONSTER } from './light.js';
@@ -1203,7 +1203,8 @@ export function place_monster(mtmp, x, y) {
     mtmp.mx = x;
     mtmp.my = y;
     (game.level.monAt ||= new Map()).set(`${x},${y}`, mtmp);
-    mtmp.mstate = 0;    /* steed.c:931 — back on the floor: MON_FLOOR */
+    // f08 steed.c:938: arrival and terrain-effect flags survive placement.
+    mtmp.mstate = Number(BigInt(mtmp.mstate || 0) & ~BigInt(MON_OFF_MAP_BITS));
 }
 
 // include/rm.h:534 remove_monster() — clears the grid slot only. A mover that

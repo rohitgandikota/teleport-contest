@@ -2,6 +2,31 @@
 
 ## Phase Two is now the ranking target
 
+Extension commands now dispatch admission, step/bump and completed-turn hooks
+through the native owners. Native map/actor operations support Quendor's real
+rotating lever. Reflections refresh on drawing and screen flush, preserve target
+colors/attributes and leave map memory untouched. Level travel clears transient
+overlays after departure listeners and reconstructs them from module state.
+The pure reconstruction entrypoint is ready for full state installation.
+All 31 action groups and 18 reflection groups pass under restricted Node 25,
+including real native travel and unchanged Quendor callbacks. The existing
+public witness now follows 57 unchanged keys through level adjustment, teleport
+and the first lever approach: 116 cursors, 106 complete screens and 2,523 RNG
+calls per enabled game match. Ten custom-banner rows retain the stated exclusion.
+All 12 selected
+suites pass, including all 453 C boundaries and driver/resume/disk-save checks.
+The five-fixture timeout gate also passes; its worker probe matches all 104
+history boundaries. Receipts: p2ref/js-checks/actions-current-result.json,
+actions-entry-expanded-result.json and actions-hang-current-result.json.
+
+Integration caught and fixed forgotten-stone map queries and the f08 native
+placement mask, which must preserve arrival/terrain flags. Actions alone broke
+public Quendor arrival because reflect was absent; both components pass together.
+Rectangle permutation, throws,
+further hooks/APIs, full float support and module save/undo remain incomplete.
+The step API's zero-RNG wording conflicts with its prescribed eel goodpos
+helper; the eight-draw diagnostic is retained and that case is not compliant.
+
 Raw hero properties now retain all 68 intrinsic, extrinsic and blocked words.
 Independent gear masks no longer overwrite the five legacy timer slots, and
 wear/removal preserves high mask bits. Ordinary base play now matches the full
@@ -41,7 +66,7 @@ successfully. Public startup reaches the first branch level with all 2,490 RNG
 calls equal to the official example. Two enabled launches around a disabled
 launch retain no cross-game types or state: 48 cursors and 38 complete screens
 match, with only the example's custom banner row excluded on ten observations.
-This is not a complete example pass. Gameplay hook callsites, further runtime
+This is not a complete example pass. Further gameplay hook callsites and runtime
 operations, module saves and undo remain incomplete. All 12 selected suites
 pass under restricted Node 25.6.0, including 60 component groups, 349 exact C
 boundaries, driver/resume and disk-save checks. Receipt:

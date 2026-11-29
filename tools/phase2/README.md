@@ -41,18 +41,35 @@ node tools/phase2-extension-native-tables-test.mjs
 node tools/phase2-extension-objects-test.mjs
 node tools/phase2-extension-builders-test.mjs
 node tools/phase2-extension-entry-test.mjs
+node tools/phase2-extension-actions-test.mjs
+node tools/phase2-extension-reflections-test.mjs
 ```
 
-The public entry test follows the first 23 keys of the official Quendor game,
-including the selector, version pages, wizard dungeon menu and branch arrival.
-All 2,490 RNG calls match the supplied stream. Two enabled games separated by a
+The public entry test follows the first 57 keys of the official Quendor game,
+including the selector, version pages, wizard dungeon menu, branch arrival,
+level adjustment, teleport and first lever approach.
+All 2,523 RNG calls match the supplied stream. Two enabled games separated by a
 disabled game verify fresh type tables and module state. Across the enabled
-games, all 48 cursors and 38 complete screens match. Ten observations exclude
+games, all 116 cursors and 106 complete screens match. Ten observations exclude
 only their one custom Reference-banner row; every other cell is compared.
 The separate pinned-C version recordings compare their full banners exactly.
 This test does not claim later puzzle hooks, module save/restore or undo.
 All 12 selected suites pass under restricted Node 25.6.0, including the 349
 maintained C boundaries. Receipt: `p2ref/js-checks/extensions-host-current-result.json`.
+
+The expanded public prefix is verified separately in
+`p2ref/js-checks/actions-entry-expanded-result.json`. The five-fixture timeout
+gate passes with a successful native worker probe; temporary expanded fixtures
+are removed after the run. Receipt: `p2ref/js-checks/actions-hang-current-result.json`.
+
+The action and reflection suites now cover native command admission, movement,
+completed turns, map queries/structures, monster stepping, overlays and level
+travel. All 31 and 18 groups pass under restricted Node 25. Quendor's unchanged
+callbacks operate a real lever and reflect an outside hero. The public entry
+witness and all 453 C boundaries remain exact. Rectangle permutation, throws,
+other APIs and full save/undo remain unfinished. Eel goodpos still draws RNG,
+contrary to the step API's zero-RNG wording; this is an explicit failing contract,
+retained as a diagnostic. Receipt: `p2ref/js-checks/actions-current-result.json`.
 
 The history suite also verifies configured capacity through ten actual starts,
 including unsigned negative input and tty clamping to 20 through 128 entries.

@@ -8,6 +8,8 @@ import { POLY_NOFLAGS } from './const.js';
 import { set_uasmon, ugenocided, udeadinside } from './polyself.js';
 import { do_vicinity_map } from './detect.js';
 import { game } from './gstate.js';
+import { nh_callback_run } from './nhlua.js';
+import { RUN_TPORT } from './const.js';
 import { maybe_shuffle_customizations } from './glyphs.js';
 import { status_initialize, status_eval_next_unhilite } from './botl.js';
 import { new_status_window } from './tty/wintty.js';
@@ -776,10 +778,7 @@ async function moveloop_core_turn() {
     if (g._cmd_prefix_pending) {
         await rhack(0);
         await notice_all_mons_flush(); /* notices queued by a window erase's docrt */
-        if (g.u.utotype)
-            await deferred_goto();
-        if (g.vision_full_recalc)
-            vision_recalc(0); /* vision! */
+        await moveloop_core_tail();
         await notice_all_mons_flush();
         return;
     }
@@ -1172,6 +1171,7 @@ async function moveloop_core_turn() {
        u.umoved before reaching this state. */
     if ((g.multi ?? 0) < 0) {
         g.context.move = 1;
+        await moveloop_core_tail();
         return;
     }
 
@@ -1216,6 +1216,7 @@ async function moveloop_core_turn() {
             await rhack(g.cmd_key ? g.cmd_key.charCodeAt(0) : 0);
             await notice_all_mons_flush(); /* notices queued by a window erase's docrt */
         }
+        await moveloop_core_tail();
         return;
     }
 
@@ -1233,7 +1234,15 @@ async function moveloop_command(resumeAtInput = false) {
     // that displays it has been captured.
     await rhack(0, resumeAtInput);
     await notice_all_mons_flush(); /* notices queued by a window erase's docrt */
+    await moveloop_core_tail();
+}
 
+// src/allmain.c:538-565; API.md end_turn. All completed command paths share
+// this tail. Occupation continuations and lookaround's stopped run return first.
+async function moveloop_core_tail() {
+    const g = game;
+    if (g._cmd_prefix_pending || g.program_state?.gameover || g.program_state_gameover)
+        return;
     /* src/allmain.c:538 — a command that scheduled a level change takes it
        here, AFTER rhack() returns, not inside the command itself. */
     if (g.u.utotype)
@@ -1242,6 +1251,18 @@ async function moveloop_command(resumeAtInput = false) {
     /* src/allmain.c:541 */
     if (g.vision_full_recalc)
         vision_recalc(0); /* vision! */
+
+    // cliparound and the nonblocking WIN_MAP display are no-ops on this
+    // full-size tty map. Preserve the native status refresh condition.
+    if ((!g.context.run || g.flags.runmode === RUN_TPORT)
+        && g.multi && (g.context.travel ? !(g.moves % 7) : !(g.multi % 7))
+        && g.flags.time && g.context.run)
+        g.disp.botl = true;
+    if (g.nhcb?.end_turn?.length) nh_callback_run('end_turn');
+    if (g.extensionHost?.hooks.has('end_turn')) {
+        await g.extensionHost.dispatch('end_turn', { timeSpent: !!g.context.move });
+        await flush_screen(1);
+    }
 }
 
 // C ref: allmain.c moveloop()

@@ -1,0 +1,9 @@
+{
+  "stage": "metadata byte-splice preparation only",
+  "scriptSHA256": "dfb32a01db88c2a81a4a4275635a543528363aae5c8b43e5dc67082e144f66e1",
+  "error": "AssertionError at derive.py line22: assumed newline/two-space root key formatting is absent",
+  "rawUnchanged": true,
+  "canonicalWritten": false,
+  "gameplay": false,
+  "C": false
+}

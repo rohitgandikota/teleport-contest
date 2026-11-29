@@ -1,0 +1,28 @@
+{
+  "timed-blindness-cleric-negative-proposed": {
+    "producerQualified": false,
+    "castQualified": false,
+    "neutral": true,
+    "hashes": {
+      "screens": "da137001ef55ad89fac1f0408edd8972df0007d3164b79393a6f35bead08b8c0",
+      "cursors": "80f92d5b4ce647d257f0e81af0b9793af1bf97451f7b6f208c91fc94384f594e",
+      "calls": "e1ff09bd4e5813cd01952ead97b278072db43a873b38b560d2bb57019cb0472f",
+      "slices": "84c1d0c7bb772ad96a85a6d6820a92b1409d98f513afd86a0e9a79e00c32ada3",
+      "frames": "a8674a0c2812abc16f39fae022fc89306c4e9aa98fdf9cbf8e5f1c35785a7f4c"
+    },
+    "completeCaseSHA256": "9049723a415183373c53d9ff4f9d4eae2e3cb99f2c0e97001e3c7e63de478d72"
+  },
+  "sighted-cleric-negative-proposed": {
+    "producerQualified": false,
+    "castQualified": false,
+    "neutral": true,
+    "hashes": {
+      "screens": "96f89aeda72367e146dc6005191858778df5cb9ed3e65230a26ffa8e1886a530",
+      "cursors": "69012d84205b6158b68bf34e33ff1401e5556d6bc3a36465f14f02aba3109abc",
+      "calls": "366ac6318824ace48d60c54b3fc2eaaff32aedb3408751e8f22c1e6fe636157d",
+      "slices": "32aff30a5f7212926dfd675335f3475f47eef95b596e3eac656ecc680988ac43",
+      "frames": "5505cc1f76c3c841b00b0d37d2d6c8fe076f70ac5442d7a0cbaa14390ac1c465"
+    },
+    "completeCaseSHA256": "8906d947b964a2dc8d64f7c0715fce6ee3125fe7e56ec5ee2bf1c2e2e722f164"
+  }
+}

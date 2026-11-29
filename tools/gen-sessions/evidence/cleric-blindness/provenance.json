@@ -1,0 +1,75 @@
+{
+  "history": {
+    "source-audit": {
+      "members": 28,
+      "sealSHA256": "c565d13ff349f250717d60fae1b74011784ad0f226159bac91c84c40a10fd91b",
+      "manifestSHA256": "edf860acd3bbba64fd7de0d2ab101951f0e1500bcd1e75effaf2234855e52cdd"
+    },
+    "ordinary-source": {
+      "members": 31,
+      "sealSHA256": "8b3436d666cf18a7f389a9748ef8cb8b0cb93f64f1ea4ba513541f38993852aa",
+      "manifestSHA256": "c685c06eb20635b7ba0d62ebd17e62ff7c352718ed8ef7dd3f02dcb47d5c3479"
+    },
+    "menu-source": {
+      "members": 39,
+      "sealSHA256": "e6c9227147ee0341b35e86b3083f7425412247d4219c571d8612c8e257cab408",
+      "manifestSHA256": "dfe070402753fff4e06f950b7f3d4a0b7af9914a810972928fbb7f1158f763c2"
+    },
+    "native-input-lock": {
+      "members": 16,
+      "sealSHA256": "8e4b1cfb7ade266e3cda900056f06a307c611bdee0e4b38b99eb278e0f6e1561",
+      "manifestSHA256": "ef86f68fad40d655fc09ea614d5e9332ced0a737d05a5780d68d31cc5f44635f"
+    },
+    "native-attribution-correction": {
+      "members": 26,
+      "sealSHA256": "47c0c2371d526b6548219b47feb02c879fcfffa57421b63a098ba4ac634738c3",
+      "manifestSHA256": "6d633ad8c04eb9dd729f61e821e773a7985e5af97322bf468927efd3b9b26158"
+    },
+    "candidate": {
+      "members": 325,
+      "sealSHA256": "b136c8da963fbd8a78050826e50e0b723347e43a351663fcbfaac37691b97e78",
+      "manifestSHA256": "09441ebdc7f5b585290da3aa94ee15c6594c072f2da14a7d5cb066b923e78c92"
+    },
+    "parent-composed": {
+      "members": 323,
+      "sealSHA256": "93fc7d1df87340163a64e63346e77ed58e3869323ca47498259d19627f116b3d",
+      "manifestSHA256": "e08017522c8bf737e7d4eb6e6dae0beb06f2a871dd33fc2efa81ffca455350f1"
+    },
+    "canonical-metadata": {
+      "members": 19,
+      "sealSHA256": "550dd5958f9bf70978ddf3f3abfb024bd1963240829b3a6839fdac1368204597",
+      "manifestSHA256": "31c527403b5e3cf599b69dd4ca9f9d0dc8dcd716d7d50b32b1fbe1e7166351f1"
+    }
+  },
+  "historicalPathsAreProvenanceOnly": true,
+  "sourceChecks": [
+    94,
+    95
+  ],
+  "failedStartupChecks": [
+    72,
+    86
+  ],
+  "failedStartupQualified": [
+    0,
+    3
+  ],
+  "baselineNative": [
+    false,
+    true,
+    true
+  ],
+  "candidateNative": [
+    true,
+    true,
+    true
+  ],
+  "composedRuntimeSHA256": "2be8f7c200ca38f8d4735822fc3dbd82f831a3def92a38be66099bc457cacde7",
+  "composedOwnerSHA256": "800d428b11ac771b8200473bb53fafdddc82bce5056afbaac58fc9c2ee47865e",
+  "patchSHA256": "6f8b846e7609eb891b39f0eceb6040e0f772043b0370392ae7306d4d462920f6",
+  "wholeThreeComposedCasesEqualCandidate": true,
+  "composedNativeSHA256": "62d2e01cf6e4e5ffc680226ee8874b05799916c9bd6821287a02f3555e99805e",
+  "candidateNativeSHA256": "0251d0ee333fb79bbc739eba8e885ee65fb0c8a3244806b9effd1d126ad4550f",
+  "wholeNativeResultsEqual": true,
+  "newCRecording": false
+}

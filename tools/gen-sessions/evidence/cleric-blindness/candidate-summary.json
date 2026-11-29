@@ -1,0 +1,136 @@
+{
+  "runtimeMapSHA256": "ee778351682ffc0738d8b2f6b808cf5eeb78d10fd3dd8c151f7ae725ea3ae3ff",
+  "cases": 3,
+  "keys": 2876,
+  "producerQualified": 3,
+  "castQualified": 3,
+  "allModesNeutral": true,
+  "passed": 95,
+  "total": 95,
+  "failures": [],
+  "caseRows": [
+    {
+      "index": 0,
+      "boundaries": 960,
+      "calls": 6007,
+      "frames": 1,
+      "eligibleWindows": [
+        {
+          "selector": 3332,
+          "fumble": 3333,
+          "step": 350,
+          "turn": 18,
+          "casterId": 61,
+          "intrinsicBefore": 0,
+          "intrinsicAtFumble": 0,
+          "effect": {
+            "blindnessTransition": true,
+            "paralysisState": false,
+            "scalesMessage": true,
+            "stiffenMessage": false
+          },
+          "normativeCMatch": true
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "boundaries": 960,
+      "calls": 6192,
+      "frames": 2,
+      "eligibleWindows": [
+        {
+          "selector": 4056,
+          "fumble": 4057,
+          "step": 497,
+          "turn": 39,
+          "casterId": 61,
+          "intrinsicBefore": 293,
+          "intrinsicAtFumble": 293,
+          "effect": {
+            "blindnessTransition": false,
+            "paralysisState": true,
+            "scalesMessage": false,
+            "stiffenMessage": true
+          },
+          "normativeCMatch": true
+        },
+        {
+          "selector": 4434,
+          "fumble": 4435,
+          "step": 581,
+          "turn": 51,
+          "casterId": 61,
+          "intrinsicBefore": 281,
+          "intrinsicAtFumble": 281,
+          "effect": {
+            "blindnessTransition": false,
+            "paralysisState": true,
+            "scalesMessage": false,
+            "stiffenMessage": true
+          },
+          "normativeCMatch": true
+        },
+        {
+          "selector": 5426,
+          "fumble": 5427,
+          "step": 791,
+          "turn": 81,
+          "casterId": 61,
+          "intrinsicBefore": 251,
+          "intrinsicAtFumble": 251,
+          "effect": {
+            "blindnessTransition": false,
+            "paralysisState": true,
+            "scalesMessage": false,
+            "stiffenMessage": true
+          },
+          "normativeCMatch": true
+        },
+        {
+          "selector": 6101,
+          "fumble": 6102,
+          "step": 938,
+          "turn": 102,
+          "casterId": 61,
+          "intrinsicBefore": 230,
+          "intrinsicAtFumble": 230,
+          "effect": {
+            "blindnessTransition": false,
+            "paralysisState": true,
+            "scalesMessage": false,
+            "stiffenMessage": true
+          },
+          "normativeCMatch": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "boundaries": 959,
+      "calls": 6253,
+      "frames": 297,
+      "eligibleWindows": [
+        {
+          "selector": 4952,
+          "fumble": 4953,
+          "step": 685,
+          "turn": 65,
+          "casterId": 61,
+          "intrinsicBefore": 0,
+          "intrinsicAtFumble": 0,
+          "effect": {
+            "blindnessTransition": true,
+            "paralysisState": false,
+            "scalesMessage": true,
+            "stiffenMessage": false
+          },
+          "normativeCMatch": true
+        }
+      ]
+    }
+  ],
+  "sourceOnly": false,
+  "nativeRecording": false,
+  "candidate": true
+}

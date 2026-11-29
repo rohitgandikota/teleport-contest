@@ -1,8 +1,11 @@
 # STATUS — live handoff board
 
-## Camera cleanup verified; cleric and Sunsword work continues
+## Cleric blindness verified; Sunsword and level skills continue
 
-Current uncommitted runtime is camera cleanupc3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5.
+Camera cleanup is published in297abcf9c3bc9adfc447b2f9f3cceb7456344c96,
+with all1259 tested files verified against origin/main. Publication receipt SHA
+d944b2698b52b1ad8e801fbcc30ea98157bece1657eb62c4700e42a105b64d1f.
+Its runtime is c3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5.
 Only apply.js adds the existing cleanup import and awaited call after the ray.
 Candidate320 is sealedb702d80389f96600eba34e45298fe8d9faca7ece3c4eae9ba96ae59c68db22a6:
 214/214, six neutrality checks, native3/3, all original native result rows
@@ -22,7 +25,7 @@ ef97fa86f57efdc079db3a6e3d4c518e6b2781b294135a515dfe6f385611216e.
 An initial parent registry-key error stopped installation before writes; the
 dependent missing-gate command imported no gameplay. Both failures are retained.
 Parent verification SHA55f2938492c40a100d3221384ad61c6dcd95cd7cdf328a75203c340179d53d54.
-The35 reviewed paths are ready to commit and push. Do not claim native-output
+All35 reviewed paths were committed and pushed. Do not claim native-output
 improvement: the original three native cases already matched.
 
 Cleric candidate325 is sealedb136c8da963fbd8a78050826e50e0b723347e43a351663fcbfaac37691b97e78.
@@ -33,12 +36,48 @@ runtime2be8f7c200ca38f8d4735822fc3dbd82f831a3def92a38be66099bc457cacde7.
 The4.587s composition batch passes95/95,native3/3 andall11 comparison checks.
 All three source case rows and ten negative hashes remain byte-identical to the
 isolated candidate. Only declared report runtime/hash metadata differs. Main
-does not yet contain this change. Sartre is deriving a separately labelled
-canonical fixture with only the corrected sighted root predicate, preserving
-every original recorded step and the inverse original-raw hash, then preparing
-promotion on registry4861. Parent will run full969 before its later push.
+now contains the exact composed2be8 runtime; only mcastu.js is uncommitted code.
+Canonical metadata19 is verified: only root branchAssertions[2] changes, all
+three recorded segment substrings and serialized values are byte-identical,
+and inverse transformation recovers original raw93ae6ca7... exactly. Canonical
+rawSHA7c1cd04f7cf0b124add0a302178cda09f1d202bb6b49a8e2424d0bc865777ca2
+is installed as generated/cleric-blindness.session.json. This is not a new C
+recording. Full969 passes969/969,992099 screens/cursors,21306873 random calls
+and34509 frames, with two workers, default45s and no retries. All1260 tested
+files are fixed by manifest101f47398257ef0786c213d8313a470925e9bbb9673d453862ca2abdc4bf7438.
+The compact NFS verification SHA is
+b2f29d1debd269c872a3e32b685fbf41f623f3ab6ddf6ba2615ba76c4e77ded2.
+Six retained gates and45 strict workers pass. Static scope/import audit has
+zero findings. Promotion87 is sealed70c01ab24d630b6f2787fb1b9f02bc51ae89ff1e163d46a8c2861314e54b8ef2.
+All53 payloads andthree rows are installed, registry4864, coverage111 unchanged.
+The installed gate passes95/95 andnative3/3 in4.088s, reproducing the portable
+report exactly: b784bce90ece02076c6fdabb8b6ae5818863d1627b5302a8c99e463a75c6fb13.
+All58 reviewed paths are ready for the authorized immediate commit and push.
 
-Published main is0316b5682c6c0f8cd40d8de193c949b9990e3b3d. All1258 tested
+Sunsword native metadata10 is sealedfe7fd47018264da3c41bf20167f2e0e8e88187cf1db9ea3e336fdb1a223cb709.
+Parent recorded original C once, rawSHA
+250878eeee15a52cc9a2e9c1cce4188c24a9434d7a2309a4d79e14cdb754b1ed:
+2032 keys,2035 boundaries,8681 calls and12 frames. All three branches and279
+status windows pass, with finalXP100000000/100000049/100000000. Baseline is2/3,
+first positive screen difference450, all RNG calls/slices exact. Both controls
+match fully and all source output hashes reproduce. Euclid is authorized only
+the EXPENSIVE_CAMERA guard before photo credit, on fixed5843. Its isolated
+candidate passes403/403 andnative3/3. Composition332 onto cleric2be8 is sealed,
+runtime75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959.
+It preserves camera cleanup, all403 checks, complete controls and ten negative
+hashes. Parent review and full970 follow the cleric push. Portable promotion
+uses registry4864, SHAcbe391d86244e220e065f0ac3ab1eb05f5c461bc7f9c15b694ae00b9328df068.
+
+Source comparison also confirms omitted weapon-skill slot updates at the tail
+of adjabil: C grants slots on level gain and removes them on level loss; JS
+does neither. Leibniz is reviewing complete owners and real levelchange/enhance
+inputs before a fixed ordinary test. This is a source difference, not yet a
+native-output result. Sartre is reviewing scrolltele's omitted make_blinded
+call with blocked blindness. The light-cleanup flush condition and Norep in
+interrupt_multi remain unqualified source leads. No runtime edits or gameplay
+tests have been made for these leads.
+
+The preceding camera checkpoint is0316b5682c6c0f8cd40d8de193c949b9990e3b3d. All1258 tested
 files match its Git tree; publication receipt SHA
 d895653a27c15926a4135d121d58556b4812c284fb139c70aa4cb4abd8b32497.
 The published three-file camera composition changes allmain.js, mon.js and

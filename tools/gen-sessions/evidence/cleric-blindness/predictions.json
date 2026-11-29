@@ -1,0 +1,1979 @@
+[
+  {
+    "case": 0,
+    "name": "blindfold-only-cleric-proposed",
+    "mode": "blindfold",
+    "sourcePrediction": "C blind spell; oldJS paralysis",
+    "targetRoll": 6,
+    "waitCycles": 96,
+    "windows": [
+      {
+        "stage": "level30",
+        "fromInput": 0,
+        "toInputExclusive": 52,
+        "afterBoundary": 52
+      },
+      {
+        "stage": "enable-mongen",
+        "fromInput": 52,
+        "toInputExclusive": 86,
+        "afterBoundary": 86
+      },
+      {
+        "stage": "wish-regen",
+        "fromInput": 86,
+        "toInputExclusive": 122,
+        "afterBoundary": 122
+      },
+      {
+        "stage": "wish-armor",
+        "fromInput": 122,
+        "toInputExclusive": 163,
+        "afterBoundary": 163
+      },
+      {
+        "stage": "wish-blindfold",
+        "fromInput": 163,
+        "toInputExclusive": 189,
+        "afterBoundary": 189
+      },
+      {
+        "stage": "wish-blindness",
+        "fromInput": 189,
+        "toInputExclusive": 225,
+        "afterBoundary": 225
+      },
+      {
+        "stage": "wear-regen",
+        "fromInput": 225,
+        "toInputExclusive": 234,
+        "afterBoundary": 234
+      },
+      {
+        "stage": "wear-armor",
+        "fromInput": 234,
+        "toInputExclusive": 242,
+        "afterBoundary": 242
+      },
+      {
+        "stage": "blindfold",
+        "fromInput": 242,
+        "toInputExclusive": 250,
+        "afterBoundary": 250
+      },
+      {
+        "stage": "inventory-check",
+        "fromInput": 250,
+        "toInputExclusive": 257,
+        "afterBoundary": 257
+      },
+      {
+        "stage": "create-acolyte",
+        "fromInput": 257,
+        "toInputExclusive": 280,
+        "afterBoundary": 280
+      },
+      {
+        "stage": "wait-0",
+        "fromInput": 280,
+        "toInputExclusive": 287,
+        "afterBoundary": 287
+      },
+      {
+        "stage": "wait-1",
+        "fromInput": 287,
+        "toInputExclusive": 294,
+        "afterBoundary": 294
+      },
+      {
+        "stage": "wait-2",
+        "fromInput": 294,
+        "toInputExclusive": 301,
+        "afterBoundary": 301
+      },
+      {
+        "stage": "wait-3",
+        "fromInput": 301,
+        "toInputExclusive": 308,
+        "afterBoundary": 308
+      },
+      {
+        "stage": "wait-4",
+        "fromInput": 308,
+        "toInputExclusive": 315,
+        "afterBoundary": 315
+      },
+      {
+        "stage": "wait-5",
+        "fromInput": 315,
+        "toInputExclusive": 322,
+        "afterBoundary": 322
+      },
+      {
+        "stage": "wait-6",
+        "fromInput": 322,
+        "toInputExclusive": 329,
+        "afterBoundary": 329
+      },
+      {
+        "stage": "wait-7",
+        "fromInput": 329,
+        "toInputExclusive": 336,
+        "afterBoundary": 336
+      },
+      {
+        "stage": "wait-8",
+        "fromInput": 336,
+        "toInputExclusive": 343,
+        "afterBoundary": 343
+      },
+      {
+        "stage": "wait-9",
+        "fromInput": 343,
+        "toInputExclusive": 350,
+        "afterBoundary": 350
+      },
+      {
+        "stage": "wait-10",
+        "fromInput": 350,
+        "toInputExclusive": 357,
+        "afterBoundary": 357
+      },
+      {
+        "stage": "wait-11",
+        "fromInput": 357,
+        "toInputExclusive": 364,
+        "afterBoundary": 364
+      },
+      {
+        "stage": "wait-12",
+        "fromInput": 364,
+        "toInputExclusive": 371,
+        "afterBoundary": 371
+      },
+      {
+        "stage": "wait-13",
+        "fromInput": 371,
+        "toInputExclusive": 378,
+        "afterBoundary": 378
+      },
+      {
+        "stage": "wait-14",
+        "fromInput": 378,
+        "toInputExclusive": 385,
+        "afterBoundary": 385
+      },
+      {
+        "stage": "wait-15",
+        "fromInput": 385,
+        "toInputExclusive": 392,
+        "afterBoundary": 392
+      },
+      {
+        "stage": "wait-16",
+        "fromInput": 392,
+        "toInputExclusive": 399,
+        "afterBoundary": 399
+      },
+      {
+        "stage": "wait-17",
+        "fromInput": 399,
+        "toInputExclusive": 406,
+        "afterBoundary": 406
+      },
+      {
+        "stage": "wait-18",
+        "fromInput": 406,
+        "toInputExclusive": 413,
+        "afterBoundary": 413
+      },
+      {
+        "stage": "wait-19",
+        "fromInput": 413,
+        "toInputExclusive": 420,
+        "afterBoundary": 420
+      },
+      {
+        "stage": "wait-20",
+        "fromInput": 420,
+        "toInputExclusive": 427,
+        "afterBoundary": 427
+      },
+      {
+        "stage": "wait-21",
+        "fromInput": 427,
+        "toInputExclusive": 434,
+        "afterBoundary": 434
+      },
+      {
+        "stage": "wait-22",
+        "fromInput": 434,
+        "toInputExclusive": 441,
+        "afterBoundary": 441
+      },
+      {
+        "stage": "wait-23",
+        "fromInput": 441,
+        "toInputExclusive": 448,
+        "afterBoundary": 448
+      },
+      {
+        "stage": "wait-24",
+        "fromInput": 448,
+        "toInputExclusive": 455,
+        "afterBoundary": 455
+      },
+      {
+        "stage": "wait-25",
+        "fromInput": 455,
+        "toInputExclusive": 462,
+        "afterBoundary": 462
+      },
+      {
+        "stage": "wait-26",
+        "fromInput": 462,
+        "toInputExclusive": 469,
+        "afterBoundary": 469
+      },
+      {
+        "stage": "wait-27",
+        "fromInput": 469,
+        "toInputExclusive": 476,
+        "afterBoundary": 476
+      },
+      {
+        "stage": "wait-28",
+        "fromInput": 476,
+        "toInputExclusive": 483,
+        "afterBoundary": 483
+      },
+      {
+        "stage": "wait-29",
+        "fromInput": 483,
+        "toInputExclusive": 490,
+        "afterBoundary": 490
+      },
+      {
+        "stage": "wait-30",
+        "fromInput": 490,
+        "toInputExclusive": 497,
+        "afterBoundary": 497
+      },
+      {
+        "stage": "wait-31",
+        "fromInput": 497,
+        "toInputExclusive": 504,
+        "afterBoundary": 504
+      },
+      {
+        "stage": "wait-32",
+        "fromInput": 504,
+        "toInputExclusive": 511,
+        "afterBoundary": 511
+      },
+      {
+        "stage": "wait-33",
+        "fromInput": 511,
+        "toInputExclusive": 518,
+        "afterBoundary": 518
+      },
+      {
+        "stage": "wait-34",
+        "fromInput": 518,
+        "toInputExclusive": 525,
+        "afterBoundary": 525
+      },
+      {
+        "stage": "wait-35",
+        "fromInput": 525,
+        "toInputExclusive": 532,
+        "afterBoundary": 532
+      },
+      {
+        "stage": "wait-36",
+        "fromInput": 532,
+        "toInputExclusive": 539,
+        "afterBoundary": 539
+      },
+      {
+        "stage": "wait-37",
+        "fromInput": 539,
+        "toInputExclusive": 546,
+        "afterBoundary": 546
+      },
+      {
+        "stage": "wait-38",
+        "fromInput": 546,
+        "toInputExclusive": 553,
+        "afterBoundary": 553
+      },
+      {
+        "stage": "wait-39",
+        "fromInput": 553,
+        "toInputExclusive": 560,
+        "afterBoundary": 560
+      },
+      {
+        "stage": "wait-40",
+        "fromInput": 560,
+        "toInputExclusive": 567,
+        "afterBoundary": 567
+      },
+      {
+        "stage": "wait-41",
+        "fromInput": 567,
+        "toInputExclusive": 574,
+        "afterBoundary": 574
+      },
+      {
+        "stage": "wait-42",
+        "fromInput": 574,
+        "toInputExclusive": 581,
+        "afterBoundary": 581
+      },
+      {
+        "stage": "wait-43",
+        "fromInput": 581,
+        "toInputExclusive": 588,
+        "afterBoundary": 588
+      },
+      {
+        "stage": "wait-44",
+        "fromInput": 588,
+        "toInputExclusive": 595,
+        "afterBoundary": 595
+      },
+      {
+        "stage": "wait-45",
+        "fromInput": 595,
+        "toInputExclusive": 602,
+        "afterBoundary": 602
+      },
+      {
+        "stage": "wait-46",
+        "fromInput": 602,
+        "toInputExclusive": 609,
+        "afterBoundary": 609
+      },
+      {
+        "stage": "wait-47",
+        "fromInput": 609,
+        "toInputExclusive": 616,
+        "afterBoundary": 616
+      },
+      {
+        "stage": "wait-48",
+        "fromInput": 616,
+        "toInputExclusive": 623,
+        "afterBoundary": 623
+      },
+      {
+        "stage": "wait-49",
+        "fromInput": 623,
+        "toInputExclusive": 630,
+        "afterBoundary": 630
+      },
+      {
+        "stage": "wait-50",
+        "fromInput": 630,
+        "toInputExclusive": 637,
+        "afterBoundary": 637
+      },
+      {
+        "stage": "wait-51",
+        "fromInput": 637,
+        "toInputExclusive": 644,
+        "afterBoundary": 644
+      },
+      {
+        "stage": "wait-52",
+        "fromInput": 644,
+        "toInputExclusive": 651,
+        "afterBoundary": 651
+      },
+      {
+        "stage": "wait-53",
+        "fromInput": 651,
+        "toInputExclusive": 658,
+        "afterBoundary": 658
+      },
+      {
+        "stage": "wait-54",
+        "fromInput": 658,
+        "toInputExclusive": 665,
+        "afterBoundary": 665
+      },
+      {
+        "stage": "wait-55",
+        "fromInput": 665,
+        "toInputExclusive": 672,
+        "afterBoundary": 672
+      },
+      {
+        "stage": "wait-56",
+        "fromInput": 672,
+        "toInputExclusive": 679,
+        "afterBoundary": 679
+      },
+      {
+        "stage": "wait-57",
+        "fromInput": 679,
+        "toInputExclusive": 686,
+        "afterBoundary": 686
+      },
+      {
+        "stage": "wait-58",
+        "fromInput": 686,
+        "toInputExclusive": 693,
+        "afterBoundary": 693
+      },
+      {
+        "stage": "wait-59",
+        "fromInput": 693,
+        "toInputExclusive": 700,
+        "afterBoundary": 700
+      },
+      {
+        "stage": "wait-60",
+        "fromInput": 700,
+        "toInputExclusive": 707,
+        "afterBoundary": 707
+      },
+      {
+        "stage": "wait-61",
+        "fromInput": 707,
+        "toInputExclusive": 714,
+        "afterBoundary": 714
+      },
+      {
+        "stage": "wait-62",
+        "fromInput": 714,
+        "toInputExclusive": 721,
+        "afterBoundary": 721
+      },
+      {
+        "stage": "wait-63",
+        "fromInput": 721,
+        "toInputExclusive": 728,
+        "afterBoundary": 728
+      },
+      {
+        "stage": "wait-64",
+        "fromInput": 728,
+        "toInputExclusive": 735,
+        "afterBoundary": 735
+      },
+      {
+        "stage": "wait-65",
+        "fromInput": 735,
+        "toInputExclusive": 742,
+        "afterBoundary": 742
+      },
+      {
+        "stage": "wait-66",
+        "fromInput": 742,
+        "toInputExclusive": 749,
+        "afterBoundary": 749
+      },
+      {
+        "stage": "wait-67",
+        "fromInput": 749,
+        "toInputExclusive": 756,
+        "afterBoundary": 756
+      },
+      {
+        "stage": "wait-68",
+        "fromInput": 756,
+        "toInputExclusive": 763,
+        "afterBoundary": 763
+      },
+      {
+        "stage": "wait-69",
+        "fromInput": 763,
+        "toInputExclusive": 770,
+        "afterBoundary": 770
+      },
+      {
+        "stage": "wait-70",
+        "fromInput": 770,
+        "toInputExclusive": 777,
+        "afterBoundary": 777
+      },
+      {
+        "stage": "wait-71",
+        "fromInput": 777,
+        "toInputExclusive": 784,
+        "afterBoundary": 784
+      },
+      {
+        "stage": "wait-72",
+        "fromInput": 784,
+        "toInputExclusive": 791,
+        "afterBoundary": 791
+      },
+      {
+        "stage": "wait-73",
+        "fromInput": 791,
+        "toInputExclusive": 798,
+        "afterBoundary": 798
+      },
+      {
+        "stage": "wait-74",
+        "fromInput": 798,
+        "toInputExclusive": 805,
+        "afterBoundary": 805
+      },
+      {
+        "stage": "wait-75",
+        "fromInput": 805,
+        "toInputExclusive": 812,
+        "afterBoundary": 812
+      },
+      {
+        "stage": "wait-76",
+        "fromInput": 812,
+        "toInputExclusive": 819,
+        "afterBoundary": 819
+      },
+      {
+        "stage": "wait-77",
+        "fromInput": 819,
+        "toInputExclusive": 826,
+        "afterBoundary": 826
+      },
+      {
+        "stage": "wait-78",
+        "fromInput": 826,
+        "toInputExclusive": 833,
+        "afterBoundary": 833
+      },
+      {
+        "stage": "wait-79",
+        "fromInput": 833,
+        "toInputExclusive": 840,
+        "afterBoundary": 840
+      },
+      {
+        "stage": "wait-80",
+        "fromInput": 840,
+        "toInputExclusive": 847,
+        "afterBoundary": 847
+      },
+      {
+        "stage": "wait-81",
+        "fromInput": 847,
+        "toInputExclusive": 854,
+        "afterBoundary": 854
+      },
+      {
+        "stage": "wait-82",
+        "fromInput": 854,
+        "toInputExclusive": 861,
+        "afterBoundary": 861
+      },
+      {
+        "stage": "wait-83",
+        "fromInput": 861,
+        "toInputExclusive": 868,
+        "afterBoundary": 868
+      },
+      {
+        "stage": "wait-84",
+        "fromInput": 868,
+        "toInputExclusive": 875,
+        "afterBoundary": 875
+      },
+      {
+        "stage": "wait-85",
+        "fromInput": 875,
+        "toInputExclusive": 882,
+        "afterBoundary": 882
+      },
+      {
+        "stage": "wait-86",
+        "fromInput": 882,
+        "toInputExclusive": 889,
+        "afterBoundary": 889
+      },
+      {
+        "stage": "wait-87",
+        "fromInput": 889,
+        "toInputExclusive": 896,
+        "afterBoundary": 896
+      },
+      {
+        "stage": "wait-88",
+        "fromInput": 896,
+        "toInputExclusive": 903,
+        "afterBoundary": 903
+      },
+      {
+        "stage": "wait-89",
+        "fromInput": 903,
+        "toInputExclusive": 910,
+        "afterBoundary": 910
+      },
+      {
+        "stage": "wait-90",
+        "fromInput": 910,
+        "toInputExclusive": 917,
+        "afterBoundary": 917
+      },
+      {
+        "stage": "wait-91",
+        "fromInput": 917,
+        "toInputExclusive": 924,
+        "afterBoundary": 924
+      },
+      {
+        "stage": "wait-92",
+        "fromInput": 924,
+        "toInputExclusive": 931,
+        "afterBoundary": 931
+      },
+      {
+        "stage": "wait-93",
+        "fromInput": 931,
+        "toInputExclusive": 938,
+        "afterBoundary": 938
+      },
+      {
+        "stage": "wait-94",
+        "fromInput": 938,
+        "toInputExclusive": 945,
+        "afterBoundary": 945
+      },
+      {
+        "stage": "wait-95",
+        "fromInput": 945,
+        "toInputExclusive": 952,
+        "afterBoundary": 952
+      },
+      {
+        "stage": "final-look",
+        "fromInput": 952,
+        "toInputExclusive": 959,
+        "afterBoundary": 959
+      }
+    ],
+    "negative": false
+  },
+  {
+    "case": 1,
+    "name": "timed-blindness-cleric-negative-proposed",
+    "mode": "timed-blindness",
+    "sourcePrediction": "C and JS paralysis while intrinsic blindness remains",
+    "targetRoll": 6,
+    "waitCycles": 96,
+    "windows": [
+      {
+        "stage": "level30",
+        "fromInput": 0,
+        "toInputExclusive": 52,
+        "afterBoundary": 52
+      },
+      {
+        "stage": "enable-mongen",
+        "fromInput": 52,
+        "toInputExclusive": 86,
+        "afterBoundary": 86
+      },
+      {
+        "stage": "wish-regen",
+        "fromInput": 86,
+        "toInputExclusive": 122,
+        "afterBoundary": 122
+      },
+      {
+        "stage": "wish-armor",
+        "fromInput": 122,
+        "toInputExclusive": 163,
+        "afterBoundary": 163
+      },
+      {
+        "stage": "wish-blindfold",
+        "fromInput": 163,
+        "toInputExclusive": 189,
+        "afterBoundary": 189
+      },
+      {
+        "stage": "wish-blindness",
+        "fromInput": 189,
+        "toInputExclusive": 225,
+        "afterBoundary": 225
+      },
+      {
+        "stage": "wear-regen",
+        "fromInput": 225,
+        "toInputExclusive": 234,
+        "afterBoundary": 234
+      },
+      {
+        "stage": "wear-armor",
+        "fromInput": 234,
+        "toInputExclusive": 242,
+        "afterBoundary": 242
+      },
+      {
+        "stage": "timed-blindness",
+        "fromInput": 242,
+        "toInputExclusive": 250,
+        "afterBoundary": 250
+      },
+      {
+        "stage": "inventory-check",
+        "fromInput": 250,
+        "toInputExclusive": 257,
+        "afterBoundary": 257
+      },
+      {
+        "stage": "create-acolyte",
+        "fromInput": 257,
+        "toInputExclusive": 280,
+        "afterBoundary": 280
+      },
+      {
+        "stage": "wait-0",
+        "fromInput": 280,
+        "toInputExclusive": 287,
+        "afterBoundary": 287
+      },
+      {
+        "stage": "wait-1",
+        "fromInput": 287,
+        "toInputExclusive": 294,
+        "afterBoundary": 294
+      },
+      {
+        "stage": "wait-2",
+        "fromInput": 294,
+        "toInputExclusive": 301,
+        "afterBoundary": 301
+      },
+      {
+        "stage": "wait-3",
+        "fromInput": 301,
+        "toInputExclusive": 308,
+        "afterBoundary": 308
+      },
+      {
+        "stage": "wait-4",
+        "fromInput": 308,
+        "toInputExclusive": 315,
+        "afterBoundary": 315
+      },
+      {
+        "stage": "wait-5",
+        "fromInput": 315,
+        "toInputExclusive": 322,
+        "afterBoundary": 322
+      },
+      {
+        "stage": "wait-6",
+        "fromInput": 322,
+        "toInputExclusive": 329,
+        "afterBoundary": 329
+      },
+      {
+        "stage": "wait-7",
+        "fromInput": 329,
+        "toInputExclusive": 336,
+        "afterBoundary": 336
+      },
+      {
+        "stage": "wait-8",
+        "fromInput": 336,
+        "toInputExclusive": 343,
+        "afterBoundary": 343
+      },
+      {
+        "stage": "wait-9",
+        "fromInput": 343,
+        "toInputExclusive": 350,
+        "afterBoundary": 350
+      },
+      {
+        "stage": "wait-10",
+        "fromInput": 350,
+        "toInputExclusive": 357,
+        "afterBoundary": 357
+      },
+      {
+        "stage": "wait-11",
+        "fromInput": 357,
+        "toInputExclusive": 364,
+        "afterBoundary": 364
+      },
+      {
+        "stage": "wait-12",
+        "fromInput": 364,
+        "toInputExclusive": 371,
+        "afterBoundary": 371
+      },
+      {
+        "stage": "wait-13",
+        "fromInput": 371,
+        "toInputExclusive": 378,
+        "afterBoundary": 378
+      },
+      {
+        "stage": "wait-14",
+        "fromInput": 378,
+        "toInputExclusive": 385,
+        "afterBoundary": 385
+      },
+      {
+        "stage": "wait-15",
+        "fromInput": 385,
+        "toInputExclusive": 392,
+        "afterBoundary": 392
+      },
+      {
+        "stage": "wait-16",
+        "fromInput": 392,
+        "toInputExclusive": 399,
+        "afterBoundary": 399
+      },
+      {
+        "stage": "wait-17",
+        "fromInput": 399,
+        "toInputExclusive": 406,
+        "afterBoundary": 406
+      },
+      {
+        "stage": "wait-18",
+        "fromInput": 406,
+        "toInputExclusive": 413,
+        "afterBoundary": 413
+      },
+      {
+        "stage": "wait-19",
+        "fromInput": 413,
+        "toInputExclusive": 420,
+        "afterBoundary": 420
+      },
+      {
+        "stage": "wait-20",
+        "fromInput": 420,
+        "toInputExclusive": 427,
+        "afterBoundary": 427
+      },
+      {
+        "stage": "wait-21",
+        "fromInput": 427,
+        "toInputExclusive": 434,
+        "afterBoundary": 434
+      },
+      {
+        "stage": "wait-22",
+        "fromInput": 434,
+        "toInputExclusive": 441,
+        "afterBoundary": 441
+      },
+      {
+        "stage": "wait-23",
+        "fromInput": 441,
+        "toInputExclusive": 448,
+        "afterBoundary": 448
+      },
+      {
+        "stage": "wait-24",
+        "fromInput": 448,
+        "toInputExclusive": 455,
+        "afterBoundary": 455
+      },
+      {
+        "stage": "wait-25",
+        "fromInput": 455,
+        "toInputExclusive": 462,
+        "afterBoundary": 462
+      },
+      {
+        "stage": "wait-26",
+        "fromInput": 462,
+        "toInputExclusive": 469,
+        "afterBoundary": 469
+      },
+      {
+        "stage": "wait-27",
+        "fromInput": 469,
+        "toInputExclusive": 476,
+        "afterBoundary": 476
+      },
+      {
+        "stage": "wait-28",
+        "fromInput": 476,
+        "toInputExclusive": 483,
+        "afterBoundary": 483
+      },
+      {
+        "stage": "wait-29",
+        "fromInput": 483,
+        "toInputExclusive": 490,
+        "afterBoundary": 490
+      },
+      {
+        "stage": "wait-30",
+        "fromInput": 490,
+        "toInputExclusive": 497,
+        "afterBoundary": 497
+      },
+      {
+        "stage": "wait-31",
+        "fromInput": 497,
+        "toInputExclusive": 504,
+        "afterBoundary": 504
+      },
+      {
+        "stage": "wait-32",
+        "fromInput": 504,
+        "toInputExclusive": 511,
+        "afterBoundary": 511
+      },
+      {
+        "stage": "wait-33",
+        "fromInput": 511,
+        "toInputExclusive": 518,
+        "afterBoundary": 518
+      },
+      {
+        "stage": "wait-34",
+        "fromInput": 518,
+        "toInputExclusive": 525,
+        "afterBoundary": 525
+      },
+      {
+        "stage": "wait-35",
+        "fromInput": 525,
+        "toInputExclusive": 532,
+        "afterBoundary": 532
+      },
+      {
+        "stage": "wait-36",
+        "fromInput": 532,
+        "toInputExclusive": 539,
+        "afterBoundary": 539
+      },
+      {
+        "stage": "wait-37",
+        "fromInput": 539,
+        "toInputExclusive": 546,
+        "afterBoundary": 546
+      },
+      {
+        "stage": "wait-38",
+        "fromInput": 546,
+        "toInputExclusive": 553,
+        "afterBoundary": 553
+      },
+      {
+        "stage": "wait-39",
+        "fromInput": 553,
+        "toInputExclusive": 560,
+        "afterBoundary": 560
+      },
+      {
+        "stage": "wait-40",
+        "fromInput": 560,
+        "toInputExclusive": 567,
+        "afterBoundary": 567
+      },
+      {
+        "stage": "wait-41",
+        "fromInput": 567,
+        "toInputExclusive": 574,
+        "afterBoundary": 574
+      },
+      {
+        "stage": "wait-42",
+        "fromInput": 574,
+        "toInputExclusive": 581,
+        "afterBoundary": 581
+      },
+      {
+        "stage": "wait-43",
+        "fromInput": 581,
+        "toInputExclusive": 588,
+        "afterBoundary": 588
+      },
+      {
+        "stage": "wait-44",
+        "fromInput": 588,
+        "toInputExclusive": 595,
+        "afterBoundary": 595
+      },
+      {
+        "stage": "wait-45",
+        "fromInput": 595,
+        "toInputExclusive": 602,
+        "afterBoundary": 602
+      },
+      {
+        "stage": "wait-46",
+        "fromInput": 602,
+        "toInputExclusive": 609,
+        "afterBoundary": 609
+      },
+      {
+        "stage": "wait-47",
+        "fromInput": 609,
+        "toInputExclusive": 616,
+        "afterBoundary": 616
+      },
+      {
+        "stage": "wait-48",
+        "fromInput": 616,
+        "toInputExclusive": 623,
+        "afterBoundary": 623
+      },
+      {
+        "stage": "wait-49",
+        "fromInput": 623,
+        "toInputExclusive": 630,
+        "afterBoundary": 630
+      },
+      {
+        "stage": "wait-50",
+        "fromInput": 630,
+        "toInputExclusive": 637,
+        "afterBoundary": 637
+      },
+      {
+        "stage": "wait-51",
+        "fromInput": 637,
+        "toInputExclusive": 644,
+        "afterBoundary": 644
+      },
+      {
+        "stage": "wait-52",
+        "fromInput": 644,
+        "toInputExclusive": 651,
+        "afterBoundary": 651
+      },
+      {
+        "stage": "wait-53",
+        "fromInput": 651,
+        "toInputExclusive": 658,
+        "afterBoundary": 658
+      },
+      {
+        "stage": "wait-54",
+        "fromInput": 658,
+        "toInputExclusive": 665,
+        "afterBoundary": 665
+      },
+      {
+        "stage": "wait-55",
+        "fromInput": 665,
+        "toInputExclusive": 672,
+        "afterBoundary": 672
+      },
+      {
+        "stage": "wait-56",
+        "fromInput": 672,
+        "toInputExclusive": 679,
+        "afterBoundary": 679
+      },
+      {
+        "stage": "wait-57",
+        "fromInput": 679,
+        "toInputExclusive": 686,
+        "afterBoundary": 686
+      },
+      {
+        "stage": "wait-58",
+        "fromInput": 686,
+        "toInputExclusive": 693,
+        "afterBoundary": 693
+      },
+      {
+        "stage": "wait-59",
+        "fromInput": 693,
+        "toInputExclusive": 700,
+        "afterBoundary": 700
+      },
+      {
+        "stage": "wait-60",
+        "fromInput": 700,
+        "toInputExclusive": 707,
+        "afterBoundary": 707
+      },
+      {
+        "stage": "wait-61",
+        "fromInput": 707,
+        "toInputExclusive": 714,
+        "afterBoundary": 714
+      },
+      {
+        "stage": "wait-62",
+        "fromInput": 714,
+        "toInputExclusive": 721,
+        "afterBoundary": 721
+      },
+      {
+        "stage": "wait-63",
+        "fromInput": 721,
+        "toInputExclusive": 728,
+        "afterBoundary": 728
+      },
+      {
+        "stage": "wait-64",
+        "fromInput": 728,
+        "toInputExclusive": 735,
+        "afterBoundary": 735
+      },
+      {
+        "stage": "wait-65",
+        "fromInput": 735,
+        "toInputExclusive": 742,
+        "afterBoundary": 742
+      },
+      {
+        "stage": "wait-66",
+        "fromInput": 742,
+        "toInputExclusive": 749,
+        "afterBoundary": 749
+      },
+      {
+        "stage": "wait-67",
+        "fromInput": 749,
+        "toInputExclusive": 756,
+        "afterBoundary": 756
+      },
+      {
+        "stage": "wait-68",
+        "fromInput": 756,
+        "toInputExclusive": 763,
+        "afterBoundary": 763
+      },
+      {
+        "stage": "wait-69",
+        "fromInput": 763,
+        "toInputExclusive": 770,
+        "afterBoundary": 770
+      },
+      {
+        "stage": "wait-70",
+        "fromInput": 770,
+        "toInputExclusive": 777,
+        "afterBoundary": 777
+      },
+      {
+        "stage": "wait-71",
+        "fromInput": 777,
+        "toInputExclusive": 784,
+        "afterBoundary": 784
+      },
+      {
+        "stage": "wait-72",
+        "fromInput": 784,
+        "toInputExclusive": 791,
+        "afterBoundary": 791
+      },
+      {
+        "stage": "wait-73",
+        "fromInput": 791,
+        "toInputExclusive": 798,
+        "afterBoundary": 798
+      },
+      {
+        "stage": "wait-74",
+        "fromInput": 798,
+        "toInputExclusive": 805,
+        "afterBoundary": 805
+      },
+      {
+        "stage": "wait-75",
+        "fromInput": 805,
+        "toInputExclusive": 812,
+        "afterBoundary": 812
+      },
+      {
+        "stage": "wait-76",
+        "fromInput": 812,
+        "toInputExclusive": 819,
+        "afterBoundary": 819
+      },
+      {
+        "stage": "wait-77",
+        "fromInput": 819,
+        "toInputExclusive": 826,
+        "afterBoundary": 826
+      },
+      {
+        "stage": "wait-78",
+        "fromInput": 826,
+        "toInputExclusive": 833,
+        "afterBoundary": 833
+      },
+      {
+        "stage": "wait-79",
+        "fromInput": 833,
+        "toInputExclusive": 840,
+        "afterBoundary": 840
+      },
+      {
+        "stage": "wait-80",
+        "fromInput": 840,
+        "toInputExclusive": 847,
+        "afterBoundary": 847
+      },
+      {
+        "stage": "wait-81",
+        "fromInput": 847,
+        "toInputExclusive": 854,
+        "afterBoundary": 854
+      },
+      {
+        "stage": "wait-82",
+        "fromInput": 854,
+        "toInputExclusive": 861,
+        "afterBoundary": 861
+      },
+      {
+        "stage": "wait-83",
+        "fromInput": 861,
+        "toInputExclusive": 868,
+        "afterBoundary": 868
+      },
+      {
+        "stage": "wait-84",
+        "fromInput": 868,
+        "toInputExclusive": 875,
+        "afterBoundary": 875
+      },
+      {
+        "stage": "wait-85",
+        "fromInput": 875,
+        "toInputExclusive": 882,
+        "afterBoundary": 882
+      },
+      {
+        "stage": "wait-86",
+        "fromInput": 882,
+        "toInputExclusive": 889,
+        "afterBoundary": 889
+      },
+      {
+        "stage": "wait-87",
+        "fromInput": 889,
+        "toInputExclusive": 896,
+        "afterBoundary": 896
+      },
+      {
+        "stage": "wait-88",
+        "fromInput": 896,
+        "toInputExclusive": 903,
+        "afterBoundary": 903
+      },
+      {
+        "stage": "wait-89",
+        "fromInput": 903,
+        "toInputExclusive": 910,
+        "afterBoundary": 910
+      },
+      {
+        "stage": "wait-90",
+        "fromInput": 910,
+        "toInputExclusive": 917,
+        "afterBoundary": 917
+      },
+      {
+        "stage": "wait-91",
+        "fromInput": 917,
+        "toInputExclusive": 924,
+        "afterBoundary": 924
+      },
+      {
+        "stage": "wait-92",
+        "fromInput": 924,
+        "toInputExclusive": 931,
+        "afterBoundary": 931
+      },
+      {
+        "stage": "wait-93",
+        "fromInput": 931,
+        "toInputExclusive": 938,
+        "afterBoundary": 938
+      },
+      {
+        "stage": "wait-94",
+        "fromInput": 938,
+        "toInputExclusive": 945,
+        "afterBoundary": 945
+      },
+      {
+        "stage": "wait-95",
+        "fromInput": 945,
+        "toInputExclusive": 952,
+        "afterBoundary": 952
+      },
+      {
+        "stage": "final-look",
+        "fromInput": 952,
+        "toInputExclusive": 959,
+        "afterBoundary": 959
+      }
+    ],
+    "negative": true
+  },
+  {
+    "case": 2,
+    "name": "sighted-cleric-negative-proposed",
+    "mode": "sighted",
+    "sourcePrediction": "C and JS blind spell on first qualifying sighted6",
+    "targetRoll": 6,
+    "waitCycles": 96,
+    "windows": [
+      {
+        "stage": "level30",
+        "fromInput": 0,
+        "toInputExclusive": 52,
+        "afterBoundary": 52
+      },
+      {
+        "stage": "enable-mongen",
+        "fromInput": 52,
+        "toInputExclusive": 86,
+        "afterBoundary": 86
+      },
+      {
+        "stage": "wish-regen",
+        "fromInput": 86,
+        "toInputExclusive": 122,
+        "afterBoundary": 122
+      },
+      {
+        "stage": "wish-armor",
+        "fromInput": 122,
+        "toInputExclusive": 163,
+        "afterBoundary": 163
+      },
+      {
+        "stage": "wish-blindfold",
+        "fromInput": 163,
+        "toInputExclusive": 189,
+        "afterBoundary": 189
+      },
+      {
+        "stage": "wish-blindness",
+        "fromInput": 189,
+        "toInputExclusive": 225,
+        "afterBoundary": 225
+      },
+      {
+        "stage": "wear-regen",
+        "fromInput": 225,
+        "toInputExclusive": 234,
+        "afterBoundary": 234
+      },
+      {
+        "stage": "wear-armor",
+        "fromInput": 234,
+        "toInputExclusive": 242,
+        "afterBoundary": 242
+      },
+      {
+        "stage": "sighted",
+        "fromInput": 242,
+        "toInputExclusive": 249,
+        "afterBoundary": 249
+      },
+      {
+        "stage": "inventory-check",
+        "fromInput": 249,
+        "toInputExclusive": 256,
+        "afterBoundary": 256
+      },
+      {
+        "stage": "create-acolyte",
+        "fromInput": 256,
+        "toInputExclusive": 279,
+        "afterBoundary": 279
+      },
+      {
+        "stage": "wait-0",
+        "fromInput": 279,
+        "toInputExclusive": 286,
+        "afterBoundary": 286
+      },
+      {
+        "stage": "wait-1",
+        "fromInput": 286,
+        "toInputExclusive": 293,
+        "afterBoundary": 293
+      },
+      {
+        "stage": "wait-2",
+        "fromInput": 293,
+        "toInputExclusive": 300,
+        "afterBoundary": 300
+      },
+      {
+        "stage": "wait-3",
+        "fromInput": 300,
+        "toInputExclusive": 307,
+        "afterBoundary": 307
+      },
+      {
+        "stage": "wait-4",
+        "fromInput": 307,
+        "toInputExclusive": 314,
+        "afterBoundary": 314
+      },
+      {
+        "stage": "wait-5",
+        "fromInput": 314,
+        "toInputExclusive": 321,
+        "afterBoundary": 321
+      },
+      {
+        "stage": "wait-6",
+        "fromInput": 321,
+        "toInputExclusive": 328,
+        "afterBoundary": 328
+      },
+      {
+        "stage": "wait-7",
+        "fromInput": 328,
+        "toInputExclusive": 335,
+        "afterBoundary": 335
+      },
+      {
+        "stage": "wait-8",
+        "fromInput": 335,
+        "toInputExclusive": 342,
+        "afterBoundary": 342
+      },
+      {
+        "stage": "wait-9",
+        "fromInput": 342,
+        "toInputExclusive": 349,
+        "afterBoundary": 349
+      },
+      {
+        "stage": "wait-10",
+        "fromInput": 349,
+        "toInputExclusive": 356,
+        "afterBoundary": 356
+      },
+      {
+        "stage": "wait-11",
+        "fromInput": 356,
+        "toInputExclusive": 363,
+        "afterBoundary": 363
+      },
+      {
+        "stage": "wait-12",
+        "fromInput": 363,
+        "toInputExclusive": 370,
+        "afterBoundary": 370
+      },
+      {
+        "stage": "wait-13",
+        "fromInput": 370,
+        "toInputExclusive": 377,
+        "afterBoundary": 377
+      },
+      {
+        "stage": "wait-14",
+        "fromInput": 377,
+        "toInputExclusive": 384,
+        "afterBoundary": 384
+      },
+      {
+        "stage": "wait-15",
+        "fromInput": 384,
+        "toInputExclusive": 391,
+        "afterBoundary": 391
+      },
+      {
+        "stage": "wait-16",
+        "fromInput": 391,
+        "toInputExclusive": 398,
+        "afterBoundary": 398
+      },
+      {
+        "stage": "wait-17",
+        "fromInput": 398,
+        "toInputExclusive": 405,
+        "afterBoundary": 405
+      },
+      {
+        "stage": "wait-18",
+        "fromInput": 405,
+        "toInputExclusive": 412,
+        "afterBoundary": 412
+      },
+      {
+        "stage": "wait-19",
+        "fromInput": 412,
+        "toInputExclusive": 419,
+        "afterBoundary": 419
+      },
+      {
+        "stage": "wait-20",
+        "fromInput": 419,
+        "toInputExclusive": 426,
+        "afterBoundary": 426
+      },
+      {
+        "stage": "wait-21",
+        "fromInput": 426,
+        "toInputExclusive": 433,
+        "afterBoundary": 433
+      },
+      {
+        "stage": "wait-22",
+        "fromInput": 433,
+        "toInputExclusive": 440,
+        "afterBoundary": 440
+      },
+      {
+        "stage": "wait-23",
+        "fromInput": 440,
+        "toInputExclusive": 447,
+        "afterBoundary": 447
+      },
+      {
+        "stage": "wait-24",
+        "fromInput": 447,
+        "toInputExclusive": 454,
+        "afterBoundary": 454
+      },
+      {
+        "stage": "wait-25",
+        "fromInput": 454,
+        "toInputExclusive": 461,
+        "afterBoundary": 461
+      },
+      {
+        "stage": "wait-26",
+        "fromInput": 461,
+        "toInputExclusive": 468,
+        "afterBoundary": 468
+      },
+      {
+        "stage": "wait-27",
+        "fromInput": 468,
+        "toInputExclusive": 475,
+        "afterBoundary": 475
+      },
+      {
+        "stage": "wait-28",
+        "fromInput": 475,
+        "toInputExclusive": 482,
+        "afterBoundary": 482
+      },
+      {
+        "stage": "wait-29",
+        "fromInput": 482,
+        "toInputExclusive": 489,
+        "afterBoundary": 489
+      },
+      {
+        "stage": "wait-30",
+        "fromInput": 489,
+        "toInputExclusive": 496,
+        "afterBoundary": 496
+      },
+      {
+        "stage": "wait-31",
+        "fromInput": 496,
+        "toInputExclusive": 503,
+        "afterBoundary": 503
+      },
+      {
+        "stage": "wait-32",
+        "fromInput": 503,
+        "toInputExclusive": 510,
+        "afterBoundary": 510
+      },
+      {
+        "stage": "wait-33",
+        "fromInput": 510,
+        "toInputExclusive": 517,
+        "afterBoundary": 517
+      },
+      {
+        "stage": "wait-34",
+        "fromInput": 517,
+        "toInputExclusive": 524,
+        "afterBoundary": 524
+      },
+      {
+        "stage": "wait-35",
+        "fromInput": 524,
+        "toInputExclusive": 531,
+        "afterBoundary": 531
+      },
+      {
+        "stage": "wait-36",
+        "fromInput": 531,
+        "toInputExclusive": 538,
+        "afterBoundary": 538
+      },
+      {
+        "stage": "wait-37",
+        "fromInput": 538,
+        "toInputExclusive": 545,
+        "afterBoundary": 545
+      },
+      {
+        "stage": "wait-38",
+        "fromInput": 545,
+        "toInputExclusive": 552,
+        "afterBoundary": 552
+      },
+      {
+        "stage": "wait-39",
+        "fromInput": 552,
+        "toInputExclusive": 559,
+        "afterBoundary": 559
+      },
+      {
+        "stage": "wait-40",
+        "fromInput": 559,
+        "toInputExclusive": 566,
+        "afterBoundary": 566
+      },
+      {
+        "stage": "wait-41",
+        "fromInput": 566,
+        "toInputExclusive": 573,
+        "afterBoundary": 573
+      },
+      {
+        "stage": "wait-42",
+        "fromInput": 573,
+        "toInputExclusive": 580,
+        "afterBoundary": 580
+      },
+      {
+        "stage": "wait-43",
+        "fromInput": 580,
+        "toInputExclusive": 587,
+        "afterBoundary": 587
+      },
+      {
+        "stage": "wait-44",
+        "fromInput": 587,
+        "toInputExclusive": 594,
+        "afterBoundary": 594
+      },
+      {
+        "stage": "wait-45",
+        "fromInput": 594,
+        "toInputExclusive": 601,
+        "afterBoundary": 601
+      },
+      {
+        "stage": "wait-46",
+        "fromInput": 601,
+        "toInputExclusive": 608,
+        "afterBoundary": 608
+      },
+      {
+        "stage": "wait-47",
+        "fromInput": 608,
+        "toInputExclusive": 615,
+        "afterBoundary": 615
+      },
+      {
+        "stage": "wait-48",
+        "fromInput": 615,
+        "toInputExclusive": 622,
+        "afterBoundary": 622
+      },
+      {
+        "stage": "wait-49",
+        "fromInput": 622,
+        "toInputExclusive": 629,
+        "afterBoundary": 629
+      },
+      {
+        "stage": "wait-50",
+        "fromInput": 629,
+        "toInputExclusive": 636,
+        "afterBoundary": 636
+      },
+      {
+        "stage": "wait-51",
+        "fromInput": 636,
+        "toInputExclusive": 643,
+        "afterBoundary": 643
+      },
+      {
+        "stage": "wait-52",
+        "fromInput": 643,
+        "toInputExclusive": 650,
+        "afterBoundary": 650
+      },
+      {
+        "stage": "wait-53",
+        "fromInput": 650,
+        "toInputExclusive": 657,
+        "afterBoundary": 657
+      },
+      {
+        "stage": "wait-54",
+        "fromInput": 657,
+        "toInputExclusive": 664,
+        "afterBoundary": 664
+      },
+      {
+        "stage": "wait-55",
+        "fromInput": 664,
+        "toInputExclusive": 671,
+        "afterBoundary": 671
+      },
+      {
+        "stage": "wait-56",
+        "fromInput": 671,
+        "toInputExclusive": 678,
+        "afterBoundary": 678
+      },
+      {
+        "stage": "wait-57",
+        "fromInput": 678,
+        "toInputExclusive": 685,
+        "afterBoundary": 685
+      },
+      {
+        "stage": "wait-58",
+        "fromInput": 685,
+        "toInputExclusive": 692,
+        "afterBoundary": 692
+      },
+      {
+        "stage": "wait-59",
+        "fromInput": 692,
+        "toInputExclusive": 699,
+        "afterBoundary": 699
+      },
+      {
+        "stage": "wait-60",
+        "fromInput": 699,
+        "toInputExclusive": 706,
+        "afterBoundary": 706
+      },
+      {
+        "stage": "wait-61",
+        "fromInput": 706,
+        "toInputExclusive": 713,
+        "afterBoundary": 713
+      },
+      {
+        "stage": "wait-62",
+        "fromInput": 713,
+        "toInputExclusive": 720,
+        "afterBoundary": 720
+      },
+      {
+        "stage": "wait-63",
+        "fromInput": 720,
+        "toInputExclusive": 727,
+        "afterBoundary": 727
+      },
+      {
+        "stage": "wait-64",
+        "fromInput": 727,
+        "toInputExclusive": 734,
+        "afterBoundary": 734
+      },
+      {
+        "stage": "wait-65",
+        "fromInput": 734,
+        "toInputExclusive": 741,
+        "afterBoundary": 741
+      },
+      {
+        "stage": "wait-66",
+        "fromInput": 741,
+        "toInputExclusive": 748,
+        "afterBoundary": 748
+      },
+      {
+        "stage": "wait-67",
+        "fromInput": 748,
+        "toInputExclusive": 755,
+        "afterBoundary": 755
+      },
+      {
+        "stage": "wait-68",
+        "fromInput": 755,
+        "toInputExclusive": 762,
+        "afterBoundary": 762
+      },
+      {
+        "stage": "wait-69",
+        "fromInput": 762,
+        "toInputExclusive": 769,
+        "afterBoundary": 769
+      },
+      {
+        "stage": "wait-70",
+        "fromInput": 769,
+        "toInputExclusive": 776,
+        "afterBoundary": 776
+      },
+      {
+        "stage": "wait-71",
+        "fromInput": 776,
+        "toInputExclusive": 783,
+        "afterBoundary": 783
+      },
+      {
+        "stage": "wait-72",
+        "fromInput": 783,
+        "toInputExclusive": 790,
+        "afterBoundary": 790
+      },
+      {
+        "stage": "wait-73",
+        "fromInput": 790,
+        "toInputExclusive": 797,
+        "afterBoundary": 797
+      },
+      {
+        "stage": "wait-74",
+        "fromInput": 797,
+        "toInputExclusive": 804,
+        "afterBoundary": 804
+      },
+      {
+        "stage": "wait-75",
+        "fromInput": 804,
+        "toInputExclusive": 811,
+        "afterBoundary": 811
+      },
+      {
+        "stage": "wait-76",
+        "fromInput": 811,
+        "toInputExclusive": 818,
+        "afterBoundary": 818
+      },
+      {
+        "stage": "wait-77",
+        "fromInput": 818,
+        "toInputExclusive": 825,
+        "afterBoundary": 825
+      },
+      {
+        "stage": "wait-78",
+        "fromInput": 825,
+        "toInputExclusive": 832,
+        "afterBoundary": 832
+      },
+      {
+        "stage": "wait-79",
+        "fromInput": 832,
+        "toInputExclusive": 839,
+        "afterBoundary": 839
+      },
+      {
+        "stage": "wait-80",
+        "fromInput": 839,
+        "toInputExclusive": 846,
+        "afterBoundary": 846
+      },
+      {
+        "stage": "wait-81",
+        "fromInput": 846,
+        "toInputExclusive": 853,
+        "afterBoundary": 853
+      },
+      {
+        "stage": "wait-82",
+        "fromInput": 853,
+        "toInputExclusive": 860,
+        "afterBoundary": 860
+      },
+      {
+        "stage": "wait-83",
+        "fromInput": 860,
+        "toInputExclusive": 867,
+        "afterBoundary": 867
+      },
+      {
+        "stage": "wait-84",
+        "fromInput": 867,
+        "toInputExclusive": 874,
+        "afterBoundary": 874
+      },
+      {
+        "stage": "wait-85",
+        "fromInput": 874,
+        "toInputExclusive": 881,
+        "afterBoundary": 881
+      },
+      {
+        "stage": "wait-86",
+        "fromInput": 881,
+        "toInputExclusive": 888,
+        "afterBoundary": 888
+      },
+      {
+        "stage": "wait-87",
+        "fromInput": 888,
+        "toInputExclusive": 895,
+        "afterBoundary": 895
+      },
+      {
+        "stage": "wait-88",
+        "fromInput": 895,
+        "toInputExclusive": 902,
+        "afterBoundary": 902
+      },
+      {
+        "stage": "wait-89",
+        "fromInput": 902,
+        "toInputExclusive": 909,
+        "afterBoundary": 909
+      },
+      {
+        "stage": "wait-90",
+        "fromInput": 909,
+        "toInputExclusive": 916,
+        "afterBoundary": 916
+      },
+      {
+        "stage": "wait-91",
+        "fromInput": 916,
+        "toInputExclusive": 923,
+        "afterBoundary": 923
+      },
+      {
+        "stage": "wait-92",
+        "fromInput": 923,
+        "toInputExclusive": 930,
+        "afterBoundary": 930
+      },
+      {
+        "stage": "wait-93",
+        "fromInput": 930,
+        "toInputExclusive": 937,
+        "afterBoundary": 937
+      },
+      {
+        "stage": "wait-94",
+        "fromInput": 937,
+        "toInputExclusive": 944,
+        "afterBoundary": 944
+      },
+      {
+        "stage": "wait-95",
+        "fromInput": 944,
+        "toInputExclusive": 951,
+        "afterBoundary": 951
+      },
+      {
+        "stage": "final-look",
+        "fromInput": 951,
+        "toInputExclusive": 958,
+        "afterBoundary": 958
+      }
+    ],
+    "negative": true
+  }
+]

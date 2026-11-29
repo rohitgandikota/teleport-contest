@@ -1,0 +1,824 @@
+{
+  "runtimeMapSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "baselineSealSHA256": "dc1a5c4fac8b59c27325bbcd5b53e783af2805f9c26395960878c69b013f7305",
+  "runtimeFiles": 280,
+  "noRuntimeCopies": true,
+  "sourceFiles": [
+    {
+      "path": "nethack-c/upstream/src/mcastu.c",
+      "sha256": "6ef69cb8689415d14488be1f78b93e593d2c2b128eda62733613533c5edeb285",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 38,
+          "scope": "declarations and both ordered spell lists",
+          "sha256": "d2c6423acda4b190079b5033074bf34dfe8cf0d72e1ee54059d595865224d758"
+        },
+        {
+          "start": 62,
+          "end": 85,
+          "scope": "complete cursetxt",
+          "sha256": "570b3364a10cc4daf1821ffaa6d021575882e5eb77057ed0afca0eb9d8a94613"
+        },
+        {
+          "start": 88,
+          "end": 123,
+          "scope": "complete choose_monster_spell",
+          "sha256": "feff81e80cab50017bf3fdd9e0cbebd7203efc029e80b635553af9283a1cd9fe"
+        },
+        {
+          "start": 129,
+          "end": 305,
+          "scope": "complete castmu",
+          "sha256": "9c05a739d0c4ba419c534def1e371b35fcf2995e870c7e3ba5d2c4826ddf172a"
+        },
+        {
+          "start": 728,
+          "end": 790,
+          "scope": "complete mcast_blind_you, mcast_paralyze, mcast_confuse_you",
+          "sha256": "360fc9df12c8fe12151b4dae6dcd67964696cb79bbaaf6ee544e56d7e5519271"
+        },
+        {
+          "start": 800,
+          "end": 905,
+          "scope": "complete mcast_spell and is_undirected_spell",
+          "sha256": "7919457fa89ab9d127daa9c8f0e5a12f4bc65644cf918def0f121a951ba69088"
+        },
+        {
+          "start": 908,
+          "end": 985,
+          "scope": "complete spell_would_be_useless",
+          "sha256": "ed41500f330937c5bf58af310b4123b5e0c2da8560607d1bf594d87208dcb85d"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/mcastu.js",
+      "sha256": "c85a5ddafe8cf0cee6be97c086cd471ec91445af95f72a7d7a022c6e0ed0c72b",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 131,
+          "scope": "imports, complete spell data/lists and local property aliases",
+          "sha256": "96cf232f304145f110dceb14b486d93ed0d9103e8ec102f0badd57c363fb3bc4"
+        },
+        {
+          "start": 134,
+          "end": 153,
+          "scope": "complete cursetxt",
+          "sha256": "a9ccb667056a2b75446b7b4c9488776d4377f8dc9a9d849506f70b9b61eee7b7"
+        },
+        {
+          "start": 155,
+          "end": 159,
+          "scope": "separate has_aggravatables lead seen, excluded",
+          "sha256": "9a37054a713571e04b038cea302a00e2b13fd978e11a68f823b2667aae2c7bc7"
+        },
+        {
+          "start": 161,
+          "end": 208,
+          "scope": "complete spell_would_be_useless and choose_monster_spell",
+          "sha256": "c2369e3558689565d93f17a1fea62e3e352f635a5db7b9a420a080f528d2d276"
+        },
+        {
+          "start": 210,
+          "end": 222,
+          "scope": "complete seen_resistance_for",
+          "sha256": "38df2628bd69ae9c8b3c6eb33770882a7165aec6a3d8092b7f601a95fca44639"
+        },
+        {
+          "start": 627,
+          "end": 683,
+          "scope": "complete mcast_blind_you, mcast_paralyze and mcast_confuse_you",
+          "sha256": "30b784b5ae9ce74a85da1f40f5b7ba64e8c4cd312b159ba56b09145a27e9fdb4"
+        },
+        {
+          "start": 688,
+          "end": 781,
+          "scope": "complete mcast_spell",
+          "sha256": "0c05f859e13f8427dc045cec7c6d7de7e028d12f1fc96ba5878cd3f9af02c3f0"
+        },
+        {
+          "start": 783,
+          "end": 907,
+          "scope": "complete castmu",
+          "sha256": "34ef46bf4c4b4ca25ca6cba3b8f92634e7d07da98a3477c1af256e511869d9ef"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/mcastu.h",
+      "sha256": "ffe15f5e89de7f561b92052ccfdaf8556c1e6d80a6dbb35675fb997c67deebe4",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 39,
+          "scope": "complete spell metadata and flags",
+          "sha256": "ffe15f5e89de7f561b92052ccfdaf8556c1e6d80a6dbb35675fb997c67deebe4"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/youprop.h",
+      "sha256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+      "ranges": [
+        {
+          "start": 85,
+          "end": 103,
+          "scope": "complete intrinsic/equipment/blocked blindness macros",
+          "sha256": "79865b114ca6d8b0da353dea1b2a0ae9add9006250ce21df089632c455bb7075"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/youprop.js",
+      "sha256": "2aebddf3e996e3af726fee291eb6aa0aaac907dcfd4fa549e9c60e3299c9a454",
+      "ranges": [
+        {
+          "start": 50,
+          "end": 65,
+          "scope": "complete Blind, Blinded, Blindfolded and Blindfolded_only",
+          "sha256": "f5a281067890d1392259e75daa7c21d7021985fd5d1a89fb81572e70fe37b8cc"
+        },
+        {
+          "start": 188,
+          "end": 197,
+          "scope": "half spell/physical damage vicinity and Antimagic contract",
+          "sha256": "f4439e7c3ec511c2d1ba5c6cb03891911fadf5e3ae264bec17725cb852f35fca"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/potion.c",
+      "sha256": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9",
+      "ranges": [
+        {
+          "start": 260,
+          "end": 331,
+          "scope": "complete make_blinded",
+          "sha256": "5e2590be144327ab2caccd472bd0f9c513602cfe7cbf844c09bd0024f76c84c7"
+        },
+        {
+          "start": 525,
+          "end": 641,
+          "scope": "complete dodrink and dopotion",
+          "sha256": "84da048c0942a0202ac47788693549c261cae9d9f4ed89d38917d96bf83900c3"
+        },
+        {
+          "start": 1072,
+          "end": 1080,
+          "scope": "complete peffect_blindness",
+          "sha256": "9dcc716bd8ac979f91eb463c4142f7bf3655b2b409195b80459e65fa5be50750"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/potion.js",
+      "sha256": "0a0d548bf771a84121427f9aa6b73b2efb3944e6f99e8ca20c21290f24fa4a1a",
+      "ranges": [
+        {
+          "start": 978,
+          "end": 1053,
+          "scope": "complete make_blinded",
+          "sha256": "dc0869dadc9f934e749b474319a7952f6416c7d76ccd4b3e32bc2d91a204df01"
+        },
+        {
+          "start": 1127,
+          "end": 1137,
+          "scope": "complete peffect_blindness",
+          "sha256": "09524d300f3ef8abe8b44ee98b6927ffaa361bdc108af0436cffac7e037ae445"
+        },
+        {
+          "start": 1836,
+          "end": 1861,
+          "scope": "complete dopotion",
+          "sha256": "c7e612fc2db6db6293edc52a3fcc4f17bd55859d1c63f321eab52a7754e58152"
+        },
+        {
+          "start": 1910,
+          "end": 1998,
+          "scope": "complete dodrink",
+          "sha256": "62fef5db6473f9107af4c1acec0777f7d4a88312a435d28c8643dbdb721ee967"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/do_wear.c",
+      "sha256": "cf33ad9f5b18bcdfffd09d4e99867590802735a9ae2d34b9eb2b64880fa459c7",
+      "ranges": [
+        {
+          "start": 1461,
+          "end": 1533,
+          "scope": "complete Blindf_on and Blindf_off",
+          "sha256": "631e17eda9e2aa50ceb43038cf2147258a6048ef0c4b7e3028a31495bf2eecd6"
+        },
+        {
+          "start": 2209,
+          "end": 2429,
+          "scope": "complete accessory_or_armor_on",
+          "sha256": "e8cc33ec77bd70397fcb45a0eedc5abefa019862ea4004d1aee24db821c3123a"
+        },
+        {
+          "start": 2432,
+          "end": 2469,
+          "scope": "complete dowear and doputon callers",
+          "sha256": "d3d35ce8226db319d40c0104ff7172d17a8289c0499f97cf99d5282e10e365d1"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/do_wear.js",
+      "sha256": "8dac16ef66901568c041b75b1daa23242ee8d32004f860f1f8a37aa5d2f1ef63",
+      "ranges": [
+        {
+          "start": 1854,
+          "end": 2019,
+          "scope": "complete accessory_or_armor_on",
+          "sha256": "819c410f4caa1b24470a0d802865a2204b84a53f313b7bd21627edeb8c051de0"
+        },
+        {
+          "start": 2023,
+          "end": 2049,
+          "scope": "complete Blindf_on",
+          "sha256": "cff721ca525ed2f7a01b9cc7b5359292599b2cf2c5ec3f001bb8dbdafc5a1fb0"
+        },
+        {
+          "start": 2518,
+          "end": 2552,
+          "scope": "complete Blindf_off",
+          "sha256": "b4636de358bd48de5cc74e81ad24f87541de40180671bd7791e933bebab017da"
+        },
+        {
+          "start": 2642,
+          "end": 2655,
+          "scope": "complete doputon",
+          "sha256": "46ac47e255e3d5f964b572cb3fb14b864f9500b306b991a1b5b9c36417af44ac"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/worn.c",
+      "sha256": "0414baea25644ea52cc7b628dff4ab1a533eada1523405eaabe7d7555bc3d4cf",
+      "ranges": [
+        {
+          "start": 72,
+          "end": 145,
+          "scope": "complete setworn",
+          "sha256": "18371969befd4c5ae61a917234c83ecc3758cb0f060524fb3259f86cc09d13ac"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/worn.js",
+      "sha256": "7a3a33f1e0ee834a6688055a8665168aeff05c783791b84d84f0a1e45516caef",
+      "ranges": [
+        {
+          "start": 128,
+          "end": 216,
+          "scope": "complete setworn",
+          "sha256": "3e7aecbdedb4ce4dd019e580835bfaad56c16e40535b9bbdb5cb336f22d9b689"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/monsters.h",
+      "sha256": "c63db922770c96a9956d221f364ba4368a9f81f81c8d64ed28251a0506d4a906",
+      "ranges": [
+        {
+          "start": 3831,
+          "end": 3848,
+          "scope": "complete abbot and proposed acolyte attack definitions",
+          "sha256": "a84cc6a4195590e07c813d6dbe2e42cf2a6a9b7d3fb0b6b4fbd7b5022d64a761"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/monattk.h",
+      "sha256": "00c2283c2687f2dd5fa8a3088623cd621822289018c0072db9cad5a2a94883ba",
+      "ranges": [
+        {
+          "start": 29,
+          "end": 29,
+          "scope": "AT_MAGC definition",
+          "sha256": "a7ddc5d3c5ff7505ba7db5402c091c8068bf5d01be7c4b6748740af01daa68d4"
+        },
+        {
+          "start": 87,
+          "end": 87,
+          "scope": "AD_CLRC definition",
+          "sha256": "ec240f1e40d9ea268fe2802092bef1dff025520c1fdad84673fa92dd00e30357"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/objects.h",
+      "sha256": "eb573ca76f7afe35d6420b958333fbb3c44911415df4e0034e6367456e2913cb",
+      "ranges": [
+        {
+          "start": 497,
+          "end": 503,
+          "scope": "gray DSM construction/property",
+          "sha256": "3578bf53c1a8b1fff01ab18e902f5dc2911219a2150dca039717a1d3dff04e26"
+        },
+        {
+          "start": 762,
+          "end": 764,
+          "scope": "regeneration ring definition",
+          "sha256": "e3161547862552007eb83949cede817bcdc17b31f6bbc7ecebf0b6a9d83c60d6"
+        },
+        {
+          "start": 940,
+          "end": 949,
+          "scope": "eyewear definitions and property distinction",
+          "sha256": "f0f7d7c3e9544c69a2b551cadf405177932272fc41bd4bd0ddda63e4d65cdad9"
+        },
+        {
+          "start": 1131,
+          "end": 1132,
+          "scope": "blindness potion definition",
+          "sha256": "3e44b93244a951e00f39811b72b8148407a8edcf0daa9fba13cf775165ca27ca"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/read.c",
+      "sha256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+      "ranges": [
+        {
+          "start": 3137,
+          "end": 3249,
+          "scope": "complete create_particular_parse",
+          "sha256": "ffa0b37e9a7cd75797812aba05693e3abec61f1dc208964ec614b940f7836cd8"
+        },
+        {
+          "start": 3252,
+          "end": 3357,
+          "scope": "complete create_particular_creation",
+          "sha256": "b24984abf1f24ac21674fa4fc664eb070c47610ba8cfd11a98e692005ccc404b"
+        },
+        {
+          "start": 3372,
+          "end": 3408,
+          "scope": "complete create_particular",
+          "sha256": "abdca6ab8b2e194512500ed858f5d569552509400df8080bf476d1dda7a21354"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/read.js",
+      "sha256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f",
+      "ranges": [
+        {
+          "start": 2861,
+          "end": 2956,
+          "scope": "complete parse_create_particular",
+          "sha256": "1ac562712491ef73cec7c80477aea04f9744c89de2727c89aedd63dc35903013"
+        },
+        {
+          "start": 2958,
+          "end": 3053,
+          "scope": "complete create_particular_creation",
+          "sha256": "8b29c01233cd52c5a74ff18afc187e866e85ea70e5224942900d46663290f62e"
+        },
+        {
+          "start": 3057,
+          "end": 3087,
+          "scope": "complete create_particular",
+          "sha256": "beada560012d4eea74cc587304ec9e93cdf37771cb2dea21ebad403a4fc735c1"
+        },
+        {
+          "start": 3090,
+          "end": 3101,
+          "scope": "complete wiz_genesis",
+          "sha256": "8cc678b340cd18bbe235b2e7ec15de392e83b905c3f7f1d2c547cac20e16734d"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/wizcmds.c",
+      "sha256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f",
+      "ranges": [
+        {
+          "start": 203,
+          "end": 214,
+          "scope": "complete wiz_genesis",
+          "sha256": "0505ff793c9bf7c69948f29019d0ddebeabc044c331280a661d1535cae3b25be"
+        },
+        {
+          "start": 446,
+          "end": 488,
+          "scope": "complete wiz_level_change",
+          "sha256": "e69d0d5cee745cbdd54d6ec70d30b10a736b800b502a47aa36b2192ab19cbe15"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/wizcmds.js",
+      "sha256": "da98e20cc43514857ef7182eac987ab1e9b4e6cc49a404b3c16387f2f3de76ee",
+      "ranges": [
+        {
+          "start": 340,
+          "end": 390,
+          "scope": "complete wiz_level_change",
+          "sha256": "8e0f5189ab195e2d4b3bbce0369fe587dd3f037bb788c681f1818efeea5b6aac"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/exper.c",
+      "sha256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+      "ranges": [
+        {
+          "start": 307,
+          "end": 373,
+          "scope": "complete pluslvl",
+          "sha256": "38718096a11befa740ba4e9524eb3ad686cb9fba38f2b0c572a244c81d03eb21"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/exper.js",
+      "sha256": "e67d7be66c4584ca0a587d23f7f357da4056082a509627fffd47e501c85f1db6",
+      "ranges": [
+        {
+          "start": 314,
+          "end": 373,
+          "scope": "complete pluslvl",
+          "sha256": "318724247e7291ebf94be51f2b53628d4a04559cdfacef1836ad4a2ce4b1f09d"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/makemon.c",
+      "sha256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3",
+      "ranges": [
+        {
+          "start": 1011,
+          "end": 1054,
+          "scope": "complete newmonhp",
+          "sha256": "90539e7a5f6601e0cc225ae1b6bbf5a989fc884021b94e465d7db19e475e99f7"
+        },
+        {
+          "start": 1147,
+          "end": 1260,
+          "scope": "makemon creation guard, placement, allocation and newmonhp call contract",
+          "sha256": "2f69999e401c127d23c057f409994a6511beaf0df1162d016be7c87a8254e30c"
+        },
+        {
+          "start": 2015,
+          "end": 2046,
+          "scope": "complete adj_lev",
+          "sha256": "76919d733ae1a9d11368da3f8bad37e4c8896be83ba3473ba0151fbdd97cddfb"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/makemon.js",
+      "sha256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379",
+      "ranges": [
+        {
+          "start": 552,
+          "end": 579,
+          "scope": "complete adj_lev",
+          "sha256": "4d89a0f7041cc4e0120ff83aea494767de575a58cf1ad6ac2d968da66180ba26"
+        },
+        {
+          "start": 661,
+          "end": 693,
+          "scope": "complete newmonhp",
+          "sha256": "1c309c9ce2424a814eb8fc5994fb2dc6b4bcfce3a289b888ecbb6677ae906c20"
+        },
+        {
+          "start": 2208,
+          "end": 2323,
+          "scope": "makemon guard, placement, initial fields and newmonhp contract",
+          "sha256": "1fdbf6f338cfb07e9236d5e3117752401d11417b8bd72ff3c197f6c78eed7e3b"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/teleport.c",
+      "sha256": "e1d9d4255ac148caa4618dc4f275ddf5417d2a2830beca738c3821cf7678e5c8",
+      "ranges": [
+        {
+          "start": 219,
+          "end": 275,
+          "scope": "complete active NEW_ENEXTO enexto_core",
+          "sha256": "e86952831cbe34f841e91a5c5171da5f42b369dcbb80e84df8bf45420138d43d"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/teleport.js",
+      "sha256": "2cd2957bea4ef6cfb985932c0ed2df8f4032094309e1f87e7c124987e285a1d7",
+      "ranges": [
+        {
+          "start": 248,
+          "end": 276,
+          "scope": "complete enexto_core",
+          "sha256": "469930004d98aa95730f8c8a44dc63cd54101e1c8685084b4aa344f4b6d922b2"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/mhitu.c",
+      "sha256": "5e0fb2e24f51f8e8803e58e4016f126bbe3fdbff9dd2ddbdc73b9d1d20c024b3",
+      "ranges": [
+        {
+          "start": 448,
+          "end": 464,
+          "scope": "complete calc_mattacku_vars",
+          "sha256": "adb83006b62465e2166134cb124529acab08cab669609f36253f756d9537b230"
+        },
+        {
+          "start": 925,
+          "end": 932,
+          "scope": "AT_MAGC immediate dispatch contract",
+          "sha256": "5bd088d1cd864435a554dd98f72d38be1ef1b82ec319749fad4e74a9ca6c6b5d"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/mhitu.js",
+      "sha256": "4d2a704aa019fad597be6af89acb73b5e10031e698481ebaff35f7c1c8f19f3a",
+      "ranges": [
+        {
+          "start": 778,
+          "end": 791,
+          "scope": "complete calc_mattacku_vars",
+          "sha256": "d837660930a47e428b0269608d9b7c1b49bb9c63d0481d4e8c611fa46ca58f87"
+        },
+        {
+          "start": 1242,
+          "end": 1248,
+          "scope": "AT_MAGC immediate dispatch contract",
+          "sha256": "e3b27de65fc578aeb3e8794bbd5dd2fd7f1bb278b285bdac5b43c48e1c81e90b"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/monmove.c",
+      "sha256": "a7dae4554a30b51e0971ae32086c7494da8e3b8c18ee0e6d4a875f4a8baaf613",
+      "ranges": [
+        {
+          "start": 307,
+          "end": 321,
+          "scope": "complete mon_regen",
+          "sha256": "f4f8b76d4308d5f8c8318ab709978aa48712ae31378fb657f4b7e7d8fbb6aa1b"
+        },
+        {
+          "start": 881,
+          "end": 910,
+          "scope": "nonattacking castmu caller contract",
+          "sha256": "23844a01797209d5e1e0f6d1365dbcd0dc88111273ae79a40ad2c46afcd8b776"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/mon.js",
+      "sha256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+      "ranges": [
+        {
+          "start": 323,
+          "end": 333,
+          "scope": "cooldown decrement contract in m_calcdistress",
+          "sha256": "b32a98d682f96f5c133943ea2512aa593144ae6c8c50e53fc17a8011e69eff5e"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/monmove.js",
+      "sha256": "5e87eb980ba807e7c78da04c6930379213e030420b015dc1dfe5847a7c6376da",
+      "ranges": [
+        {
+          "start": 1493,
+          "end": 1521,
+          "scope": "nonattacking castmu caller contract",
+          "sha256": "5e9fb5558af2c08e5ff7e90b977775a3c0bbbcba3ca09a85fbd969d237638bd2"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/mondata.c",
+      "sha256": "c7a19d003c169fed7dde555ecad9069627f059309142b7d8104314572f90a685",
+      "ranges": [
+        {
+          "start": 1522,
+          "end": 1536,
+          "scope": "complete cvt_adtyp_to_mseenres",
+          "sha256": "d013e1f02a09b8dff07d8db10d2a33ef21d9bf4f836d7dc5540c8f3d558ff810"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/monst.h",
+      "sha256": "08e9e2251ac5c3beedb8700dd56287f9f397b506851ceb44a37e41b6d80067a6",
+      "ranges": [
+        {
+          "start": 89,
+          "end": 93,
+          "scope": "seen-resistance macros",
+          "sha256": "5b9312660e10f65651eee035bf7964a9ad9e0b184168d6ce35bcb445fef896e3"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/vision.h",
+      "sha256": "415b7e5751194cb7de57c192103d396a2971400e603fd62bf56330304014ac13",
+      "ranges": [
+        {
+          "start": 8,
+          "end": 8,
+          "scope": "COULD_SEE flag",
+          "sha256": "9941e7f450b55f97379101bfb772e89b6f35e0e134e312f84e354ae153a54da6"
+        },
+        {
+          "start": 29,
+          "end": 29,
+          "scope": "complete couldsee macro",
+          "sha256": "b1f469b36a76ea31677fc06d370452a8af0b64ec85dc0b15063705c5eaf1c542"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/vision.c",
+      "sha256": "88578aa26076563be5f41a0cda0710149eb13b22ee08b53a116f51c0068ead31",
+      "ranges": [
+        {
+          "start": 540,
+          "end": 574,
+          "scope": "blindness preserves COULD_SEE contract slice",
+          "sha256": "488e92d6ac24ab48f8b4e3d425c37769b77ed83896f87f3dae0297b3b8e9021a"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/vision.js",
+      "sha256": "a59fe58aea3d944d62128891b0b63f60f5abfc753e88f33fabb8ce46e400ccbd",
+      "ranges": [
+        {
+          "start": 797,
+          "end": 825,
+          "scope": "blind COULD_SEE geometry preservation slice",
+          "sha256": "d7c3ccda710a0582410cc671079a513798190a5da553c7654195b3c5a70a04df"
+        },
+        {
+          "start": 984,
+          "end": 987,
+          "scope": "complete couldsee",
+          "sha256": "f4201bb040913825f118468f3e598398c839077e934d14607700bf288862decf"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/invent.c",
+      "sha256": "0b93d6ce1abb5b63ed7ea07c26a57e1016c6cef0fc2ef0e4016e6622054524b5",
+      "ranges": [
+        {
+          "start": 693,
+          "end": 732,
+          "scope": "complete assigninvlet",
+          "sha256": "1782cb5d491948fcc4fffe6c6b22e9542ccb1ca2d942f78ccdd98462d1a27527"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/invent.js",
+      "sha256": "cf97894ce91184e7912b34c031fd46c98c91389e90fc5cad6d59ce11e34ce54a",
+      "ranges": [
+        {
+          "start": 456,
+          "end": 483,
+          "scope": "complete assigninvlet",
+          "sha256": "9bfe38969e50b6472ca44c6987537e4eeb6ab697b492c62376899e9045a8152e"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/u_init.c",
+      "sha256": "64a85cf484189ef817da3f3e913e2f9a4c4a6e2f31588632387c43d45ab2ec71",
+      "ranges": [
+        {
+          "start": 1299,
+          "end": 1311,
+          "scope": "pauper inventory early-return contract",
+          "sha256": "a2d166a98a0bba1963542f906c2f2d6f79d038646740a9dab80fb4ae7735bcb8"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/u_init.js",
+      "sha256": "25804ca237af985a116aa94932393029a12c2179d8c148dc7d579d25386b8625",
+      "ranges": [
+        {
+          "start": 344,
+          "end": 350,
+          "scope": "pauper inventory early-return contract",
+          "sha256": "db264d9ba57878b847009d696c2ab58d4793fbff088a81c56a1091be91273ff0"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/gstate.js",
+      "sha256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d",
+      "ranges": [
+        {
+          "start": 8,
+          "end": 16,
+          "scope": "resetGame live binding and empty inventory/letter producer",
+          "sha256": "4b3b53940a7b038fe4faf1e8e0dda8475505f214ce97938f198af45c631ef192"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/optlist.h",
+      "sha256": "23dafb109132dd63bbfe704b39fac8cccaaeee31a0dbd895c7ba928bd92af9b8",
+      "ranges": [
+        {
+          "start": 278,
+          "end": 280,
+          "scope": "debug_mongen option address and meaning",
+          "sha256": "db65036287c6519dc8f989b2a13beb70d06dac8b59658c845ad6a13f11050345"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/options.js",
+      "sha256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+      "ranges": [
+        {
+          "start": 1622,
+          "end": 1645,
+          "scope": "iflags boolean producer including debug_mongen",
+          "sha256": "17cb3bb2802c6ba5dd88320632b59c803725699bd172d0b0523dc05e6a9a2bf3"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/rng.js",
+      "sha256": "76cbf33ea6450231ddf7b65dd6dc3da7d16e0aa3e7c68b5b79a306fd6644575b",
+      "ranges": [
+        {
+          "start": 65,
+          "end": 77,
+          "scope": "complete rn2 including passive post-log hook",
+          "sha256": "a4fa58f848605f122ebdeb6b1cab4db1aa31eb50b7b15a72038f5e4ad697fdff"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/jsmain.js",
+      "sha256": "dda1d824fbd7ea022418b8191aae9bee0adce9ef31b78c1e2a25bc89f2d19f59",
+      "ranges": [
+        {
+          "start": 305,
+          "end": 330,
+          "scope": "post-screen/slice input-boundary snapshot hook contract",
+          "sha256": "e048eded79407a2ffa8333a6586296c311085790f0fe066ea433595ff6a499df"
+        }
+      ]
+    },
+    {
+      "path": "tools/blindf-lifecycle-state-gate.mjs",
+      "sha256": "b93c6dc5d9946215eff411b61b6cd3716484e7ec253b533af5769ec2c5c12c18",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 318,
+          "scope": "complete maintained constructed-state gate, read only",
+          "sha256": "b93c6dc5d9946215eff411b61b6cd3716484e7ec253b533af5769ec2c5c12c18"
+        }
+      ]
+    },
+    {
+      "path": "tools/blindness-potion-state-gate.mjs",
+      "sha256": "40bcfa9945551f50985be6550a6eb539c357573ca05ad4720d15c4b971774681",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 198,
+          "scope": "complete maintained constructed-state gate, read only",
+          "sha256": "40bcfa9945551f50985be6550a6eb539c357573ca05ad4720d15c4b971774681"
+        }
+      ]
+    },
+    {
+      "path": "baseline/js/monst_data.js",
+      "sha256": "2a18e823fd86a01ac176380ef657be535d555ec6ee7bde6f52f81c5895a9d7cd",
+      "ranges": [
+        {
+          "start": 24015,
+          "end": 24078,
+          "scope": "complete generated acolyte record",
+          "sha256": "58939bbe3c39d8803bc50327fae160dac13ec15e09a361b00211e0f9ef63d275"
+        },
+        {
+          "start": 23951,
+          "end": 24014,
+          "scope": "complete generated abbot record",
+          "sha256": "50567d60722cd7d660c1f319fa3e3fe2036bdf42be278790f349a578df2d3fdf"
+        }
+      ]
+    }
+  ]
+}

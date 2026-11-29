@@ -1,0 +1,138 @@
+{
+  "previousSealSHA256": "8e4b1cfb7ade266e3cda900056f06a307c611bdee0e4b38b99eb278e0f6e1561",
+  "originalRawSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "rawBytes": 2826131,
+  "failedPreflightLogSHA256": "412ae9f4c040eaa0e3987fd15e394e7c1e006fab54ea3987d12d91048acbb0c4",
+  "originalVerifierSHA256": "d3f0ab8add3069b4bc06a82a27e7ea065db8cec1aab809fd788d276ffc0079de",
+  "correctedPrimarySHA256": "f7b81af1d05da2ef8053c41999c0ecafd9e4c1e55f2c219242a54422cc43e304",
+  "originalPrimarySHA256": "873c9cdf7afd7050a9dde9b03461d7c52c9aae04b77b18332ce3434a443bb8c2",
+  "sourceProofSHA256": "9608cbb1c7d88c2e3fbe6ec67cf7b64ea9d1bbdc1bd4221c7463348ab1a7463b",
+  "nativeObservationsSHA256": "9267b3302cef5a929c3ef9374173b2c652914ad70c5bbc9e74261aff146b895c",
+  "originalPrimaryFailures": [
+    "monster.cleric-blindness.sighted-negative: segment 2 lacks screen text \"Scales cover your eyes!\""
+  ],
+  "primaryChange": {
+    "case": 2,
+    "old": {
+      "branch": "monster.cleric-blindness.sighted-negative",
+      "segment": 2,
+      "screenIncludes": [
+        "'debug_mongen' option toggled on.",
+        "Create what kind of monster? hostile acolyte",
+        "Scales cover your eyes!"
+      ],
+      "rngIncludes": [
+        "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)",
+        "castmu(mcastu.c:208)"
+      ]
+    },
+    "new": {
+      "branch": "monster.cleric-blindness.sighted-negative",
+      "segment": 2,
+      "screenIncludes": [
+        "'debug_mongen' option toggled on.",
+        "Create what kind of monster? hostile acolyte",
+        "The acolyte casts a spell at you!"
+      ],
+      "rngIncludes": [
+        "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)",
+        "castmu(mcastu.c:208)"
+      ],
+      "screenCells": [
+        {
+          "step": 685,
+          "x": 47,
+          "y": 23,
+          "equals": " "
+        },
+        {
+          "step": 685,
+          "x": 48,
+          "y": 23,
+          "equals": " "
+        },
+        {
+          "step": 685,
+          "x": 49,
+          "y": 23,
+          "equals": " "
+        },
+        {
+          "step": 685,
+          "x": 50,
+          "y": 23,
+          "equals": " "
+        },
+        {
+          "step": 685,
+          "x": 51,
+          "y": 23,
+          "equals": " "
+        },
+        {
+          "step": 687,
+          "x": 47,
+          "y": 23,
+          "equals": "B"
+        },
+        {
+          "step": 687,
+          "x": 48,
+          "y": 23,
+          "equals": "l"
+        },
+        {
+          "step": 687,
+          "x": 49,
+          "y": 23,
+          "equals": "i"
+        },
+        {
+          "step": 687,
+          "x": 50,
+          "y": 23,
+          "equals": "n"
+        },
+        {
+          "step": 687,
+          "x": 51,
+          "y": 23,
+          "equals": "d"
+        }
+      ]
+    }
+  },
+  "sighted": {
+    "case": 2,
+    "window": [
+      685,
+      692
+    ],
+    "notBlindSteps": [
+      685,
+      686
+    ],
+    "firstBlindStep": 687,
+    "persistentBlindSteps": [
+      687,
+      688,
+      689,
+      690,
+      691,
+      692
+    ],
+    "moreStep": 686,
+    "escapeStep": 687,
+    "castingText": "The acolyte casts a spell at you!",
+    "suppressedLogicalText": "Scales cover your eyes!",
+    "blindX": 47,
+    "blindY": 23
+  },
+  "inputChanges": false,
+  "rawChanges": false,
+  "stepChanges": false,
+  "normalization": false,
+  "newGameplay": false,
+  "newC": false,
+  "candidate": false
+}

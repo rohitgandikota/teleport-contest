@@ -1,0 +1,237 @@
+{
+  "mode": "candidate",
+  "runtimeSHA256": "ee778351682ffc0738d8b2f6b808cf5eeb78d10fd3dd8c151f7ae725ea3ae3ff",
+  "rawSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "exact": [
+    true,
+    true,
+    true
+  ],
+  "results": [
+    {
+      "segment": 0,
+      "name": "blindfold-only-cleric-proposed",
+      "boundaries": {
+        "expected": 960,
+        "actual": 960
+      },
+      "frozenScreens": 960,
+      "fullStyleScreens": 960,
+      "matchingStyleCells": 1843200,
+      "totalCells": 1843200,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 960,
+        "actual": 960,
+        "matched": 960,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 6007,
+        "rawActual": 6007,
+        "discardedEntries": 0,
+        "expected": 6007,
+        "actual": 6007,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 960,
+        "actual": 960,
+        "matched": 960,
+        "differences": []
+      },
+      "frames": {
+        "expected": 1,
+        "actual": 1,
+        "expectedSlices": 960,
+        "actualSlices": 960,
+        "countMismatches": [],
+        "fullStyleMatches": 1,
+        "cursorMatches": 1
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "90f5346faf5c11222369ebfd499fadc0ee0d7926102898cd5b53321179bb526c",
+          "cursors": "dcfa8fe8fb1eca7c28d660674b5fedf8a99a34bb1b3722ff27a66416101c124b",
+          "calls": "5ecbd8b46dd9bbf4fb8b61493630f721b97522ec2d2baae2ebaa0f072ae99af6",
+          "slices": "c24891af906557ed12aadf531ef43c5fdb22d03f081101d512833d06a2c59446",
+          "frames": "812159b870cf64153447a9595734528c1bdc7fe793a0a9d0843174e2621e7a94"
+        },
+        "js": {
+          "screens": "9664af024facc84f6f99a5a1c1f4d1f705c1aacaaa94ae4bb62339fda737aa3b",
+          "cursors": "dcfa8fe8fb1eca7c28d660674b5fedf8a99a34bb1b3722ff27a66416101c124b",
+          "calls": "9eff3052f3259dca81b1ea04cb852380bc10c019c336d61cb3671df505061df0",
+          "slices": "b346bc3b11c455c0e6cfb08646d87baa5ebc16855952fa0ebc452d0383507118",
+          "frames": "55b8e50003c6a7643fd904608fa99668cced04aaf54f605719f07dadde72b11b"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "9eff3052f3259dca81b1ea04cb852380bc10c019c336d61cb3671df505061df0",
+          "slices": "b346bc3b11c455c0e6cfb08646d87baa5ebc16855952fa0ebc452d0383507118"
+        },
+        "js": {
+          "calls": "9eff3052f3259dca81b1ea04cb852380bc10c019c336d61cb3671df505061df0",
+          "slices": "b346bc3b11c455c0e6cfb08646d87baa5ebc16855952fa0ebc452d0383507118"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    },
+    {
+      "segment": 1,
+      "name": "timed-blindness-cleric-negative-proposed",
+      "boundaries": {
+        "expected": 960,
+        "actual": 960
+      },
+      "frozenScreens": 960,
+      "fullStyleScreens": 960,
+      "matchingStyleCells": 1843200,
+      "totalCells": 1843200,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 960,
+        "actual": 960,
+        "matched": 960,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 6192,
+        "rawActual": 6192,
+        "discardedEntries": 0,
+        "expected": 6192,
+        "actual": 6192,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 960,
+        "actual": 960,
+        "matched": 960,
+        "differences": []
+      },
+      "frames": {
+        "expected": 2,
+        "actual": 2,
+        "expectedSlices": 960,
+        "actualSlices": 960,
+        "countMismatches": [],
+        "fullStyleMatches": 2,
+        "cursorMatches": 2
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "9ed7698a0f0e32aec11ba74670b29724ab029a10c9b0d0c8ce0945a54c05a870",
+          "cursors": "4a981d47fff4b9cc4cca9c8e43c9b667be89e819a4c96ff7920ddc4d92e454dc",
+          "calls": "84d08788052862d0d07e05d4c8f33eaed0584c5b219750fab9b664df17a42c69",
+          "slices": "cd136a2a51e7340ca763e410d054634ec9739b657bceb464d288df638fd9a0ed",
+          "frames": "5a1ca3dc29cd6d331ae62bfb7632116eceb6414146033068e5d559ee17cdd11e"
+        },
+        "js": {
+          "screens": "1a61dfe28cbf293b7881999b3f8f4f42e9d97570cd06446e293ba8c5520bf434",
+          "cursors": "4a981d47fff4b9cc4cca9c8e43c9b667be89e819a4c96ff7920ddc4d92e454dc",
+          "calls": "e947a5fc221866ac573571216723cfdfd8ae9fde7d1ca0b2eea5cbcc0ed913c3",
+          "slices": "bf28c0529454b55bdd2d7c111694d3d38fe6668f6e64d851e3b6b34b3b690d58",
+          "frames": "0cf9afcc46c4fd57bffc120fbffcc5d9fc39f97872a79e1691044b8e752f514a"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "e947a5fc221866ac573571216723cfdfd8ae9fde7d1ca0b2eea5cbcc0ed913c3",
+          "slices": "bf28c0529454b55bdd2d7c111694d3d38fe6668f6e64d851e3b6b34b3b690d58"
+        },
+        "js": {
+          "calls": "e947a5fc221866ac573571216723cfdfd8ae9fde7d1ca0b2eea5cbcc0ed913c3",
+          "slices": "bf28c0529454b55bdd2d7c111694d3d38fe6668f6e64d851e3b6b34b3b690d58"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    },
+    {
+      "segment": 2,
+      "name": "sighted-cleric-negative-proposed",
+      "boundaries": {
+        "expected": 959,
+        "actual": 959
+      },
+      "frozenScreens": 959,
+      "fullStyleScreens": 959,
+      "matchingStyleCells": 1841280,
+      "totalCells": 1841280,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 959,
+        "actual": 959,
+        "matched": 959,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 6253,
+        "rawActual": 6253,
+        "discardedEntries": 0,
+        "expected": 6253,
+        "actual": 6253,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 959,
+        "actual": 959,
+        "matched": 959,
+        "differences": []
+      },
+      "frames": {
+        "expected": 297,
+        "actual": 297,
+        "expectedSlices": 959,
+        "actualSlices": 959,
+        "countMismatches": [],
+        "fullStyleMatches": 297,
+        "cursorMatches": 297
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "daed7b303340de7f72328fafbb81f7d3c3168d306c669806ad2f4e353d755773",
+          "cursors": "7dc9fe15c8a3e4dfb6f242fba68dc432db40ad487f4865604c99d749070add7f",
+          "calls": "85cb2549936c6d5a96b911abbf4f78582ab0aa0ff0f319242db5778ab656f465",
+          "slices": "6b2ed74a072e8f42f98b7cf6fd768748cfca549c3238a5a46c7bc63d4129670f",
+          "frames": "932a6d105b9ee501d77ab9390eca8a44bd1795b04450fb3b236b5019a95eb69e"
+        },
+        "js": {
+          "screens": "fdbe443226af0b9f399a2ab86208cf2766da21ad6df7b8dc2fbda1621b84aff7",
+          "cursors": "7dc9fe15c8a3e4dfb6f242fba68dc432db40ad487f4865604c99d749070add7f",
+          "calls": "27b9857742e9a55ad8b41d53a18b8da476621136adde269fbbcf25f7b6864293",
+          "slices": "8b6c20b378de0e47e50e9b6ce1dacee01d123b996ae1c315465e966490c55cde",
+          "frames": "0ce45cf473aaed5b5a22955f762cd8a122eee9fb93154bb4d63a330670fa25f4"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "27b9857742e9a55ad8b41d53a18b8da476621136adde269fbbcf25f7b6864293",
+          "slices": "8b6c20b378de0e47e50e9b6ce1dacee01d123b996ae1c315465e966490c55cde"
+        },
+        "js": {
+          "calls": "27b9857742e9a55ad8b41d53a18b8da476621136adde269fbbcf25f7b6864293",
+          "slices": "8b6c20b378de0e47e50e9b6ce1dacee01d123b996ae1c315465e966490c55cde"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "reason": "Parent selected nonexistent case.hashes instead of actual modes.observed.hashes; actual first case hashes equal all three sealed modes. Failed attempt preserved.",
+  "initialScriptSHA256": "3f4b01789246f48b9557e003b8b64dc10c1591c5c0359439dcf66d221c5b03d8",
+  "correctedScriptSHA256": "677e28c57f20cfbf8ee83e4f68c410922adc64df45a2dbd1462e78deafc16135",
+  "runtimeEdits": false,
+  "CExecutions": 0,
+  "gameplayInFailedAttempt": 1,
+  "nextBatch": "one full comparison on unchanged runtime and inputs"
+}

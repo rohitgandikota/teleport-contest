@@ -1,0 +1,47 @@
+{
+  "scope": "Native predicates only; complete source/producer review inherited unchanged from source28 and menu39",
+  "ranges": [
+    {
+      "path": "nethack-c/upstream/src/mcastu.c",
+      "sha256": "6ef69cb8689415d14488be1f78b93e593d2c2b128eda62733613533c5edeb285",
+      "start": 89,
+      "end": 269,
+      "rangeSHA256": "52b933da089541ab2000adbf88a43e6395874b225d67b94c913f4463b7b79f2b"
+    },
+    {
+      "path": "nethack-c/upstream/src/mcastu.c",
+      "sha256": "6ef69cb8689415d14488be1f78b93e593d2c2b128eda62733613533c5edeb285",
+      "start": 728,
+      "end": 767,
+      "rangeSHA256": "977a72cd3db4b056278ad6805c2b68919410e949925e6128d33b9809fe67cbfb"
+    },
+    {
+      "path": "nethack-c/upstream/src/mcastu.c",
+      "sha256": "6ef69cb8689415d14488be1f78b93e593d2c2b128eda62733613533c5edeb285",
+      "start": 909,
+      "end": 985,
+      "rangeSHA256": "77e0156ef013c2d408bd240422a71eb719abdd68521d3b688e0cbe4f1b81190f"
+    },
+    {
+      "path": "nethack-c/upstream/include/youprop.h",
+      "sha256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+      "start": 85,
+      "end": 104,
+      "rangeSHA256": "655ad5cac23f31a0c165b9f0c5fc6426d141b833233f47b20915dbfbde7a17ef"
+    },
+    {
+      "path": "nethack-c/upstream/src/makemon.c",
+      "sha256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3",
+      "start": 1011,
+      "end": 1069,
+      "rangeSHA256": "f694e0fafaccc47ebb2f17b817259ccdf7bfb1a208ef6f1cbe3e25b7894be0ae"
+    },
+    {
+      "path": "nethack-c/upstream/src/objnam.c",
+      "sha256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+      "start": 1382,
+      "end": 1430,
+      "rangeSHA256": "8481f8e39ba550cd40da2464f94f1cf545619050a3b0b580ecf0fc2356e9a275"
+    }
+  ]
+}

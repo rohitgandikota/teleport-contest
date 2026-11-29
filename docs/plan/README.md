@@ -48,10 +48,15 @@ cleanup now passes214 focused checks and all968 recordings, with1,259 tested
 files. Five related gates and45 strict workers pass. The installed portable
 gate reproduces the isolated report. Its three native cases already matched
 before the fix; the improvement is private light state after each flash.
+Commit `297abcf9` is pushed, with all1,259 tested files verified.
 Cleric blindness selection now passes95 checks and all three C cases in both
-the isolated and combined candidates, versus two native cases before. Full
-regression and publication are next. A separate Sunsword audit has three
-qualified producers and is preparing original C confirmation.
+the isolated and combined candidates, versus two native cases before. All969
+maintained recordings, six related gates and45 strict workers pass. The
+installed gate reproduces the verified report. Its58 reviewed paths are ready
+for publication. Original C also confirms that Sunsword flashes must not grant
+photograph credit. The isolated fix and composition pass403 checks and all
+three C cases; full regression follows the cleric checkpoint. Source review
+is now tracing missing weapon-skill slot updates during level changes.
 See STATUS for exact evidence and limits.
 
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the

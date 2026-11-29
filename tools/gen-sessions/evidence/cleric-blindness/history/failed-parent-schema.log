@@ -1,0 +1,33 @@
+{"pass":true,"mode":"original-C-data-only","rawSHA256":"93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2","cases":3,"keys":2876,"boundaries":2879,"calls":18452,"frames":300,"primaryBranches":3,"rootMetadata":true,"fiveFieldPresenceAndValues":true,"everyKey":true,"recordingIntegrity":true,"windows":[{"case":0,"window":[350,357],"selector":{"step":351,"index":3332,"entry":"rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"},"fumble":{"step":351,"index":3333,"entry":"rn2(70)=22 @ castmu(mcastu.c:208)"},"creation":{"step":274,"index":2998,"entry":"d(7,8)=31 @ newmonhp(makemon.c:1042)"},"effect":"Scales cover your eyes!","privateCStateObserved":false},{"case":1,"window":[497,504],"selector":{"step":498,"index":4056,"entry":"rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"},"fumble":{"step":498,"index":4057,"entry":"rn2(70)=32 @ castmu(mcastu.c:208)"},"creation":{"step":274,"index":3000,"entry":"d(7,8)=38 @ newmonhp(makemon.c:1042)"},"effect":"You stiffen briefly.","privateCStateObserved":false},{"case":2,"window":[685,692],"selector":{"step":686,"index":4952,"entry":"rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"},"fumble":{"step":686,"index":4953,"entry":"rn2(70)=32 @ castmu(mcastu.c:208)"},"creation":{"step":273,"index":2981,"entry":"d(7,8)=38 @ newmonhp(makemon.c:1042)"},"effect":"sighted685/686 to Blind687..692 after ESC, scales text suppressed","privateCStateObserved":false}],"originalFailures":["monster.cleric-blindness.sighted-negative: segment 2 lacks screen text \"Scales cover your eyes!\""],"correctedPrimarySHA256":"f7b81af1d05da2ef8053c41999c0ecafd9e4c1e55f2c219242a54422cc43e304","rawMetadataUnchanged":true,"gameImports":false,"writes":false}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ {
++   calls: 'e81448c1c77c02bf795768725ced7d2113fd2fe03ae492b0256ad3a9faa2ec92',
++   cursors: '40063cf66c16113fb5ab45dba5bc16e4c861eea64804feb62a5352655292b653',
++   frames: '55b8e50003c6a7643fd904608fa99668cced04aaf54f605719f07dadde72b11b',
++   screens: 'a343080d1f8a6c55815bc3acc6ddf87c1e0fe25b5a5755cea75f31b413c8bc8f',
++   slices: 'afa9048da13939f559e86188f018de0d912dc48319ddf1dad969ffcb2e465bf5'
++ }
+- undefined
+
+    at file:///Users/rohit/research/code/contest/.cache/restart-20261122/cleric-blindness-native-batch.mjs:42:48 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: {
+    screens: 'a343080d1f8a6c55815bc3acc6ddf87c1e0fe25b5a5755cea75f31b413c8bc8f',
+    cursors: '40063cf66c16113fb5ab45dba5bc16e4c861eea64804feb62a5352655292b653',
+    calls: 'e81448c1c77c02bf795768725ced7d2113fd2fe03ae492b0256ad3a9faa2ec92',
+    slices: 'afa9048da13939f559e86188f018de0d912dc48319ddf1dad969ffcb2e465bf5',
+    frames: '55b8e50003c6a7643fd904608fa99668cced04aaf54f605719f07dadde72b11b'
+  },
+  expected: undefined,
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.3.0

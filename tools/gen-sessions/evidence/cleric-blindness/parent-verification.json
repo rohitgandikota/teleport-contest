@@ -1,0 +1,253 @@
+{
+  "runtimeSHA256": "2be8f7c200ca38f8d4735822fc3dbd82f831a3def92a38be66099bc457cacde7",
+  "candidateSealSHA256": "b136c8da963fbd8a78050826e50e0b723347e43a351663fcbfaac37691b97e78",
+  "compositionSealSHA256": "93fc7d1df87340163a64e63346e77ed58e3869323ca47498259d19627f116b3d",
+  "promotionSealSHA256": "70c01ab24d630b6f2787fb1b9f02bc51ae89ff1e163d46a8c2861314e54b8ef2",
+  "nativeSHA256": "7c1cd04f7cf0b124add0a302178cda09f1d202bb6b49a8e2424d0bc865777ca2",
+  "originalNativeSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "canonicalMetadataOnly": true,
+  "allThreeRecordedSegmentsByteIdentical": true,
+  "installedGate": {
+    "command": [
+      "node",
+      "--max-old-space-size=512",
+      "tools/cleric-blindness-gate.mjs",
+      ".cache/restart-20261122/cleric-blindness-main-report.json"
+    ],
+    "exit": 0,
+    "seconds": 4.088,
+    "logSHA256": "ff586b598e3d3f6648be2290be4d15218021cac18bacd58dfc3d781b350f7d84",
+    "reportSHA256": "b784bce90ece02076c6fdabb8b6ae5818863d1627b5302a8c99e463a75c6fb13",
+    "promotionReportBytesExact": true
+  },
+  "focused": {
+    "checks": "95/95",
+    "native": "3/3",
+    "allModesNeutral": true,
+    "negativeHashesUnchanged": 10,
+    "wholeControlsUnchanged": [
+      1,
+      2
+    ]
+  },
+  "originalDiagnostics": {
+    "correctedSource": "94/95",
+    "native": "2/3",
+    "initialInvalidStartup": "72/86 with 0/3 qualified producers",
+    "failedPhysicalScalesPredicatePreserved": true,
+    "parentSchemaFailurePreserved": true,
+    "canonicalMetadataParserFailurePreserved": true
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T08:01:01.606262+00:00",
+    "sessions": 969,
+    "passed": 969,
+    "failures": [],
+    "totals": {
+      "screens": 992099,
+      "cursors": 992099,
+      "rngCalls": 21306873,
+      "animFrames": 34509
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 969,
+    "allFilesFixed": 1260,
+    "allFilesSHA256": "101f47398257ef0786c213d8313a470925e9bbb9673d453862ca2abdc4bf7438",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T07:50:19.542192+00:00",
+      "workers": 2,
+      "pid": 4110115,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.197265625,
+        1.80908203125,
+        2.01611328125
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "101f47398257ef0786c213d8313a470925e9bbb9673d453862ca2abdc4bf7438"
+    },
+    "logs": {
+      "shard-0.log": "3857cfb6e372b8ebd1a688c5e19c0f0474eeb876c4003c802c2433b5a2cfbc8d",
+      "shard-1.log": "06fcfdf3cf7b4a5880ba5bcd445e490e98a7435e6da1c0daafa6a416846bfbe9"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "b2f29d1debd269c872a3e32b685fbf41f623f3ab6ddf6ba2615ba76c4e77ded2",
+  "retained": [
+    {
+      "name": "blindness-potion-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/blindness-potion-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 4.686,
+      "log": ".cache/restart-20261122/cleric-blindness-retained-blindness-potion-state-gate.log",
+      "sha256": "2302b76e069fc7db05989f67411407daf886ac1a45fad149fc74306cbf5bad7e"
+    },
+    {
+      "name": "mcureblindness-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/mcureblindness-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.835,
+      "log": ".cache/restart-20261122/cleric-blindness-retained-mcureblindness-input-gate.log",
+      "sha256": "0205539d8cc0bd379fff05e63ff5cc1ba9d308845636658ff756de39ef2d013d"
+    },
+    {
+      "name": "blindf-lifecycle-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/blindf-lifecycle-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.854,
+      "log": ".cache/restart-20261122/cleric-blindness-retained-blindf-lifecycle-state-gate.log",
+      "sha256": "c1f4dc0b14cf9d7f39af0237e4d4a4eab0dc70b1536ea4e1d2e0a975780680c7"
+    },
+    {
+      "name": "wizard-intervention-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-intervention-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 12.462,
+      "log": ".cache/restart-20261122/cleric-blindness-retained-wizard-intervention-gate.log",
+      "sha256": "7be9900f75d4e4bde15bb264a4acc7ff71b1561e5699def460a26e559abba338"
+    },
+    {
+      "name": "wizard-tower-aggravation-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-tower-aggravation-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.641,
+      "log": ".cache/restart-20261122/cleric-blindness-retained-wizard-tower-aggravation-gate.log",
+      "sha256": "e44c37e880eaddd9b112846576cf12795e11bc201f848b632f98a0983e6a974d"
+    },
+    {
+      "name": "camera-light-cleanup-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/camera-light-cleanup-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.939,
+      "log": ".cache/restart-20261122/cleric-blindness-retained-camera-light-cleanup-gate.log",
+      "sha256": "d77214b32adbc05c0b800bebd55b445c10e90bdb8c5a127fb6bffe247220983c"
+    }
+  ],
+  "strictPublic": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/cleric-blindness.session.json"
+    ],
+    "exit": 0,
+    "seconds": 32.333,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/cleric-blindness-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAudit": {
+    "command": [
+      "node",
+      "tools/source-audit.mjs",
+      "js/mcastu.js"
+    ],
+    "exit": 0,
+    "findingCount": 0,
+    "modules": 277,
+    "logSHA256": "68f16d61eb7d8aaf90d74b52548607a206f2e960f3f89784db4c8be1e939feea",
+    "scope": "Static scope/import validation only, not C semantic coverage."
+  },
+  "installation": {
+    "payloads": 53,
+    "manifestSHA256": "1424ba3e3b475379738dc47fd670ce784a6ff549f800adfaf80012ae6c87315a",
+    "promotionSealSHA256": "70c01ab24d630b6f2787fb1b9f02bc51ae89ff1e163d46a8c2861314e54b8ef2",
+    "registryBeforeSHA256": "b5c082f1ce3c50d100689f60da85cdabee1e9bca92d5762a0c0bd591df24d122",
+    "registryAfterSHA256": "cbe391d86244e220e065f0ac3ab1eb05f5c461bc7f9c15b694ae00b9328df068",
+    "registryRowsBefore": 4861,
+    "registryRowsAfter": 4864,
+    "coverageSHA256": "97a15d6cb89c81a5c5d8ebf38d9efabe6b5adb3ddccf1221640a86ffc23f2197",
+    "rawSHA256": "7c1cd04f7cf0b124add0a302178cda09f1d202bb6b49a8e2424d0bc865777ca2"
+  },
+  "limits": [
+    "Scored corpus parity is not literal serialized-byte or whole-port proof.",
+    "The C recording is unchanged except for one root branch assertion; original bytes are exactly reconstructible.",
+    "C spell execution helper, other forms, blocked blindness and Tower aggravation are outside this change.",
+    "No official held-out improvement is inferred from these local results."
+  ]
+}

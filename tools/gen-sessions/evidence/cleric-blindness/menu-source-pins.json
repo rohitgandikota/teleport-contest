@@ -1,0 +1,183 @@
+{
+  "runtimeMapSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "inheritedSourceSealSHA256": "c565d13ff349f250717d60fae1b74011784ad0f226159bac91c84c40a10fd91b",
+  "additionalRanges": [
+    {
+      "path": "nethack-c/upstream/src/cmd.c",
+      "sha256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce",
+      "start": 1780,
+      "end": 1784,
+      "rangeSHA256": "7f7252ed4e65357ad51ae8248b4fd30f85dfb68e84a5f9ed8353bd487c4d31aa",
+      "scope": "optionsfull table contract"
+    },
+    {
+      "path": "nethack-c/upstream/src/options.c",
+      "sha256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+      "start": 8757,
+      "end": 8979,
+      "rangeSHA256": "6a0b54d4fc17fe1fc2eb1769edbde57f14fb24bc4710ccdec3694be7bdc9d7d5",
+      "scope": "complete doset"
+    },
+    {
+      "path": "nethack-c/upstream/src/options.c",
+      "sha256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+      "start": 5190,
+      "end": 5449,
+      "rangeSHA256": "a6b6577c9a710a1eb539a808328874f19fb27ad28a013f7d31c8490c2f9bad1c",
+      "scope": "complete optfn_boolean"
+    },
+    {
+      "path": "nethack-c/upstream/src/options.c",
+      "sha256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+      "start": 616,
+      "end": 690,
+      "rangeSHA256": "f0e2db23e8a83858d2570b3ff27f5b781e1d2fceb6707d2da375624ca3989860",
+      "scope": "parseoptions response/callback slice"
+    },
+    {
+      "path": "nethack-c/upstream/include/optlist.h",
+      "sha256": "23dafb109132dd63bbfe704b39fac8cccaaeee31a0dbd895c7ba928bd92af9b8",
+      "start": 278,
+      "end": 280,
+      "rangeSHA256": "db65036287c6519dc8f989b2a13beb70d06dac8b59658c845ad6a13f11050345",
+      "scope": "debug_mongen definition"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/wintty.c",
+      "sha256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+      "start": 1328,
+      "end": 1768,
+      "rangeSHA256": "8f9f62b9da41316e12572bd2164199f4d6aec298e87ec9ffa2cbe4215a19b237",
+      "scope": "complete process_menu_window"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/wintty.c",
+      "sha256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+      "start": 2774,
+      "end": 2817,
+      "rangeSHA256": "2c6b998322b645eb54de77bd1d291149959cd0cd3c27bbb1bdc1667ab7682785",
+      "scope": "complete tty_select_menu"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/wintty.c",
+      "sha256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+      "start": 1113,
+      "end": 1152,
+      "rangeSHA256": "880f937d21c19d771324c2c5bbd3b5d7f2882107ede3da175ed2d25e221862dd",
+      "scope": "complete toggle_menu_curr"
+    },
+    {
+      "path": "nethack-c/upstream/src/strutil.c",
+      "sha256": "7a9d406919c3711b8ec3ee9fb8618b2af8f546b6d6d2a192a5962a2de313ce1e",
+      "start": 104,
+      "end": 141,
+      "rangeSHA256": "6bb19da063bb16ee819885538daa72a6a682a3f4bca6f1345744f2bff7baaf4e",
+      "scope": "complete pmatch_internal"
+    },
+    {
+      "path": "nethack-c/upstream/src/strutil.c",
+      "sha256": "7a9d406919c3711b8ec3ee9fb8618b2af8f546b6d6d2a192a5962a2de313ce1e",
+      "start": 151,
+      "end": 155,
+      "rangeSHA256": "a7377edcd39061439c001dfdbd6480b53cf645befd8b6623c6fe6ae5a43a373d",
+      "scope": "complete pmatchi"
+    },
+    {
+      "path": "nethack-c/upstream/include/wintype.h",
+      "sha256": "e5bfd60534831210bdace1ba6eaef62f65d16dab8d8ac0fcddadebd000d53698",
+      "start": 163,
+      "end": 163,
+      "rangeSHA256": "65a9671ea9cceee40a80fe3a61546fd211d09f5e4fa606ec24bffef3371e96b0",
+      "scope": "MENU_SEARCH"
+    },
+    {
+      "path": "js/cmd.js",
+      "sha256": "bb486a6d082e5a7602923d97450b50ba24ecbe1aa0f0176a06666f14bde777f7",
+      "start": 1317,
+      "end": 1322,
+      "rangeSHA256": "eca1367fef331ec06b5bd594edb0a5ac57862c3b3e1a10e24e7809e28c06f91c",
+      "scope": "optionsfull dispatch table"
+    },
+    {
+      "path": "js/options.js",
+      "sha256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+      "start": 2695,
+      "end": 2929,
+      "rangeSHA256": "63477d64b5002cac5d7b2ad98ff4c1b475ad65cbff5b531cfea291c811c6db49",
+      "scope": "complete doset"
+    },
+    {
+      "path": "js/options.js",
+      "sha256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+      "start": 1622,
+      "end": 1658,
+      "rangeSHA256": "c3290f1c6d7c48f04e131d4d21d00e0653d3b4a68c551bcc4356b5e1984bbdf0",
+      "scope": "complete storage mapping and bool accessors"
+    },
+    {
+      "path": "js/options.js",
+      "sha256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+      "start": 2630,
+      "end": 2686,
+      "rangeSHA256": "6b6509d7d6e1d5c1378adc3df4e104c600107c6fe2d0e8b9d91b4062b5c71cc3",
+      "scope": "complete boolopt_side_effects"
+    },
+    {
+      "path": "js/options.js",
+      "sha256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+      "start": 330,
+      "end": 369,
+      "rangeSHA256": "83e633c8026ef63cc3eb0bba06038fb6c3cd4e8c3b4a8d11313b3b79419afa3b",
+      "scope": "BoolOpt startup-restriction branch"
+    },
+    {
+      "path": "js/optlist.js",
+      "sha256": "020b6956437701c5b21759838f525629af7123be20cea907320d5436afe9fe49",
+      "start": 56,
+      "end": 56,
+      "rangeSHA256": "1da1ea89db995113b359e4d6bb02893401a7d99477072a874a5382118242817f",
+      "scope": "generated debug_mongen row"
+    },
+    {
+      "path": "js/tty/wintty.js",
+      "sha256": "11f1c136bf94edb311f1d504cd8e832212992c44769e70d99f49ede3c6f96d0b",
+      "start": 888,
+      "end": 1137,
+      "rangeSHA256": "32be47b406f4c86f0991e9d7c83cdacf5b682ab7254352b66b1111054dfb703c",
+      "scope": "complete tty_select_menu including process menu key loop"
+    },
+    {
+      "path": "js/tty/wintty.js",
+      "sha256": "11f1c136bf94edb311f1d504cd8e832212992c44769e70d99f49ede3c6f96d0b",
+      "start": 463,
+      "end": 573,
+      "rangeSHA256": "81ebe2a6de5cd47a9e82fc0c08d24a61dfda445687b84ac7e5d124e94341702c",
+      "scope": "complete page-render process_menu_window"
+    },
+    {
+      "path": "js/hacklib.js",
+      "sha256": "73fa2108dde072fe3a87c382f5aa9e22b2ab4934c1fc5252821e292472d10f38",
+      "start": 106,
+      "end": 125,
+      "rangeSHA256": "70b25041ca0f62c864aee2f885d03c14dc4c0c019518f3f15ff79662911b8750",
+      "scope": "complete pmatch_internal"
+    },
+    {
+      "path": "js/hacklib.js",
+      "sha256": "73fa2108dde072fe3a87c382f5aa9e22b2ab4934c1fc5252821e292472d10f38",
+      "start": 288,
+      "end": 290,
+      "rangeSHA256": "8ecf5cd290f0248d74afa4da39a9afc03e3005eb889f53ea1160f2541ba7d1ea",
+      "scope": "complete pmatchi"
+    },
+    {
+      "path": "js/const.js",
+      "sha256": "5dace7ce5a0a917226ff8b762c7de8fb953dc50867e0cfce9ad2f9bf84b52061",
+      "start": 1076,
+      "end": 1076,
+      "rangeSHA256": "3fa19888b99227df077249a77a08f67fe8b7c9f7ab3876bcbb9f1889ace6ee49",
+      "scope": "MENU_SEARCH"
+    }
+  ],
+  "limits": "No full all-options or unrelated display-owner parity claim."
+}

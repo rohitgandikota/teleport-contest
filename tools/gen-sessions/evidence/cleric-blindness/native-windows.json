@@ -1,0 +1,154 @@
+{
+  "status": "Locked before original C recording; source-predicted, not native evidence",
+  "menuWindow": [
+    65,
+    80
+  ],
+  "toggleBoundary": 80,
+  "toggleText": "'debug_mongen' option toggled on.",
+  "inventoryRequirements": {
+    "a": [
+      "ring",
+      "(on left hand)"
+    ],
+    "b": [
+      "dragon scale mail",
+      "(being worn)"
+    ],
+    "c": [
+      "blindfold"
+    ]
+  },
+  "creationPromptText": "Create what kind of monster? hostile acolyte",
+  "creationHPTag": " @ newmonhp(makemon.c:1042)",
+  "creationHPDice": [
+    7,
+    8
+  ],
+  "selectorTag": " @ choose_monster_spell(mcastu.c:111)",
+  "selectorRoll": "rn2(7)=6",
+  "fumbleTag": " @ castmu(mcastu.c:208)",
+  "fumbleSize": 70,
+  "successfulFumbleMinimum": 20,
+  "cases": [
+    {
+      "case": 0,
+      "name": "blindfold-only-cleric-proposed",
+      "branch": "monster.cleric-blindness.blindfold-only",
+      "sourceCaseSHA256": "b45294f57b5c3638cfa5b3f80270e9fb2b0e65fbe72180baa8ec4768c94c669d",
+      "sourceFirstSelectorIndex": 3332,
+      "sourceFirstFumbleIndex": 3333,
+      "sourceFirstFumbleValue": 22,
+      "sourceModeHBlinded": 0,
+      "sourceModeEBlinded": 524288,
+      "inventoryWindow": [
+        251,
+        257
+      ],
+      "modeWindow": [
+        243,
+        250
+      ],
+      "modeMessage": "You are now wearing a blindfold.",
+      "creationPromptWindow": [
+        258,
+        273
+      ],
+      "creationOutputWindow": [
+        274,
+        280
+      ],
+      "firstWaitCycle": 10,
+      "firstCastWindow": [
+        350,
+        357
+      ],
+      "requireStatusBlindBefore": true,
+      "effectMessage": "Scales cover your eyes!",
+      "excludeEffectMessage": "You stiffen briefly.",
+      "sourcePrediction": "C selects blindness despite worn blindfold, then sets HBlinded=200; JS baseline selects paralysis."
+    },
+    {
+      "case": 1,
+      "name": "timed-blindness-cleric-negative-proposed",
+      "branch": "monster.cleric-blindness.timed-negative",
+      "sourceCaseSHA256": "475e4d449c90568e898b3e1db5e045e5786e1f17713229b65502972b8f6b2a00",
+      "sourceFirstSelectorIndex": 4056,
+      "sourceFirstFumbleIndex": 4057,
+      "sourceFirstFumbleValue": 32,
+      "sourceModeHBlinded": 293,
+      "sourceModeEBlinded": 0,
+      "inventoryWindow": [
+        251,
+        257
+      ],
+      "modeWindow": [
+        243,
+        250
+      ],
+      "modeMessage": "A cloud of darkness falls upon you.",
+      "creationPromptWindow": [
+        258,
+        273
+      ],
+      "creationOutputWindow": [
+        274,
+        280
+      ],
+      "firstWaitCycle": 31,
+      "firstCastWindow": [
+        497,
+        504
+      ],
+      "requireStatusBlindBefore": true,
+      "effectMessage": "You stiffen briefly.",
+      "excludeEffectMessage": "Scales cover your eyes!",
+      "sourcePrediction": "HBlinded is already positive; C and JS select paralysis."
+    },
+    {
+      "case": 2,
+      "name": "sighted-cleric-negative-proposed",
+      "branch": "monster.cleric-blindness.sighted-negative",
+      "sourceCaseSHA256": "ba3ec22bbaf1a393b33d5afa35116ffda930d9dca01c349f516ebd7362f370d8",
+      "sourceFirstSelectorIndex": 4952,
+      "sourceFirstFumbleIndex": 4953,
+      "sourceFirstFumbleValue": 32,
+      "sourceModeHBlinded": 0,
+      "sourceModeEBlinded": 0,
+      "inventoryWindow": [
+        250,
+        256
+      ],
+      "modeWindow": [
+        243,
+        249
+      ],
+      "modeMessage": null,
+      "creationPromptWindow": [
+        257,
+        272
+      ],
+      "creationOutputWindow": [
+        273,
+        279
+      ],
+      "firstWaitCycle": 58,
+      "firstCastWindow": [
+        685,
+        692
+      ],
+      "requireStatusBlindBefore": false,
+      "effectMessage": "Scales cover your eyes!",
+      "excludeEffectMessage": "You stiffen briefly.",
+      "sourcePrediction": "HBlinded=0 and no blindfold; first successful six selects blindness in C and JS."
+    }
+  ],
+  "limits": [
+    "C raw does not expose HBlinded/EBlinded, monster ID/species, cooldown, hostility, mortality or the whole call stack. Those are passive JS observations plus pinned C producer/owner attribution, never claimed as C state snapshots.",
+    "C creation is qualified by the exact typed acolyte command, newmonhp d(7,8) in the fixed creation window and the later level7 selector/castmu pair. Sole AD_CLRC identity is inferred from the real producer and source, not a private raw field.",
+    "RNG caller tags directly expose choose_monster_spell and castmu. The broader mattacku chain is JS-observed and C-source-grounded only.",
+    "Source RNG indices are provenance, not imposed as C global indices. Exactly one adjacent selection/successful-fumble pair is required in each fixed first window. Later positive trajectories may differ; every input remains unchanged.",
+    "A scales message plus the complete C mcast_blind_you owner supports HBlinded=200 with this human/equipment setup. Native status Blind alone cannot distinguish internal blindness from the blindfold.",
+    "The source heroes finish alive with mortality1/2/3. No death-free or broad spell-owner completeness claim is made."
+  ]
+}

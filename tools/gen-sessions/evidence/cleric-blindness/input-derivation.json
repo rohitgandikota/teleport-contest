@@ -1,0 +1,24 @@
+{
+  "authorization": "Exact parent-specified producer correction, not chosen by seed/roll outcomes.",
+  "previousSealSHA256": "8b3436d666cf18a7f389a9748ef8cb8b0cb93f64f1ea4ba513541f38993852aa",
+  "previousRecipeSHA256": "2e39e0c51f1e371a99dffcaafb45dcc37547df0b36bfb053c293884f27afcafc",
+  "newRecipeSHA256": "ed05f441061d746f72b80fc87243d3c3ba5b37972b596fcd6a464c1aa672ecab",
+  "previousInputLockSHA256": "43c00087672af855ffd56cbbda8a1966cb9ed95318867231b035624fe292ceb9",
+  "newInputLockSHA256": "674118ea1c26c4b5fe9e93e6d89acc49290f814750c05f235d43d48e0f9b0d78",
+  "unchangedFields": [
+    "name",
+    "seed",
+    "datetime"
+  ],
+  "rcOnlyRemoval": "OPTIONS=debug_mongen\n",
+  "movesOnlyInsertion": "#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+  "insertionIndex": 52,
+  "insertionKeys": 34,
+  "keysBefore": 2774,
+  "keysAfter": 2876,
+  "waitCyclesUnchanged": 96,
+  "wholeSuffixIdentical": true,
+  "windowOffsetsSHA256": "0ef769ce6ce3cddd7ac6b90eff4e24884477d62979f11bc046cf26dbd845385a",
+  "original86ChecksAndObserverUnchangedRequired": true,
+  "native": false
+}

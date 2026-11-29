@@ -6010,6 +6010,33 @@
       "description": "Blind horizontal camera sweep in real darkness skips transient illumination and photo XP without ESP; complete control remains unchanged.",
       "minimumSessions": 1,
       "normalModeRequired": false
+    },
+    {
+      "group": "Cleric blindness eligibility",
+      "id": "monster.cleric-blindness.blindfold-only",
+      "cFile": "src/mcastu.c",
+      "cFunction": "spell_would_be_useless",
+      "description": "A real blindfold-only hero remains eligible for a ready directed acolyte roll6 blindness spell; scales feedback and intrinsic blindness follow the C contract.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Cleric blindness eligibility",
+      "id": "monster.cleric-blindness.timed-negative",
+      "cFile": "src/mcastu.c",
+      "cFunction": "spell_would_be_useless",
+      "description": "A real potion keeps intrinsic blindness active through a ready directed acolyte roll6; paralysis fallback and the complete timed control remain exact.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Cleric blindness eligibility",
+      "id": "monster.cleric-blindness.sighted-negative",
+      "cFile": "src/mcastu.c",
+      "cFunction": "spell_would_be_useless",
+      "description": "A sighted hero becomes Blind after the first ready directed acolyte roll6. Escape dismisses melee More and suppresses physical scales text; the complete control remains exact.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
     }
   ]
 }

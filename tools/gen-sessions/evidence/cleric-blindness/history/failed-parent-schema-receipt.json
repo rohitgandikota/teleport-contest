@@ -1,0 +1,16 @@
+{
+  "command": [
+    "node",
+    "--max-old-space-size=512",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    ".cache/restart-20261122/cleric-blindness-native-batch.mjs",
+    ".cache/restart-20261122/cleric-blindness-menu-source",
+    ".cache/restart-20261122/cleric-blindness-native-baseline.json",
+    "baseline",
+    "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2"
+  ],
+  "exit": 1,
+  "seconds": 1.231,
+  "logSHA256": "db02fae27243796593dc020a27cc1a5f82344c4bb487ade8c818119234e81d86"
+}

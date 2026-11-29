@@ -1,0 +1,71 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "name": "all original95 checks pass",
+      "pass": true
+    },
+    {
+      "name": "all three native comparisons exact",
+      "pass": true
+    },
+    {
+      "name": "case1 entire source observation row byte-identical",
+      "pass": true
+    },
+    {
+      "name": "case1 entire native result unchanged",
+      "pass": true
+    },
+    {
+      "name": "case2 entire source observation row byte-identical",
+      "pass": true
+    },
+    {
+      "name": "case2 entire native result unchanged",
+      "pass": true
+    },
+    {
+      "name": "all ten negative hashes and complete case pins unchanged",
+      "pass": true
+    },
+    {
+      "name": "case0 fresh native-run JS hashes equal observed/plain/deferred",
+      "pass": true
+    },
+    {
+      "name": "case1 fresh native-run JS hashes equal observed/plain/deferred",
+      "pass": true
+    },
+    {
+      "name": "case2 fresh native-run JS hashes equal observed/plain/deferred",
+      "pass": true
+    },
+    {
+      "name": "all locked inputs, evidence and runtime unchanged after batch",
+      "pass": true
+    }
+  ],
+  "runtimeMapSHA256": "ee778351682ffc0738d8b2f6b808cf5eeb78d10fd3dd8c151f7ae725ea3ae3ff",
+  "candidateOwnerSHA256": "800d428b11ac771b8200473bb53fafdddc82bce5056afbaac58fc9c2ee47865e",
+  "rawSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "sourceChecks": [
+    95,
+    95
+  ],
+  "baselineNative": [
+    false,
+    true,
+    true
+  ],
+  "candidateNative": [
+    true,
+    true,
+    true
+  ],
+  "originalObserverAndAssertionsUnchanged": true,
+  "negativeHashes": 10,
+  "sourceSummarySHA256": "0eea9c8636e89faffc61a39f7d854e5c957a3d02e67f162d21c8dd929d4a79ca",
+  "nativeReportSHA256": "0251d0ee333fb79bbc739eba8e885ee65fb0c8a3244806b9effd1d126ad4550f",
+  "nativeRecording": false
+}

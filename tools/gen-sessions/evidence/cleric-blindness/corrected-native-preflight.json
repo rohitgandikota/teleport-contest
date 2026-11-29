@@ -1,0 +1,96 @@
+{
+  "pass": true,
+  "mode": "original-C-data-only",
+  "rawSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "cases": 3,
+  "keys": 2876,
+  "boundaries": 2879,
+  "calls": 18452,
+  "frames": 300,
+  "primaryBranches": 3,
+  "rootMetadata": true,
+  "fiveFieldPresenceAndValues": true,
+  "everyKey": true,
+  "recordingIntegrity": true,
+  "windows": [
+    {
+      "case": 0,
+      "window": [
+        350,
+        357
+      ],
+      "selector": {
+        "step": 351,
+        "index": 3332,
+        "entry": "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"
+      },
+      "fumble": {
+        "step": 351,
+        "index": 3333,
+        "entry": "rn2(70)=22 @ castmu(mcastu.c:208)"
+      },
+      "creation": {
+        "step": 274,
+        "index": 2998,
+        "entry": "d(7,8)=31 @ newmonhp(makemon.c:1042)"
+      },
+      "effect": "Scales cover your eyes!",
+      "privateCStateObserved": false
+    },
+    {
+      "case": 1,
+      "window": [
+        497,
+        504
+      ],
+      "selector": {
+        "step": 498,
+        "index": 4056,
+        "entry": "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"
+      },
+      "fumble": {
+        "step": 498,
+        "index": 4057,
+        "entry": "rn2(70)=32 @ castmu(mcastu.c:208)"
+      },
+      "creation": {
+        "step": 274,
+        "index": 3000,
+        "entry": "d(7,8)=38 @ newmonhp(makemon.c:1042)"
+      },
+      "effect": "You stiffen briefly.",
+      "privateCStateObserved": false
+    },
+    {
+      "case": 2,
+      "window": [
+        685,
+        692
+      ],
+      "selector": {
+        "step": 686,
+        "index": 4952,
+        "entry": "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"
+      },
+      "fumble": {
+        "step": 686,
+        "index": 4953,
+        "entry": "rn2(70)=32 @ castmu(mcastu.c:208)"
+      },
+      "creation": {
+        "step": 273,
+        "index": 2981,
+        "entry": "d(7,8)=38 @ newmonhp(makemon.c:1042)"
+      },
+      "effect": "sighted685/686 to Blind687..692 after ESC, scales text suppressed",
+      "privateCStateObserved": false
+    }
+  ],
+  "originalFailures": [
+    "monster.cleric-blindness.sighted-negative: segment 2 lacks screen text \"Scales cover your eyes!\""
+  ],
+  "correctedPrimarySHA256": "f7b81af1d05da2ef8053c41999c0ecafd9e4c1e55f2c219242a54422cc43e304",
+  "rawMetadataUnchanged": true,
+  "gameImports": false,
+  "writes": false
+}

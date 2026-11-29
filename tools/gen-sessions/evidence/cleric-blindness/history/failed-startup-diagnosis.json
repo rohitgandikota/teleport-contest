@@ -1,0 +1,577 @@
+{
+  "kind": "Read-only post-batch diagnosis. Does not change locked qualification or any report.",
+  "ordinarySummarySHA256": "a998b1bb350390e28d8d24c8855a958a9b1cda11461c19ddf1eb2bbc0e855c17",
+  "lockedResult": {
+    "passed": 72,
+    "total": 86,
+    "producerQualified": 0,
+    "castQualified": 0
+  },
+  "cause": "debug_mongen has set_wiznofuz storage policy; both C and JS refuse it during startup option parsing. The sealed proposal missed this restriction.",
+  "classification": "Invalid source setup assumption, not evidence of a runtime option defect.",
+  "comparisonStatus": "No native recording or candidate. Descriptor neutrality and complete observed/plain/deferred outputs verified.",
+  "caseDetails": [
+    {
+      "case": 0,
+      "caseSHA256": "b344c8b0f1cbda0d34d7a22f27d94e12677afac2a1deaa6d20a6b51b6a2451f9",
+      "checksByCategory": {
+        "neutrality": {
+          "pass": 3,
+          "total": 3
+        },
+        "completion": {
+          "pass": 11,
+          "total": 11
+        },
+        "producer": {
+          "pass": 9,
+          "total": 10
+        },
+        "attribution": {
+          "pass": 1,
+          "total": 3
+        },
+        "C-contract": {
+          "pass": 0,
+          "total": 1
+        }
+      },
+      "selectorGroups": 96,
+      "fumbleGroups": 32,
+      "failedConditionCounts": {
+        "generationSuppressed": 96,
+        "ready": 64,
+        "roll6": 76,
+        "fumblePaired": 69,
+        "blindness-mode-through-fumble": 64
+      },
+      "allKeysCaptured": true,
+      "measuredFiveStreamHashes": {
+        "screens": "ded4f274bd2a14a5ee2d343f0cbe32f99a26db7a3b2506bdbeff1740244d6975",
+        "cursors": "6b6ac4dc87bd64675c2938647e37c2dca6ccdf0b1f9e3d260576b501b4895ce2",
+        "calls": "e9f5a93763d371220bbca8093f88f69d5275c403f9d3ed45b765eb4315d807f7",
+        "slices": "7dc6c3d009f1f343ea6b22956a0715a0126a7c664305d379e294b07eab1797b7",
+        "frames": "874e04e95b6230df0bdb24e27cb4b28853a93dadeb54ece5cd84686c5a834440"
+      },
+      "fullyQualifiedWindows": 0,
+      "diagnosticWindows": [
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 3553,
+          "fumbleRngIndex": 3554,
+          "step": 253,
+          "turn": 9,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 38,
+          "HBlindedBefore": 0,
+          "HBlindedAtFumble": 0,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 253,
+              "rngIndex": 3556,
+              "turn": 9,
+              "HBlinded": 0,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            }
+          ],
+          "sourceExpectedEffectMatches": false
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 4138,
+          "fumbleRngIndex": 4139,
+          "step": 358,
+          "turn": 24,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 52,
+          "HBlindedBefore": 0,
+          "HBlindedAtFumble": 0,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 358,
+              "rngIndex": 4141,
+              "turn": 24,
+              "HBlinded": 0,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            }
+          ],
+          "sourceExpectedEffectMatches": false
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 4259,
+          "fumbleRngIndex": 4260,
+          "step": 379,
+          "turn": 27,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 64,
+          "HBlindedBefore": 0,
+          "HBlindedAtFumble": 0,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 379,
+              "rngIndex": 4262,
+              "turn": 27,
+              "HBlinded": 0,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            }
+          ],
+          "sourceExpectedEffectMatches": false
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 4373,
+          "fumbleRngIndex": 4374,
+          "step": 400,
+          "turn": 30,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 38,
+          "HBlindedBefore": 0,
+          "HBlindedAtFumble": 0,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 400,
+              "rngIndex": 4376,
+              "turn": 30,
+              "HBlinded": 0,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            }
+          ],
+          "sourceExpectedEffectMatches": false
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 4597,
+          "fumbleRngIndex": 4598,
+          "step": 442,
+          "turn": 36,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 64,
+          "HBlindedBefore": 0,
+          "HBlindedAtFumble": 0,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 442,
+              "rngIndex": 4600,
+              "turn": 36,
+              "HBlinded": 0,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            }
+          ],
+          "sourceExpectedEffectMatches": false
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 6405,
+          "fumbleRngIndex": 6406,
+          "step": 778,
+          "turn": 84,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 26,
+          "HBlindedBefore": 0,
+          "HBlindedAtFumble": 0,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 778,
+              "rngIndex": 6408,
+              "turn": 84,
+              "HBlinded": 0,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            }
+          ],
+          "sourceExpectedEffectMatches": false
+        }
+      ],
+      "final": {
+        "hp": 72,
+        "level": 30,
+        "gameover": false,
+        "mortalityPresent": false,
+        "mortality": null,
+        "HBlinded": 0
+      }
+    },
+    {
+      "case": 1,
+      "caseSHA256": "9049723a415183373c53d9ff4f9d4eae2e3cb99f2c0e97001e3c7e63de478d72",
+      "checksByCategory": {
+        "neutrality": {
+          "pass": 3,
+          "total": 3
+        },
+        "completion": {
+          "pass": 11,
+          "total": 11
+        },
+        "producer": {
+          "pass": 9,
+          "total": 11
+        },
+        "attribution": {
+          "pass": 1,
+          "total": 3
+        },
+        "C-contract": {
+          "pass": 0,
+          "total": 1
+        }
+      },
+      "selectorGroups": 96,
+      "fumbleGroups": 32,
+      "failedConditionCounts": {
+        "roll6": 77,
+        "generationSuppressed": 96,
+        "ready": 64,
+        "fumblePaired": 71,
+        "blindness-mode-through-fumble": 64
+      },
+      "allKeysCaptured": true,
+      "measuredFiveStreamHashes": {
+        "screens": "da137001ef55ad89fac1f0408edd8972df0007d3164b79393a6f35bead08b8c0",
+        "cursors": "80f92d5b4ce647d257f0e81af0b9793af1bf97451f7b6f208c91fc94384f594e",
+        "calls": "e1ff09bd4e5813cd01952ead97b278072db43a873b38b560d2bb57019cb0472f",
+        "slices": "84c1d0c7bb772ad96a85a6d6820a92b1409d98f513afd86a0e9a79e00c32ada3",
+        "frames": "a8674a0c2812abc16f39fae022fc89306c4e9aa98fdf9cbf8e5f1c35785a7f4c"
+      },
+      "fullyQualifiedWindows": 0,
+      "diagnosticWindows": [
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 3690,
+          "fumbleRngIndex": 3691,
+          "step": 274,
+          "turn": 12,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 53,
+          "HBlindedBefore": 261,
+          "HBlindedAtFumble": 261,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 274,
+              "rngIndex": 3693,
+              "turn": 12,
+              "HBlinded": 261,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It misses!  Something casts a spell at you!  You stiffen briefly."
+            },
+            {
+              "kind": "post-rn2",
+              "step": 275,
+              "rngIndex": 3722,
+              "turn": 13,
+              "HBlinded": 260,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It misses!  It bites!"
+            }
+          ],
+          "sourceExpectedEffectMatches": true
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 3803,
+          "fumbleRngIndex": 3804,
+          "step": 295,
+          "turn": 15,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 31,
+          "HBlindedBefore": 258,
+          "HBlindedAtFumble": 258,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 295,
+              "rngIndex": 3806,
+              "turn": 15,
+              "HBlinded": 258,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            },
+            {
+              "kind": "post-rn2",
+              "step": 296,
+              "rngIndex": 3835,
+              "turn": 16,
+              "HBlinded": 257,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It misses!  It bites!"
+            }
+          ],
+          "sourceExpectedEffectMatches": true
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 4643,
+          "fumbleRngIndex": 4644,
+          "step": 442,
+          "turn": 36,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 44,
+          "HBlindedBefore": 237,
+          "HBlindedAtFumble": 237,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 442,
+              "rngIndex": 4646,
+              "turn": 36,
+              "HBlinded": 237,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It misses!  Something casts a spell at you!  You stiffen briefly."
+            },
+            {
+              "kind": "post-rn2",
+              "step": 443,
+              "rngIndex": 4675,
+              "turn": 37,
+              "HBlinded": 236,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It bites!  It misses!"
+            }
+          ],
+          "sourceExpectedEffectMatches": true
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 6576,
+          "fumbleRngIndex": 6577,
+          "step": 778,
+          "turn": 84,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 33,
+          "HBlindedBefore": 189,
+          "HBlindedAtFumble": 189,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 778,
+              "rngIndex": 6579,
+              "turn": 84,
+              "HBlinded": 189,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It misses!  Something casts a spell at you!  You stiffen briefly."
+            },
+            {
+              "kind": "post-rn2",
+              "step": 779,
+              "rngIndex": 6608,
+              "turn": 85,
+              "HBlinded": 188,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It bites!  It misses!  It misses!"
+            }
+          ],
+          "sourceExpectedEffectMatches": true
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 6938,
+          "fumbleRngIndex": 6939,
+          "step": 841,
+          "turn": 93,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 41,
+          "HBlindedBefore": 180,
+          "HBlindedAtFumble": 180,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 841,
+              "rngIndex": 6941,
+              "turn": 93,
+              "HBlinded": 180,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It hits!  Something casts a spell at you!  You stiffen briefly."
+            },
+            {
+              "kind": "post-rn2",
+              "step": 842,
+              "rngIndex": 6968,
+              "turn": 94,
+              "HBlinded": 179,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It bites!  It misses!  It misses!"
+            }
+          ],
+          "sourceExpectedEffectMatches": true
+        },
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 7051,
+          "fumbleRngIndex": 7052,
+          "step": 862,
+          "turn": 96,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 35,
+          "HBlindedBefore": 177,
+          "HBlindedAtFumble": 177,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 862,
+              "rngIndex": 7054,
+              "turn": 96,
+              "HBlinded": 177,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It misses!  Something casts a spell at you!  You stiffen briefly."
+            },
+            {
+              "kind": "post-rn2",
+              "step": 863,
+              "rngIndex": 7086,
+              "turn": 97,
+              "HBlinded": 176,
+              "multi": -1,
+              "reason": "paralyzed by a monster",
+              "logicalTopline": "It bites!  It just misses!  It bites!"
+            }
+          ],
+          "sourceExpectedEffectMatches": true
+        }
+      ],
+      "final": {
+        "hp": 26,
+        "level": 30,
+        "gameover": false,
+        "mortalityPresent": false,
+        "mortality": null,
+        "HBlinded": 168
+      }
+    },
+    {
+      "case": 2,
+      "caseSHA256": "8906d947b964a2dc8d64f7c0715fce6ee3125fe7e56ec5ee2bf1c2e2e722f164",
+      "checksByCategory": {
+        "neutrality": {
+          "pass": 3,
+          "total": 3
+        },
+        "completion": {
+          "pass": 11,
+          "total": 11
+        },
+        "producer": {
+          "pass": 9,
+          "total": 10
+        },
+        "attribution": {
+          "pass": 1,
+          "total": 4
+        },
+        "C-contract": {
+          "pass": 0,
+          "total": 1
+        }
+      },
+      "selectorGroups": 96,
+      "fumbleGroups": 32,
+      "failedConditionCounts": {
+        "roll6": 83,
+        "generationSuppressed": 96,
+        "fumblePaired": 76,
+        "ready": 64,
+        "blindness-mode-through-fumble": 85,
+        "blindness-mode-at-selection": 65
+      },
+      "allKeysCaptured": true,
+      "measuredFiveStreamHashes": {
+        "screens": "96f89aeda72367e146dc6005191858778df5cb9ed3e65230a26ffa8e1886a530",
+        "cursors": "69012d84205b6158b68bf34e33ff1401e5556d6bc3a36465f14f02aba3109abc",
+        "calls": "366ac6318824ace48d60c54b3fc2eaaff32aedb3408751e8f22c1e6fe636157d",
+        "slices": "32aff30a5f7212926dfd675335f3475f47eef95b596e3eac656ecc680988ac43",
+        "frames": "5505cc1f76c3c841b00b0d37d2d6c8fe076f70ac5442d7a0cbaa14390ac1c465"
+      },
+      "fullyQualifiedWindows": 0,
+      "diagnosticWindows": [
+        {
+          "fullyQualified": false,
+          "failedCondition": "generationSuppressed",
+          "selectorRngIndex": 4786,
+          "fumbleRngIndex": 4787,
+          "step": 462,
+          "turn": 38,
+          "casterId": 68,
+          "roll": 6,
+          "fumbleRoll": 24,
+          "HBlindedBefore": 0,
+          "HBlindedAtFumble": 0,
+          "effects": [
+            {
+              "kind": "post-rn2",
+              "step": 463,
+              "rngIndex": 4789,
+              "turn": 38,
+              "HBlinded": 200,
+              "multi": 0,
+              "reason": null,
+              "logicalTopline": "The acolyte casts a spell at you!  Scales cover your eyes!"
+            }
+          ],
+          "sourceExpectedEffectMatches": true
+        }
+      ],
+      "final": {
+        "hp": 98,
+        "level": 30,
+        "gameover": false,
+        "mortalityPresent": true,
+        "mortality": 2,
+        "HBlinded": 134
+      }
+    }
+  ],
+  "noRelaxation": "The diagnostic windows below still fail the generationSuppressed condition. They are evidence for parent review only, not newly passing cases."
+}

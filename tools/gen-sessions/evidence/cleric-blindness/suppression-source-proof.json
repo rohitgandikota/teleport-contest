@@ -1,0 +1,126 @@
+{
+  "classification": "Correct native physical observability metadata only; no gameplay or spell-owner rewrite",
+  "ranges": [
+    {
+      "path": "nethack-c/upstream/src/pline.c",
+      "start": 65,
+      "end": 80,
+      "scope": "putmesg complete",
+      "sha256": "394d4d33f3ecfa66005a0df96cacf582782c79437f34daeaaa9bf25238d857ff",
+      "rangeSHA256": "c5b870d026fa08522f2fbab125038ae281c3414baa790b07bad9551536e6b022"
+    },
+    {
+      "path": "nethack-c/upstream/src/pline.c",
+      "start": 152,
+      "end": 294,
+      "scope": "vpline complete",
+      "sha256": "394d4d33f3ecfa66005a0df96cacf582782c79437f34daeaaa9bf25238d857ff",
+      "rangeSHA256": "a68c0d4ec53a22ad2965990e0de233f74abe69c7294ef81c40788e19cc701058"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/topl.c",
+      "start": 122,
+      "end": 141,
+      "scope": "redotoplin complete",
+      "sha256": "7abe4855c351b90048261752bab6bcc329f6fa236da1cca0cc48e362b6ff5d6d",
+      "rangeSHA256": "fb48cb622a9ca4ce0a75bbc9716cf45f3fd920e99dcd284b052d218d3bc60639"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/topl.c",
+      "start": 204,
+      "end": 248,
+      "scope": "more complete",
+      "sha256": "7abe4855c351b90048261752bab6bcc329f6fa236da1cca0cc48e362b6ff5d6d",
+      "rangeSHA256": "c782dac5f16644652c62e54e075b11aad59c5ed8a73054f78d1777ff3b8736bf"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/topl.c",
+      "start": 250,
+      "end": 302,
+      "scope": "update_topl complete",
+      "sha256": "7abe4855c351b90048261752bab6bcc329f6fa236da1cca0cc48e362b6ff5d6d",
+      "rangeSHA256": "7fab3738323c85a0cd7e2e603f9513a5653fc193f9a623432b08b6600cf4fef4"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/wintty.c",
+      "start": 2226,
+      "end": 2423,
+      "scope": "tty_putstr complete",
+      "sha256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+      "rangeSHA256": "893631c55a9b348e20ea0de017608978091678a73fffe4b7851fd7cd6653e8fd"
+    },
+    {
+      "path": "nethack-c/upstream/src/mcastu.c",
+      "start": 728,
+      "end": 743,
+      "scope": "mcast_blind_you complete",
+      "sha256": "6ef69cb8689415d14488be1f78b93e593d2c2b128eda62733613533c5edeb285",
+      "rangeSHA256": "dd4c5a4d6e06770c5b16a062b9330aa7ae6fd78765cced3b7d80f37739aeea58"
+    },
+    {
+      "path": "source/js/tty/topl.js",
+      "start": 55,
+      "end": 129,
+      "scope": "update_topl complete fixed JS",
+      "sha256": "a49c7dc1eee29a55486bc270a19ff62d78bce729629b0a29c9800008c85b6905",
+      "rangeSHA256": "be5645245198ce6105b9243c93ab8813804f10ca551c4657de921db0bea04c4a"
+    },
+    {
+      "path": "source/js/display.js",
+      "start": 2629,
+      "end": 2710,
+      "scope": "message_with_location and pline fixed JS",
+      "sha256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+      "rangeSHA256": "82ae5764fdcd7ad6274fe5805fb7b0c999cd8772b96f4acdc5caf20d2602de5b"
+    },
+    {
+      "path": "source/js/display.js",
+      "start": 2741,
+      "end": 2804,
+      "scope": "more complete fixed JS",
+      "sha256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+      "rangeSHA256": "a43b4d2f8f7d4276429cacb3dbc4743f8c2b08318a9d6a6e86f3be805f863453"
+    },
+    {
+      "path": "source/probe.mjs",
+      "start": 85,
+      "end": 113,
+      "scope": "snapshot logical top line",
+      "sha256": "5f1c224e4e12ee5e949ac5bb00ca9d75b4e3ebeed643dc69cb6af96086a59ffe",
+      "rangeSHA256": "4b63c828241e60230e83b8ed7038634a7b538fb76565e14a7fc33046d33eff97"
+    },
+    {
+      "path": "source/probe.mjs",
+      "start": 156,
+      "end": 172,
+      "scope": "captureEffect",
+      "sha256": "5f1c224e4e12ee5e949ac5bb00ca9d75b4e3ebeed643dc69cb6af96086a59ffe",
+      "rangeSHA256": "cd3944ddfaa81174167127b222a200ff981e7821c0fe796016f3cf482911a68c"
+    },
+    {
+      "path": "source/probe.mjs",
+      "start": 343,
+      "end": 359,
+      "scope": "logical effect attribution",
+      "sha256": "5f1c224e4e12ee5e949ac5bb00ca9d75b4e3ebeed643dc69cb6af96086a59ffe",
+      "rangeSHA256": "7b6d4b072d99ac16163fa141f961574226fbca272d0e64c0f4668ddd09bef121"
+    },
+    {
+      "path": "source/probe.mjs",
+      "start": 398,
+      "end": 404,
+      "scope": "physical feedback recorded separately",
+      "sha256": "5f1c224e4e12ee5e949ac5bb00ca9d75b4e3ebeed643dc69cb6af96086a59ffe",
+      "rangeSHA256": "348a17cb5d0cc0cc8690fd0ee7fb57344a3fea2024000766fa5a65df4bd2c63c"
+    }
+  ],
+  "chain": [
+    "C castmu prints the casting message before mcast_blind_you. Its update_topl computes skip=false before more().",
+    "ESC at more() sets WIN_STOP and clears the melee top line. The same update_topl resumes with cached skip=false and paints the casting message.",
+    "The next normal scales pline calls update_topl with skip=true. It appends scales to gt.toplines for history without addtopl/redotoplin paint.",
+    "mcast_blind_you then calls make_blinded(200,FALSE). Status becomes Blind at687 and remains so through692.",
+    "Fixed JS has the same skip-before-await and logical-versus-physical separation. The source observer reads g._toplines and HBlinded, not terminal text.",
+    "Original source95 assertions remain valid as source/state checks. Native metadata wrongly assumed a logical scales message was always a physical screen string."
+  ],
+  "privateCStateObserved": false
+}

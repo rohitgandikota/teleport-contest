@@ -1,0 +1,52 @@
+{
+  "reason": "Explicit parent source-based design instruction before gameplay, not seed/outcome selection.",
+  "initialProposal": "proposal-initial32.json",
+  "initialProposalSHA256": "e9b482f221fa2942a2bd848c88835b335f83d3b947e01c6fe0bc606ffdbe3594",
+  "derivedProposal": "proposal.json",
+  "derivedProposalSHA256": "2e39e0c51f1e371a99dffcaafb45dcc37547df0b36bfb053c293884f27afcafc",
+  "initialInputLockSHA256": "d533aca4d6d8c8932e8791fbb01a9a33dc792cd4ed93d53b4225e95d417564a4",
+  "derivedInputLockSHA256": "43c00087672af855ffd56cbbda8a1966cb9ed95318867231b035624fe292ceb9",
+  "unchangedRootMetadata": true,
+  "onlyTupleFieldChanged": "moves",
+  "allNonMoveFieldsAndPresenceIdentical": true,
+  "cases": [
+    {
+      "case": 0,
+      "oldKeys": 477,
+      "newKeys": 925,
+      "commonPrefixKeys": 246,
+      "oldWaitCycles": 32,
+      "newWaitCycles": 96,
+      "insertedCycles": 64,
+      "insertedKeys": 448,
+      "unchangedPrefixSHA256": "1c0243652f5cbb765867c33fc81928341b380d8590dd4d1dcc0b76efa2c87282",
+      "unchangedFinalSuffixSHA256": "62a510ab78989f192932dc715acae76a6023b8fd109731741237126058085d76"
+    },
+    {
+      "case": 1,
+      "oldKeys": 477,
+      "newKeys": 925,
+      "commonPrefixKeys": 246,
+      "oldWaitCycles": 32,
+      "newWaitCycles": 96,
+      "insertedCycles": 64,
+      "insertedKeys": 448,
+      "unchangedPrefixSHA256": "a1c5f33bc303941190386c67ab5a4463ce6e9ae10ce12334111dcbf55578f704",
+      "unchangedFinalSuffixSHA256": "62a510ab78989f192932dc715acae76a6023b8fd109731741237126058085d76"
+    },
+    {
+      "case": 2,
+      "oldKeys": 476,
+      "newKeys": 924,
+      "commonPrefixKeys": 245,
+      "oldWaitCycles": 32,
+      "newWaitCycles": 96,
+      "insertedCycles": 64,
+      "insertedKeys": 448,
+      "unchangedPrefixSHA256": "24982266a1ae2da7b16f7fcb2201ba269c3d19e15c7b8accc541efddc2abe784",
+      "unchangedFinalSuffixSHA256": "62a510ab78989f192932dc715acae76a6023b8fd109731741237126058085d76"
+    }
+  ],
+  "gameplayBeforeRevision": 0,
+  "furtherAdjustmentsAuthorized": false
+}

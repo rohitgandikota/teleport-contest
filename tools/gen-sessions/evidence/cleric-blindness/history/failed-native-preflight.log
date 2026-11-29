@@ -1,0 +1,24 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'monster.cleric-blindness.sighted-negative: segment 2 lacks screen text "Scales cover your eyes!"'
++ ]
+- []
+
+    at file:///Users/rohit/research/code/contest/.cache/restart-20261122/cleric-blindness-native-input-lock/verify-native.mjs:115:12 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'monster.cleric-blindness.sighted-negative: segment 2 lacks screen text "Scales cover your eyes!"'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.3.0

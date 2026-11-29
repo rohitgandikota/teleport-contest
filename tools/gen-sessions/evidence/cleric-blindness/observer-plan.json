@@ -1,0 +1,51 @@
+{
+  "status": "plan only, no executable observer or gameplay result",
+  "runtimeMapSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "mcastuSHA256": "c85a5ddafe8cf0cee6be97c086cd471ec91445af95f72a7d7a022c6e0ed0c72b",
+  "sites": [
+    {
+      "owner": "choose_monster_spell",
+      "line": 198,
+      "uniqueNeedle": "let spellval = rn2(mtmp.m_lev);",
+      "context": "\n    const maxlev = MCAST_DATA[list[list.length - 1]][0];\n    let spellval = rn2(mtmp.m_lev);\n    if (spellval > maxlev && rn2(maxlev))\n        spellval = rn2(maxlev);\n",
+      "contextSHA256": "226c74ce3a8ac8bb96be3f4ee965f2b91703d7659a347e23054129c2d5f0313c"
+    },
+    {
+      "owner": "castmu",
+      "line": 820,
+      "uniqueNeedle": "if (rn2(ml * 10) < (mtmp.mconf ? 100 : 20))",
+      "context": "\n    nomul(0);\n    if (rn2(ml * 10) < (mtmp.mconf ? 100 : 20)) { /* fumbled attack */\n        if (canseemon(mtmp) && !Deaf()) {\n            set_msg_xy(mtmp.mx, mtmp.my);\n",
+      "contextSHA256": "1b2087a2f249cb4d8e4e3cead49003d74a6308ea674e0131f1e4eac5fa83c11a"
+    }
+  ],
+  "liveGameBinding": "step cb(g,step); RNG cb reads state.game namespace at call time",
+  "hooks": [
+    "__step_snapshot",
+    "__rng_probe_at"
+  ],
+  "forbidden": [
+    "__rng_trace_sites",
+    "RNG replacement or seeding beyond replay seed",
+    "runtime helper/owner calls",
+    "game-state writes",
+    "adaptive key selection",
+    "private exports"
+  ],
+  "modes": [
+    "observed",
+    "plain",
+    "deferred"
+  ],
+  "maxHeapMiB": 512,
+  "maxWallSeconds": 55,
+  "workers": 1,
+  "batchRuns": 0,
+  "expectedKeys": 2774,
+  "expectedBoundaries": 2777,
+  "sourceChecks": "assertions.json",
+  "producerCheckpoints": "predictions.json",
+  "rawPresencePolicy": "Retain absent/null/value separately. Derived booleans follow pinned predicates; never replace raw fields to make a qualifier pass.",
+  "qualification": "All conditions jointly required; every nonqualifying draw remains recorded. Source-inferred selection is not direct access to private locals.",
+  "fullOutputs": "Compare in memory across all three modes, keep only compact states/snippets/hashes.",
+  "pending": "Parent review and separate execution authorization."
+}

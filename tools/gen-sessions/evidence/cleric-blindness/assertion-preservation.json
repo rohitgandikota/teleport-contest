@@ -1,0 +1,32 @@
+{
+  "originalProbeSHA256": "5f1c224e4e12ee5e949ac5bb00ca9d75b4e3ebeed643dc69cb6af96086a59ffe",
+  "original95BodySHA256": "dae35811901835b84be082bac25706ee8f78d48cc8df0482641489d02b2cc575",
+  "bodyStart": "// Preserve raw field absence and present-undefined separately from derived predicates.\n",
+  "bodyEnd": "const negatives = Object.fromEntries(reports.slice(1)",
+  "soleInsertedBodyText": "    // Reuse the fresh observed run for complete native comparison; no extra replay.\n    if (observed) nativeResults.push(compareSegment(index, raw.segments[index], observed));\n",
+  "inverseBodyExact": true,
+  "assertions": 95,
+  "allPassiveObserversUnchanged": true,
+  "sourceBaselineChecks": [
+    94,
+    95
+  ],
+  "nativeWindowBodySHA256": "2386e326b81bc72167255fcc46893a28b963333879bd1ccfc2c4fad4c4b609ed",
+  "nativeWindowBodyCopiedExactlyFromCorrection26": true,
+  "observeOnlyImportChanges": [
+    [
+      "../js/",
+      "../../../../js/"
+    ],
+    [
+      "../frozen/",
+      "../../../../frozen/"
+    ]
+  ],
+  "compareOnlyImportChange": [
+    "./frozen/screen-decode.mjs",
+    "../../../../frozen/screen-decode.mjs"
+  ],
+  "reportPlumbing": "cache path preflight replaced by tracked data preflight; outputs held in memory; optional wx compact report",
+  "sourceSiteMetadata": "Original unique context and lines198/820 required; a future line shift needs an explicit reviewed metadata update, never normalization."
+}

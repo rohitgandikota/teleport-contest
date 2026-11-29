@@ -1,0 +1,116 @@
+{
+  "sourceSealSHA256": "e6c9227147ee0341b35e86b3083f7425412247d4219c571d8612c8e257cab408",
+  "sourceManifestSHA256": "dfe070402753fff4e06f950b7f3d4a0b7af9914a810972928fbb7f1158f763c2",
+  "sourceInputLockSHA256": "674118ea1c26c4b5fe9e93e6d89acc49290f814750c05f235d43d48e0f9b0d78",
+  "originalRecipeSHA256": "ed05f441061d746f72b80fc87243d3c3ba5b37972b596fcd6a464c1aa672ecab",
+  "primaryRecipeSHA256": "873c9cdf7afd7050a9dde9b03461d7c52c9aae04b77b18332ce3434a443bb8c2",
+  "minimalInputSHA256": "63d47adecebaed7514081ee52af7281696c846adaaefb99b50d29470cf42d1ce",
+  "nativeWindowsSHA256": "387674524a19dfcd886867f36b0fce8bab04943c2121408767d6cff2172ebc93",
+  "sourceContractsSHA256": "8cbb1a99780d0d09583411ef8e92b506a53baa13ce6ec1a66502f4ad59a489d3",
+  "sourceSummarySHA256": "45f0dbfea36123267cbb5575b529dd60e4036f80434ea63a4e010cf0ad46fb51",
+  "negativeHashesSHA256": "faefd814f97b64502b9043d057fcda913ab2bc1a5ff727f4f0be2700a7c650e0",
+  "original86Plus9Preserved": true,
+  "sourceOrdinary": [
+    94,
+    95
+  ],
+  "failed31SealSHA256": "8b3436d666cf18a7f389a9748ef8cb8b0cb93f64f1ea4ba513541f38993852aa",
+  "source28SealSHA256": "c565d13ff349f250717d60fae1b74011784ad0f226159bac91c84c40a10fd91b",
+  "initial32SHA256": "e9b482f221fa2942a2bd848c88835b335f83d3b947e01c6fe0bc606ffdbe3594",
+  "changedRootFields": {
+    "name": {
+      "oldPresent": true,
+      "oldValue": "cleric-blindness-three-proposal",
+      "newValue": "cleric-blindness"
+    },
+    "source": {
+      "oldPresent": true,
+      "oldValue": "proposal",
+      "newValue": "c"
+    },
+    "execution": {
+      "oldPresent": true,
+      "oldValue": "Unexecuted, source-only. Parent review and separate batch authorization required.",
+      "newValue": "Metadata-only preparation for parent original C recording. Inputs unchanged; no C recording or replay performed here."
+    },
+    "coverage": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": [
+        "monster.spells"
+      ]
+    },
+    "branches": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": [
+        "monster.cleric-blindness.blindfold-only",
+        "monster.cleric-blindness.timed-negative",
+        "monster.cleric-blindness.sighted-negative"
+      ]
+    },
+    "requireBranchAssertions": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": true
+    },
+    "branchAssertions": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": [
+        {
+          "branch": "monster.cleric-blindness.blindfold-only",
+          "segment": 0,
+          "screenIncludes": [
+            "'debug_mongen' option toggled on.",
+            "Create what kind of monster? hostile acolyte",
+            "Scales cover your eyes!"
+          ],
+          "rngIncludes": [
+            "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)",
+            "castmu(mcastu.c:208)"
+          ]
+        },
+        {
+          "branch": "monster.cleric-blindness.timed-negative",
+          "segment": 1,
+          "screenIncludes": [
+            "'debug_mongen' option toggled on.",
+            "Create what kind of monster? hostile acolyte",
+            "You stiffen briefly."
+          ],
+          "rngIncludes": [
+            "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)",
+            "castmu(mcastu.c:208)"
+          ]
+        },
+        {
+          "branch": "monster.cleric-blindness.sighted-negative",
+          "segment": 2,
+          "screenIncludes": [
+            "'debug_mongen' option toggled on.",
+            "Create what kind of monster? hostile acolyte",
+            "Scales cover your eyes!"
+          ],
+          "rngIncludes": [
+            "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)",
+            "castmu(mcastu.c:208)"
+          ]
+        }
+      ]
+    }
+  },
+  "fiveFieldPresenceTupleSHA256": "ec3d8055b71483f6ee0e894b7f9aad33a721cdbd07f2df6572e6ee276527d1a4",
+  "allKeysSHA256": [
+    "7b668bdab4aa81089ca1173e6cba0f41c1fb1a2e12e56c6580fd488a776a15ee",
+    "3a762b3536b8cc27e1ca76b0db121ca5924a822a35d206a39fdf9150a47b95a2",
+    "5797bf23dcb429d315e924f83ae22f4e00ab4a567b74e5e602d81321744096b6"
+  ],
+  "cases": 3,
+  "keys": 2876,
+  "boundaries": 2879,
+  "recordingTZ": "Etc/GMT+4",
+  "newGameplay": false,
+  "newC": false,
+  "runtimeCandidate": false
+}

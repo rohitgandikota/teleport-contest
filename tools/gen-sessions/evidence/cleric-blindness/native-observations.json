@@ -1,0 +1,396 @@
+{
+  "rawSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "rawBytes": 2826131,
+  "originalFailure": "Scales cover your eyes!",
+  "sightedBlindCell": {
+    "x": 47,
+    "y": 23
+  },
+  "cases": [
+    {
+      "case": 0,
+      "name": "blindfold-only-cleric-proposed",
+      "boundaries": 960,
+      "keys": 959,
+      "calls": 6007,
+      "frames": 1,
+      "completeStepsSHA256": "4542ff1c394d0ffbd1ae44a47c026f83782852770972940caff0553d5154ebc9",
+      "windows": [
+        {
+          "step": 350,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:133(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 351,
+          "key": ".",
+          "cursor": [
+            74,
+            0,
+            1
+          ],
+          "top": "It hits!  Something casts a spell at you!  Scales cover your eyes!--More--",
+          "status": "Dlvl:1 $:0 HP:131(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": [
+            {
+              "index": 3332,
+              "entry": "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"
+            },
+            {
+              "index": 3333,
+              "entry": "rn2(70)=22 @ castmu(mcastu.c:208)"
+            },
+            {
+              "index": 3334,
+              "entry": "d(4,6)=16 @ castmu(mcastu.c:243)"
+            }
+          ]
+        },
+        {
+          "step": 352,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "It misses!",
+          "status": "Dlvl:1 $:0 HP:132(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 353,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:132(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 354,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:132(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 355,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:132(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 356,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:132(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 357,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:132(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        }
+      ]
+    },
+    {
+      "case": 1,
+      "name": "timed-blindness-cleric-negative-proposed",
+      "boundaries": 960,
+      "keys": 959,
+      "calls": 6192,
+      "frames": 2,
+      "completeStepsSHA256": "9be6170e6a9b270b02cab7af5d2d1fa69821aaf97385b9bab07755bd8425a1e4",
+      "windows": [
+        {
+          "step": 497,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:88(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 498,
+          "key": ".",
+          "cursor": [
+            71,
+            0,
+            1
+          ],
+          "top": "It hits!  Something casts a spell at you!  You stiffen briefly.--More--",
+          "status": "Dlvl:1 $:0 HP:82(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": [
+            {
+              "index": 4056,
+              "entry": "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"
+            },
+            {
+              "index": 4057,
+              "entry": "rn2(70)=32 @ castmu(mcastu.c:208)"
+            },
+            {
+              "index": 4058,
+              "entry": "d(4,6)=14 @ castmu(mcastu.c:243)"
+            }
+          ]
+        },
+        {
+          "step": 499,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "It bites!",
+          "status": "Dlvl:1 $:0 HP:81(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 500,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:81(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 501,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:81(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 502,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:81(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 503,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:81(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 504,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:81(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "name": "sighted-cleric-negative-proposed",
+      "boundaries": 959,
+      "keys": 958,
+      "calls": 6253,
+      "frames": 297,
+      "completeStepsSHA256": "cee6c92959ee456545baabe443ad74338dbc5ededd3db99868ac302e0e2937dc",
+      "windows": [
+        {
+          "step": 685,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:119(157) Pw:266(266) AC:-4 Xp:30",
+          "blind": false,
+          "rng": []
+        },
+        {
+          "step": 686,
+          "key": ".",
+          "cursor": [
+            58,
+            0,
+            1
+          ],
+          "top": "The acolyte thrusts her dagger.  The acolyte hits!--More--",
+          "status": "Dlvl:1 $:0 HP:116(157) Pw:266(266) AC:-4 Xp:30",
+          "blind": false,
+          "rng": [
+            {
+              "index": 4952,
+              "entry": "rn2(7)=6 @ choose_monster_spell(mcastu.c:111)"
+            },
+            {
+              "index": 4953,
+              "entry": "rn2(70)=32 @ castmu(mcastu.c:208)"
+            }
+          ]
+        },
+        {
+          "step": 687,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "The acolyte casts a spell at you!",
+          "status": "Dlvl:1 $:0 HP:116(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": [
+            {
+              "index": 4954,
+              "entry": "d(4,6)=19 @ castmu(mcastu.c:243)"
+            }
+          ]
+        },
+        {
+          "step": 688,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:116(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 689,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:116(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 690,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:116(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 691,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:116(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        },
+        {
+          "step": 692,
+          "key": "\u001b",
+          "cursor": [
+            58,
+            7,
+            1
+          ],
+          "top": "",
+          "status": "Dlvl:1 $:0 HP:116(157) Pw:266(266) AC:-4 Xp:30 Blind",
+          "blind": true,
+          "rng": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "runtimeMapSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "cases": 3,
+  "keys": 2774,
+  "producerQualified": 0,
+  "castQualified": 0,
+  "allModesNeutral": true,
+  "passed": 72,
+  "total": 86,
+  "failures": [
+    {
+      "case": 0,
+      "category": "producer",
+      "name": "debug_mongen restored and no unrelated cleric",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- true\n"
+    },
+    {
+      "case": 0,
+      "category": "attribution",
+      "name": "at least one actual ready directed nonfumbled cleric6 in requested mode",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 0,
+      "category": "attribution",
+      "name": "actual effect evidence exists for each eligible cast",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 0,
+      "category": "C-contract",
+      "name": "qualified effect agrees with complete C blindness eligibility",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 1,
+      "category": "producer",
+      "name": "debug_mongen restored and no unrelated cleric",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- true\n"
+    },
+    {
+      "case": 1,
+      "category": "attribution",
+      "name": "at least one actual ready directed nonfumbled cleric6 in requested mode",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 1,
+      "category": "attribution",
+      "name": "actual effect evidence exists for each eligible cast",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 1,
+      "category": "C-contract",
+      "name": "qualified effect agrees with complete C blindness eligibility",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 1,
+      "category": "producer",
+      "name": "timed blindness remains active through every eligible cast",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 2,
+      "category": "producer",
+      "name": "debug_mongen restored and no unrelated cleric",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- true\n"
+    },
+    {
+      "case": 2,
+      "category": "attribution",
+      "name": "at least one actual ready directed nonfumbled cleric6 in requested mode",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 2,
+      "category": "attribution",
+      "name": "actual effect evidence exists for each eligible cast",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 2,
+      "category": "C-contract",
+      "name": "qualified effect agrees with complete C blindness eligibility",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible.length > 0)\n"
+    },
+    {
+      "case": 2,
+      "category": "attribution",
+      "name": "first successful sighted6 produces blindness",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(eligible[0])\n"
+    }
+  ],
+  "caseRows": [
+    {
+      "index": 0,
+      "boundaries": 926,
+      "calls": 7218,
+      "frames": 3,
+      "eligibleWindows": []
+    },
+    {
+      "index": 1,
+      "boundaries": 926,
+      "calls": 7637,
+      "frames": 2,
+      "eligibleWindows": []
+    },
+    {
+      "index": 2,
+      "boundaries": 925,
+      "calls": 7571,
+      "frames": 129,
+      "eligibleWindows": []
+    }
+  ],
+  "sourceOnly": true,
+  "nativeRecording": false,
+  "candidate": false
+}

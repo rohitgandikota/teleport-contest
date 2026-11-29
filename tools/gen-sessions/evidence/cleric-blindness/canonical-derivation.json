@@ -1,0 +1,36 @@
+{
+  "classification": "metadata-only transformation of once-recorded C, not a new recording",
+  "originalRawSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "canonicalRawSHA256": "7c1cd04f7cf0b124add0a302178cda09f1d202bb6b49a8e2424d0bc865777ca2",
+  "originalBytes": 2826131,
+  "canonicalBytes": 2826557,
+  "correctedPrimarySHA256": "f7b81af1d05da2ef8053c41999c0ecafd9e4c1e55f2c219242a54422cc43e304",
+  "changedJSONPath": [
+    "branchAssertions",
+    2
+  ],
+  "startByte": 2825817,
+  "originalEndByte": 2826098,
+  "canonicalEndByte": 2826524,
+  "originalEntryText": "{\"branch\":\"monster.cleric-blindness.sighted-negative\",\"segment\":2,\"screenIncludes\":[\"'debug_mongen' option toggled on.\",\"Create what kind of monster? hostile acolyte\",\"Scales cover your eyes!\"],\"rngIncludes\":[\"rn2(7)=6 @ choose_monster_spell(mcastu.c:111)\",\"castmu(mcastu.c:208)\"]}",
+  "canonicalEntryText": "{\"branch\":\"monster.cleric-blindness.sighted-negative\",\"segment\":2,\"screenIncludes\":[\"'debug_mongen' option toggled on.\",\"Create what kind of monster? hostile acolyte\",\"The acolyte casts a spell at you!\"],\"rngIncludes\":[\"rn2(7)=6 @ choose_monster_spell(mcastu.c:111)\",\"castmu(mcastu.c:208)\"],\"screenCells\":[{\"step\":685,\"x\":47,\"y\":23,\"equals\":\" \"},{\"step\":685,\"x\":48,\"y\":23,\"equals\":\" \"},{\"step\":685,\"x\":49,\"y\":23,\"equals\":\" \"},{\"step\":685,\"x\":50,\"y\":23,\"equals\":\" \"},{\"step\":685,\"x\":51,\"y\":23,\"equals\":\" \"},{\"step\":687,\"x\":47,\"y\":23,\"equals\":\"B\"},{\"step\":687,\"x\":48,\"y\":23,\"equals\":\"l\"},{\"step\":687,\"x\":49,\"y\":23,\"equals\":\"i\"},{\"step\":687,\"x\":50,\"y\":23,\"equals\":\"n\"},{\"step\":687,\"x\":51,\"y\":23,\"equals\":\"d\"}]}",
+  "prefixSHA256": "9156d78866bb99f6b37f522eccbd1b319f8723d69d79e5a1b33d36ef12a9ce59",
+  "suffixSHA256": "9e8c77e3c5ec24a2e4717ce587da64ae07ad3d5220f333e8afbef7cacd4af586",
+  "inverseExact": true,
+  "inverseSHA256": "93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2",
+  "literalSegmentsSHA256": "7962bd7ae7efd2a8b34325def88bca68f920583ae8ec01aee79cb5157aa93727",
+  "serializedSegmentsSHA256": [
+    "af2a4abc566dff255fd8892fdc74fedb41147ccb7e06ebb32559bf922e088af8",
+    "32ce23602c3f2aefc03541aca2591f6c07c0d674b4f2a2d07cd2af8cbf68b32d",
+    "802ea6886e099438a632ff853263d9cde6e4a7828a0f323c4b029a7e3e8f24f3"
+  ],
+  "keys": 2876,
+  "boundaries": 2879,
+  "calls": 18452,
+  "frames": 300,
+  "originalFailureRetained": [
+    "monster.cleric-blindness.sighted-negative: segment 2 lacks screen text \"Scales cover your eyes!\""
+  ],
+  "newRecording": false,
+  "newGameplay": false
+}

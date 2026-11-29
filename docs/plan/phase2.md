@@ -46,8 +46,10 @@ recorder patches. The normative contracts are in `phase2/`.
    `js/extensions.js` and `js/extension-loader.js` implement metadata,
    selection rules, JSON state, listener dispatch and source loading. Their
    117 component checks pass on Node 25.6.0 in the restricted runtime. The
-   selector display and native gameplay integration remain unfinished; static
-   import cycles are an explicit loader limitation.
+   selector now uses native menus at both startup prompts, with 44 menu and
+   109 startup/RC checks passing, including the complete official Quendor
+   selector page. Native gameplay integration remains unfinished; static import
+   cycles are an explicit loader limitation.
 
 Run the worked example and additional source-derived cases under the declared
 runtime filesystem sandbox. Use Node 25.6.0 for judge-equivalent verification.

@@ -52,12 +52,31 @@ real state and listener APIs. No native gameplay operation is exercised here.
 All 117 checks pass on Node 25.6.0 with a 512 MiB heap, restricted filesystem
 reads and string code generation disabled. Static import cycles and source/defer
 import phases remain unsupported; browser execution has not been checked.
-The painted selector, native API operations, types, level construction and
-gameplay hook call sites remain separate work.
+The selector is checked separately below. Native API operations, types, level
+construction and gameplay hook call sites remain unfinished.
 
 The loader vendors the pure JavaScript minimal build of es-module-lexer 3.0.5,
 under its MIT license. `es-module-lexer-source.json` records its upstream source,
 archive integrity and extracted file hashes. The lexer runs without WebAssembly.
+
+```sh
+node tools/phase2-extension-menu-test.mjs
+node tools/phase2-extension-startup-test.mjs
+```
+
+The selector uses native menu readers at both startup prompts. It restores the
+entire previous page and cursor after Enter or Escape. Listings are validated
+before RC parsing, and the `mods` option sets the same selection before any
+random draw. Neither browsing nor RC selection evaluates extension code.
+The option stays out of both in-game option menus.
+
+Node 25.6.0 passes 44 native menu checks and 109 startup/RC checks. The latter
+compare the complete Quendor selector page against the supplied worked example,
+exercise eleven consecutive name-prompt visits without submitting a name,
+check accepted and canceled choices, and preserve both RNG and prompt state.
+The existing 285-observation driver, 31 file-path checks and 42 new-C color
+boundaries also pass. Enabled-module gameplay and saved-module loading still
+need the remaining host integration.
 
 ## Command resumption
 

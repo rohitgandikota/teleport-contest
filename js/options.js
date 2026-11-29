@@ -31,6 +31,7 @@ import {
 } from './const.js';
 import { NO_COLOR } from './terminal.js';
 import { allopt, findOption } from './optlist.js';
+import { parseMods, moduleOptionValue } from './extensions.js';
 import { ECMD_OK as ECMD_OK_, ECMD_FAIL as ECMD_FAIL_ } from './const.js';
 import { condtests, status_hilite_menu, count_status_hilites } from './botl.js';
 import {
@@ -243,6 +244,17 @@ export function parseoptions(opts, tinitial, tfrom_file, result) {
         .replace(/^[ \t\r\n\f\v]+|[ \t\r\n\f\v]+$/g, '');
     const value = sep < 0 ? null : opts.slice(sep + 1)
         .replace(/^[ \t\r\n\f\v]+|[ \t\r\n\f\v]+$/g, '');
+
+    // extensions/API.md:323-379. This host option is configuration-only and
+    // does not enter the generated native table or either in-game menu.
+    if (name.toLowerCase() === 'mods') {
+        if (!tinitial) return false;
+        const errors = parseMods(game.extensionChoices || [], value ?? '', negated);
+        for (const error of errors) config_error_add(error);
+        (result.optSetInConfig ||= {}).mods = true;
+        result.opts.mods = moduleOptionValue(game.extensionChoices || []) ?? 'none';
+        return retval && errors.length === 0;
+    }
 
     let opt = findOption(name);
     // src/options.c:6703 determine_ambiguities(): at least three letters,
@@ -1246,6 +1258,8 @@ export function optSet(result, name) {
 }
 
 export function optValue(result, name) {
+    if (name.toLowerCase() === 'mods')
+        return moduleOptionValue(game.extensionChoices || []) ?? null;
     const opt = findOption(name);
     return opt ? (result.opts[opt.name] ?? null) : null;
 }

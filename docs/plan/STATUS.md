@@ -91,6 +91,18 @@ uses the existing module host validator for keys, depth, strings and versions,
 with positive and negative boundary controls. Native owner projection, complete
 authority checks and gameplay import remain unfinished. The document codec is
 not presented as a working adapter save/import implementation.
+The corrected codec checkpoint is pushed as `6ee025ab`.
+
+Startup now validates configured module listings before RC parsing and stores
+their selection in game.extensionChoices. The configuration-only mods handler
+uses the same choices as the native selector, which opens at the first name
+character or the pick-for-you prompt. Enter and Escape restore the full prior
+page, attributes and cursor. No extension source runs during selection.
+All 44 menu and 109 startup/RC checks pass on Node 25.6.0, including exact
+comparison of the complete Quendor selector page with the supplied example.
+Eleven successive name-prompt visits preserve the original prompt and RNG.
+Driver 285/nine frames, path 31 and native colors 42/six frames also pass.
+The selector does not yet install enabled-module gameplay or saved modules.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

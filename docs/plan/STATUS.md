@@ -2,6 +2,14 @@
 
 ## Phase Two is now the ranking target
 
+Dungeon theme scripts now retain their actual shuffled alignment table. The
+temple builder reads its own dungeon's table instead of the core script's
+table. Traditional saves omit that interpreter state. Three focused groups
+and six regression suites pass under restricted Node 25, including all 453 C
+boundaries and the official extension prefix. Receipt:
+p2ref/js-checks/themes-current-result.json. The timing and conditions of theme
+initialization still need a separate source audit; this change preserves them.
+
 Native level projection now includes all physical trap variants, engraving
 text/time, stairs, arrival areas, exclusions, hero track, gas regions, cemetery
 and shop repair records. Timer/light batches preserve exact order and shared

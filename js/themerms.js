@@ -178,7 +178,7 @@ export function fill_temple_of_the_gods(rm) {
     /* des.altar({ align = align[1..3] }) — nhlib.lua's `align` table, shuffled
        once at nhl_init(). Nothing draws here: the shuffle already happened and
        an altar with no `type` has shrine 0, which skips create_altar's rn2(2). */
-    for (const al of (game.splev_align || []))
+    for (const al of game.luathemes[game.u.uz.dnum])
         lspo_altar({ align: al });
 }
 

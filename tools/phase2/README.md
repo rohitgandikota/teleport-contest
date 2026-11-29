@@ -11,6 +11,7 @@ node tools/phase2-reference-check.mjs tools/phase2/history-witnesses.session.jso
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
 node tools/phase2-properties-test.mjs
+node tools/phase2-themes-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
 node tools/phase2-adapter-test.mjs
@@ -23,6 +24,12 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The theme suite checks the actual dungeon alignment order against the official
+base record, independent core/theme/level script tables in native temple
+generation, and omission of interpreter caches from traditional saves. All
+three groups and six regression suites pass under restricted Node 25, including
+all 453 C boundaries. Receipt: `p2ref/js-checks/themes-current-result.json`.
 
 The checker and driver suite load the public `phase2-adapter.mjs` entry point.
 Under Node 25.6.0 it preserves all 453 maintained C boundaries and six animation

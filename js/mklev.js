@@ -856,14 +856,14 @@ async function makelevel() {
     // C ref: mklev.c:382-388 — load themerms.lua for themed rooms
     // nhlib.lua shuffle when loading themerms.lua (first level of branch)
     const dnum = g.u?.uz?.dnum ?? 0;
-    if (!g._luathemes_loaded) g._luathemes_loaded = {};
-    if (!g._luathemes_loaded[dnum]) {
+    if (!g.luathemes) g.luathemes = {};
+    if (!g.luathemes[dnum]) {
         const themedAlign = ['law', 'neutral', 'chaos'];
         for (let i = themedAlign.length; i > 1; i--) {
             const j = rn2(i);
             [themedAlign[i - 1], themedAlign[j]] = [themedAlign[j], themedAlign[i - 1]];
         }
-        g._luathemes_loaded[dnum] = true;
+        g.luathemes[dnum] = themedAlign;
     }
 
     const rogue_level = Is_rogue_level(g.u.uz);

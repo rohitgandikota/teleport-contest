@@ -48,6 +48,8 @@ export const SAVE_SKIP_KEYS = new Set([
     '_preNhgetchHook', '_pendingDisplay', 'coder', 'rc', 'unported',
     'currentSeed', 'fixed_datetime', 'fixed_tzOffset', 'configfile_path', 'animationFrame',
     'program_state', 'luacore', 'questlua', 'wportal',
+    // The per-dungeon theme interpreters are fresh after a C disk restore.
+    'luathemes', '_luathemes_loaded',
     // include/decl.h:536: lastinvnr is never saved or restored.
     'lastinvnr',
     // include/decl.h:586: instance counter, not part of savegamestate().

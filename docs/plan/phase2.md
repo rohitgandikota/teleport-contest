@@ -44,6 +44,9 @@ recorder patches. The normative contracts are in `phase2/`.
    five reinstalls through actual lamp and fire-trap play. Retained-level paging,
    global/context state,
    authority checks and complete installation remain unfinished.
+   Per-dungeon theme scripts now retain the alignment order actually used by
+   temple generation, independently of core and special-level scripts. Three
+   focused checks and all 453 C boundaries pass under restricted Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no

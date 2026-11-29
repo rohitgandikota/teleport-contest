@@ -1,0 +1,185 @@
+{
+  "runtimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+  "candidateSealSHA256": "87e51ec2633cc0a012abd361ca5e13645ca949de12a6677e33a82b211e057712",
+  "promotionSealSHA256": "0f80606cb1a64fa7a8eb34b58f4f0f82cee80d353f52002fdfbd030b8221dc03",
+  "nativeSHA256": "cd285dfdfdc7d235a86023ebe983deb4177b8437dc1e4f3d3c6f9643fe06132c",
+  "installedGateReportSHA256": "dfb9ca99bf7e4d25f2f23acad508ebb783fabc0ef26cd0dec08857ba7a2c5827",
+  "installedWholeReportEqualsPromotion": true,
+  "focused": {
+    "sourceChecks": "184/184",
+    "nativeCases": "4/4",
+    "neutrality": 8,
+    "completeNegativeCases": 2,
+    "negativeHashes": 10
+  },
+  "originalDiagnostics": {
+    "sourceChecks": "179/184",
+    "nativeCases": "2/4",
+    "retainedUnchanged": true
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T05:17:14.571947+00:00",
+    "sessions": 962,
+    "passed": 962,
+    "failures": [],
+    "totals": {
+      "screens": 976866,
+      "cursors": 976866,
+      "rngCalls": 20952312,
+      "animFrames": 33380
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 962,
+    "allFilesFixed": 1253,
+    "allFilesSHA256": "ede067babaf0cb6e49bcb9a367876125e1d557ba3984fc0cc5499c80358cf96d",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T05:06:44.723840+00:00",
+      "workers": 2,
+      "pid": 4050414,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.61181640625,
+        2.75732421875,
+        2.31396484375
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "ede067babaf0cb6e49bcb9a367876125e1d557ba3984fc0cc5499c80358cf96d"
+    },
+    "logs": {
+      "shard-0.log": "3fbf7d3c90ebd7e7d42930d8be91bbf84faa2ba19a97ccd3fa214a7173915a27",
+      "shard-1.log": "08019d6c2db01774942572d7198031478530cae6952ad83b2d86e0fcb22015ee"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "41bb233be4304d56176119e39d98f8f1915ef2db7305628d490ba13eced7e570",
+  "retained": [
+    {
+      "name": "prayer-recovery-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/prayer-recovery-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.837,
+      "log": ".cache/restart-20261122/turn-burden-retained-prayer-recovery-state-gate.log",
+      "sha256": "ab5c5f292b4a5090010510ebbbc1dfa4b20342b542d92be3d699fc46a592f102"
+    },
+    {
+      "name": "magical-breathing-regen-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/magical-breathing-regen-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.4,
+      "log": ".cache/restart-20261122/turn-burden-retained-magical-breathing-regen-state-gate.log",
+      "sha256": "5d32cbd2f9f7454428c0e50485e476f1b8648d3a86cc92c6a0031f120bb73e8e"
+    },
+    {
+      "name": "master-key-floor-trap-warning-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/master-key-floor-trap-warning-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.333,
+      "log": ".cache/restart-20261122/turn-burden-retained-master-key-floor-trap-warning-gate.log",
+      "sha256": "f7eb52eeda14c4fc6feed5dca8e1b8b050320674ac7aada6b46534a4b8067db3"
+    },
+    {
+      "name": "tiphat-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/tiphat-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.27,
+      "log": ".cache/restart-20261122/turn-burden-retained-tiphat-gate.log",
+      "sha256": "133ee887c2981766f24cf30ebd432e4cfda2f7f8fa1c29536a644c3524ef6e59"
+    }
+  ],
+  "strict": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/turn-burden.session.json"
+    ],
+    "exit": 0,
+    "seconds": 30.088,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/turn-burden-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAuditFindings": [],
+  "limits": [
+    "The four new cases do not exercise protected prayer, changing capacity, natural power recovery, polymorph or fainting.",
+    "Native HP windows confirm the losses; turn numbers are observed JS and source-derived, not directly printed by this C recipe.",
+    "Corpus parity does not establish held-out parity or complete port coverage."
+  ]
+}

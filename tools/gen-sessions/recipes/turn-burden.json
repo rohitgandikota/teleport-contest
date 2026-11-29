@@ -1,0 +1,105 @@
+{
+  "name": "turn-burden-source-proposal-01",
+  "description": "UNEXECUTED source-only proposal. Real wished equipment/loadstones and movement, no runtime injection or RNG suppression. Parent review required before replay.",
+  "segments": [
+    {
+      "name": "turn-burden-heavy-moving",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " \u0017blessed scroll of genocide\rra  *\r  \u001b\u001b\u0017uncursed gauntlets of power\r        \u001b\u001b\u001b\u001b\u001b\u001bWb        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "turn-burden-strenuous-moving",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " \u0017blessed scroll of genocide\rra  *\r  \u001b\u001b\u0017uncursed gauntlets of power\r        \u001b\u001b\u001b\u001b\u001b\u001bWb        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "turn-burden-strenuous-stationary",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " \u0017blessed scroll of genocide\rra  *\r  \u001b\u001b\u0017uncursed gauntlets of power\r        \u001b\u001b\u001b\u001b\u001b\u001bWb        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b.        \u001b\u001b\u001b\u001b\u001b\u001b.        \u001b\u001b\u001b\u001b\u001b\u001b.        \u001b\u001b\u001b\u001b\u001b\u001b.        \u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "turn-burden-stressed-moving",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " \u0017blessed scroll of genocide\rra  *\r  \u001b\u001b\u0017uncursed gauntlets of power\r        \u001b\u001b\u001b\u001b\u001b\u001bWb        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001b\u0017cursed loadstone\r        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001bl        \u001b\u001b\u001b\u001b\u001b\u001bh        \u001b\u001b\u001b\u001b\u001b\u001b"
+    }
+  ],
+  "version": 5,
+  "source": "c",
+  "coverage": [
+    "mode.debug"
+  ],
+  "branches": [
+    "movement.turn-burden.heavy-moving",
+    "movement.turn-burden.strenuous-moving",
+    "movement.turn-burden.strenuous-stationary",
+    "movement.turn-burden.stressed-moving"
+  ],
+  "requireBranchAssertions": true,
+  "branchAssertions": [
+    {
+      "branch": "movement.turn-burden.heavy-moving",
+      "segment": 0,
+      "screenIncludes": [
+        "Eliminated 4 monsters.",
+        "Strained",
+        "HP:12(12)",
+        "HP:11(12)"
+      ],
+      "screenExcludes": [
+        "You pass out from exertion!",
+        "HP:10(12)"
+      ]
+    },
+    {
+      "branch": "movement.turn-burden.strenuous-moving",
+      "segment": 1,
+      "screenIncludes": [
+        "Eliminated 4 monsters.",
+        "Overtaxed",
+        "HP:12(12)",
+        "HP:11(12)",
+        "HP:10(12)"
+      ],
+      "screenExcludes": [
+        "You pass out from exertion!",
+        "HP:9(12)"
+      ]
+    },
+    {
+      "branch": "movement.turn-burden.strenuous-stationary",
+      "segment": 2,
+      "screenIncludes": [
+        "Eliminated 4 monsters.",
+        "Overtaxed",
+        "HP:12(12)"
+      ],
+      "screenExcludes": [
+        "You pass out from exertion!",
+        "HP:11(12)",
+        "HP:10(12)"
+      ]
+    },
+    {
+      "branch": "movement.turn-burden.stressed-moving",
+      "segment": 3,
+      "screenIncludes": [
+        "Eliminated 4 monsters.",
+        "Stressed",
+        "HP:12(12)"
+      ],
+      "screenExcludes": [
+        "You pass out from exertion!",
+        "HP:11(12)",
+        "HP:10(12)"
+      ]
+    }
+  ]
+}

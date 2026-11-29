@@ -1,0 +1,122 @@
+[
+  {
+    "path": "../../../nethack-c/upstream/src/allmain.c",
+    "first": 114,
+    "last": 159,
+    "purpose": "u_calc_moveamt, source movement grants",
+    "fileSHA256": "6ce44a662ad3d180b9dcbf7660a1899b8d1356c8ef83e7787b21b39c6b2a35e4",
+    "rangeSHA256": "dfd883d8abe705704d92861670d3cac86d004b886beaad7dd8c5094b02b95495"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/allmain.c",
+    "first": 200,
+    "last": 305,
+    "purpose": "move consumption, saved burden, turn increment and exertion order",
+    "fileSHA256": "6ce44a662ad3d180b9dcbf7660a1899b8d1356c8ef83e7787b21b39c6b2a35e4",
+    "rangeSHA256": "6d60754207e7776240cc7e562fa45f796886be65b55ce78826340f58244a96a4"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/allmain.c",
+    "first": 624,
+    "last": 680,
+    "purpose": "complete regen_hp, healing guard while moving",
+    "fileSHA256": "6ce44a662ad3d180b9dcbf7660a1899b8d1356c8ef83e7787b21b39c6b2a35e4",
+    "rangeSHA256": "9e0abe70651c9bb022c37b293c3b471cb3bbbca266702a1a790ba19a2cb67ccc"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/hack.c",
+    "first": 3033,
+    "last": 3050,
+    "purpose": "complete overexert_hp active HP and botl dirty",
+    "fileSHA256": "547cab9e7aaa922aa5bb8b5ad38696f9f74e3e1e31c264509a9448a689cb4665",
+    "rangeSHA256": "bf1665abde8e2582f404dfb09bde99c4c4ca967de62d68c592dc8e65300c73c4"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/botl.c",
+    "first": 11,
+    "last": 14,
+    "purpose": "enc_stat labels",
+    "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+    "rangeSHA256": "3ab424184e5bd4720aac7c24a63ec401a79ac1cce7fef45b2d6c64c40ec4ead9"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/botl.c",
+    "first": 705,
+    "last": 728,
+    "purpose": "status field format strings",
+    "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+    "rangeSHA256": "88bf52178d892e52f823a94fd071b014a21dedc9777d8421184d676fefe6ecff"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/botl.c",
+    "first": 1010,
+    "last": 1111,
+    "purpose": "status attribute/HP/XP/time/burden source values",
+    "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+    "rangeSHA256": "9d29ef7f2acfdff8b77ca5129fbc5fdcffb20a90b38468432768c38753a0caf0"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/botl.c",
+    "first": 1620,
+    "last": 1644,
+    "purpose": "time and polymorph status guards",
+    "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+    "rangeSHA256": "c9db7c108a3c220666df374dc66e809fc56727da291a0ee07a769fff19fa31c4"
+  },
+  {
+    "path": "../../../nethack-c/upstream/win/tty/wintty.c",
+    "first": 4267,
+    "last": 4300,
+    "purpose": "two-line status ordering and burden labels",
+    "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+    "rangeSHA256": "59bb32285ddab0f8bec3360208a5a915b8aacd5891e914133dd92657dc49e499"
+  },
+  {
+    "path": "../../../nethack-c/upstream/win/tty/wintty.c",
+    "first": 4453,
+    "last": 4534,
+    "purpose": "status field formatting/flush",
+    "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+    "rangeSHA256": "052c3169c3defa35d975ee7fec057ee1255972da97cd2c030f87cef8fa544a95"
+  },
+  {
+    "path": "../../../scripts/record-session.mjs",
+    "first": 686,
+    "last": 722,
+    "purpose": "preserve every segment extra field and root metadata",
+    "fileSHA256": "b129caee2ca3941b30c36f5c26644bd37ff610344332eb511c474b8709b70648",
+    "rangeSHA256": "2348558da3d1cd4f4dd5bd112f2c1581e6a33840517d1e346c3fdc8534c662c1"
+  },
+  {
+    "path": "../../../tools/gen-sessions/record.mjs",
+    "first": 52,
+    "last": 85,
+    "purpose": "generic wrapper drops segment name; do not use for this tuple lock",
+    "fileSHA256": "a6e8cee526e372d78346f93158991af89ee8fb0f8fbd0d10d3698d2c72d2242a",
+    "rangeSHA256": "b59e6571028047d9354b1c2d963db99bcc848cc745917ece420775126595a17c"
+  },
+  {
+    "path": "../../../tools/gen-sessions/assertions.mjs",
+    "first": 1,
+    "last": 146,
+    "purpose": "pure primary/integrity checks",
+    "fileSHA256": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc",
+    "rangeSHA256": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc"
+  },
+  {
+    "path": "../../../tools/gen-sessions/screen-decode.mjs",
+    "first": 1,
+    "last": 52,
+    "purpose": "pure terminal decoding",
+    "fileSHA256": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0",
+    "rangeSHA256": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/botl.c",
+    "first": 19,
+    "last": 38,
+    "purpose": "complete get_strength_str, strength25 status",
+    "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+    "rangeSHA256": "216e0153862e00bc069c935ce691b2b632e3c1b5a7bc21ffab7c76da01f94f34"
+  }
+]

@@ -75,7 +75,7 @@ import { rhack, domove, enter_explore_mode, dolookaround, cmdq_clear } from './c
 import { clear_bypasses } from './worn.js';
 import { dobjsfree } from './mkobj.js';
 import { lookaround, end_running, unmul, nomul,
-         monster_nearby, in_rooms, runmode_delay_output, check_special_room } from './hack.js';
+         monster_nearby, in_rooms, runmode_delay_output, check_special_room, overexert_hp } from './hack.js';
 import { deferred_goto, hellish_smoke_mesg } from './do.js';
 import { You, livelog_printf } from './pline.js';
 import {
@@ -866,17 +866,23 @@ async function moveloop_core_turn() {
                 /* src/allmain.c:287 — heal check. The guard matters for the
                    stream: a hero at full HP never reaches regen_hp(), so the
                    rn2(100) only starts once the hero has been hurt. */
-                if (!g.u.uinvulnerable
-                    && (!Upolyd(g.u) ? (g.u.uhp < g.u.uhpmax)
-                                     : (g.u.mh < g.u.mhmax
-                                        || g.youmonst.data.mlet === MONSYMS.S_EEL)))
-                    await regen_hp(near_capacity());
+                if (g.u.uinvulnerable) {
+                    g.mvl_wtcap = UNENCUMBERED;
+                } else if (!Upolyd(g.u) ? (g.u.uhp < g.u.uhpmax)
+                           : (g.u.mh < g.u.mhmax
+                              || g.youmonst.data.mlet === MONSYMS.S_EEL)) {
+                    await regen_hp(g.mvl_wtcap);
+                }
 
-                /* src/allmain.c:298 — overexert_hp when heavily encumbered
-                   and moving; no session gets that loaded yet */
+                /* src/allmain.c:298 moving around while encumbered is hard work */
+                if (g.mvl_wtcap > MOD_ENCUMBER && g.u.umoved) {
+                    if (!(g.mvl_wtcap < EXT_ENCUMBER ? g.moves % 30
+                          : g.moves % 10)) {
+                        await overexert_hp();
+                    }
+                }
 
-                /* src/allmain.c:305 — regen_pw runs unconditionally */
-                await regen_pw(near_capacity());
+                await regen_pw(g.mvl_wtcap);
 
                 /* src/allmain.c:307: innate or equipped teleportation can
                    fire once per turn.  Form-derived teleportation lives in

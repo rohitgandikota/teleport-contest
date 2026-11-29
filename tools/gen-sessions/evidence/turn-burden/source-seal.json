@@ -1,0 +1,18 @@
+{
+  "createdAt": "2026-11-29T04:43:13.347332+00:00",
+  "members": 30,
+  "manifestSHA256": "7eb95036685a633f4615a7724ec97c22ecfb18507b7ccadbcedd4cf1ad1cfa7c",
+  "sourceOnly": true,
+  "runtimeSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "originalSourceSealSHA256": "8fc84eb9f70ce1e0e418d1a20ca00259205c02cde678e7caab2a2643624205eb",
+  "batchLockSHA256": "f4c7e8e6d0ca55d580605fad58cb529b5f080e0b65c7712f11824cbb256c2702",
+  "cases": 4,
+  "producer": "148/148",
+  "sourceAssertions": "23/28",
+  "neutrality": "8/8",
+  "negativeRows": 2,
+  "negativeHashes": 10,
+  "nativeRuns": 0,
+  "candidateEdits": 0,
+  "mainEdits": 0
+}

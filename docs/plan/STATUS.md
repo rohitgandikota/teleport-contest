@@ -1,36 +1,51 @@
 # STATUS — live handoff board
 
-## Hat checkpoint ready to publish
+## Hat checkpoint pushed; burden ready to publish
 
 Full961 passed961/961:975566 screens/cursors,20942974 random calls and33380
 frames. All1252 files stayed fixed; verification SHA
 8c2b976f7dac47f9683fc0358ec7377e235860f8e85b4bb44cbb59580ba689bc.
 Tiphat promotion54 verified and32 payloads installed. Seven rows appended
-4830 to4837, coverage111 unchanged. Fresh installed gate is running or
-complete; compare its entire report to promotion/fresh-report.json, then
-write parent proof and stage only tiphat paths. Full962's turn-burden raw is
-already present but must not enter the hat commit. Main runtime remains15294e63.
+4830 to4837, coverage111 unchanged. The fresh installed report equals the
+promotion report byte for byte. Commit39f28ee7e0f9b7dba70be79cedc26b16d3e914d7
+is pushed; all1252 tested files match its Git tree. Publication receipt SHA
+3290b87905b6944d43225bac8aaec4e73b92f33e420e0044d1455fefd25da0cd.
 
 Burden candidate18 is sealed87e51ec2633cc0a012abd361ca5e13645ca949de12a6677e33a82b211e057712.
 It passes184/184 andnative4/4 in4.092s, with both complete ordinary/native
-negative cases and all10 hashes unchanged. Full962 is now running on NFS at
-artifacts/2026-11-22/turn-burden-full962-js-checkpoint01, PID4050414, twoCPU,
-default45s/no retries,1253 files, all-files
+negative cases and all10 hashes unchanged. Full962 passed962/962 on NFS at
+artifacts/2026-11-22/turn-burden-full962-js-checkpoint01:976866 screens/cursors,
+20952312 random calls and33380 frames, twoCPU, default45s/no retries,
+1253 files, all-files
 ede067babaf0cb6e49bcb9a367876125e1d557ba3984fc0cc5499c80358cf96d.
-Leibniz now owns isolated burden promotion, four rows after4837. Install its
-runtime only after the hat checkpoint is committed and pushed.
+Promotion65 is sealed0f80606cb1a64fa7a8eb34b58f4f0f82cee80d353f52002fdfbd030b8221dc03.
+Its39 payloads andfour rows are installed, registry4841, coverage111 unchanged.
+Main contains the exact306ff0a candidate in allmain/hack. Four retained gates
+and45 strict workers passed. The installed184/184 andnative4/4 report equals
+the promotion report. Full962 verification SHA:
+41bb233be4304d56176119e39d98f8f1915ef2db7305628d490ba13eced7e570.
+Parent proof and47 exact staged paths complete the checkpoint. Commit and
+push immediately, then verify all1253 published blobs before another edit.
+Prayer, changing capacity, natural Pw, polymorph and fainting remain untested
+by the four new cases. Leibniz now audits nearby-monster close sightings.
 
 Wizard prerequisite candidate now passes23/23 andnative3/3 in13.981s, retaining
 original64 diagnostic59/64. It confirms actual numeric0 mind flayer130 and
 booleanfalse targets, plus venom389 aimed at eyeless ochre jelly347. Exact
-first target order remains unobserved. Euclid is sealing its complete proof;
-parent must compose all four changed owners against the newer runtime.
+first target order remains unobserved. Candidate323 is sealedf4d1478a0651def3bbb640f337328f865e9101ab4c68466b96c3844022426cd9.
+Euclid owns isolated composition of all four owners onto burden306ff0a,
+preserving all newer fixes and the original inputs, assertions and negatives.
 
-Rogue corrected observer33 is sealed86d66bb26175e6963886107152767f201c575af298b43dfb3ef979f1f1208263,
-69/70. All3 creations and modes now pass, but its first Rogue choice was
-lowercase ochre jelly then yellow dragon, a permitted C retry. Preserve that
-miss. Sartre owns a separately locked four-creations-per-case proposal on
-the same seed/date/RC and entry prefix. No adaptive input or seed search.
+Rogue four-creation source40 is126/127, retaining its expected retry failure.
+All12 creations and3 mode controls qualify; three uppercase-first choices
+expose an extra JS roll. Original C3 was recorded once and all locked windows
+pass. Raw f1d00ec3d0923086565eedbb535392079086ded1766d0b4d3a200503718273b4,
+550279 bytes,427 keys430 boundaries9042 calls0 frames. Source40 seal
+08f55af939dce6c4d9ce57fbe8a0c39705fc9d8654c41950992d8338e33146f9;
+metadata14 d1f2d9fc5022a304c05af56241cb1f9dcd84330576606602555438ee9a3024f9.
+Sartre owns native baseline, then a separately locked one-file candidate if
+the baseline confirms the first mismatch and both complete controls. Earlier
+failed29 and corrected33 remain immutable. No adaptive input or seed search.
 
 ## Hat tipping regression; burden confirmed; Wizard prerequisites
 

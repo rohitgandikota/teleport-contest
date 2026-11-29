@@ -1,0 +1,10 @@
+{
+  "command": [
+    "node",
+    ".cache/restart-20261122/turn-burden-native-input-lock/verify.mjs",
+    ".cache/restart-20261122/turn-burden-parent-native.session.json"
+  ],
+  "exit": 0,
+  "seconds": 0.162,
+  "logSHA256": "02672176e2d681860499f74c32a02ad41540270f74625453ebdddafb0ca4a5ec"
+}

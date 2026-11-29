@@ -11,6 +11,16 @@ Newest first within each section.
 
 ---
 
+## Exertion uses the burden captured earlier in the turn
+
+C captures movement burden after moving monsters, then uses that value for
+HP recovery, exertion and power recovery. Protected prayer clears it first.
+Moving with heavy burden loses one HP every30 turns; strenuous burden uses
+every10 turns. Stationary actions and stressed burden are controls. Four
+native cases confirm the missing HP losses. The fainting branch remains
+untested by those cases. JS exercise is not declared async, but for STR/CON
+it returns encumber_msg's Promise. Await that result before falling asleep.
+
 ## Tipping a hat can use a turn even when cancelled
 
 C tiphat saves the hat's old bknown value before checking its curse or asking

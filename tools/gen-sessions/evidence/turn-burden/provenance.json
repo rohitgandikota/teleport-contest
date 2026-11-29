@@ -1,0 +1,139 @@
+{
+  "copies": {
+    "original-recipe.json": {
+      "source": "../turn-burden-source-audit/proposal-recipe.json",
+      "sha256": "40c4c9de64c15d45b2fe2bb81b9ceed181db8c81fe25c5bf8f68b1a2810bbd39"
+    },
+    "predictions.json": {
+      "source": "../turn-burden-source-audit/proposal-predictions.json",
+      "sha256": "3ed6aa30f8b421038f2695140b5a6f51fa2b830866107477e0fedbb6382ec639"
+    },
+    "input-lock.json": {
+      "source": "../turn-burden-source-audit/input-proposal-lock.json",
+      "sha256": "61596fd1ae25dfd6a66f5f7cf429f72ea42a9d95a5a64bc8c375e30b6c9ce196"
+    },
+    "assertions.md": {
+      "source": "../turn-burden-source-audit/ASSERTIONS.md",
+      "sha256": "5aa7a8be0345596af20f6db329e4fdf44c61b5590724291c379a3aac40eb96ce"
+    },
+    "source-review.md": {
+      "source": "../turn-burden-source-audit/SOURCE-REVIEW.md",
+      "sha256": "872daded6f566ab7a54fbc7ee77836b7f58af501466a3f8aff0ecdac46c04eaa"
+    },
+    "source-limits.md": {
+      "source": "../turn-burden-source-audit/PRAYER-AND-LIMITS.md",
+      "sha256": "96730b89833d1c532f2a6ca9db582d17a7d00ef339d4dd4991933943eeb1ef0b"
+    },
+    "source-ranges.json": {
+      "source": "../turn-burden-source-audit/source-ranges.json",
+      "sha256": "c2de1f1972d21b2e637dccba9c2f86d0348f8e4b17c7d195feef71ff1a50b5a9"
+    },
+    "proposal-manifest.json": {
+      "source": "../turn-burden-source-audit/MANIFEST.json",
+      "sha256": "0880deeb68c4f0d5030e05d2da0d0161e7040cd49a5fc9a37a8761e57bcf0232"
+    },
+    "proposal-seal.json": {
+      "source": "../turn-burden-source-audit/SEAL.json",
+      "sha256": "8fc84eb9f70ce1e0e418d1a20ca00259205c02cde678e7caab2a2643624205eb"
+    },
+    "ordinary-original.mjs": {
+      "source": "../turn-burden-source-batch/probe.mjs",
+      "sha256": "9373de365ec2eff52f7345dd3367b285896c65c923666968d23b46d75beebaf2"
+    },
+    "source-summary.json": {
+      "source": "../turn-burden-source-batch/checks.json",
+      "sha256": "4d039beebfec08bcece53d9f24dd0c9bd1a053e76c00960f9c886d1c97eddf73"
+    },
+    "source-batch-receipt.json": {
+      "source": "../turn-burden-source-batch/run-receipt.json",
+      "sha256": "e39b220e47bd0eabd324945204265489f85d3f439f3132d0b75388d5d2e82732"
+    },
+    "source-manifest.json": {
+      "source": "../turn-burden-source-batch/MANIFEST.json",
+      "sha256": "7eb95036685a633f4615a7724ec97c22ecfb18507b7ccadbcedd4cf1ad1cfa7c"
+    },
+    "source-seal.json": {
+      "source": "../turn-burden-source-batch/SEAL.json",
+      "sha256": "8c61a2f39334143790bf7e2eaa3838fe91a28c4bcdaa06feb9e1cf383f4904af"
+    },
+    "negative-rows.json": {
+      "source": "../turn-burden-source-batch/negative-rows.json",
+      "sha256": "e457fbfee4284ae54c4ec655b21d619276d4625960bcc5306ce1399c84347a55"
+    },
+    "negative-hashes.json": {
+      "source": "../turn-burden-source-batch/negative-hashes.json",
+      "sha256": "d92c5aed1c233f1bb7e2961c5904674eb881bbaa40e4c7f9a4920d0afe82ec8c"
+    },
+    "metadata-manifest.json": {
+      "source": "../turn-burden-native-input-lock/MANIFEST.json",
+      "sha256": "cc5a7eed03f4572e87048e557d0a627df4635ec52cb087ff16f884b4c5865e17"
+    },
+    "metadata-seal.json": {
+      "source": "../turn-burden-native-input-lock/SEAL.json",
+      "sha256": "0000fccd15afa933b7323ece121cc71712fc39b486e273c5599a80b7a51df12f"
+    },
+    "metadata-derivation.json": {
+      "source": "../turn-burden-native-input-lock/derivation-lock.json",
+      "sha256": "783b506f05a322bae2053a70f41b4dcff839ea26c40c61aaa2cddbbea1528d21"
+    },
+    "metadata-verifier-original.mjs": {
+      "source": "../turn-burden-native-input-lock/verify.mjs",
+      "sha256": "cf25a5a07931cfbdf479250821e37ff14562e01a9550c3e1d04c31e524427dc7"
+    },
+    "window-predicates.json": {
+      "source": "../turn-burden-native-input-lock/window-predicates.json",
+      "sha256": "da8c8c31d3955a232497174c6610184e2bd921a4f94b9a4a857b5d7b0b8f8003"
+    },
+    "native-source-pins.json": {
+      "source": "../turn-burden-native-input-lock/source-pins.json",
+      "sha256": "d8564f9ffedad103ef4870ec3ebb4744d7075a8a0e5d13c650fca5f530bb676e"
+    },
+    "parent-recording.json": {
+      "source": "../turn-burden-parent-native-recording.json",
+      "sha256": "2c267dba828b728393ecd297769a7e21c7531ae49a39ad97abdd2c0a1cd92dcb"
+    },
+    "parent-preflight.json": {
+      "source": "../turn-burden-parent-preflight.json",
+      "sha256": "de37fb634427eb4029c676f799b0b76dd39644180cde27c30d15e6b15d711584"
+    },
+    "parent-preflight.log": {
+      "source": "../turn-burden-parent-preflight.log",
+      "sha256": "02672176e2d681860499f74c32a02ad41540270f74625453ebdddafb0ca4a5ec"
+    },
+    "baseline-native.json": {
+      "source": "../turn-burden-native-baseline.json",
+      "sha256": "908dd68a8a3fa47599b298cf7fe03e7dab33fa87064ed55ce2b0867110fe0cec"
+    },
+    "candidate-native.json": {
+      "source": "../turn-burden-candidate/native.json",
+      "sha256": "fac48b62cf943d88b205afa9152be0e0213d05faf87ab8827e7410b85db9fa97"
+    },
+    "candidate-summary.json": {
+      "source": "../turn-burden-candidate/checks.json",
+      "sha256": "3f884593aa8f41a20325279f78e2bf1b90c08c2d358ba9911b9d6db2d4d21861"
+    },
+    "candidate-batch-receipt.json": {
+      "source": "../turn-burden-candidate/batch-receipt.json",
+      "sha256": "f92b5561a4241c72b9854c6c47ed1b5d0acd580395082db13df4a07728b61625"
+    },
+    "candidate-review.md": {
+      "source": "../turn-burden-candidate/OWNER-REVIEW.md",
+      "sha256": "57f0065090dbd180cea4319bac25a00ccddd14f64ce30a979eee6707741ee0f3"
+    },
+    "candidate-manifest.json": {
+      "source": "../turn-burden-candidate/MANIFEST.json",
+      "sha256": "861192cda49f956d81ccd2d8dd0126e2c9921461166cfc78de91d1c9b506af42"
+    },
+    "candidate-seal.json": {
+      "source": "../turn-burden-candidate/SEAL.json",
+      "sha256": "87e51ec2633cc0a012abd361ca5e13645ca949de12a6677e33a82b211e057712"
+    },
+    "compare-native-original.mjs": {
+      "source": "../wizard-intervention-native-baseline/compare-native.mjs",
+      "sha256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876"
+    }
+  },
+  "runtimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+  "rawSHA256": "cd285dfdfdc7d235a86023ebe983deb4177b8437dc1e4f3d3c6f9643fe06132c",
+  "nativeExecution": "Parent recorded once; promotion only reads the unchanged bytes."
+}

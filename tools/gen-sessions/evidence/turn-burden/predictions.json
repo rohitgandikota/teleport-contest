@@ -1,0 +1,310 @@
+[
+  {
+    "name": "heavy-moving",
+    "status": "unexecuted proposal, not validated reach",
+    "loadstones": 4,
+    "expectedInventoryWeight": 2030,
+    "expectedCapacity": 1000,
+    "expectedBurden": 3,
+    "form": "human; umonnum equals umonster",
+    "moving": true,
+    "negative": false,
+    "exertionPeriod": 30,
+    "before": 226,
+    "phases": [
+      {
+        "index": 0,
+        "key": "l",
+        "before": 226,
+        "after": 241,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 1,
+        "key": "h",
+        "before": 241,
+        "after": 256,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 2,
+        "key": "l",
+        "before": 256,
+        "after": 271,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "key": "h",
+        "before": 271,
+        "after": 286,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 4,
+        "key": "l",
+        "before": 286,
+        "after": 301,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 5,
+        "key": "h",
+        "before": 301,
+        "after": 316,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 6,
+        "key": "l",
+        "before": 316,
+        "after": 331,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 7,
+        "key": "h",
+        "before": 331,
+        "after": 346,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "maxCadenceLossOverActionWindow": 2,
+    "sourceExpected": "Lose one active-form HP at each crossed cadence while genuinely moving; negatives have no exertion loss. See ASSERTIONS.md for qualifying conditions."
+  },
+  {
+    "name": "strenuous-moving",
+    "status": "unexecuted proposal, not validated reach",
+    "loadstones": 5,
+    "expectedInventoryWeight": 2530,
+    "expectedCapacity": 1000,
+    "expectedBurden": 4,
+    "form": "human; umonnum equals umonster",
+    "moving": true,
+    "negative": false,
+    "exertionPeriod": 10,
+    "before": 258,
+    "phases": [
+      {
+        "index": 0,
+        "key": "l",
+        "before": 258,
+        "after": 273,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 1,
+        "key": "h",
+        "before": 273,
+        "after": 288,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 2,
+        "key": "l",
+        "before": 288,
+        "after": 303,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "key": "h",
+        "before": 303,
+        "after": 318,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "maxCadenceLossOverActionWindow": 3,
+    "sourceExpected": "Lose one active-form HP at each crossed cadence while genuinely moving; negatives have no exertion loss. See ASSERTIONS.md for qualifying conditions."
+  },
+  {
+    "name": "strenuous-stationary",
+    "status": "unexecuted proposal, not validated reach",
+    "loadstones": 5,
+    "expectedInventoryWeight": 2530,
+    "expectedCapacity": 1000,
+    "expectedBurden": 4,
+    "form": "human; umonnum equals umonster",
+    "moving": false,
+    "negative": true,
+    "exertionPeriod": 10,
+    "before": 258,
+    "phases": [
+      {
+        "index": 0,
+        "key": ".",
+        "before": 258,
+        "after": 273,
+        "expectedDisplacement": [
+          0,
+          0
+        ]
+      },
+      {
+        "index": 1,
+        "key": ".",
+        "before": 273,
+        "after": 288,
+        "expectedDisplacement": [
+          0,
+          0
+        ]
+      },
+      {
+        "index": 2,
+        "key": ".",
+        "before": 288,
+        "after": 303,
+        "expectedDisplacement": [
+          0,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "key": ".",
+        "before": 303,
+        "after": 318,
+        "expectedDisplacement": [
+          0,
+          0
+        ]
+      }
+    ],
+    "maxCadenceLossOverActionWindow": 0,
+    "sourceExpected": "Lose one active-form HP at each crossed cadence while genuinely moving; negatives have no exertion loss. See ASSERTIONS.md for qualifying conditions."
+  },
+  {
+    "name": "stressed-moving",
+    "status": "unexecuted proposal, not validated reach",
+    "loadstones": 3,
+    "expectedInventoryWeight": 1530,
+    "expectedCapacity": 1000,
+    "expectedBurden": 2,
+    "form": "human; umonnum equals umonster",
+    "moving": true,
+    "negative": true,
+    "exertionPeriod": null,
+    "before": 194,
+    "phases": [
+      {
+        "index": 0,
+        "key": "l",
+        "before": 194,
+        "after": 209,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 1,
+        "key": "h",
+        "before": 209,
+        "after": 224,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 2,
+        "key": "l",
+        "before": 224,
+        "after": 239,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 3,
+        "key": "h",
+        "before": 239,
+        "after": 254,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 4,
+        "key": "l",
+        "before": 254,
+        "after": 269,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 5,
+        "key": "h",
+        "before": 269,
+        "after": 284,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      },
+      {
+        "index": 6,
+        "key": "l",
+        "before": 284,
+        "after": 299,
+        "expectedDisplacement": [
+          1,
+          0
+        ]
+      },
+      {
+        "index": 7,
+        "key": "h",
+        "before": 299,
+        "after": 314,
+        "expectedDisplacement": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "maxCadenceLossOverActionWindow": 0,
+    "sourceExpected": "Lose one active-form HP at each crossed cadence while genuinely moving; negatives have no exertion loss. See ASSERTIONS.md for qualifying conditions."
+  }
+]

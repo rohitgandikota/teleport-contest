@@ -1,0 +1,14 @@
+{
+  "createdAt": "2026-11-29T04:27:41.049632+00:00",
+  "members": 26,
+  "manifestSHA256": "0880deeb68c4f0d5030e05d2da0d0161e7040cd49a5fc9a37a8761e57bcf0232",
+  "runtimeSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "inputLockSHA256": "61596fd1ae25dfd6a66f5f7cf429f72ea42a9d95a5a64bc8c375e30b6c9ce196",
+  "sourceOnly": true,
+  "proposedCases": 4,
+  "gameplayRuns": 0,
+  "nativeExecutions": 0,
+  "runtimeCandidate": false,
+  "ordinaryReach": "unverified",
+  "prayerTupleReady": false
+}

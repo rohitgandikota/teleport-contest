@@ -1,0 +1,102 @@
+{
+  "runtimeSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "source": "ordinary JS, C-derived predicates; no native execution",
+  "cases": 4,
+  "qualifiedCases": 4,
+  "producer": {
+    "passed": 148,
+    "total": 148
+  },
+  "sourceAssertions": {
+    "passed": 23,
+    "total": 28
+  },
+  "neutrality": {
+    "passed": 8,
+    "total": 8
+  },
+  "passed": 179,
+  "total": 184,
+  "skippedHPAssertions": 0,
+  "failures": [
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase 6: C active-HP exertion count",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "whole action-window HP loss",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "phase 1: C active-HP exertion count",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "phase 2: C active-HP exertion count",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "whole action-window HP loss",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 2
+      }
+    }
+  ],
+  "negativeIndexes": [
+    2,
+    3
+  ],
+  "negativeHashes": [
+    {
+      "index": 2,
+      "producerQualified": true,
+      "hashes": {
+        "screens": "d69a9ee4eb09b70bd714a657401e3e163813373b3d5d9f28887db67b87a6fdad",
+        "cursors": "29b8c7b44b94348d54969bbda12e3dcca0a40096dfd0643dee7f4ab4cee7efb1",
+        "calls": "37d532824063316c4b77c55afd4839325e5c654b749a5f0f45d3e0a8c9583e54",
+        "slices": "3ebbd65859a1c0b68838532448c32524d5a69bc591be553e96ca00d9d1883f58",
+        "frames": "f59a54164dca8f63242023a8d8465fd27f65620b087007df650bf28b450bcfee"
+      }
+    },
+    {
+      "index": 3,
+      "producerQualified": true,
+      "hashes": {
+        "screens": "6a8ed55a6385dd0881b6fc9580c9ba12e212220fbc0294a4833793a23d82e691",
+        "cursors": "6822e072cef84e5ec95378ea1c59e9485ec0b2726df61e6dccbe60bb7feda978",
+        "calls": "0d22c53c3e7ed37feccde50735a8401015a70b4929b593b3f62005bb14f5d307",
+        "slices": "024db24e138337e8d4e3d805feb385bfd6ca9e81cba3100123efa65c41571b26",
+        "frames": "0eedf1fe6cc52ba0806af7d456a51721274eb119ed33a56ad0da1b3e176a06b6"
+      }
+    }
+  ],
+  "runtimeUnchanged": true
+}

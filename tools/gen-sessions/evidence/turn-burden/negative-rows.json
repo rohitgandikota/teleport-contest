@@ -1,0 +1,2014 @@
+[
+  {
+    "index": 2,
+    "name": "turn-burden-strenuous-stationary",
+    "negative": true,
+    "producerQualified": true,
+    "sourceAttributed": true,
+    "checks": [
+      {
+        "kind": "producer",
+        "name": "all keys and consistent RNG slices",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "no runtime exceptions",
+        "pass": true,
+        "detail": {
+          "observed": null,
+          "plain": null,
+          "deferred": null
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "blessed cleanup scroll acquired and consumed through star",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "actual worn gloves, cursed load, weight and capacity",
+        "pass": true,
+        "detail": {
+          "strength": 125,
+          "strengthPlain": 25,
+          "constitution": 14,
+          "weight": 2530,
+          "capacity": 1000,
+          "burden": 4
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "healthy human entry, normal speed and no special producers",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            0,
+            0
+          ],
+          "elapsed": 6,
+          "expectedTurns": 6
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            0,
+            0
+          ],
+          "elapsed": 6,
+          "expectedTurns": 6
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            0,
+            0
+          ],
+          "elapsed": 6,
+          "expectedTurns": 6
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            0,
+            0
+          ],
+          "elapsed": 6,
+          "expectedTurns": 6
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "positive crosses actual cadence",
+        "pass": true,
+        "detail": {
+          "expectedLoss": 0
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "cadence stays within locked stamina bound",
+        "pass": true,
+        "detail": {
+          "expectedLoss": 0,
+          "lockedMaximum": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 0: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 1: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 2: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 3: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "whole action-window HP loss",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "neutrality",
+        "name": "observed equals plain, all five collections",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "plain equals deferred EOF, all five collections",
+        "pass": true
+      }
+    ],
+    "skipped": [],
+    "hashes": {
+      "screens": "d69a9ee4eb09b70bd714a657401e3e163813373b3d5d9f28887db67b87a6fdad",
+      "cursors": "29b8c7b44b94348d54969bbda12e3dcca0a40096dfd0643dee7f4ab4cee7efb1",
+      "calls": "37d532824063316c4b77c55afd4839325e5c654b749a5f0f45d3e0a8c9583e54",
+      "slices": "3ebbd65859a1c0b68838532448c32524d5a69bc591be553e96ca00d9d1883f58",
+      "frames": "f59a54164dca8f63242023a8d8465fd27f65620b087007df650bf28b450bcfee"
+    },
+    "plainHashes": {
+      "screens": "d69a9ee4eb09b70bd714a657401e3e163813373b3d5d9f28887db67b87a6fdad",
+      "cursors": "29b8c7b44b94348d54969bbda12e3dcca0a40096dfd0643dee7f4ab4cee7efb1",
+      "calls": "37d532824063316c4b77c55afd4839325e5c654b749a5f0f45d3e0a8c9583e54",
+      "slices": "3ebbd65859a1c0b68838532448c32524d5a69bc591be553e96ca00d9d1883f58",
+      "frames": "f59a54164dca8f63242023a8d8465fd27f65620b087007df650bf28b450bcfee"
+    },
+    "deferredHashes": {
+      "screens": "d69a9ee4eb09b70bd714a657401e3e163813373b3d5d9f28887db67b87a6fdad",
+      "cursors": "29b8c7b44b94348d54969bbda12e3dcca0a40096dfd0643dee7f4ab4cee7efb1",
+      "calls": "37d532824063316c4b77c55afd4839325e5c654b749a5f0f45d3e0a8c9583e54",
+      "slices": "3ebbd65859a1c0b68838532448c32524d5a69bc591be553e96ca00d9d1883f58",
+      "frames": "f59a54164dca8f63242023a8d8465fd27f65620b087007df650bf28b450bcfee"
+    },
+    "boundaries": 319,
+    "calls": 2337,
+    "frames": 0,
+    "statesSHA256": "df36dc1e756cada30cf5eaaaec32c249a2552b837d5f8fb90083ccc774d39f39",
+    "observedStates": 319,
+    "setup": {
+      "step": 258,
+      "turn": 3,
+      "xy": [
+        60,
+        15
+      ],
+      "previousXY": [
+        0,
+        0
+      ],
+      "umoved": false,
+      "movement": 12,
+      "savedBurdenPresent": true,
+      "savedBurden": 0,
+      "wcPresent": true,
+      "wc": 1000,
+      "form": 343,
+      "baseForm": 343,
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "level": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "speed": 12,
+      "attrs": {
+        "base": [
+          12,
+          18,
+          9,
+          13,
+          14,
+          9
+        ],
+        "bonus": [],
+        "temporary": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pure": {
+        "strength": 125,
+        "strengthPlain": 25,
+        "constitution": 14,
+        "weight": 2530,
+        "capacity": 1000,
+        "burden": 4
+      },
+      "inventory": [
+        {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        {
+          "o_id": 40,
+          "otyp": 471,
+          "oclass": 13,
+          "quan": 5,
+          "owt": 2500,
+          "where": 3,
+          "invlet": "c",
+          "owornmask": null,
+          "cursed": 1,
+          "blessed": 0,
+          "oartifact": null
+        }
+      ],
+      "equipment": {
+        "uwep": null,
+        "uarmg": {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        "uarm": null,
+        "uarmc": null,
+        "uarmh": null,
+        "uarmf": null,
+        "uarmu": null,
+        "uarms": null,
+        "uleft": null,
+        "uright": null,
+        "uamul": null,
+        "ublindf": null
+      },
+      "intrinsic": {},
+      "extrinsic": {
+        "0": 16
+      },
+      "blocked": {},
+      "flags": {
+        "mounted": false,
+        "swallowed": false,
+        "stuck": false,
+        "trapped": 0,
+        "inWater": false,
+        "buried": false,
+        "activeRegions": 0,
+        "invulnerable": false,
+        "asleep": 0,
+        "multi": 0,
+        "multiReason": null,
+        "hunger": 898,
+        "hungerState": 1,
+        "woundedLegs": 0,
+        "gameover": false,
+        "contextMove": false
+      },
+      "terrain": {
+        "typ": 26,
+        "doormask": 0
+      },
+      "traps": [],
+      "monsters": [],
+      "message": ""
+    },
+    "end": {
+      "step": 318,
+      "turn": 27,
+      "xy": [
+        60,
+        15
+      ],
+      "previousXY": [
+        0,
+        0
+      ],
+      "umoved": false,
+      "movement": 12,
+      "savedBurdenPresent": true,
+      "savedBurden": 4,
+      "wcPresent": true,
+      "wc": 1000,
+      "form": 343,
+      "baseForm": 343,
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "level": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "speed": 12,
+      "attrs": {
+        "base": [
+          12,
+          18,
+          9,
+          13,
+          14,
+          9
+        ],
+        "bonus": [],
+        "temporary": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pure": {
+        "strength": 125,
+        "strengthPlain": 25,
+        "constitution": 14,
+        "weight": 2530,
+        "capacity": 1000,
+        "burden": 4
+      },
+      "inventory": [
+        {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        {
+          "o_id": 40,
+          "otyp": 471,
+          "oclass": 13,
+          "quan": 5,
+          "owt": 2500,
+          "where": 3,
+          "invlet": "c",
+          "owornmask": null,
+          "cursed": 1,
+          "blessed": 0,
+          "oartifact": null
+        }
+      ],
+      "equipment": {
+        "uwep": null,
+        "uarmg": {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        "uarm": null,
+        "uarmc": null,
+        "uarmh": null,
+        "uarmf": null,
+        "uarmu": null,
+        "uarms": null,
+        "uleft": null,
+        "uright": null,
+        "uamul": null,
+        "ublindf": null
+      },
+      "intrinsic": {},
+      "extrinsic": {
+        "0": 16
+      },
+      "blocked": {},
+      "flags": {
+        "mounted": false,
+        "swallowed": false,
+        "stuck": false,
+        "trapped": 0,
+        "inWater": false,
+        "buried": false,
+        "activeRegions": 0,
+        "invulnerable": false,
+        "asleep": 0,
+        "multi": 0,
+        "multiReason": null,
+        "hunger": 863,
+        "hungerState": 1,
+        "woundedLegs": 0,
+        "gameover": false,
+        "contextMove": false
+      },
+      "terrain": {
+        "typ": 26,
+        "doormask": 0
+      },
+      "traps": [],
+      "monsters": [],
+      "message": ""
+    },
+    "phases": [
+      {
+        "index": 0,
+        "key": ".",
+        "before": 258,
+        "after": 273,
+        "expectedDisplacement": [
+          0,
+          0
+        ],
+        "turns": [
+          3,
+          9
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "elapsed": 6,
+        "expectedTurns": 6,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 258,
+            "value": {
+              "turn": 3,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 0,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 259,
+            "value": {
+              "turn": 9,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 4,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "key": ".",
+        "before": 273,
+        "after": 288,
+        "expectedDisplacement": [
+          0,
+          0
+        ],
+        "turns": [
+          9,
+          15
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "elapsed": 6,
+        "expectedTurns": 6,
+        "cadenceCrossings": 1,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 273,
+            "value": {
+              "turn": 9,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 4,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 274,
+            "value": {
+              "turn": 15,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 4,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "key": ".",
+        "before": 288,
+        "after": 303,
+        "expectedDisplacement": [
+          0,
+          0
+        ],
+        "turns": [
+          15,
+          21
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "elapsed": 6,
+        "expectedTurns": 6,
+        "cadenceCrossings": 1,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 288,
+            "value": {
+              "turn": 15,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 4,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 289,
+            "value": {
+              "turn": 21,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 4,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "key": ".",
+        "before": 303,
+        "after": 318,
+        "expectedDisplacement": [
+          0,
+          0
+        ],
+        "turns": [
+          21,
+          27
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "elapsed": 6,
+        "expectedTurns": 6,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 303,
+            "value": {
+              "turn": 21,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 4,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 304,
+            "value": {
+              "turn": 27,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 4,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      }
+    ],
+    "interference": [],
+    "cleanupFeedback": [
+      "Eliminated 4 monsters.\n"
+    ]
+  },
+  {
+    "index": 3,
+    "name": "turn-burden-stressed-moving",
+    "negative": true,
+    "producerQualified": true,
+    "sourceAttributed": true,
+    "checks": [
+      {
+        "kind": "producer",
+        "name": "all keys and consistent RNG slices",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "no runtime exceptions",
+        "pass": true,
+        "detail": {
+          "observed": null,
+          "plain": null,
+          "deferred": null
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "blessed cleanup scroll acquired and consumed through star",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "actual worn gloves, cursed load, weight and capacity",
+        "pass": true,
+        "detail": {
+          "strength": 125,
+          "strengthPlain": 25,
+          "constitution": 14,
+          "weight": 1530,
+          "capacity": 1000,
+          "burden": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "healthy human entry, normal speed and no special producers",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 0: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            -1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 1: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 2: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            -1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 3: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 4: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 4: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 4: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 4: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 4: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 5: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            -1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 5: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 5: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 5: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 5: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 6: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 6: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 6: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 6: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 6: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 7: actual displacement and time allocation",
+        "pass": true,
+        "detail": {
+          "displacement": [
+            -1,
+            0
+          ],
+          "elapsed": 2,
+          "expectedTurns": 2
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "phase 7: padding adds no turns after action drains",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 7: stable load and captured burden after time advances",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 7: human stamina, health maximum and status remain qualified",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "phase 7: no hostile actors or hazardous route cells",
+        "pass": true,
+        "detail": {
+          "hostileActors": [],
+          "hazardousSteps": []
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "positive crosses actual cadence",
+        "pass": true,
+        "detail": {
+          "expectedLoss": 0
+        }
+      },
+      {
+        "kind": "producer",
+        "name": "cadence stays within locked stamina bound",
+        "pass": true,
+        "detail": {
+          "expectedLoss": 0,
+          "lockedMaximum": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 0: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 1: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 2: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 3: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 4: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 5: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 6: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "phase 7: C active-HP exertion count",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "source",
+        "name": "whole action-window HP loss",
+        "pass": true,
+        "detail": {
+          "actual": 0,
+          "expected": 0
+        }
+      },
+      {
+        "kind": "neutrality",
+        "name": "observed equals plain, all five collections",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "plain equals deferred EOF, all five collections",
+        "pass": true
+      }
+    ],
+    "skipped": [],
+    "hashes": {
+      "screens": "6a8ed55a6385dd0881b6fc9580c9ba12e212220fbc0294a4833793a23d82e691",
+      "cursors": "6822e072cef84e5ec95378ea1c59e9485ec0b2726df61e6dccbe60bb7feda978",
+      "calls": "0d22c53c3e7ed37feccde50735a8401015a70b4929b593b3f62005bb14f5d307",
+      "slices": "024db24e138337e8d4e3d805feb385bfd6ca9e81cba3100123efa65c41571b26",
+      "frames": "0eedf1fe6cc52ba0806af7d456a51721274eb119ed33a56ad0da1b3e176a06b6"
+    },
+    "plainHashes": {
+      "screens": "6a8ed55a6385dd0881b6fc9580c9ba12e212220fbc0294a4833793a23d82e691",
+      "cursors": "6822e072cef84e5ec95378ea1c59e9485ec0b2726df61e6dccbe60bb7feda978",
+      "calls": "0d22c53c3e7ed37feccde50735a8401015a70b4929b593b3f62005bb14f5d307",
+      "slices": "024db24e138337e8d4e3d805feb385bfd6ca9e81cba3100123efa65c41571b26",
+      "frames": "0eedf1fe6cc52ba0806af7d456a51721274eb119ed33a56ad0da1b3e176a06b6"
+    },
+    "deferredHashes": {
+      "screens": "6a8ed55a6385dd0881b6fc9580c9ba12e212220fbc0294a4833793a23d82e691",
+      "cursors": "6822e072cef84e5ec95378ea1c59e9485ec0b2726df61e6dccbe60bb7feda978",
+      "calls": "0d22c53c3e7ed37feccde50735a8401015a70b4929b593b3f62005bb14f5d307",
+      "slices": "024db24e138337e8d4e3d805feb385bfd6ca9e81cba3100123efa65c41571b26",
+      "frames": "0eedf1fe6cc52ba0806af7d456a51721274eb119ed33a56ad0da1b3e176a06b6"
+    },
+    "boundaries": 315,
+    "calls": 2296,
+    "frames": 0,
+    "statesSHA256": "a2f29ecf52e653b11690304093d4a45345208e9d2500c099cb17a55d3160c086",
+    "observedStates": 315,
+    "setup": {
+      "step": 194,
+      "turn": 3,
+      "xy": [
+        60,
+        15
+      ],
+      "previousXY": [
+        0,
+        0
+      ],
+      "umoved": false,
+      "movement": 12,
+      "savedBurdenPresent": true,
+      "savedBurden": 0,
+      "wcPresent": true,
+      "wc": 1000,
+      "form": 343,
+      "baseForm": 343,
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "level": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "speed": 12,
+      "attrs": {
+        "base": [
+          12,
+          18,
+          9,
+          13,
+          14,
+          9
+        ],
+        "bonus": [],
+        "temporary": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pure": {
+        "strength": 125,
+        "strengthPlain": 25,
+        "constitution": 14,
+        "weight": 1530,
+        "capacity": 1000,
+        "burden": 2
+      },
+      "inventory": [
+        {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        {
+          "o_id": 40,
+          "otyp": 471,
+          "oclass": 13,
+          "quan": 3,
+          "owt": 1500,
+          "where": 3,
+          "invlet": "c",
+          "owornmask": null,
+          "cursed": 1,
+          "blessed": 0,
+          "oartifact": null
+        }
+      ],
+      "equipment": {
+        "uwep": null,
+        "uarmg": {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        "uarm": null,
+        "uarmc": null,
+        "uarmh": null,
+        "uarmf": null,
+        "uarmu": null,
+        "uarms": null,
+        "uleft": null,
+        "uright": null,
+        "uamul": null,
+        "ublindf": null
+      },
+      "intrinsic": {},
+      "extrinsic": {
+        "0": 16
+      },
+      "blocked": {},
+      "flags": {
+        "mounted": false,
+        "swallowed": false,
+        "stuck": false,
+        "trapped": 0,
+        "inWater": false,
+        "buried": false,
+        "activeRegions": 0,
+        "invulnerable": false,
+        "asleep": 0,
+        "multi": 0,
+        "multiReason": null,
+        "hunger": 898,
+        "hungerState": 1,
+        "woundedLegs": 0,
+        "gameover": false,
+        "contextMove": false
+      },
+      "terrain": {
+        "typ": 26,
+        "doormask": 0
+      },
+      "traps": [],
+      "monsters": [],
+      "message": ""
+    },
+    "end": {
+      "step": 314,
+      "turn": 19,
+      "xy": [
+        60,
+        15
+      ],
+      "previousXY": [
+        61,
+        15
+      ],
+      "umoved": false,
+      "movement": 12,
+      "savedBurdenPresent": true,
+      "savedBurden": 2,
+      "wcPresent": true,
+      "wc": 1000,
+      "form": 343,
+      "baseForm": 343,
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "level": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "speed": 12,
+      "attrs": {
+        "base": [
+          12,
+          18,
+          9,
+          13,
+          14,
+          9
+        ],
+        "bonus": [],
+        "temporary": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pure": {
+        "strength": 125,
+        "strengthPlain": 25,
+        "constitution": 14,
+        "weight": 1530,
+        "capacity": 1000,
+        "burden": 2
+      },
+      "inventory": [
+        {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        {
+          "o_id": 40,
+          "otyp": 471,
+          "oclass": 13,
+          "quan": 3,
+          "owt": 1500,
+          "where": 3,
+          "invlet": "c",
+          "owornmask": null,
+          "cursed": 1,
+          "blessed": 0,
+          "oartifact": null
+        }
+      ],
+      "equipment": {
+        "uwep": null,
+        "uarmg": {
+          "o_id": 35,
+          "otyp": 161,
+          "oclass": 3,
+          "quan": 1,
+          "owt": 30,
+          "where": 3,
+          "invlet": "b",
+          "owornmask": 16,
+          "cursed": 0,
+          "blessed": 0,
+          "oartifact": null
+        },
+        "uarm": null,
+        "uarmc": null,
+        "uarmh": null,
+        "uarmf": null,
+        "uarmu": null,
+        "uarms": null,
+        "uleft": null,
+        "uright": null,
+        "uamul": null,
+        "ublindf": null
+      },
+      "intrinsic": {},
+      "extrinsic": {
+        "0": 16
+      },
+      "blocked": {},
+      "flags": {
+        "mounted": false,
+        "swallowed": false,
+        "stuck": false,
+        "trapped": 0,
+        "inWater": false,
+        "buried": false,
+        "activeRegions": 0,
+        "invulnerable": false,
+        "asleep": 0,
+        "multi": 0,
+        "multiReason": null,
+        "hunger": 878,
+        "hungerState": 1,
+        "woundedLegs": 0,
+        "gameover": false,
+        "contextMove": false
+      },
+      "terrain": {
+        "typ": 26,
+        "doormask": 0
+      },
+      "traps": [],
+      "monsters": [],
+      "message": ""
+    },
+    "phases": [
+      {
+        "index": 0,
+        "key": "l",
+        "before": 194,
+        "after": 209,
+        "expectedDisplacement": [
+          1,
+          0
+        ],
+        "turns": [
+          3,
+          5
+        ],
+        "displacement": [
+          1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 194,
+            "value": {
+              "turn": 3,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 0,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 195,
+            "value": {
+              "turn": 5,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "key": "h",
+        "before": 209,
+        "after": 224,
+        "expectedDisplacement": [
+          -1,
+          0
+        ],
+        "turns": [
+          5,
+          7
+        ],
+        "displacement": [
+          -1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 209,
+            "value": {
+              "turn": 5,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 210,
+            "value": {
+              "turn": 7,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "key": "l",
+        "before": 224,
+        "after": 239,
+        "expectedDisplacement": [
+          1,
+          0
+        ],
+        "turns": [
+          7,
+          9
+        ],
+        "displacement": [
+          1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 224,
+            "value": {
+              "turn": 7,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 225,
+            "value": {
+              "turn": 9,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "key": "h",
+        "before": 239,
+        "after": 254,
+        "expectedDisplacement": [
+          -1,
+          0
+        ],
+        "turns": [
+          9,
+          11
+        ],
+        "displacement": [
+          -1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 239,
+            "value": {
+              "turn": 9,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 240,
+            "value": {
+              "turn": 11,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "key": "l",
+        "before": 254,
+        "after": 269,
+        "expectedDisplacement": [
+          1,
+          0
+        ],
+        "turns": [
+          11,
+          13
+        ],
+        "displacement": [
+          1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 254,
+            "value": {
+              "turn": 11,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 255,
+            "value": {
+              "turn": 13,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "key": "h",
+        "before": 269,
+        "after": 284,
+        "expectedDisplacement": [
+          -1,
+          0
+        ],
+        "turns": [
+          13,
+          15
+        ],
+        "displacement": [
+          -1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 269,
+            "value": {
+              "turn": 13,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 270,
+            "value": {
+              "turn": 15,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "key": "l",
+        "before": 284,
+        "after": 299,
+        "expectedDisplacement": [
+          1,
+          0
+        ],
+        "turns": [
+          15,
+          17
+        ],
+        "displacement": [
+          1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 284,
+            "value": {
+              "turn": 15,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 285,
+            "value": {
+              "turn": 17,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "key": "h",
+        "before": 299,
+        "after": 314,
+        "expectedDisplacement": [
+          -1,
+          0
+        ],
+        "turns": [
+          17,
+          19
+        ],
+        "displacement": [
+          -1,
+          0
+        ],
+        "elapsed": 2,
+        "expectedTurns": 2,
+        "cadenceCrossings": 0,
+        "expectedHPLoss": 0,
+        "actualHPLoss": 0,
+        "qualified": true,
+        "samples": [
+          {
+            "step": 299,
+            "value": {
+              "turn": 17,
+              "xy": [
+                61,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          },
+          {
+            "step": 300,
+            "value": {
+              "turn": 19,
+              "xy": [
+                60,
+                15
+              ],
+              "hp": 12,
+              "movement": 12,
+              "savedBurden": 2,
+              "wc": 1000,
+              "umoved": false
+            }
+          }
+        ]
+      }
+    ],
+    "interference": [],
+    "cleanupFeedback": [
+      "Eliminated 4 monsters.\n"
+    ]
+  }
+]

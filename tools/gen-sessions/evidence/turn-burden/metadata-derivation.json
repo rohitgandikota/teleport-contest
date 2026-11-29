@@ -1,0 +1,186 @@
+{
+  "createdAt": "2026-11-29T04:51:56.991058+00:00",
+  "beforeOriginalC": true,
+  "onlyRootAdditions": [
+    "version",
+    "source",
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "segmentChanges": [],
+  "runtimeSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "priorPackets": [
+    {
+      "packet": "source-audit",
+      "sealSHA256": "8fc84eb9f70ce1e0e418d1a20ca00259205c02cde678e7caab2a2643624205eb",
+      "manifestSHA256": "0880deeb68c4f0d5030e05d2da0d0161e7040cd49a5fc9a37a8761e57bcf0232",
+      "members": 26
+    },
+    {
+      "packet": "source-batch",
+      "sealSHA256": "8c61a2f39334143790bf7e2eaa3838fe91a28c4bcdaa06feb9e1cf383f4904af",
+      "manifestSHA256": "7eb95036685a633f4615a7724ec97c22ecfb18507b7ccadbcedd4cf1ad1cfa7c",
+      "members": 30
+    }
+  ],
+  "lockedFiles": {
+    "primary-recipe.json": "cf66bceeb0a614daeea2aa20499f871456355ab6dcfe5b3b2c6e5ecf05f196eb",
+    "window-predicates.json": "da8c8c31d3955a232497174c6610184e2bd921a4f94b9a4a857b5d7b0b8f8003",
+    "verify.mjs": "cf25a5a07931cfbdf479250821e37ff14562e01a9550c3e1d04c31e524427dc7",
+    "source-pins.json": "d8564f9ffedad103ef4870ec3ebb4744d7075a8a0e5d13c650fca5f530bb676e",
+    "OWNER-PLAN.md": "6c632d7db5f4649aac3d7ae7f180da7f174e077ddeab5e929b4024b516464584",
+    "source-audit/input-proposal-lock.json": "61596fd1ae25dfd6a66f5f7cf429f72ea42a9d95a5a64bc8c375e30b6c9ce196",
+    "source-audit/proposal-recipe.json": "40c4c9de64c15d45b2fe2bb81b9ceed181db8c81fe25c5bf8f68b1a2810bbd39",
+    "source-audit/proposal-predictions.json": "3ed6aa30f8b421038f2695140b5a6f51fa2b830866107477e0fedbb6382ec639",
+    "source-audit/ASSERTIONS.md": "5aa7a8be0345596af20f6db329e4fdf44c61b5590724291c379a3aac40eb96ce",
+    "source-batch/probe.mjs": "9373de365ec2eff52f7345dd3367b285896c65c923666968d23b46d75beebaf2",
+    "source-batch/checks.json": "4d039beebfec08bcece53d9f24dd0c9bd1a053e76c00960f9c886d1c97eddf73",
+    "source-batch/negative-rows.json": "e457fbfee4284ae54c4ec655b21d619276d4625960bcc5306ce1399c84347a55",
+    "source-batch/negative-hashes.json": "d92c5aed1c233f1bb7e2961c5904674eb881bbaa40e4c7f9a4920d0afe82ec8c"
+  },
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "fieldPins": [
+    [
+      {
+        "field": "name",
+        "present": true,
+        "valueSHA256": "72da4ac8989798d21c9f3fe6120575068ed29c4bf47adc3c65e47049f64b487c"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "valueSHA256": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "valueSHA256": "04b12e6e33347d4b593b66ef7ef10aa22084f08690c786309df38d0e4e528de3"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "valueSHA256": "62b08342f33f764a35e52c407008017c4ebe17ed998ae54d626d438caf0a8907"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "valueSHA256": "417e1763ebe8ade29255d991a294df5b57cb238215e45bea8f71f884f7e75927"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "valueSHA256": "6c9937f31989c947504f134141679679736ae8c1640fbce3bb4f4f9012f0e113"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "valueSHA256": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "valueSHA256": "04b12e6e33347d4b593b66ef7ef10aa22084f08690c786309df38d0e4e528de3"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "valueSHA256": "62b08342f33f764a35e52c407008017c4ebe17ed998ae54d626d438caf0a8907"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "valueSHA256": "d2c19f61fc31757617e454e8f28460a52e4a6f15b7cc9817b7fbb071b4297c28"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "valueSHA256": "713de088767388391dd184e32fe7811e7a39932de18d0c2fa229515fe3767a59"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "valueSHA256": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "valueSHA256": "04b12e6e33347d4b593b66ef7ef10aa22084f08690c786309df38d0e4e528de3"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "valueSHA256": "62b08342f33f764a35e52c407008017c4ebe17ed998ae54d626d438caf0a8907"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "valueSHA256": "2c7cd1ad304a47fc0bfb576814a9cc3115a83eb8682d7c410ebb659c2f805c69"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "valueSHA256": "73989483a61a728e38b0b397852d58e8f7e78f8067b96d55289efa068e570c7f"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "valueSHA256": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "valueSHA256": "04b12e6e33347d4b593b66ef7ef10aa22084f08690c786309df38d0e4e528de3"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "valueSHA256": "62b08342f33f764a35e52c407008017c4ebe17ed998ae54d626d438caf0a8907"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "valueSHA256": "d277c5067db2b63f0c751d717d20d9bd63753e146722b7abc27fb47723c0c3a8"
+      }
+    ]
+  ],
+  "keys": [
+    {
+      "segment": 0,
+      "count": 346,
+      "sha256": "8d11ba0c1ac321b8d760ef05b4eb7a243e686bf544f7faf372f2c74b519da832"
+    },
+    {
+      "segment": 1,
+      "count": 318,
+      "sha256": "9150e08018f8fb26f2fd201958866d7d87e1f6ea9d77d4ecc013d87a3f86b7a4"
+    },
+    {
+      "segment": 2,
+      "count": 318,
+      "sha256": "f47ecec04759d428cb133dad8acc705c72b055de73b5a56b211ed28ec9f44c85"
+    },
+    {
+      "segment": 3,
+      "count": 314,
+      "sha256": "76999e6c832ca8f7dd7f8efd78b53bc1ca155f023c35be3b750906a221ecebeb"
+    }
+  ],
+  "nativeRawSHA256": null,
+  "nativeStatus": "pending parent recording; no raw created or inspected for this family",
+  "newGameplayRuns": 0,
+  "newNativeExecutions": 0
+}

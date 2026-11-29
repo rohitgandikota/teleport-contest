@@ -1,0 +1,60 @@
+{
+  "start": "const {runSegment} = await import('./js/jsmain.js');",
+  "end": "\nfor (const [name, digest] of Object.entries(runtime))",
+  "originalBodySHA256": "dd68df41bb6dc4e84628c1b60758912f3d38b742606d125d03c2f2420cf0bf06",
+  "portableBodySHA256": "4f188c816744e92edb333c83b71bf2e9124421bc4188966469eb4a84d0b559e6",
+  "replacements": [
+    [
+      "await import('./js/",
+      "await import('../js/"
+    ],
+    [
+      "await import('./frozen/",
+      "await import('../frozen/"
+    ],
+    [
+      "await import('./tools/half-damage-reader-observe.mjs')",
+      "await import('./half-damage-reader-observe.mjs')"
+    ],
+    [
+      "const rows=[];",
+      "const rows=[], nativeResults=[];"
+    ],
+    [
+      "    const observed=await ordinary(part,true);",
+      "    const observed=await ordinary(part,true);\n    nativeResults.push(compareSegment(index,native.segments[index],observed.output));"
+    ],
+    [
+      "    save('case-'+index+'.json',row);\n    console.log(JSON.stringify({index,producerQualified:row.producerQualified,\n        passed:row.checks.filter(c=>c.pass).length,total:row.checks.length,\n        skipped:row.skipped.length,hashes:row.hashes}));",
+      ""
+    ]
+  ],
+  "assertionFunctionsUnchanged": [
+    "snapshot",
+    "safe",
+    "loadMatches",
+    "ordinary",
+    "analyze"
+  ],
+  "nativePreflightFunctions": [
+    "recordedInputs",
+    "statusWindows"
+  ],
+  "nativePreflightBodySHA256": "d4b49ea495f0bbb9bb3aca95d69faaa3ce36b4b31004c764d200570d1b5076e9",
+  "nativeComparator": {
+    "inlineSHA256": "e18fe226422a7835d812a1fd60d9c9999c2030744eae3512ebd1e23536dddeb6",
+    "changes": [
+      "remove module imports/export",
+      "rename local hash to nativeHash to preserve the original observer hash binding"
+    ]
+  },
+  "inputChanges": [],
+  "predicateChanges": [],
+  "liveBindingChanges": [],
+  "bookkeepingChanges": [
+    "current repository import paths",
+    "remove per-case file/log writes",
+    "compare the observed output with original C before plain/deferred runs",
+    "compact final report; optional exclusive-new report only"
+  ]
+}

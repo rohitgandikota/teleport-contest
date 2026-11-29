@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "beforeOriginalC": true,
+  "stepMeaning": "step0 precedes all keys; step k follows moves[k-1]. Screen ranges inclusive; each action is moves[before].",
+  "statusRows": [
+    22,
+    23
+  ],
+  "turnsAreDirectNativeObservations": false,
+  "turnAttribution": "World-turn labels are source-derived from the locked JS producer windows and C movement allocation. Original inputs do not enable time. No T: field or private C state is invented.",
+  "cleanupPrefix": "Eliminated 4 monsters.",
+  "forbiddenActionRNGCallers": [
+    "regen_hp",
+    "overexert_hp"
+  ],
+  "cases": [
+    {
+      "segment": 0,
+      "name": "turn-burden-heavy-moving",
+      "branch": "movement.turn-burden.heavy-moving",
+      "negative": false,
+      "burden": 3,
+      "burdenText": "Strained",
+      "setup": {
+        "step": 226,
+        "sourceDerivedTurn": 3,
+        "expectedHP": 12,
+        "expectedHPMax": 12
+      },
+      "expectedStrength": 25,
+      "expectedConstitution": 14,
+      "expectedHumanLevel": 1,
+      "phases": [
+        {
+          "index": 0,
+          "key": "l",
+          "before": 226,
+          "after": 241,
+          "statusStart": 227,
+          "statusEnd": 241,
+          "sourceDerivedTurns": [
+            3,
+            7
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "key": "h",
+          "before": 241,
+          "after": 256,
+          "statusStart": 242,
+          "statusEnd": 256,
+          "sourceDerivedTurns": [
+            7,
+            11
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "key": "l",
+          "before": 256,
+          "after": 271,
+          "statusStart": 257,
+          "statusEnd": 271,
+          "sourceDerivedTurns": [
+            11,
+            15
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "key": "h",
+          "before": 271,
+          "after": 286,
+          "statusStart": 272,
+          "statusEnd": 286,
+          "sourceDerivedTurns": [
+            15,
+            19
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        },
+        {
+          "index": 4,
+          "key": "l",
+          "before": 286,
+          "after": 301,
+          "statusStart": 287,
+          "statusEnd": 301,
+          "sourceDerivedTurns": [
+            19,
+            23
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 5,
+          "key": "h",
+          "before": 301,
+          "after": 316,
+          "statusStart": 302,
+          "statusEnd": 316,
+          "sourceDerivedTurns": [
+            23,
+            27
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        },
+        {
+          "index": 6,
+          "key": "l",
+          "before": 316,
+          "after": 331,
+          "statusStart": 317,
+          "statusEnd": 331,
+          "sourceDerivedTurns": [
+            27,
+            31
+          ],
+          "exertionTurns": [
+            30
+          ],
+          "expectedBeforeHP": 12,
+          "expectedHP": 11,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 7,
+          "key": "h",
+          "before": 331,
+          "after": 346,
+          "statusStart": 332,
+          "statusEnd": 346,
+          "sourceDerivedTurns": [
+            31,
+            35
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 11,
+          "expectedHP": 11,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        }
+      ],
+      "finalExpectedHP": 11,
+      "expectedTotalHPLoss": 1
+    },
+    {
+      "segment": 1,
+      "name": "turn-burden-strenuous-moving",
+      "branch": "movement.turn-burden.strenuous-moving",
+      "negative": false,
+      "burden": 4,
+      "burdenText": "Overtaxed",
+      "setup": {
+        "step": 258,
+        "sourceDerivedTurn": 3,
+        "expectedHP": 12,
+        "expectedHPMax": 12
+      },
+      "expectedStrength": 25,
+      "expectedConstitution": 14,
+      "expectedHumanLevel": 1,
+      "phases": [
+        {
+          "index": 0,
+          "key": "l",
+          "before": 258,
+          "after": 273,
+          "statusStart": 259,
+          "statusEnd": 273,
+          "sourceDerivedTurns": [
+            3,
+            9
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "key": "h",
+          "before": 273,
+          "after": 288,
+          "statusStart": 274,
+          "statusEnd": 288,
+          "sourceDerivedTurns": [
+            9,
+            15
+          ],
+          "exertionTurns": [
+            10
+          ],
+          "expectedBeforeHP": 12,
+          "expectedHP": 11,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "key": "l",
+          "before": 288,
+          "after": 303,
+          "statusStart": 289,
+          "statusEnd": 303,
+          "sourceDerivedTurns": [
+            15,
+            21
+          ],
+          "exertionTurns": [
+            20
+          ],
+          "expectedBeforeHP": 11,
+          "expectedHP": 10,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "key": "h",
+          "before": 303,
+          "after": 318,
+          "statusStart": 304,
+          "statusEnd": 318,
+          "sourceDerivedTurns": [
+            21,
+            27
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 10,
+          "expectedHP": 10,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        }
+      ],
+      "finalExpectedHP": 10,
+      "expectedTotalHPLoss": 2
+    },
+    {
+      "segment": 2,
+      "name": "turn-burden-strenuous-stationary",
+      "branch": "movement.turn-burden.strenuous-stationary",
+      "negative": true,
+      "burden": 4,
+      "burdenText": "Overtaxed",
+      "setup": {
+        "step": 258,
+        "sourceDerivedTurn": 3,
+        "expectedHP": 12,
+        "expectedHPMax": 12
+      },
+      "expectedStrength": 25,
+      "expectedConstitution": 14,
+      "expectedHumanLevel": 1,
+      "phases": [
+        {
+          "index": 0,
+          "key": ".",
+          "before": 258,
+          "after": 273,
+          "statusStart": 259,
+          "statusEnd": 273,
+          "sourceDerivedTurns": [
+            3,
+            9
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "key": ".",
+          "before": 273,
+          "after": 288,
+          "statusStart": 274,
+          "statusEnd": 288,
+          "sourceDerivedTurns": [
+            9,
+            15
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "key": ".",
+          "before": 288,
+          "after": 303,
+          "statusStart": 289,
+          "statusEnd": 303,
+          "sourceDerivedTurns": [
+            15,
+            21
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "key": ".",
+          "before": 303,
+          "after": 318,
+          "statusStart": 304,
+          "statusEnd": 318,
+          "sourceDerivedTurns": [
+            21,
+            27
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            0,
+            0
+          ]
+        }
+      ],
+      "finalExpectedHP": 12,
+      "expectedTotalHPLoss": 0
+    },
+    {
+      "segment": 3,
+      "name": "turn-burden-stressed-moving",
+      "branch": "movement.turn-burden.stressed-moving",
+      "negative": true,
+      "burden": 2,
+      "burdenText": "Stressed",
+      "setup": {
+        "step": 194,
+        "sourceDerivedTurn": 3,
+        "expectedHP": 12,
+        "expectedHPMax": 12
+      },
+      "expectedStrength": 25,
+      "expectedConstitution": 14,
+      "expectedHumanLevel": 1,
+      "phases": [
+        {
+          "index": 0,
+          "key": "l",
+          "before": 194,
+          "after": 209,
+          "statusStart": 195,
+          "statusEnd": 209,
+          "sourceDerivedTurns": [
+            3,
+            5
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "key": "h",
+          "before": 209,
+          "after": 224,
+          "statusStart": 210,
+          "statusEnd": 224,
+          "sourceDerivedTurns": [
+            5,
+            7
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "key": "l",
+          "before": 224,
+          "after": 239,
+          "statusStart": 225,
+          "statusEnd": 239,
+          "sourceDerivedTurns": [
+            7,
+            9
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "key": "h",
+          "before": 239,
+          "after": 254,
+          "statusStart": 240,
+          "statusEnd": 254,
+          "sourceDerivedTurns": [
+            9,
+            11
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        },
+        {
+          "index": 4,
+          "key": "l",
+          "before": 254,
+          "after": 269,
+          "statusStart": 255,
+          "statusEnd": 269,
+          "sourceDerivedTurns": [
+            11,
+            13
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 5,
+          "key": "h",
+          "before": 269,
+          "after": 284,
+          "statusStart": 270,
+          "statusEnd": 284,
+          "sourceDerivedTurns": [
+            13,
+            15
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        },
+        {
+          "index": 6,
+          "key": "l",
+          "before": 284,
+          "after": 299,
+          "statusStart": 285,
+          "statusEnd": 299,
+          "sourceDerivedTurns": [
+            15,
+            17
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 7,
+          "key": "h",
+          "before": 299,
+          "after": 314,
+          "statusStart": 300,
+          "statusEnd": 314,
+          "sourceDerivedTurns": [
+            17,
+            19
+          ],
+          "exertionTurns": [],
+          "expectedBeforeHP": 12,
+          "expectedHP": 12,
+          "expectedHPMax": 12,
+          "expectedDisplacement": [
+            -1,
+            0
+          ]
+        }
+      ],
+      "finalExpectedHP": 12,
+      "expectedTotalHPLoss": 0
+    }
+  ],
+  "limits": [
+    "No original C recording exists in this packet; predictions await the parent recording.",
+    "No prayer, natural-Pw, polymorph, fainting or changing-burden ordinary coverage.",
+    "Native status verifies visible HP and burden, not internal wc, saved burden, inventory weights or unprinted turn numbers."
+  ]
+}

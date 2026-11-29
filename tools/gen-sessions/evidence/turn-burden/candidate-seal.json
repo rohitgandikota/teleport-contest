@@ -1,0 +1,11 @@
+{
+  "manifestSHA256": "861192cda49f956d81ccd2d8dd0126e2c9921461166cfc78de91d1c9b506af42",
+  "members": 18,
+  "source": "184/184",
+  "native": "4/4",
+  "fullNegativeOrdinaryNativeRowsEqual": [
+    2,
+    3
+  ],
+  "negativeHashFileByteEqual": true
+}

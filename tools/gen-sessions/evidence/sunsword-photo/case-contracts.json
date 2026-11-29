@@ -1,0 +1,53 @@
+[
+  {
+    "index": 0,
+    "name": "sunsword-visible-jelly-no-photo",
+    "caseSHA256": "ac993eeeefc50412d31de34c1f69f562b2ba0fdc14e2d00882fa595ab690c0dd",
+    "statesSHA256": "fc9bed2577a3d7b155871faac89aad42024d61aa943d9668959ce1967d1f85b7",
+    "hashes": {
+      "screens": "97ee23c50fcaa99a638e797fa2936706dd5deb0fbe4f4217167c5a04c968dbd1",
+      "cursors": "5454e5eac0da4272298a6141fa811682e908175f72a969e63061ae9452a1a993",
+      "calls": "e3edd1d6ffa3960fc58d01469acc83a85e3f22e484a0e1d96c5ece10cb27edde",
+      "slices": "ac5514c4c1c181a5a1f0337265e459bd41ee907467dcc49a5b65b3cb92e0e0c5",
+      "frames": "d8631e46156e5900cefe3612d3f1dcb81acbdabba31b1d0644caa554f595ab0c"
+    },
+    "negative": false,
+    "sourceCaseSHA256": "dade5bda5ae68c7fc591909fffe2065b112730803a780d3a31ba8091db1f59b7",
+    "candidateCaseSHA256": "ac993eeeefc50412d31de34c1f69f562b2ba0fdc14e2d00882fa595ab690c0dd",
+    "checks": 135
+  },
+  {
+    "index": 1,
+    "name": "camera-visible-jelly-photo-control",
+    "caseSHA256": "96ac695d69538522c3bb9ed803414d16dd3a0d0c1f32468d719683a003452ffd",
+    "statesSHA256": "507155f67c5f2582c526a71c7b6c3d642e820a0ea3d97ddc727908308bbd3d90",
+    "hashes": {
+      "screens": "fb8033c298a032d6cf81ee95a6daedb7ea6669397c6aa927cdcb19673b9f54f7",
+      "cursors": "803b9891e47a30bec042ccc35d95962fa9d15e0dde77c41eb3efdd3d0446f1c6",
+      "calls": "9ac26259c0d229a8f05b3ba71b945e46ed1cc69bc6baedd6306d3a09f0ac4a1d",
+      "slices": "8ee2ea29c34fdf241512717aa06b85bdd079ea170b41706a82ffa113482b1c5f",
+      "frames": "649eea937c26ea44ef4d428804402260003e4a8dbc5e82281b245a982a522a46"
+    },
+    "negative": true,
+    "sourceCaseSHA256": "96ac695d69538522c3bb9ed803414d16dd3a0d0c1f32468d719683a003452ffd",
+    "candidateCaseSHA256": "96ac695d69538522c3bb9ed803414d16dd3a0d0c1f32468d719683a003452ffd",
+    "checks": 126
+  },
+  {
+    "index": 2,
+    "name": "sunsword-direction-cancel-control",
+    "caseSHA256": "6a9ab12a909f9f7bf7c3b6063087311af0a56b7af70ff4017edfb7b03dc9674e",
+    "statesSHA256": "b12514523a8bcc64f37bdb52fea4fab7edff6e5c9ca68e88dad45ec502dde7cd",
+    "hashes": {
+      "screens": "249e3bdd3e9c2238c84ab4ed17b3329e6f264ee79908029e44521307a6595222",
+      "cursors": "5454e5eac0da4272298a6141fa811682e908175f72a969e63061ae9452a1a993",
+      "calls": "28054a5036d25b01afee8fb4cb003ed24389bd734191557269a5c56359c76d37",
+      "slices": "5e14a5e952045546f2394bdc273689d900fcc02feb83b9b823c11dacd807cd09",
+      "frames": "a1c280f44392eda85702a21ee25cfd1d95865dbf426a001d572031962142b08c"
+    },
+    "negative": true,
+    "sourceCaseSHA256": "6a9ab12a909f9f7bf7c3b6063087311af0a56b7af70ff4017edfb7b03dc9674e",
+    "candidateCaseSHA256": "6a9ab12a909f9f7bf7c3b6063087311af0a56b7af70ff4017edfb7b03dc9674e",
+    "checks": 142
+  }
+]

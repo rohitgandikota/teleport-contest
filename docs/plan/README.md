@@ -52,11 +52,13 @@ Commit `297abcf9` is pushed, with all1,259 tested files verified.
 Cleric blindness selection now passes95 checks and all three C cases in both
 the isolated and combined candidates, versus two native cases before. All969
 maintained recordings, six related gates and45 strict workers pass. The
-installed gate reproduces the verified report. Its58 reviewed paths are ready
-for publication. Original C also confirms that Sunsword flashes must not grant
+installed gate reproduces the verified report. Commit `a0dbf39d` is pushed,
+with all1,260 tested files verified. Original C also confirms that Sunsword flashes must not grant
 photograph credit. The isolated fix and composition pass403 checks and all
-three C cases; full regression follows the cleric checkpoint. Source review
-is now tracing missing weapon-skill slot updates during level changes.
+three C cases. All970 recordings, six related gates and45 strict workers pass.
+The fresh installed gate reproduces all403 checks and every native comparison.
+Its59 reviewed paths are ready for publication. Four real keyboard cases now
+qualify the missing weapon-skill slot updates; original C confirmation is next.
 See STATUS for exact evidence and limits.
 
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the

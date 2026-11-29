@@ -1,0 +1,806 @@
+{
+  "beforeOriginalC": true,
+  "nativeObserved": false,
+  "statusRows": [
+    22,
+    23
+  ],
+  "menu": {
+    "first": 52,
+    "last": 86,
+    "menuFirst": 65,
+    "menuLast": 79,
+    "toggleStep": 80,
+    "requiredMenuText": [
+      "Booleans (selecting will toggle value):",
+      "Search for:",
+      "debug_mongen"
+    ],
+    "toggleText": "'debug_mongen' option toggled on."
+  },
+  "hiddenFeedback": [
+    "You are blasted by",
+    "You feel drained"
+  ],
+  "flashFeedback": [
+    "The flash of light shines on the blue jelly.",
+    "The blue jelly is illuminated."
+  ],
+  "directionPrompt": "In what direction?",
+  "cancelFeedback": "Never mind.",
+  "privateStateClaims": false,
+  "cases": [
+    {
+      "segment": 0,
+      "name": "sunsword-visible-jelly-no-photo",
+      "branch": "artifact.blinding-ray.sunsword-no-photo",
+      "negative": false,
+      "setupStep": 276,
+      "entryStep": 312,
+      "endStep": 696,
+      "expectedLevel": 30,
+      "initialXP": 100000000,
+      "finalXP": 100000000,
+      "photoXP": 0,
+      "requiredTargetHitPhases": 1,
+      "requireCancellation": false,
+      "phases": [
+        {
+          "index": 0,
+          "direction": "h",
+          "actionBefore": 344,
+          "directionPrompt": 353,
+          "directionConsumed": 354,
+          "after": 360,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 312,
+              "after": 320
+            },
+            {
+              "letter": "c",
+              "before": 320,
+              "after": 328
+            },
+            {
+              "letter": "c",
+              "before": 328,
+              "after": 336
+            },
+            {
+              "letter": "c",
+              "before": 336,
+              "after": 344
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "direction": "y",
+          "actionBefore": 392,
+          "directionPrompt": 401,
+          "directionConsumed": 402,
+          "after": 408,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 360,
+              "after": 368
+            },
+            {
+              "letter": "c",
+              "before": 368,
+              "after": 376
+            },
+            {
+              "letter": "c",
+              "before": 376,
+              "after": 384
+            },
+            {
+              "letter": "c",
+              "before": 384,
+              "after": 392
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "direction": "k",
+          "actionBefore": 440,
+          "directionPrompt": 449,
+          "directionConsumed": 450,
+          "after": 456,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 408,
+              "after": 416
+            },
+            {
+              "letter": "c",
+              "before": 416,
+              "after": 424
+            },
+            {
+              "letter": "c",
+              "before": 424,
+              "after": 432
+            },
+            {
+              "letter": "c",
+              "before": 432,
+              "after": 440
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "direction": "u",
+          "actionBefore": 488,
+          "directionPrompt": 497,
+          "directionConsumed": 498,
+          "after": 504,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 456,
+              "after": 464
+            },
+            {
+              "letter": "c",
+              "before": 464,
+              "after": 472
+            },
+            {
+              "letter": "c",
+              "before": 472,
+              "after": 480
+            },
+            {
+              "letter": "c",
+              "before": 480,
+              "after": 488
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "direction": "l",
+          "actionBefore": 536,
+          "directionPrompt": 545,
+          "directionConsumed": 546,
+          "after": 552,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 504,
+              "after": 512
+            },
+            {
+              "letter": "c",
+              "before": 512,
+              "after": 520
+            },
+            {
+              "letter": "c",
+              "before": 520,
+              "after": 528
+            },
+            {
+              "letter": "c",
+              "before": 528,
+              "after": 536
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "direction": "n",
+          "actionBefore": 584,
+          "directionPrompt": 593,
+          "directionConsumed": 594,
+          "after": 600,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 552,
+              "after": 560
+            },
+            {
+              "letter": "c",
+              "before": 560,
+              "after": 568
+            },
+            {
+              "letter": "c",
+              "before": 568,
+              "after": 576
+            },
+            {
+              "letter": "c",
+              "before": 576,
+              "after": 584
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "direction": "j",
+          "actionBefore": 632,
+          "directionPrompt": 641,
+          "directionConsumed": 642,
+          "after": 648,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 600,
+              "after": 608
+            },
+            {
+              "letter": "c",
+              "before": 608,
+              "after": 616
+            },
+            {
+              "letter": "c",
+              "before": 616,
+              "after": 624
+            },
+            {
+              "letter": "c",
+              "before": 624,
+              "after": 632
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "direction": "b",
+          "actionBefore": 680,
+          "directionPrompt": 689,
+          "directionConsumed": 690,
+          "after": 696,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 648,
+              "after": 656
+            },
+            {
+              "letter": "c",
+              "before": 656,
+              "after": 664
+            },
+            {
+              "letter": "c",
+              "before": 664,
+              "after": 672
+            },
+            {
+              "letter": "c",
+              "before": 672,
+              "after": 680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": 1,
+      "name": "camera-visible-jelly-photo-control",
+      "branch": "artifact.blinding-ray.camera-photo-control",
+      "negative": true,
+      "setupStep": 276,
+      "entryStep": 312,
+      "endStep": 640,
+      "expectedLevel": 30,
+      "initialXP": 100000000,
+      "finalXP": 100000049,
+      "photoXP": 49,
+      "requiredTargetHitPhases": 1,
+      "requireCancellation": false,
+      "phases": [
+        {
+          "index": 0,
+          "direction": "h",
+          "actionBefore": 344,
+          "directionPrompt": 346,
+          "directionConsumed": 347,
+          "after": 353,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 312,
+              "after": 320
+            },
+            {
+              "letter": "c",
+              "before": 320,
+              "after": 328
+            },
+            {
+              "letter": "c",
+              "before": 328,
+              "after": 336
+            },
+            {
+              "letter": "c",
+              "before": 336,
+              "after": 344
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "direction": "y",
+          "actionBefore": 385,
+          "directionPrompt": 387,
+          "directionConsumed": 388,
+          "after": 394,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 353,
+              "after": 361
+            },
+            {
+              "letter": "c",
+              "before": 361,
+              "after": 369
+            },
+            {
+              "letter": "c",
+              "before": 369,
+              "after": 377
+            },
+            {
+              "letter": "c",
+              "before": 377,
+              "after": 385
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "direction": "k",
+          "actionBefore": 426,
+          "directionPrompt": 428,
+          "directionConsumed": 429,
+          "after": 435,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 394,
+              "after": 402
+            },
+            {
+              "letter": "c",
+              "before": 402,
+              "after": 410
+            },
+            {
+              "letter": "c",
+              "before": 410,
+              "after": 418
+            },
+            {
+              "letter": "c",
+              "before": 418,
+              "after": 426
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "direction": "u",
+          "actionBefore": 467,
+          "directionPrompt": 469,
+          "directionConsumed": 470,
+          "after": 476,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 435,
+              "after": 443
+            },
+            {
+              "letter": "c",
+              "before": 443,
+              "after": 451
+            },
+            {
+              "letter": "c",
+              "before": 451,
+              "after": 459
+            },
+            {
+              "letter": "c",
+              "before": 459,
+              "after": 467
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "direction": "l",
+          "actionBefore": 508,
+          "directionPrompt": 510,
+          "directionConsumed": 511,
+          "after": 517,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 476,
+              "after": 484
+            },
+            {
+              "letter": "c",
+              "before": 484,
+              "after": 492
+            },
+            {
+              "letter": "c",
+              "before": 492,
+              "after": 500
+            },
+            {
+              "letter": "c",
+              "before": 500,
+              "after": 508
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "direction": "n",
+          "actionBefore": 549,
+          "directionPrompt": 551,
+          "directionConsumed": 552,
+          "after": 558,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 517,
+              "after": 525
+            },
+            {
+              "letter": "c",
+              "before": 525,
+              "after": 533
+            },
+            {
+              "letter": "c",
+              "before": 533,
+              "after": 541
+            },
+            {
+              "letter": "c",
+              "before": 541,
+              "after": 549
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "direction": "j",
+          "actionBefore": 590,
+          "directionPrompt": 592,
+          "directionConsumed": 593,
+          "after": 599,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 558,
+              "after": 566
+            },
+            {
+              "letter": "c",
+              "before": 566,
+              "after": 574
+            },
+            {
+              "letter": "c",
+              "before": 574,
+              "after": 582
+            },
+            {
+              "letter": "c",
+              "before": 582,
+              "after": 590
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "direction": "b",
+          "actionBefore": 631,
+          "directionPrompt": 633,
+          "directionConsumed": 634,
+          "after": 640,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 599,
+              "after": 607
+            },
+            {
+              "letter": "c",
+              "before": 607,
+              "after": 615
+            },
+            {
+              "letter": "c",
+              "before": 615,
+              "after": 623
+            },
+            {
+              "letter": "c",
+              "before": 623,
+              "after": 631
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "segment": 2,
+      "name": "sunsword-direction-cancel-control",
+      "branch": "artifact.blinding-ray.direction-cancel",
+      "negative": true,
+      "setupStep": 276,
+      "entryStep": 312,
+      "endStep": 696,
+      "expectedLevel": 30,
+      "initialXP": 100000000,
+      "finalXP": 100000000,
+      "photoXP": 0,
+      "requiredTargetHitPhases": 0,
+      "requireCancellation": true,
+      "phases": [
+        {
+          "index": 0,
+          "direction": null,
+          "actionBefore": 344,
+          "directionPrompt": 353,
+          "directionConsumed": 354,
+          "after": 360,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 312,
+              "after": 320
+            },
+            {
+              "letter": "c",
+              "before": 320,
+              "after": 328
+            },
+            {
+              "letter": "c",
+              "before": 328,
+              "after": 336
+            },
+            {
+              "letter": "c",
+              "before": 336,
+              "after": 344
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "direction": null,
+          "actionBefore": 392,
+          "directionPrompt": 401,
+          "directionConsumed": 402,
+          "after": 408,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 360,
+              "after": 368
+            },
+            {
+              "letter": "c",
+              "before": 368,
+              "after": 376
+            },
+            {
+              "letter": "c",
+              "before": 376,
+              "after": 384
+            },
+            {
+              "letter": "c",
+              "before": 384,
+              "after": 392
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "direction": null,
+          "actionBefore": 440,
+          "directionPrompt": 449,
+          "directionConsumed": 450,
+          "after": 456,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 408,
+              "after": 416
+            },
+            {
+              "letter": "c",
+              "before": 416,
+              "after": 424
+            },
+            {
+              "letter": "c",
+              "before": 424,
+              "after": 432
+            },
+            {
+              "letter": "c",
+              "before": 432,
+              "after": 440
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "direction": null,
+          "actionBefore": 488,
+          "directionPrompt": 497,
+          "directionConsumed": 498,
+          "after": 504,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 456,
+              "after": 464
+            },
+            {
+              "letter": "c",
+              "before": 464,
+              "after": 472
+            },
+            {
+              "letter": "c",
+              "before": 472,
+              "after": 480
+            },
+            {
+              "letter": "c",
+              "before": 480,
+              "after": 488
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "direction": null,
+          "actionBefore": 536,
+          "directionPrompt": 545,
+          "directionConsumed": 546,
+          "after": 552,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 504,
+              "after": 512
+            },
+            {
+              "letter": "c",
+              "before": 512,
+              "after": 520
+            },
+            {
+              "letter": "c",
+              "before": 520,
+              "after": 528
+            },
+            {
+              "letter": "c",
+              "before": 528,
+              "after": 536
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "direction": null,
+          "actionBefore": 584,
+          "directionPrompt": 593,
+          "directionConsumed": 594,
+          "after": 600,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 552,
+              "after": 560
+            },
+            {
+              "letter": "c",
+              "before": 560,
+              "after": 568
+            },
+            {
+              "letter": "c",
+              "before": 568,
+              "after": 576
+            },
+            {
+              "letter": "c",
+              "before": 576,
+              "after": 584
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "direction": null,
+          "actionBefore": 632,
+          "directionPrompt": 641,
+          "directionConsumed": 642,
+          "after": 648,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 600,
+              "after": 608
+            },
+            {
+              "letter": "c",
+              "before": 608,
+              "after": 616
+            },
+            {
+              "letter": "c",
+              "before": 616,
+              "after": 624
+            },
+            {
+              "letter": "c",
+              "before": 624,
+              "after": 632
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "direction": null,
+          "actionBefore": 680,
+          "directionPrompt": 689,
+          "directionConsumed": 690,
+          "after": 696,
+          "quaffs": [
+            {
+              "letter": "d",
+              "before": 648,
+              "after": 656
+            },
+            {
+              "letter": "c",
+              "before": 656,
+              "after": 664
+            },
+            {
+              "letter": "c",
+              "before": 664,
+              "after": 672
+            },
+            {
+              "letter": "c",
+              "before": 672,
+              "after": 680
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "meaning": "Fixed eight input windows, not a prescribed first-hit direction. Require exactly one target-hit phase for each ray family and cancellation in every cancel phase. C-owned camera XP transitions only after actual flash feedback; Sunsword/cancel XP never changes. Private photo/discovery/score counters remain source-probe evidence."
+}

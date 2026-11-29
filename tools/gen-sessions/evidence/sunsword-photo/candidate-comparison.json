@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "case1 complete ordinary row byte exact",
+      "pass_": true
+    },
+    {
+      "name": "case1 complete native result exact",
+      "pass_": true
+    },
+    {
+      "name": "case1 all5 original stream hashes fixed",
+      "pass_": true
+    },
+    {
+      "name": "case2 complete ordinary row byte exact",
+      "pass_": true
+    },
+    {
+      "name": "case2 complete native result exact",
+      "pass_": true
+    },
+    {
+      "name": "case2 all5 original stream hashes fixed",
+      "pass_": true
+    },
+    {
+      "name": "all10 original negative hashes exact",
+      "pass_": true
+    },
+    {
+      "name": "all403 source checks pass",
+      "pass_": true
+    },
+    {
+      "name": "native3 exact",
+      "pass_": true
+    },
+    {
+      "name": "case0 native replay raw hashes equal fresh ordinary",
+      "pass_": true
+    },
+    {
+      "name": "case0 all5 observed/plain/deferred hashes equal",
+      "pass_": true
+    },
+    {
+      "name": "case1 native replay raw hashes equal fresh ordinary",
+      "pass_": true
+    },
+    {
+      "name": "case1 all5 observed/plain/deferred hashes equal",
+      "pass_": true
+    },
+    {
+      "name": "case2 native replay raw hashes equal fresh ordinary",
+      "pass_": true
+    },
+    {
+      "name": "case2 all5 observed/plain/deferred hashes equal",
+      "pass_": true
+    },
+    {
+      "name": "positive call/slice/cursor hashes fixed",
+      "pass_": true
+    },
+    {
+      "name": "positive screen and frame hashes changed",
+      "pass_": true
+    },
+    {
+      "name": "all C raw hashes unchanged",
+      "pass_": true
+    },
+    {
+      "name": "same counts for all boundaries/calls/frames",
+      "pass_": true
+    }
+  ],
+  "sourceBefore": [
+    399,
+    403
+  ],
+  "sourceAfter": [
+    403,
+    403
+  ],
+  "nativeBefore": [
+    false,
+    true,
+    true
+  ],
+  "nativeAfter": [
+    true,
+    true,
+    true
+  ],
+  "wholeOrdinaryControlSHA256": {
+    "1": "96ac695d69538522c3bb9ed803414d16dd3a0d0c1f32468d719683a003452ffd",
+    "2": "6a9ab12a909f9f7bf7c3b6063087311af0a56b7af70ff4017edfb7b03dc9674e"
+  },
+  "baselineNativeSHA256": "34a4e49b9ea085cad2a2ba89ce7a65d42aaf2fbb58dffce09ced0d80ec297212",
+  "candidateNativeSHA256": "e2be14da0d463f819f86b84331342f79e92ccb4d48d5b1cbf1e8475a9efe528f",
+  "sourceChecksSHA256": "23c7abb795585c65f4d36d5a8e646f9da303c2749f52a33b6db5eb82b8b13a62",
+  "candidateChecksSHA256": "ee48871d3c0b15196d823be8ecfc4f2e9a5641a5d8913829442e11564de3cc4f",
+  "negativeHashesSHA256": "d6b652f9f67526d9b6b78eb18a760a3ef14f9a411448cd6bf72e94bcb88b5775",
+  "originalRawSHA256": "250878eeee15a52cc9a2e9c1cce4188c24a9434d7a2309a4d79e14cdb754b1ed",
+  "noOutputTransformsOrInputChanges": true,
+  "cleanupChanged": false
+}

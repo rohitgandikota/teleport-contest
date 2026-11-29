@@ -1,0 +1,56 @@
+{
+  "beforeGameplay": true,
+  "lockedUTC": "2026-11-29T07:31:41.805206+00:00",
+  "probeSHA256": "739363c44c80e8b091a1b73f1ff9ecef08322cf02c1958ba1f02224482480c04",
+  "previousProbeSHA256": "63387d282fc0af5a3dc24952f36d5f0a69f7e75510e27af30a20829bea3cbcf4",
+  "allPreviousBlocksExact": true,
+  "originalProducerPredicatesUnchanged": true,
+  "scoreAndDiscoveryProofUnchanged": true,
+  "blocks": {
+    "observer": {
+      "start": "// BEGIN LOCKED PASSIVE OBSERVER\n",
+      "end": "// END LOCKED PASSIVE OBSERVER",
+      "sha256": "10cf0780e3bade4f432786b37b7e2d36eba3abaa3a1f42f8ce70541cb06bf07a",
+      "bytes": 3064,
+      "unchangedFromPrevious": true
+    },
+    "originalAssertions": {
+      "start": "// BEGIN LOCKED ASSERTIONS\n",
+      "end": "// END LOCKED ASSERTIONS",
+      "sha256": "87f58c03b5fa0e7c83cccc73ee8f40b04908654feffe12c932f83d8a753f4361",
+      "bytes": 8717,
+      "unchangedFromPrevious": true
+    },
+    "messagePrerequisites": {
+      "start": "// BEGIN LOCKED MESSAGE PREREQUISITES\n",
+      "end": "// END LOCKED MESSAGE PREREQUISITES",
+      "sha256": "54a0c78454734980434113c222540aba6d1736c89045c5bd35b3539245ee5008",
+      "bytes": 3229,
+      "unchangedFromPrevious": true
+    },
+    "generationObservations": {
+      "start": "// BEGIN LOCKED GENERATION OBSERVATIONS\n",
+      "end": "// END LOCKED GENERATION OBSERVATIONS",
+      "sha256": "ccd213e42c6079eb1b8885935569fdcf236eb69372f2e97245b98b3d75668877",
+      "bytes": 393,
+      "unchangedFromPrevious": false
+    },
+    "menuPrerequisites": {
+      "start": "// BEGIN LOCKED MENU PREREQUISITES\n",
+      "end": "// END LOCKED MENU PREREQUISITES",
+      "sha256": "e1d6baf6137f4f760e6451c4b2638ec68863001942c0f49b6c808da137680e10",
+      "bytes": 2752,
+      "unchangedFromPrevious": false
+    }
+  },
+  "previousChecks": 388,
+  "addedMenuChecks": 15,
+  "predictedTotalChecks": 403,
+  "preselectedNegativeIndexes": [
+    1,
+    2
+  ],
+  "observerAddition": "Passive local snapshot wrapper only; actual flags, no helper calls or game mutation",
+  "runtimeEdits": 0,
+  "nativeExecutions": 0
+}

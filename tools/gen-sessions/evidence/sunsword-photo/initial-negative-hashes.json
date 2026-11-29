@@ -1,0 +1,24 @@
+[
+  {
+    "index": 1,
+    "name": "camera-visible-jelly-photo-control",
+    "hashes": {
+      "screens": "523dffbea5934cd594d30a02b8772135a4b9ebf1981fbbc32f6e024300759d8d",
+      "cursors": "6757d45af302715d7b8b00dd4ebca1254bf80c4b14101844e3f066d1133fb339",
+      "calls": "9ac26259c0d229a8f05b3ba71b945e46ed1cc69bc6baedd6306d3a09f0ac4a1d",
+      "slices": "ea29e160dea31e4008f37edafa4b3bbc334105a57df2eef162ea4f22f2e5b16b",
+      "frames": "34d3151c5f27907c431badfa5a6f040215788d42e60d596ba2d2cf301929e992"
+    }
+  },
+  {
+    "index": 2,
+    "name": "sunsword-direction-cancel-control",
+    "hashes": {
+      "screens": "ab6e992db4fb0d684892016ac31245b328f8f4a464b9434c2790faa9fca67940",
+      "cursors": "4004479168d665dacb3f6ff4a1f003480e4dced8d421ea4c2ea14a3fc3907b7d",
+      "calls": "28054a5036d25b01afee8fb4cb003ed24389bd734191557269a5c56359c76d37",
+      "slices": "65eaa1a557d5d111826984e629adac271bf6c37bc74745d48b9efe6a91e84175",
+      "frames": "92501fc317732336e1d0c7c7eac4df9fdc23da8cd92b48ef453414440991dd9d"
+    }
+  }
+]

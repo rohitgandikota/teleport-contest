@@ -1,0 +1,86 @@
+{
+  "cases": 3,
+  "qualifiedCases": 2,
+  "producer": {
+    "passed": 328,
+    "total": 329
+  },
+  "source": {
+    "passed": 17,
+    "total": 21
+  },
+  "neutrality": {
+    "passed": 6,
+    "total": 6
+  },
+  "prerequisite": {
+    "passed": 32,
+    "total": 32
+  },
+  "passed": 383,
+  "total": 388,
+  "failures": [
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "sole target remains alive stationary visible and peaceful",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "C non-camera does not photograph",
+      "pass": false,
+      "detail": {
+        "actual": 1,
+        "expected": 0,
+        "producerQualified": false
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "C photograph counter",
+      "pass": false,
+      "detail": {
+        "actual": 1,
+        "expected": 0,
+        "producerQualified": false
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "C experience delta",
+      "pass": false,
+      "detail": {
+        "actual": 49,
+        "expected": 0,
+        "producerQualified": false
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "C score delta",
+      "pass": false,
+      "detail": {
+        "actual": 216,
+        "expected": 20,
+        "producerQualified": false
+      }
+    }
+  ],
+  "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+  "originalAssertionBodyUnchanged": true,
+  "gameplayBatches": 1,
+  "observedPlainDeferredRuns": 9,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0,
+  "negativeIndexes": [
+    1,
+    2
+  ],
+  "negativeHashes": 10,
+  "sourceClaimsRequireQualifiedProducer": true
+}

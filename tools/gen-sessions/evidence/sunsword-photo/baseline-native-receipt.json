@@ -1,0 +1,15 @@
+{
+  "command": [
+    "node",
+    "--max-old-space-size=512",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    ".cache/restart-20261122/sunsword-photo-native-batch.mjs",
+    ".cache/restart-20261122/sunsword-photo-menu-source",
+    ".cache/restart-20261122/sunsword-photo-native-baseline.json",
+    "baseline"
+  ],
+  "exit": 1,
+  "seconds": 1.714,
+  "logSHA256": "3335732be08c6716dc6666fa7709e6e7ab4e00eef636a7f5f19b06138723938b"
+}

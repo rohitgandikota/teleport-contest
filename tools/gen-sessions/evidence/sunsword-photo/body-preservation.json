@@ -1,0 +1,18 @@
+{
+  "ordinaryStart": "const object=o=>",
+  "ordinaryEnd": "// END LOCKED MENU PREREQUISITES",
+  "ordinarySHA256": "7df83a99179aafb559bb0d5a98352ced25c7192079529ec16b20e793b09e5111",
+  "ordinaryFileSHA256": "739363c44c80e8b091a1b73f1ff9ecef08322cf02c1958ba1f02224482480c04",
+  "all403BodyChecksUnchanged": true,
+  "nativePreflightSHA256": "47e5926cf60b3a05f37c3156ea8ecbf8358ff7bf950ec9fe41484ccae92341c0",
+  "nativePreflightOriginSHA256": "8cd063f5d1e45a030a28d1de0ba5f5d01ba824f91fcc7607f150853faa74f1e5",
+  "nativeComparatorSHA256": "c2594f3b2edef67e870332e16184edb09a0449541752feb75b8bfc94dbc1f960",
+  "nativeComparatorOrigin": ".cache/restart-20261122/wizard-intervention-native-baseline/compare-native.mjs",
+  "nativeComparatorOriginSHA256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+  "bookkeepingOnly": [
+    "relative current installed game imports",
+    "read-only optional report instead of per-case writes",
+    "compare fresh plain output to C without extra replay"
+  ],
+  "freshGameplayValidation": "not run; parent requested no extra replays; static and recorded-data proof only"
+}

@@ -1,0 +1,303 @@
+{
+  "beforeGameplay": true,
+  "previousCaseSHA256": "fd3ee40940c7544360d2ff1675091ce1c32bc7941512e01a3de3a15afd792d45",
+  "previousFailedCheck": [
+    {
+      "kind": "producer",
+      "name": "sole target remains alive stationary visible and peaceful",
+      "pass": false
+    }
+  ],
+  "states": [
+    {
+      "step": 655,
+      "turn": 41,
+      "xy": [
+        52,
+        13
+      ],
+      "level": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "monsters": [
+        {
+          "id": 58,
+          "species": 56,
+          "xy": [
+            52,
+            12
+          ],
+          "hp": 24,
+          "hpmax": 24,
+          "level": 6,
+          "sleeping": true,
+          "peaceful": true,
+          "tame": false,
+          "invisible": false,
+          "hidden": false,
+          "buried": false,
+          "appearance": 0,
+          "wormno": 0,
+          "mtemplit": 0,
+          "occupancy": 58,
+          "viz": 3,
+          "lit": true,
+          "inventory": [],
+          "data": {
+            "ac": 8,
+            "speed": 0,
+            "mflags1": 130052,
+            "attacks": [
+              [
+                0,
+                3,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "step": 662,
+      "turn": 42,
+      "xy": [
+        52,
+        13
+      ],
+      "level": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "monsters": [
+        {
+          "id": 59,
+          "species": 265,
+          "xy": [
+            68,
+            7
+          ],
+          "hp": 21,
+          "hpmax": 21,
+          "level": 6,
+          "sleeping": false,
+          "peaceful": false,
+          "tame": false,
+          "invisible": false,
+          "hidden": false,
+          "buried": false,
+          "appearance": 0,
+          "wormno": 0,
+          "mtemplit": 0,
+          "occupancy": 59,
+          "viz": 0,
+          "lit": false,
+          "inventory": [
+            {
+              "o_id": 63,
+              "otyp": 35,
+              "oartifact": null,
+              "invlet": null,
+              "quan": 1,
+              "spe": 0,
+              "blessed": 0,
+              "cursed": 0,
+              "age": 41,
+              "ox": null,
+              "oy": null,
+              "owornmask": null,
+              "where": 4,
+              "owt": 10,
+              "dknown": 0,
+              "known": 0
+            },
+            {
+              "o_id": 62,
+              "otyp": 169,
+              "oartifact": null,
+              "invlet": null,
+              "quan": 1,
+              "spe": 0,
+              "blessed": 0,
+              "cursed": 0,
+              "age": 41,
+              "ox": null,
+              "oy": null,
+              "owornmask": 32,
+              "where": 4,
+              "owt": 15,
+              "dknown": 1,
+              "known": 0
+            },
+            {
+              "o_id": 60,
+              "otyp": 139,
+              "oartifact": null,
+              "invlet": null,
+              "quan": 1,
+              "spe": 0,
+              "blessed": 0,
+              "cursed": 0,
+              "age": 41,
+              "ox": null,
+              "oy": null,
+              "owornmask": 2,
+              "where": 4,
+              "owt": 10,
+              "dknown": 1,
+              "known": 0
+            }
+          ],
+          "data": {
+            "ac": 10,
+            "speed": 12,
+            "mflags1": 1627521024,
+            "attacks": [
+              [
+                254,
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "id": 58,
+          "species": 56,
+          "xy": [
+            52,
+            12
+          ],
+          "hp": 24,
+          "hpmax": 24,
+          "level": 6,
+          "sleeping": true,
+          "peaceful": true,
+          "tame": false,
+          "invisible": false,
+          "hidden": false,
+          "buried": false,
+          "appearance": 0,
+          "wormno": 0,
+          "mtemplit": 0,
+          "occupancy": 58,
+          "viz": 3,
+          "lit": true,
+          "inventory": [],
+          "data": {
+            "ac": 8,
+            "speed": 0,
+            "mflags1": 130052,
+            "attacks": [
+              [
+                0,
+                3,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sourceConclusion": "Ordinary allmain random generation is the source-backed explanation for new distant woodland elf on final world turn. No replayed or saved triggering RNG draw or stack is claimed.",
+  "limits": [
+    "Old observer did not record debug_mongen or the individual generation RNG call.",
+    "Source macro guard, not seed or outcome search, motivates actual options menu suppression."
+  ],
+  "originalCheckNotWeakened": true
+}

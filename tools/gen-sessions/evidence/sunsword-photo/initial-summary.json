@@ -1,0 +1,143 @@
+{
+  "cases": 3,
+  "qualifiedCases": 1,
+  "producer": {
+    "passed": 316,
+    "total": 329
+  },
+  "source": {
+    "passed": 18,
+    "total": 21
+  },
+  "neutrality": {
+    "passed": 6,
+    "total": 6
+  },
+  "passed": 340,
+  "total": 356,
+  "failures": [
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase1 actual direction prompt",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase1 actual artifact cost before direction",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase1 action time and camera charge",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase2 actual direction prompt",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase2 action time and camera charge",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase2 independently proved target hit",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase4 actual direction prompt",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase4 action time and camera charge",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase5 actual direction prompt",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase5 action time and camera charge",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase6 actual direction prompt",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "phase6 action time and camera charge",
+      "pass": false
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "C score delta",
+      "pass": false,
+      "detail": {
+        "actual": 20,
+        "expected": 0,
+        "producerQualified": false
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C score delta",
+      "pass": false,
+      "detail": {
+        "actual": 216,
+        "expected": 196,
+        "producerQualified": true
+      }
+    },
+    {
+      "index": 2,
+      "kind": "producer",
+      "name": "phase5 actual direction prompt",
+      "pass": false
+    },
+    {
+      "index": 2,
+      "kind": "source",
+      "name": "C score delta",
+      "pass": false,
+      "detail": {
+        "actual": 20,
+        "expected": 0,
+        "producerQualified": false
+      }
+    }
+  ],
+  "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+  "originalAssertionBodyUnchanged": true,
+  "gameplayBatches": 1,
+  "observedPlainDeferredRuns": 9,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0,
+  "negativeIndexes": [
+    1,
+    2
+  ],
+  "negativeHashes": 10,
+  "sourceClaimsRequireQualifiedProducer": true
+}

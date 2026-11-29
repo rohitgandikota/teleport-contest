@@ -1,0 +1,29 @@
+{
+  "finishedUTC": "2026-11-29T08:03:39.478858+00:00",
+  "seconds": 3.756,
+  "results": [
+    {
+      "name": "ordinary",
+      "exitCode": 0,
+      "timeout": false,
+      "seconds": 2.181,
+      "logSHA256": "4cd2183ce6ddb16874a772cf7b22f050d673792f986deed64ae999d909c64015"
+    },
+    {
+      "name": "native",
+      "exitCode": 0,
+      "timeout": false,
+      "seconds": 1.534,
+      "logSHA256": "1c8ad225eb3acddb9cb63bf7abcfd2062196711b4877132b56a9134683d89871"
+    }
+  ],
+  "combinedBatches": 1,
+  "maxConcurrentNodeWorkers": 1,
+  "heapMiB": 512,
+  "wallSeconds": 55,
+  "reruns": 0,
+  "newCExecutions": 0,
+  "changedRuntimeFiles": [],
+  "runtimeSHA256": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959",
+  "batchLockSHA256": "38a5252fd05045b54474d3deb5209b28e8c2034353ced81b5d75a9bdcc978464"
+}

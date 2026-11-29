@@ -1,0 +1,13 @@
+# Sunsword photo credit evidence
+
+Only an expensive camera earns photo credit in C `do_blinding_ray`. Sunsword still invokes its real ray and hits the adjacent blue jelly. The source candidate adds only the object-type guard. Composition preserves the separately proved transient-light cleanup and cleric changes.
+
+The three original menu-family inputs and C recording remain unchanged. Candidate334 and composition332 both passed403/403 checks and3/3 complete native comparisons. All three ordinary case files are byte-identical across those graphs. Camera and direction-cancel controls retain both complete ordinary/native rows and all10 stream hashes.
+
+History remains evidence: original340/356 includes13 failed producer checks and3 score predictions; message-family383/388 retains the late woodland-elf setup failure and4 source failures; menu-family399/403 qualifies all three producers but retains4 non-camera photo/XP/score failures. The two real MSGTYPE options hide only cost/touch messages. Real menu input enables debug_mongen suppression. Two first potion discoveries account for20 score independently of photography. Default visible cost/touch feedback is outside this corrected family.
+
+The parent recorded C once. Exact raw SHA, C5, root metadata, all five input fields and presence,2032 keys,2035 boundaries, recording integrity,3 primary branches and279 decoded XP checks are required before gameplay imports. Native windows prove actual menu selection, all direction/cancel phases and target-hit feedback. Private C photo/discovery state is not claimed. The historical baseline native result is2/3. Its six positive animation frames also contain XP glyph differences; the initial mistaken assertion that those frames were exact failed before gameplay and is preserved.
+
+`ordinary-original.mjs` is evidence, not an alternate executable runtime. The public gate contains its unchanged observer and403 assertion body. It imports the currently installed game after preflight and compares C with the fresh plain outputs, without an extra native replay. Whole case hashes cover all passive state and all checks. `reviewed-source-pins.json` and `history-pins.json` record historical source/build evidence. The public gate never reads their original source paths or requires a C build, snapshot, or cache directory.
+
+Promotion uses the already verified composition results. Per the parent's later no-extra-replays instruction, promotion validation is data-only: syntax, exact body derivation, native preflight and default preflight non-writing behavior. A fresh portable gameplay result is not claimed. Parent owns the fresh installed gate, current composition, broader verification and publication.

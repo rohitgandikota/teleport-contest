@@ -1,0 +1,12 @@
+{
+  "insertion": "#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+  "start": 52,
+  "end": 86,
+  "keys": 34,
+  "commandEnterIndex": 64,
+  "searchKeyIndex": 65,
+  "searchEnterIndex": 78,
+  "commitIndex": 79,
+  "searchAcceptedBoundary": 79,
+  "commitBoundary": 80
+}

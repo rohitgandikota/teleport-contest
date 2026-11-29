@@ -1,0 +1,89 @@
+{
+  "beforeGameplay": true,
+  "previousSeal": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/SEAL.json",
+    "sha256": "f2fea9b77c87fe0b341ae5fd984d994ab904f30422fef33a6d76b33dc54af99e",
+    "bytes": 1677
+  },
+  "previousRecipe": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/recipe.json",
+    "sha256": "fb43b7872b5a202942db745657ef534d5de74ebd60083df0ba0f3cde72e6283a",
+    "bytes": 8207
+  },
+  "previousInputLock": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/input-lock.json",
+    "sha256": "1ef541b9d471ef6b8a00f3228b79a9790f590f48a0322cf761fc2d8ccef50bd2",
+    "bytes": 30047
+  },
+  "previousPredictions": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/predictions.json",
+    "sha256": "ee81417be353de6e094ce346f7dbe3292e3e8f21edd489e7c8ea42cec68eb567",
+    "bytes": 21981
+  },
+  "previousChecks": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/checks.json",
+    "sha256": "42cb278c238a3f5842cd38651129bb7841b0f55717cedd5ed65a833421c5ffcf",
+    "bytes": 1698
+  },
+  "previousNegativeHashes": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/negative-hashes.json",
+    "sha256": "39dc89472a51bdfc49aacf25dce4bb496adfb31d14323d14017bce11d546bd00",
+    "bytes": 1036
+  },
+  "menuSourceSeal": {
+    "path": ".cache/restart-20261122/cleric-blindness-menu-source/SEAL.json",
+    "sha256": "e6c9227147ee0341b35e86b3083f7425412247d4219c571d8612c8e257cab408",
+    "bytes": 445
+  },
+  "menuSourceInput": {
+    "path": ".cache/restart-20261122/cleric-blindness-menu-source/menu-input.json",
+    "sha256": "68625a533fcc3b21fddee794cc1c15479010cd3b712b5346a897ec224a16379a",
+    "bytes": 285
+  },
+  "newRecipe": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/recipe.json",
+    "sha256": "1c96f2fdca3048c1e1273edf0d0b22158a34ad22cbef2e1b986fcdaf8a5975f0",
+    "bytes": 8410
+  },
+  "newInputLock": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/input-lock.json",
+    "sha256": "42e8028b4350c82544ffa4e8617dfdc4cf43348daea26552464b6d99515abd2b",
+    "bytes": 31398
+  },
+  "onlySegmentDifference": "moves insertion at52",
+  "insertion": "#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+  "insertionIndex": 52,
+  "insertionKeys": 34,
+  "unchangedFields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc"
+  ],
+  "all1930PreviousKeysRetained": true,
+  "newKeys": [
+    696,
+    640,
+    696
+  ],
+  "predictionChange": "Only input boundary coordinates after insertion shift by34; stage level30 at52 and all expectations,including20discovery score,remain exact.",
+  "preservedHistories": [
+    "original340/356,13producer+3score failures,10hashes",
+    "message383/388,late sole-monster+4C-source failures,10hashes"
+  ],
+  "crossFamilyOutputEqualityClaim": false,
+  "negativeIndexes": [
+    1,
+    2
+  ],
+  "rootMetadataChanges": {
+    "description": {
+      "before": "Separate real MSGTYPE producer: unchanged original three names/seeds/dates/keys, only two authorized RC hide directives appended. Original default-message failure remains sealed. No native or runtime candidate.",
+      "after": "Separate ordinary menu producer, fixed5843. Insert only the exact34-key optionsfull debug_mongen toggle at52. Three previous names/seeds/dates/RC unchanged, all1930 previous keys retained. No C or runtime candidate."
+    },
+    "name": {
+      "before": "sunsword-photo-message-source-01",
+      "after": "sunsword-photo-menu-source-01"
+    }
+  }
+}

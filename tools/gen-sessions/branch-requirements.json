@@ -6037,6 +6037,33 @@
       "description": "A sighted hero becomes Blind after the first ready directed acolyte roll6. Escape dismisses melee More and suppresses physical scales text; the complete control remains exact.",
       "minimumSessions": 1,
       "normalModeRequired": false
+    },
+    {
+      "group": "Sunsword photo guard",
+      "id": "artifact.blinding-ray.sunsword-no-photo",
+      "cFile": "src/apply.c",
+      "cFunction": "do_blinding_ray",
+      "description": "A real Tourist Sunsword ray hits the adjacent jelly after the real menu suppression producer. XP remains100000000; source photo flag/counter stay zero and the independent potion score20 is retained.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Sunsword photo guard",
+      "id": "artifact.blinding-ray.camera-photo-control",
+      "cFile": "src/apply.c",
+      "cFunction": "do_blinding_ray",
+      "description": "A real Tourist camera hits the adjacent jelly and earns exactly49 photo XP once. Complete ordinary and native control rows remain unchanged.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Sunsword photo guard",
+      "id": "artifact.blinding-ray.direction-cancel",
+      "cFile": "src/artifact.c",
+      "cFunction": "invoke_blinding_ray",
+      "description": "Real Sunsword direction cancellation emits Never mind in every fixed phase, never hits the target and grants no photo XP. Complete ordinary and native control rows remain unchanged.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
     }
   ]
 }

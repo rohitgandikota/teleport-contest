@@ -1,0 +1,76 @@
+{
+  "beforeGameplay": true,
+  "originalSourceSeal": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit/SEAL.json",
+    "sha256": "5c43dff30d302d358a6cea92dce40076c45993bcbd6a78242d97e34762ef620c",
+    "bytes": 659
+  },
+  "originalOrdinarySeal": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/SEAL.json",
+    "sha256": "2c0bbb5b021d2afc42d711a935c0ff113f39afd774ac383ca84830627dcb85ec",
+    "bytes": 1120
+  },
+  "originalRecipe": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit/recipe.json",
+    "sha256": "64a03ff795af50d90ddb252a7aff3496e01bb9c49415d2ed5290799bf06a1a11",
+    "bytes": 7930
+  },
+  "originalInputLock": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit/input-lock.json",
+    "sha256": "3c9b497456aca567e526e3db910508327373742f378775c3f34c3b87fa7e5d28",
+    "bytes": 29825
+  },
+  "originalPredictions": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit/predictions.json",
+    "sha256": "6fa5032d7326803fa6c1ba011c34a964f138134cc459305a9353a34473d38fbe",
+    "bytes": 21482
+  },
+  "originalChecks": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/checks.json",
+    "sha256": "5daf046fded978cdf806456761395552888afbf006bd4fabbd7252059fcb130a",
+    "bytes": 2922
+  },
+  "originalNegativeHashes": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/negative-hashes.json",
+    "sha256": "5b51f5f35e728ceff2565440b7197536701f3d38a9196d67e889272dc45415fd",
+    "bytes": 1036
+  },
+  "newRecipe": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/recipe.json",
+    "sha256": "fb43b7872b5a202942db745657ef534d5de74ebd60083df0ba0f3cde72e6283a",
+    "bytes": 8207
+  },
+  "newInputLock": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/input-lock.json",
+    "sha256": "1ef541b9d471ef6b8a00f3228b79a9790f590f48a0322cf761fc2d8ccef50bd2",
+    "bytes": 30047
+  },
+  "newPredictions": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/predictions.json",
+    "sha256": "ee81417be353de6e094ce346f7dbe3292e3e8f21edd489e7c8ea42cec68eb567",
+    "bytes": 21981
+  },
+  "onlySegmentDifference": "nethackrc suffix",
+  "appendLiteral": "MSGTYPE=hide \"^You feel drained\"\nMSGTYPE=hide \"^You are blasted by\"\n",
+  "unchangedFields": [
+    "name",
+    "seed",
+    "datetime",
+    "moves"
+  ],
+  "allOriginalKeysUnchanged": true,
+  "originalBodyUnchanged": true,
+  "originalProducerPredicatesUnchanged": true,
+  "newScorePredictionOnly": "+20 whole-family urexp, separately from photograph score; actual first discovery metadata is required.",
+  "oldFailuresPreserved": {
+    "total": "340/356",
+    "producerFailures": 13,
+    "scoreFailures": 3,
+    "negativeHashes": 10
+  },
+  "newNegativeIndexes": [
+    1,
+    2
+  ],
+  "crossFamilyOutputEqualityClaim": false
+}

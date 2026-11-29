@@ -1,0 +1,940 @@
+{
+  "historicalOnly": true,
+  "portableRequiresLocalC": false,
+  "ranges": {
+    "initial": [
+      {
+        "path": "nethack-c/upstream/src/apply.c",
+        "first": 61,
+        "last": 110,
+        "scope": "complete ray and camera owners",
+        "rangeSHA256": "3c1c1985a75f1c3d7b119ff813255b20347a48fb1b6fe38b7001169fe55f6c0c",
+        "fileSHA256": "3599e3ce2ea7ce4dac10730dc1a5496114a363dc951d5c1f0289a8575b40e24b"
+      },
+      {
+        "path": "nethack-c/upstream/src/apply.c",
+        "first": 4214,
+        "last": 4422,
+        "scope": "complete doapply dispatch",
+        "rangeSHA256": "3d000f98495259134a13219422311d96ab3969767b4ea09ab0d7fba277156737",
+        "fileSHA256": "3599e3ce2ea7ce4dac10730dc1a5496114a363dc951d5c1f0289a8575b40e24b"
+      },
+      {
+        "path": "nethack-c/upstream/src/artifact.c",
+        "first": 908,
+        "last": 984,
+        "scope": "complete touch_artifact",
+        "rangeSHA256": "fce74f73e4d4b8aecb67b5783ac109ee021f74335e7196d18ab24e84edeed160",
+        "fileSHA256": "f0cf8f78bb68f305394e3cd9ccb8080cb15c147582b7f5f55888f4acdfe10141"
+      },
+      {
+        "path": "nethack-c/upstream/src/artifact.c",
+        "first": 1728,
+        "last": 1758,
+        "scope": "complete invoke_ok and doinvoke",
+        "rangeSHA256": "237cea1648fd6b40d7fd332cb4dae24cce7d347003961b28a5a16d0fe8736f83",
+        "fileSHA256": "f0cf8f78bb68f305394e3cd9ccb8080cb15c147582b7f5f55888f4acdfe10141"
+      },
+      {
+        "path": "nethack-c/upstream/src/artifact.c",
+        "first": 2053,
+        "last": 2232,
+        "scope": "complete blinding-ray/cost/dispatch owners",
+        "rangeSHA256": "452963bb3c60f02578721f8edf4dcde771191449ebe96278faa2613ab837c9f7",
+        "fileSHA256": "f0cf8f78bb68f305394e3cd9ccb8080cb15c147582b7f5f55888f4acdfe10141"
+      },
+      {
+        "path": "nethack-c/upstream/src/artifact.c",
+        "first": 2508,
+        "last": 2596,
+        "scope": "complete retouch_object",
+        "rangeSHA256": "c50b08d10d9f67d3bf03e6066d42e2f1b9e11ddb8fc4e2e8e057fabd205f10d4",
+        "fileSHA256": "f0cf8f78bb68f305394e3cd9ccb8080cb15c147582b7f5f55888f4acdfe10141"
+      },
+      {
+        "path": "nethack-c/upstream/src/zap.c",
+        "first": 3827,
+        "last": 4139,
+        "scope": "complete bhit",
+        "rangeSHA256": "60bc23fa736da2edd813c830765fbb29dbb3236cb87fcab060dce135a4c19764",
+        "fileSHA256": "8ee02bd7aa29b026d6b5a2e0017ddf402fcfc6fc81037e35ceda2d86467547cb"
+      },
+      {
+        "path": "nethack-c/upstream/src/zap.c",
+        "first": 6314,
+        "last": 6424,
+        "scope": "complete makewish",
+        "rangeSHA256": "338f74484e1f16ead490b8e7b9accbf05785fbd1aaf8eed80e63d1533eb14783",
+        "fileSHA256": "8ee02bd7aa29b026d6b5a2e0017ddf402fcfc6fc81037e35ceda2d86467547cb"
+      },
+      {
+        "path": "nethack-c/upstream/src/uhitm.c",
+        "first": 6341,
+        "last": 6432,
+        "scope": "complete flash_hits_mon",
+        "rangeSHA256": "f92cfa75f471096002ed4c4db90b0fe85a862b674505567d2e91308836cd94fd",
+        "fileSHA256": "4cc2f8a0ffe0121801a777978a9a555a063db720e0fe972308fb6ab0e96feb12"
+      },
+      {
+        "path": "nethack-c/upstream/src/mon.c",
+        "first": 5971,
+        "last": 6054,
+        "scope": "complete closeup and nearby scan",
+        "rangeSHA256": "4889cb03599eecf928a03e79103ce20972976bfcb86ca2cb4b4df806c5d56d2d",
+        "fileSHA256": "0ab56f908ac2147a5e57970250b99f90d47f2ec32fbdfb1a6fab04c33167bd01"
+      },
+      {
+        "path": "nethack-c/upstream/src/mondata.c",
+        "first": 248,
+        "last": 275,
+        "scope": "complete resists_blnd",
+        "rangeSHA256": "61faa475c9676ccb9bc592958828aa6177b28ad1ac8a99955311889f2df45245",
+        "fileSHA256": "c7a19d003c169fed7dde555ecad9069627f059309142b7d8104314572f90a685"
+      },
+      {
+        "path": "nethack-c/upstream/src/monmove.c",
+        "first": 327,
+        "last": 357,
+        "scope": "complete disturb",
+        "rangeSHA256": "eb7111f04eea66dc8209e0dc25dd9756093a7fed7ebb8f4c6df4052f60113035",
+        "fileSHA256": "a7dae4554a30b51e0971ae32086c7494da8e3b8c18ee0e6d4a875f4a8baaf613"
+      },
+      {
+        "path": "nethack-c/upstream/src/exper.c",
+        "first": 14,
+        "last": 202,
+        "scope": "complete XP/power helpers",
+        "rangeSHA256": "52825d1cce40c9d1222e034c95fe1314a2d4607416233d2cba7fe287066e7d30",
+        "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12"
+      },
+      {
+        "path": "nethack-c/upstream/src/exper.c",
+        "first": 300,
+        "last": 371,
+        "scope": "complete newexplevel and pluslvl",
+        "rangeSHA256": "d4a2cc8b680c7136a4eab6592b15591b1128f4b2b3080688e6ee63cf77342fab",
+        "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12"
+      },
+      {
+        "path": "nethack-c/upstream/src/wizcmds.c",
+        "first": 32,
+        "last": 45,
+        "scope": "complete wiz_wish",
+        "rangeSHA256": "39435671e2102e26b7e97b389bce696e33d22e02940030d0ecbb6a3af36abc1c",
+        "fileSHA256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f"
+      },
+      {
+        "path": "nethack-c/upstream/src/wizcmds.c",
+        "first": 203,
+        "last": 215,
+        "scope": "complete wiz_genesis",
+        "rangeSHA256": "d7cfcd53730a982a548f9773fc3c5f258a18ad11bfb54f4ccceb3ae261178cf4",
+        "fileSHA256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f"
+      },
+      {
+        "path": "nethack-c/upstream/src/wizcmds.c",
+        "first": 446,
+        "last": 491,
+        "scope": "complete wiz_level_change",
+        "rangeSHA256": "845c5e7f23334ed95a48aa88c31c29c8b351c03c6a5a8254fe6bc372dc73d655",
+        "fileSHA256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f"
+      },
+      {
+        "path": "nethack-c/upstream/src/read.c",
+        "first": 3137,
+        "last": 3410,
+        "scope": "complete create_particular parser/creation/command",
+        "rangeSHA256": "acc9f5f87bf5b566b119e713fe1f93cfa33a9a839ee53cd141ee9455cd312713",
+        "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4"
+      },
+      {
+        "path": "nethack-c/upstream/src/read.c",
+        "first": 2638,
+        "last": 2730,
+        "scope": "actual genocide-star producer clause",
+        "rangeSHA256": "10099032ffbfb790efff3d7e631efd05f5d4ccc0129d978a4884b05995e00bbf",
+        "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4"
+      },
+      {
+        "path": "nethack-c/upstream/src/potion.c",
+        "first": 1144,
+        "last": 1162,
+        "scope": "complete full-healing effect",
+        "rangeSHA256": "697ffb67db7e9b2280c5629a7402e6d60d97c6e8aaab0477656343483bafba69",
+        "fileSHA256": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9"
+      },
+      {
+        "path": "nethack-c/upstream/src/potion.c",
+        "first": 1224,
+        "last": 1256,
+        "scope": "complete gain-energy effect",
+        "rangeSHA256": "95fc388d93309b1f6ff9c1497dfc97a2a97b1217b98e772d6da428c6b3bf42ef",
+        "fileSHA256": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9"
+      },
+      {
+        "path": "nethack-c/upstream/src/cmd.c",
+        "first": 3958,
+        "last": 4120,
+        "scope": "complete getdir",
+        "rangeSHA256": "4d0c53b0d3878aade6aa047dfdd6ffb5a1331c270ff4b55e75a90ca44b3e21ae",
+        "fileSHA256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce"
+      },
+      {
+        "path": "nethack-c/upstream/src/light.c",
+        "first": 257,
+        "last": 371,
+        "scope": "complete flash/cleanup/discard",
+        "rangeSHA256": "ccd9188c31f11263399c3e2e5278f74d902d1ee53b9baade4628cc7b169e8fe7",
+        "fileSHA256": "d1d81c386a3ad2005f09c64425f584ba444fdb4c13df23ef81db35c4aa3328d1"
+      },
+      {
+        "path": "nethack-c/upstream/src/objnam.c",
+        "first": 4868,
+        "last": 4883,
+        "scope": "artifact-name lookup clause",
+        "rangeSHA256": "9045ea996cc385f90cc1fc72d59bb0a70623b4f381cd0077604cc469259e5076",
+        "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3"
+      },
+      {
+        "path": "nethack-c/upstream/src/objnam.c",
+        "first": 5071,
+        "last": 5084,
+        "scope": "debug quantity clause",
+        "rangeSHA256": "d5c20c0ba742ae95ec6b8ea0e5e5b8988f69107828343fe592bf5b243e7fd0dc",
+        "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3"
+      },
+      {
+        "path": "nethack-c/upstream/src/objnam.c",
+        "first": 5346,
+        "last": 5383,
+        "scope": "artifact name and wish permission clause",
+        "rangeSHA256": "90b6d96a4e82607411797f3a866f995a6ae7fc7acaa76212db48d97446951cdf",
+        "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3"
+      },
+      {
+        "path": "nethack-c/upstream/src/invent.c",
+        "first": 1208,
+        "last": 1315,
+        "scope": "complete hold_another_object",
+        "rangeSHA256": "67957694c6f344ef4465127be6bf7d34a9beb6a609f0e09bdd828345cd049282",
+        "fileSHA256": "0b93d6ce1abb5b63ed7ea07c26a57e1016c6cef0fc2ef0e4016e6622054524b5"
+      },
+      {
+        "path": "nethack-c/upstream/src/hack.c",
+        "first": 4295,
+        "last": 4410,
+        "scope": "capacity and check_capacity",
+        "rangeSHA256": "07663fe3bb42278a388cbdb81ae8dbe7300f65db28a9e460ed7dfc5ac7e2eece",
+        "fileSHA256": "547cab9e7aaa922aa5bb8b5ad38696f9f74e3e1e31c264509a9448a689cb4665"
+      },
+      {
+        "path": "nethack-c/upstream/src/makemon.c",
+        "first": 2016,
+        "last": 2046,
+        "scope": "complete adj_lev",
+        "rangeSHA256": "819c721a967b555797f7b7aabe37ddb897fb377e17c49c9df63553c6b0251b6c",
+        "fileSHA256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3"
+      },
+      {
+        "path": "nethack-c/upstream/src/role.c",
+        "first": 453,
+        "last": 489,
+        "scope": "Tourist definition",
+        "rangeSHA256": "914060e8f8d2c7d806b5be36365e444c92fe6823aa19f55fcbaecad350e60764",
+        "fileSHA256": "d6f9341da2a6dff5197442f78cb322c8b22437c95646c44350810fbc058f25a8"
+      },
+      {
+        "path": "nethack-c/upstream/include/artilist.h",
+        "first": 207,
+        "last": 212,
+        "scope": "Sunsword property/type/alignment",
+        "rangeSHA256": "be36302d22e6e4c8dcd8b4aca120a89a93eb92c64095051ccc77aa3edc5916c2",
+        "fileSHA256": "5375cf830dac26aefd5dbefe1ab5bd79a1f1988b770e7a4dee61b6453c1dd3d3"
+      },
+      {
+        "path": "nethack-c/upstream/include/spell.h",
+        "first": 36,
+        "last": 36,
+        "scope": "25Pw macro",
+        "rangeSHA256": "d0f1765fedec5cdfb1db9f3710e7a11a8be598f5e420a20828b239ebe994e800",
+        "fileSHA256": "dc1e454c0214ea1cc20f4ea1e19cd4447a5ca9533610769fafe8cdd60206b37f"
+      },
+      {
+        "path": "nethack-c/upstream/include/monsters.h",
+        "first": 591,
+        "last": 601,
+        "scope": "blue-jelly attack/property definition",
+        "rangeSHA256": "242677e06273802c338c0589d020d15833b63f6fce13d79289f40cc38e75834e",
+        "fileSHA256": "c63db922770c96a9956d221f364ba4368a9f81f81c8d64ed28251a0506d4a906"
+      },
+      {
+        "path": "nethack-c/upstream/include/mondata.h",
+        "first": 46,
+        "last": 46,
+        "scope": "haseyes",
+        "rangeSHA256": "376b5cc57a25e626d8b4c1c93abc3e5cd16af64e0bf0b29cf52a144a7efd17cf",
+        "fileSHA256": "6f1ca3db69a5cfbe425859fe1c7decfa1da1fdac45af9d8a84be5f0f8c9c21f2"
+      },
+      {
+        "path": "nethack-c/upstream/include/objects.h",
+        "first": 1155,
+        "last": 1162,
+        "scope": "gain-energy and full-healing names",
+        "rangeSHA256": "02d6414ec3912a727fde00f71aaa1ba073ec91d3805c70a2f844a0d864f79228",
+        "fileSHA256": "eb573ca76f7afe35d6420b958333fbb3c44911415df4e0034e6367456e2913cb"
+      },
+      {
+        "path": "nethack-c/upstream/include/weight.h",
+        "first": 10,
+        "last": 25,
+        "scope": "human carrying constants",
+        "rangeSHA256": "96dbfc1ec65e45da4906481dbbb5c06cc68ddb739ca0b7def987639c9dc0903e",
+        "fileSHA256": "ac168750ddcde6c592ccbeaaf44c59921cc1f73ed36d269f20364b0e08b91cd1"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/apply.js",
+        "first": 2248,
+        "last": 2310,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "cd8b61407810b02a1d9983bf32d5051aff3deb6ba033fb9eec74359aec8e5e7e",
+        "fileSHA256": "800ddff0c6168390e4c0c566e06f1c8de33962e7ac2e898f012c36f5d17bf6e4"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/apply.js",
+        "first": 3542,
+        "last": 3771,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "6a5f998267ea41c82b57a38f28e2b39b526567bc7af2249a75b22bc7209cb1c5",
+        "fileSHA256": "800ddff0c6168390e4c0c566e06f1c8de33962e7ac2e898f012c36f5d17bf6e4"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/artifact.js",
+        "first": 1106,
+        "last": 1282,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "c581a6d12619a9e3b7249f58eb45bac451d25991a9e78723680264183f6ab612",
+        "fileSHA256": "30d3109a4c135aa8fe2c2247a55d78b389e70e9223a416bcce6d6956f70989ed"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/artifact.js",
+        "first": 1366,
+        "last": 1389,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "0c8adb0544298df0bbc7097fc451a901e9deb6278c6077f0736472a13b213902",
+        "fileSHA256": "30d3109a4c135aa8fe2c2247a55d78b389e70e9223a416bcce6d6956f70989ed"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/artifact.js",
+        "first": 1770,
+        "last": 1880,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "9dd399ad3f641351d76b27659c8fb992a4df76ab0fd9f644e3ec89c45226de58",
+        "fileSHA256": "30d3109a4c135aa8fe2c2247a55d78b389e70e9223a416bcce6d6956f70989ed"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/zap.js",
+        "first": 5714,
+        "last": 6109,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "115ac624d5cf3f57c4451fcdf900b8144753a1a7cd73bf5dc520f4c66936f00e",
+        "fileSHA256": "8f4de21cb72856ca3053862b4410eceff2030ac1632a4582ea5be49c29af1787"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/zap.js",
+        "first": 1969,
+        "last": 2081,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "fd9bbd97e35966d7a2098b8b4eed2dc26adcb5c731017fd351363060486f779c",
+        "fileSHA256": "8f4de21cb72856ca3053862b4410eceff2030ac1632a4582ea5be49c29af1787"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/uhitm.js",
+        "first": 447,
+        "last": 539,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "308cc1326fbb933646a40b892665c4390b1c6260b3262fcaadf2454b2cdda7f6",
+        "fileSHA256": "a693c563901767e1160958e0651bf3b0ccb6766aecfcd6054e4c5a9618c94f7d"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/mon.js",
+        "first": 2721,
+        "last": 2791,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "85bb314d4e6fb8d5ef424f5846b6ef0ef1dcb6d85a6cf8dbbd644856bd7d600e",
+        "fileSHA256": "af9363e1a0bd9847f146436fe3bfea96500ad12203b96e45767d2c16910d601e"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/mondata.js",
+        "first": 484,
+        "last": 508,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "2f9ea83b704f05a529b3613189913719573569cb40639d584e78b15030668309",
+        "fileSHA256": "d057b4d8fbccd625638ebf9f3f3035dab138a1c61c6e558057b8d085c649cdb5"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/monmove.js",
+        "first": 2519,
+        "last": 2549,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "58745358ea568f5c78825e276f88d077ae64a19108f0835990f56fcce0bc4ee0",
+        "fileSHA256": "5e87eb980ba807e7c78da04c6930379213e030420b015dc1dfe5847a7c6376da"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/exper.js",
+        "first": 121,
+        "last": 160,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "22c9486da0630685daa0c7328c3ea0f66380f4722fb4cee9265a20b0092e04c0",
+        "fileSHA256": "e67d7be66c4584ca0a587d23f7f357da4056082a509627fffd47e501c85f1db6"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/exper.js",
+        "first": 314,
+        "last": 475,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "91335a7268053f8c285676416e36b5de3578a2a96419dbca2e97a1787b6fdb37",
+        "fileSHA256": "e67d7be66c4584ca0a587d23f7f357da4056082a509627fffd47e501c85f1db6"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/wizcmds.js",
+        "first": 98,
+        "last": 110,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "4dce5631b021bf4976e3d9842b550ce75df1b7263eec494e268f545dae35c368",
+        "fileSHA256": "da98e20cc43514857ef7182eac987ab1e9b4e6cc49a404b3c16387f2f3de76ee"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/wizcmds.js",
+        "first": 340,
+        "last": 394,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "3fba042e0b141e07a4f57b50082c68227d4fdb4a9605b08bb40925659a249577",
+        "fileSHA256": "da98e20cc43514857ef7182eac987ab1e9b4e6cc49a404b3c16387f2f3de76ee"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/read.js",
+        "first": 2861,
+        "last": 3102,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "82981b0f7347d551474645c091161dc17a02409dd0b02c65d7aefbc41ce1c507",
+        "fileSHA256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/read.js",
+        "first": 1505,
+        "last": 1583,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "54d8dc39fa5eac10cd8a31796aa94e3812a5fe424ad67685e74f757e8bfc1efd",
+        "fileSHA256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/potion.js",
+        "first": 1294,
+        "last": 1316,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "972331465dd2e9237a4e389d21fd45f288946632677dbad6742c16b901d651f9",
+        "fileSHA256": "0a0d548bf771a84121427f9aa6b73b2efb3944e6f99e8ca20c21290f24fa4a1a"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/potion.js",
+        "first": 1426,
+        "last": 1444,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "9aeb658ac7437c353dfd7f3aa2cc7168028bdc5173913a3f716a56735d0ae7a7",
+        "fileSHA256": "0a0d548bf771a84121427f9aa6b73b2efb3944e6f99e8ca20c21290f24fa4a1a"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/cmd.js",
+        "first": 542,
+        "last": 633,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "5697e4c293944d0e09d10f5433d54c2f4cac6675f703ba7e5b800f922dbf26c8",
+        "fileSHA256": "bb486a6d082e5a7602923d97450b50ba24ecbe1aa0f0176a06666f14bde777f7"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/light.js",
+        "first": 303,
+        "last": 398,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "17860fc349f61a6f72297faaefeff7a6b74294c7a3897354d6f7af09794d8a7e",
+        "fileSHA256": "f3d8612b2e633200faa0dd65dc56e97d8f21865d6f8ea0e560c794b5a7febd86"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/invent.js",
+        "first": 2728,
+        "last": 2820,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "08b822c973a5bacee9cfd1ed0dfb28073f193abdf9d130065987b807e46292ba",
+        "fileSHA256": "cf97894ce91184e7912b34c031fd46c98c91389e90fc5cad6d59ce11e34ce54a"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/attrib.js",
+        "first": 56,
+        "last": 155,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "fbee0b1f809a391b41f0139440525df098c01c1b3b6ea0283c80797f0febdca2",
+        "fileSHA256": "19ecb2637552c3989be3bb6d2669dff78102650c55de5ae3bf1d1feb20b1eaa2"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/makemon.js",
+        "first": 552,
+        "last": 580,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "6f45fe3edd781d745df33035fe1633f5b80d3bd1c78b285a05d96df248a82edb",
+        "fileSHA256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/objnam.js",
+        "first": 3387,
+        "last": 3402,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "c7f5ca3a0238c7f9ebedcb70acad5c16e013fd934b8b0ac6ccc447b3289299eb",
+        "fileSHA256": "8cff9960898b3a9f6d4d407158b98bc63ad1f8ee36a478440be06008f1918cc4"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/objnam.js",
+        "first": 3680,
+        "last": 3742,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "663096931803433e28df396461f0e7e3221b6f869aa20c1b989ff60c03a87aa0",
+        "fileSHA256": "8cff9960898b3a9f6d4d407158b98bc63ad1f8ee36a478440be06008f1918cc4"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/artilist_data.js",
+        "first": 439,
+        "last": 462,
+        "scope": "fixed JS owner/producer counterpart as described in source review",
+        "rangeSHA256": "1aab8777db408f238d7b7493f8c17932218de91d87e6ae15cff047d3f56de7fc",
+        "fileSHA256": "ac86184cb76cb891e48c1ec5d9bff9f60a585cb8549f7c7807e1d0765dcabb9c"
+      }
+    ],
+    "message": [
+      {
+        "path": "nethack-c/upstream/src/cfgfiles.c",
+        "first": 632,
+        "last": 636,
+        "scope": "complete cnf_line_MSGTYPE",
+        "fileSHA256": "02b8a704da0e0fa86fd085ef0ce81bd7c60edde0d70ae937a9411de07e95ab47",
+        "rangeSHA256": "3b38696095e51817a1dc2dfef05081a0eae0d3583f4902c8a4de2518cabe12e2"
+      },
+      {
+        "path": "nethack-c/upstream/src/cfgfiles.c",
+        "first": 1308,
+        "last": 1324,
+        "scope": "actual directive table",
+        "fileSHA256": "02b8a704da0e0fa86fd085ef0ce81bd7c60edde0d70ae937a9411de07e95ab47",
+        "rangeSHA256": "620be6e517a6f19c2350d38999bd5aea766b23d37576e82457f573b1b683870f"
+      },
+      {
+        "path": "nethack-c/upstream/src/cfgfiles.c",
+        "first": 1389,
+        "last": 1441,
+        "scope": "complete parse_config_line",
+        "fileSHA256": "02b8a704da0e0fa86fd085ef0ce81bd7c60edde0d70ae937a9411de07e95ab47",
+        "rangeSHA256": "a8396025f566926d37b12974667e13bdb3e111b7cd0d8681bc001ae60b1ab823"
+      },
+      {
+        "path": "nethack-c/upstream/src/options.c",
+        "first": 7676,
+        "last": 7866,
+        "scope": "complete MSGTYPE table/add/parse/type helpers",
+        "fileSHA256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+        "rangeSHA256": "5a860c635a1bee1ff361a798b7f1f7e502b444e890290bb5224645d04821de88"
+      },
+      {
+        "path": "nethack-c/upstream/src/pline.c",
+        "first": 158,
+        "last": 292,
+        "scope": "complete vpline",
+        "fileSHA256": "394d4d33f3ecfa66005a0df96cacf582782c79437f34daeaaa9bf25238d857ff",
+        "rangeSHA256": "2664b5681dcb5d851e345b400ffc6485ad937e91087b285ecbd417b41feb6c64"
+      },
+      {
+        "path": "nethack-c/upstream/src/pline.c",
+        "first": 366,
+        "last": 401,
+        "scope": "complete You/Your/You_feel",
+        "fileSHA256": "394d4d33f3ecfa66005a0df96cacf582782c79437f34daeaaa9bf25238d857ff",
+        "rangeSHA256": "6dc967c33c429f9f43c8669bec6225ea7357ab7600aa2af2961c82f8535ecc10"
+      },
+      {
+        "path": "nethack-c/upstream/sys/share/posixregex.c",
+        "first": 54,
+        "last": 116,
+        "scope": "complete regex adapter",
+        "fileSHA256": "81e556cb5cfd0f1307b97df5bf4132c6a58fa6938d3f5b5b98aef766fe95a4a5",
+        "rangeSHA256": "9260281d4e87999b674fd643d81214846b0279be5d56d07b44c5716169844216"
+      },
+      {
+        "path": "nethack-c/upstream/include/hack.h",
+        "first": 720,
+        "last": 726,
+        "scope": "message types",
+        "fileSHA256": "2840a9bd41fb0c09384839fafdbd427a5d8705ad8d3eb5e2a0308cccea36813b",
+        "rangeSHA256": "8f6a94ff534b51feb63668d4b1a65198819c97eca3e89d047ecc09a48ce50975"
+      },
+      {
+        "path": "nethack-c/upstream/include/hack.h",
+        "first": 1530,
+        "last": 1530,
+        "scope": "makeknown macro",
+        "fileSHA256": "2840a9bd41fb0c09384839fafdbd427a5d8705ad8d3eb5e2a0308cccea36813b",
+        "rangeSHA256": "5f6d62c2503ca643524c97809805460ea37b2a112aab1e27ff5c49072e377432"
+      },
+      {
+        "path": "nethack-c/upstream/src/potion.c",
+        "first": 618,
+        "last": 643,
+        "scope": "complete dopotion",
+        "fileSHA256": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9",
+        "rangeSHA256": "ce42158c19c08a84142c6d4eb5cfa521fb58a7770725362d97fe178fca1c1b2d"
+      },
+      {
+        "path": "nethack-c/upstream/src/potion.c",
+        "first": 1144,
+        "last": 1165,
+        "scope": "complete full healing effect",
+        "fileSHA256": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9",
+        "rangeSHA256": "9a35ced90690ddaba5a4dd3358478dcb5346097091b61de3110bf40501018cf8"
+      },
+      {
+        "path": "nethack-c/upstream/src/potion.c",
+        "first": 1224,
+        "last": 1257,
+        "scope": "complete gain energy effect",
+        "fileSHA256": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9",
+        "rangeSHA256": "ec1854a19ab7dd23d825b51b92a5508b5663eb47afcbd1ba565381897168f6af"
+      },
+      {
+        "path": "nethack-c/upstream/src/potion.c",
+        "first": 1333,
+        "last": 1437,
+        "scope": "complete peffects",
+        "fileSHA256": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9",
+        "rangeSHA256": "d6b5605ede9b8306ff46577b153d817ab5b09b83d1cb8c366b8d954dd610f6bd"
+      },
+      {
+        "path": "nethack-c/upstream/src/o_init.c",
+        "first": 454,
+        "last": 493,
+        "scope": "complete discover_object",
+        "fileSHA256": "2a38c0add217b5d7f8fcf336d12f1aee5ccee50738d427697ef9aa6e1f79ec85",
+        "rangeSHA256": "230d81fdacc0a735ca6dee2260abefb036c8d9d877e0819038f26e4afea5335e"
+      },
+      {
+        "path": "nethack-c/upstream/src/exper.c",
+        "first": 168,
+        "last": 202,
+        "scope": "complete more_experienced",
+        "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+        "rangeSHA256": "988dca00dbd468e754fdb02e0915616f55b1a2bc6f462899c89074d25ab5e50b"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/options.js",
+        "first": 963,
+        "last": 1101,
+        "scope": "complete RC parser",
+        "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+        "rangeSHA256": "d322d8dac4710695ad6132ab5e4eaa0244a1f4da9694bec4a4a275ec69f7050a"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/options.js",
+        "first": 3158,
+        "last": 3280,
+        "scope": "complete MSGTYPE helpers",
+        "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+        "rangeSHA256": "8c339fad35f6a53dd6da574ca2f64dc58a2525a86d6f00701063f33be032e62d"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/posixregex.js",
+        "first": 1,
+        "last": 255,
+        "scope": "complete regex compiler and matching",
+        "fileSHA256": "0527a70787a8f2d5887f379bfbf75f75b7d74baf04ad28a1160b4eef7de84318",
+        "rangeSHA256": "0527a70787a8f2d5887f379bfbf75f75b7d74baf04ad28a1160b4eef7de84318"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/display.js",
+        "first": 2603,
+        "last": 2707,
+        "scope": "complete relevant pline and prepare owners",
+        "fileSHA256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+        "rangeSHA256": "4be26d8b7bdc9e8bba7c513d61c1f43a02118dc362b3ca85c53a68ef9527c475"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/pline.js",
+        "first": 48,
+        "last": 64,
+        "scope": "message prefix wrappers",
+        "fileSHA256": "38dcca9ebef2a344a46e96291640d8a24fabe0bd40f3f60485450a7daa7ffd0f",
+        "rangeSHA256": "de7ba6b2241cc8812431cfb4caf621bffe8b918fdc835a2b3b30ae5112801ffe"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/o_init.js",
+        "first": 430,
+        "last": 468,
+        "scope": "complete discover_object",
+        "fileSHA256": "704dff2ebda6ad0d7d31946e6f09bbd99b517641323f639a9e4e345e84c25a9e",
+        "rangeSHA256": "b6affe418a67c23bf3f4b238dbceba913d4a21acff95d3b5df888a7d38b9d46d"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/o_init.js",
+        "first": 874,
+        "last": 878,
+        "scope": "complete makeknown",
+        "fileSHA256": "704dff2ebda6ad0d7d31946e6f09bbd99b517641323f639a9e4e345e84c25a9e",
+        "rangeSHA256": "d030e51779c1f591e447db80ad0301612a6f60417148af1069bdf8ee4198d573"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/potion.js",
+        "first": 1836,
+        "last": 1864,
+        "scope": "complete dopotion",
+        "fileSHA256": "0a0d548bf771a84121427f9aa6b73b2efb3944e6f99e8ca20c21290f24fa4a1a",
+        "rangeSHA256": "6f07efaac3bc0a65f3005602524c193ef9814351502768cf8784ba638411d9ca"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/potion.js",
+        "first": 1745,
+        "last": 1834,
+        "scope": "complete peffects",
+        "fileSHA256": "0a0d548bf771a84121427f9aa6b73b2efb3944e6f99e8ca20c21290f24fa4a1a",
+        "rangeSHA256": "6d5742d4434744d0eafcf2bf4919e7ed7cda2b5f5f3787af9140f51468fd0ba0"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/potion.js",
+        "first": 1294,
+        "last": 1316,
+        "scope": "complete gain energy effect",
+        "fileSHA256": "0a0d548bf771a84121427f9aa6b73b2efb3944e6f99e8ca20c21290f24fa4a1a",
+        "rangeSHA256": "972331465dd2e9237a4e389d21fd45f288946632677dbad6742c16b901d651f9"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/potion.js",
+        "first": 1426,
+        "last": 1447,
+        "scope": "complete full healing effect",
+        "fileSHA256": "0a0d548bf771a84121427f9aa6b73b2efb3944e6f99e8ca20c21290f24fa4a1a",
+        "rangeSHA256": "1285fcfc78b3f37bc7e1a8a8dd660de2c5bc48518466a12af0b9b052cdcce8fb"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/exper.js",
+        "first": 449,
+        "last": 468,
+        "scope": "complete more_experienced",
+        "fileSHA256": "e67d7be66c4584ca0a587d23f7f357da4056082a509627fffd47e501c85f1db6",
+        "rangeSHA256": "280a394641ca03b2812df5404bbadd5a235c8a4b9621e3764460385d5924de29"
+      }
+    ],
+    "menu": [
+      {
+        "path": "nethack-c/upstream/src/allmain.c",
+        "first": 88,
+        "last": 564,
+        "scope": "complete movement calculation helpers, maybe_generate_rnd_mon and moveloop_core",
+        "fileSHA256": "6ce44a662ad3d180b9dcbf7660a1899b8d1356c8ef83e7787b21b39c6b2a35e4",
+        "rangeSHA256": "9f1e0e95307d68855bb550d8eebd61e1ee1332717ea76b8a119897840f502986"
+      },
+      {
+        "path": "nethack-c/upstream/src/makemon.c",
+        "first": 1147,
+        "last": 1188,
+        "scope": "makemon entry guards and random-position branch, bounded owner excerpt",
+        "fileSHA256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3",
+        "rangeSHA256": "af739d164768763f461fb9eb9d29c96dee0103d1d2caa7a96c24fcb3c7bc13c3"
+      },
+      {
+        "path": "nethack-c/upstream/include/optlist.h",
+        "first": 275,
+        "last": 283,
+        "scope": "actual debug flags and storage addresses",
+        "fileSHA256": "23dafb109132dd63bbfe704b39fac8cccaaeee31a0dbd895c7ba928bd92af9b8",
+        "rangeSHA256": "cbe2f0efcbb8e9b6a32859beaef41d11bc48da6da890bbe48c45109a985f90e6"
+      },
+      {
+        "path": "nethack-c/upstream/src/options.c",
+        "first": 5190,
+        "last": 5449,
+        "scope": "complete optfn_boolean",
+        "fileSHA256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+        "rangeSHA256": "a6b6577c9a710a1eb539a808328874f19fb27ad28a013f7d31c8490c2f9bad1c"
+      },
+      {
+        "path": "nethack-c/upstream/src/options.c",
+        "first": 616,
+        "last": 690,
+        "scope": "parseoptions boolean handler dispatch and completion",
+        "fileSHA256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+        "rangeSHA256": "f0e2db23e8a83858d2570b3ff27f5b781e1d2fceb6707d2da375624ca3989860"
+      },
+      {
+        "path": "nethack-c/upstream/src/options.c",
+        "first": 8757,
+        "last": 8979,
+        "scope": "complete doset",
+        "fileSHA256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+        "rangeSHA256": "6a0b54d4fc17fe1fc2eb1769edbde57f14fb24bc4710ccdec3694be7bdc9d7d5"
+      },
+      {
+        "path": "nethack-c/upstream/src/cmd.c",
+        "first": 1777,
+        "last": 1788,
+        "scope": "optionsfull command table entry",
+        "fileSHA256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce",
+        "rangeSHA256": "ccc9f585356aba490785db5944866c53bca9348235111a1c730820ae568ab819"
+      },
+      {
+        "path": "nethack-c/upstream/win/tty/wintty.c",
+        "first": 1328,
+        "last": 1768,
+        "scope": "complete process_menu_window",
+        "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+        "rangeSHA256": "8f9f62b9da41316e12572bd2164199f4d6aec298e87ec9ffa2cbe4215a19b237"
+      },
+      {
+        "path": "nethack-c/upstream/win/tty/wintty.c",
+        "first": 2774,
+        "last": 2817,
+        "scope": "complete tty_select_menu",
+        "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+        "rangeSHA256": "2c6b998322b645eb54de77bd1d291149959cd0cd3c27bbb1bdc1667ab7682785"
+      },
+      {
+        "path": "nethack-c/upstream/win/tty/wintty.c",
+        "first": 1113,
+        "last": 1152,
+        "scope": "complete toggle_menu_curr",
+        "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+        "rangeSHA256": "880f937d21c19d771324c2c5bbd3b5d7f2882107ede3da175ed2d25e221862dd"
+      },
+      {
+        "path": "nethack-c/upstream/src/strutil.c",
+        "first": 104,
+        "last": 155,
+        "scope": "complete pmatch_internal and pmatchi",
+        "fileSHA256": "7a9d406919c3711b8ec3ee9fb8618b2af8f546b6d6d2a192a5962a2de313ce1e",
+        "rangeSHA256": "7fa780031ca46c2f5fa7252389fa895182353325d1cea4714c30439b6d7c57f8"
+      },
+      {
+        "path": "nethack-c/upstream/src/wizcmds.c",
+        "first": 203,
+        "last": 216,
+        "scope": "complete wiz_genesis save/clear/create/restore",
+        "fileSHA256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f",
+        "rangeSHA256": "4ae14dfa6426c5c46247f9a2d6856c1a3a8bef26286b74db5c35536a09c14ca7"
+      },
+      {
+        "path": "nethack-c/upstream/src/read.c",
+        "first": 3360,
+        "last": 3415,
+        "scope": "complete create_particular wrapper",
+        "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+        "rangeSHA256": "9a0840c7da1938e36e1327cb5dcd7bc6dbc1ee9622d520a679ef6d0710a2496a"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/allmain.js",
+        "first": 645,
+        "last": 1240,
+        "scope": "complete movement helpers, random generation, core wrapper and core turn",
+        "fileSHA256": "98ee0100fb3d6330c33228f9ba75d149ef4d4c3dd0cab14ed1031126b670f394",
+        "rangeSHA256": "6b403e4b9388e975c4eacbe631649354beeed73262e498dc1bbfa982ea8df08b"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/makemon.js",
+        "first": 2208,
+        "last": 2247,
+        "scope": "makemon entry guards and random-position branch, bounded owner excerpt",
+        "fileSHA256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379",
+        "rangeSHA256": "60cf0eb20d55354392e79c0027c2f821fac651b85e3793559c189e12ae8bef66"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/optlist.js",
+        "first": 55,
+        "last": 58,
+        "scope": "actual debug option definitions",
+        "fileSHA256": "020b6956437701c5b21759838f525629af7123be20cea907320d5436afe9fe49",
+        "rangeSHA256": "ed72d7b7d9a95368c26cd9dc0af1abdb9d6e433eecf6bc852d2663c21d9e2712"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/options.js",
+        "first": 314,
+        "last": 343,
+        "scope": "boolean startup classification and rejection",
+        "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+        "rangeSHA256": "432007356a4d2fcbfe3a8366d97d9253fcd014a4b9d385c0b0eee03110d0c972"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/options.js",
+        "first": 1620,
+        "last": 1662,
+        "scope": "complete boolean storage selection and get/set helpers",
+        "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+        "rangeSHA256": "0c6f8a534e0e4aeb3c3b9728934b92c2ab62ac4cf36cf39de24203a1bd9148a6"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/options.js",
+        "first": 2630,
+        "last": 2688,
+        "scope": "complete boolopt_side_effects",
+        "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+        "rangeSHA256": "42bc9b1b9e9bd608999316738285db53667413aba8fcb386b2d52e9cd4bcb6a9"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/options.js",
+        "first": 2690,
+        "last": 2931,
+        "scope": "complete doset",
+        "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+        "rangeSHA256": "790ec60d9efdc5095089a2cbfed6461882313e61a9566d8c42a0a66e73adbe22"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/cmd.js",
+        "first": 1314,
+        "last": 1321,
+        "scope": "optionsfull command table entry",
+        "fileSHA256": "bb486a6d082e5a7602923d97450b50ba24ecbe1aa0f0176a06666f14bde777f7",
+        "rangeSHA256": "84cda34781078d0dda4996f1e508c6da8e392678105d4368f5e261e2c3416655"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/tty/wintty.js",
+        "first": 888,
+        "last": 1137,
+        "scope": "complete tty_select_menu",
+        "fileSHA256": "11f1c136bf94edb311f1d504cd8e832212992c44769e70d99f49ede3c6f96d0b",
+        "rangeSHA256": "32be47b406f4c86f0991e9d7c83cdacf5b682ab7254352b66b1111054dfb703c"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/tty/wintty.js",
+        "first": 463,
+        "last": 573,
+        "scope": "complete process_menu_window rendering",
+        "fileSHA256": "11f1c136bf94edb311f1d504cd8e832212992c44769e70d99f49ede3c6f96d0b",
+        "rangeSHA256": "81ebe2a6de5cd47a9e82fc0c08d24a61dfda445687b84ac7e5d124e94341702c"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/hacklib.js",
+        "first": 106,
+        "last": 125,
+        "scope": "complete pmatch_internal",
+        "fileSHA256": "73fa2108dde072fe3a87c382f5aa9e22b2ab4934c1fc5252821e292472d10f38",
+        "rangeSHA256": "70b25041ca0f62c864aee2f885d03c14dc4c0c019518f3f15ff79662911b8750"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/hacklib.js",
+        "first": 288,
+        "last": 291,
+        "scope": "pmatchi",
+        "fileSHA256": "73fa2108dde072fe3a87c382f5aa9e22b2ab4934c1fc5252821e292472d10f38",
+        "rangeSHA256": "9834905d364ec7d6cdc846547e45a7b4774f976c9b70b82df40e977f50ce5fec"
+      },
+      {
+        "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/js/read.js",
+        "first": 3057,
+        "last": 3101,
+        "scope": "complete create_particular wrapper and wiz_genesis",
+        "fileSHA256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f",
+        "rangeSHA256": "bbb2498ef007da83456d27b14898dafd052e2b8159a974668520c69e9824c060"
+      }
+    ]
+  }
+}

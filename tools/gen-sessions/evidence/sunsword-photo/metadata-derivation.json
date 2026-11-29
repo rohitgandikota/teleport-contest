@@ -1,0 +1,67 @@
+{
+  "createdUTC": "2026-11-29T07:39:51.947451+00:00",
+  "beforeOriginalC": true,
+  "onlyRootAdditions": [
+    "version",
+    "source",
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "sourceSealSHA256": "1bab10036d653ac4e03b7459545cb4aa29395e4984e466ce55571328a736a809",
+  "sourceManifestSHA256": "70be3c336ab511e61837430c80db222507d677ef6773e9200106b882af34d13f",
+  "primaryRecipeSHA256": "b37be24e36189d7c3fff995b03a1c2739ad47dfbf695d5f81f19c12e67c7edd3",
+  "windowPredicatesSHA256": "008920f34ee33e34307f4b7baada60de5002f4ccbbeca71e5a3fdf35cf22266c",
+  "sourcePins": {
+    "recipe.json": "1c96f2fdca3048c1e1273edf0d0b22158a34ad22cbef2e1b986fcdaf8a5975f0",
+    "input-lock.json": "42e8028b4350c82544ffa4e8617dfdc4cf43348daea26552464b6d99515abd2b",
+    "predictions.json": "35c2bcfed69d78f7be741023fe158248792fa377f1fc32d9140e9fd2f4467a49",
+    "assertion-body-lock.json": "5236626e5095b33f52f1b151cafd4b71da508da2e2c90766d21b4194d892ae21",
+    "batch-lock.json": "f982338d7c2797790159a75f6f712d42ea18700090a8407b1ebc2150071d5b3d",
+    "checks.json": "23c7abb795585c65f4d36d5a8e646f9da303c2749f52a33b6db5eb82b8b13a62",
+    "negative-hashes.json": "d6b652f9f67526d9b6b78eb18a760a3ef14f9a411448cd6bf72e94bcb88b5775",
+    "case-0.json": "dade5bda5ae68c7fc591909fffe2065b112730803a780d3a31ba8091db1f59b7",
+    "case-1.json": "96ac695d69538522c3bb9ed803414d16dd3a0d0c1f32468d719683a003452ffd",
+    "case-2.json": "6a9ab12a909f9f7bf7c3b6063087311af0a56b7af70ff4017edfb7b03dc9674e",
+    "observation-accounting.json": "cc8b6bb9655f2cd86f5da4f927fe3dfad6218e4546ecc9c17e8db8dd9ba56448",
+    "control-accounting.json": "8539ccd193de22ceeef67d30c242d235d2b44eb05967faf37791d0d29a0887bf",
+    "spawn-attribution.json": "b64400a69e2215e85017ba296b65969e23e4f160c64d1c62204fb1f6f4eaf463"
+  },
+  "historySeals": {
+    "source": "5c43dff30d302d358a6cea92dce40076c45993bcbd6a78242d97e34762ef620c",
+    "original": "2c0bbb5b021d2afc42d711a935c0ff113f39afd774ac383ca84830627dcb85ec",
+    "previous": "f2fea9b77c87fe0b341ae5fd984d994ab904f30422fef33a6d76b33dc54af99e"
+  },
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "keyCounts": [
+    696,
+    640,
+    696
+  ],
+  "totalKeys": 2032,
+  "boundaries": 2035,
+  "negativeIndexes": [
+    1,
+    2
+  ],
+  "negativeHashes": 10,
+  "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+  "rawSHA256": null,
+  "nativeStatus": "not recorded; parent only",
+  "supportPins": {
+    "tools/gen-sessions/assertions.mjs": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc",
+    "tools/gen-sessions/screen-decode.mjs": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0"
+  },
+  "branchRegistryReadSHA256": "855f2544a41717d340366aa185820c58b163874ea57c6469e050ada2c1f5058c",
+  "branchIDsDistinctAndAbsentAtLock": true,
+  "gameplayRuns": 0,
+  "nativeExecutions": 0,
+  "primaryTargetProof": "Primary short species text is supplemented by mandatory exact source flash literals in fixed decoded phase windows, allowing both source lighting branches."
+}

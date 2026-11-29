@@ -2271,7 +2271,8 @@ export async function do_blinding_ray(obj) {
     if (mtmp) {
         const { flash_hits_mon } = await import('./uhitm.js');
         await flash_hits_mon(mtmp, obj);
-        await see_monster_closeup(mtmp, true);
+        if (obj.otyp === ONAMES.EXPENSIVE_CAMERA)
+            await see_monster_closeup(mtmp, true);
     }
     await transient_light_cleanup();
 }

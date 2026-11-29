@@ -1,0 +1,281 @@
+{
+  "passed": true,
+  "members": 10,
+  "tuples": 3,
+  "keys": [
+    696,
+    640,
+    696
+  ],
+  "totalKeys": 2032,
+  "primaryBranches": 3,
+  "sourceDiagnostic": "399/403,4 unchanged C-source failures",
+  "originalDiagnostics": [
+    "340/356",
+    "383/388"
+  ],
+  "negativeRows": 2,
+  "negativeHashes": 10,
+  "beforeGameplayImports": true,
+  "gameplayRuns": 0,
+  "nativeExecutions": 0,
+  "primaryRecipeSHA256": "b37be24e36189d7c3fff995b03a1c2739ad47dfbf695d5f81f19c12e67c7edd3",
+  "sealSHA256": "fe7fd47018264da3c41bf20167f2e0e8e88187cf1db9ea3e336fdb1a223cb709",
+  "nativeDataValidation": "C5/root/fields/presence/2032keys/2035boundaries/integrity/3primary/fixedwindows PASS",
+  "nativeWindows": [
+    {
+      "segment": 0,
+      "menu": true,
+      "hiddenFeedbackAbsent": true,
+      "hitPhases": 1,
+      "cancelPhases": 0,
+      "statusChecks": 93,
+      "finalXP": 100000000,
+      "phases": [
+        {
+          "phase": 0,
+          "direction": "h",
+          "from": 354,
+          "to": 360,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 1,
+          "direction": "y",
+          "from": 402,
+          "to": 408,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 2,
+          "direction": "k",
+          "from": 450,
+          "to": 456,
+          "hit": true,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 3,
+          "direction": "u",
+          "from": 498,
+          "to": 504,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 4,
+          "direction": "l",
+          "from": 546,
+          "to": 552,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 5,
+          "direction": "n",
+          "from": 594,
+          "to": 600,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 6,
+          "direction": "j",
+          "from": 642,
+          "to": 648,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 7,
+          "direction": "b",
+          "from": 690,
+          "to": 696,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        }
+      ],
+      "privatePhotoOrDiscoveryCountsObserved": false
+    },
+    {
+      "segment": 1,
+      "menu": true,
+      "hiddenFeedbackAbsent": true,
+      "hitPhases": 1,
+      "cancelPhases": 0,
+      "statusChecks": 93,
+      "finalXP": 100000049,
+      "phases": [
+        {
+          "phase": 0,
+          "direction": "h",
+          "from": 347,
+          "to": 353,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 1,
+          "direction": "y",
+          "from": 388,
+          "to": 394,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000000
+        },
+        {
+          "phase": 2,
+          "direction": "k",
+          "from": 429,
+          "to": 435,
+          "hit": true,
+          "canceled": false,
+          "xp": 100000049
+        },
+        {
+          "phase": 3,
+          "direction": "u",
+          "from": 470,
+          "to": 476,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000049
+        },
+        {
+          "phase": 4,
+          "direction": "l",
+          "from": 511,
+          "to": 517,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000049
+        },
+        {
+          "phase": 5,
+          "direction": "n",
+          "from": 552,
+          "to": 558,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000049
+        },
+        {
+          "phase": 6,
+          "direction": "j",
+          "from": 593,
+          "to": 599,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000049
+        },
+        {
+          "phase": 7,
+          "direction": "b",
+          "from": 634,
+          "to": 640,
+          "hit": false,
+          "canceled": false,
+          "xp": 100000049
+        }
+      ],
+      "privatePhotoOrDiscoveryCountsObserved": false
+    },
+    {
+      "segment": 2,
+      "menu": true,
+      "hiddenFeedbackAbsent": true,
+      "hitPhases": 0,
+      "cancelPhases": 8,
+      "statusChecks": 93,
+      "finalXP": 100000000,
+      "phases": [
+        {
+          "phase": 0,
+          "direction": null,
+          "from": 354,
+          "to": 360,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        },
+        {
+          "phase": 1,
+          "direction": null,
+          "from": 402,
+          "to": 408,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        },
+        {
+          "phase": 2,
+          "direction": null,
+          "from": 450,
+          "to": 456,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        },
+        {
+          "phase": 3,
+          "direction": null,
+          "from": 498,
+          "to": 504,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        },
+        {
+          "phase": 4,
+          "direction": null,
+          "from": 546,
+          "to": 552,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        },
+        {
+          "phase": 5,
+          "direction": null,
+          "from": 594,
+          "to": 600,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        },
+        {
+          "phase": 6,
+          "direction": null,
+          "from": 642,
+          "to": 648,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        },
+        {
+          "phase": 7,
+          "direction": null,
+          "from": 690,
+          "to": 696,
+          "hit": false,
+          "canceled": true,
+          "xp": 100000000
+        }
+      ],
+      "privatePhotoOrDiscoveryCountsObserved": false
+    }
+  ],
+  "rawSHA256": "250878eeee15a52cc9a2e9c1cce4188c24a9434d7a2309a4d79e14cdb754b1ed",
+  "rawBytes": 1491124
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Separate unexercised transient_light_cleanup lead, no repair or closure claimed",
+  "cases": [
+    {
+      "index": 0,
+      "maxNullObjectSources": 0,
+      "finalSources": [],
+      "finalMonsterTemporaryLight": 0,
+      "assertedClosed": false,
+      "nativeVisualEffectUnverified": true
+    },
+    {
+      "index": 1,
+      "maxNullObjectSources": 0,
+      "finalSources": [],
+      "finalMonsterTemporaryLight": 0,
+      "assertedClosed": false,
+      "nativeVisualEffectUnverified": true
+    },
+    {
+      "index": 2,
+      "maxNullObjectSources": 0,
+      "finalSources": [],
+      "finalMonsterTemporaryLight": 0,
+      "assertedClosed": false,
+      "nativeVisualEffectUnverified": true
+    }
+  ]
+}

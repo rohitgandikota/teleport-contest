@@ -1,6 +1,6 @@
 # STATUS — live handoff board
 
-## Cleric blindness verified; Sunsword and level skills continue
+## Sunsword verified; level skills and recovery audits continue
 
 Camera cleanup is published in297abcf9c3bc9adfc447b2f9f3cceb7456344c96,
 with all1259 tested files verified against origin/main. Publication receipt SHA
@@ -52,7 +52,9 @@ zero findings. Promotion87 is sealed70c01ab24d630b6f2787fb1b9f02bc51ae89ff1e163d
 All53 payloads andthree rows are installed, registry4864, coverage111 unchanged.
 The installed gate passes95/95 andnative3/3 in4.088s, reproducing the portable
 report exactly: b784bce90ece02076c6fdabb8b6ae5818863d1627b5302a8c99e463a75c6fb13.
-All58 reviewed paths are ready for the authorized immediate commit and push.
+All58 reviewed paths are published ina0dbf39d60abc1a14f4d1e21c76eed6e937b52ee.
+All1260 tested Git files match origin/main; publication receipt SHA
+96ee5d611587b2f7d6ad2f6b2aafcb5610462c0ee164aaf06f7cc96d83559e10.
 
 Sunsword native metadata10 is sealedfe7fd47018264da3c41bf20167f2e0e8e88187cf1db9ea3e336fdb1a223cb709.
 Parent recorded original C once, rawSHA
@@ -65,8 +67,33 @@ the EXPENSIVE_CAMERA guard before photo credit, on fixed5843. Its isolated
 candidate passes403/403 andnative3/3. Composition332 onto cleric2be8 is sealed,
 runtime75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959.
 It preserves camera cleanup, all403 checks, complete controls and ten negative
-hashes. Parent review and full970 follow the cleric push. Portable promotion
+hashes. Parent independently verified candidate334 and composition332. Main
+contains the exact composition; only apply.js changes after the cleric commit.
+Full970 passes970/970 on NFS at artifacts/2026-11-22/sunsword-photo-full970-js-checkpoint01,
+PID4120260,1261 fixed files,969 resolved fixture links and292 uploads. Its
+all-files SHA is dae98565d9cdc2e9ad30423b5d3d5b8e366d202ab98a65f96ff754ff26bfbbaa.
+Totals are994134 screens/cursors,21315554 calls and34521 frames. Exact compact
+verification SHA12efeaffe18d7085e1822382c185f9bf6430c2dfc4d710a77d423caeba4ef15d.
+Six retained gates and45 strict workers pass. Static scope/import audit has
+zero findings; an initial parent wrapper parsed human-readable output as JSON,
+then a separate corrected --json check passed. The original log and wrapper
+failure remain in the cache. Portable promotion
 uses registry4864, SHAcbe391d86244e220e065f0ac3ab1eb05f5c461bc7f9c15b694ae00b9328df068.
+Promotion146 is sealedd94cc8ff6455cc244c771ba4ef5b608a555668c09a92ce36b4baf81b64ec5e64.
+All53 payloads are installed andthree rows bring the registry to4867, SHA
+be09a3a0baa31c0e76cf6161ebc3a37267ec3a8ff268251eaa042b79f3eb9cb4.
+Coverage111 is unchanged. The first fresh installed portable gate passes
+403/403 andnative3/3 in3.266s. Its report exactly matches the explicitly
+inherited expected data, SHA
+952aac73138ecbf2bf2783ac6bca731befc0ff4987bf9484cd641b4d29db31ff.
+The first installer
+preflight failed on manifest membership: the verifier excluded nested
+historical MANIFEST.json and SEAL.json by basename. No payload, registry or
+gameplay write occurred. The current root-only exclusion verifies correctly.
+The failure overlapped final packaging, so the post-failure seal pin cannot
+identify the verifier bytes at subprocess entry. Both failure and that
+attribution limit are preserved. All59 reviewed paths are ready to commit and
+push immediately.
 
 Source comparison also confirms omitted weapon-skill slot updates at the tail
 of adjabil: C grants slots on level gain and removes them on level loss; JS
@@ -76,6 +103,33 @@ native-output result. Sartre is reviewing scrolltele's omitted make_blinded
 call with blocked blindness. The light-cleanup flush condition and Norep in
 interrupt_multi remain unqualified source leads. No runtime edits or gameplay
 tests have been made for these leads.
+
+Weapon skill source25 is now sealed6475a7bd14bf5f43a40c16d3ff0bdfbd0f7673de5c38bff8b4d6ebc0f753f75e
+and independently verified:62 source ranges,280 fixed c3 runtime files andfour
+cases with54/91/54/157 keys. Before execution, parent review removed rejected
+startup !debug_mongen and corrected two all-welcomes-visible predictions from
+the C message-suppression source. Initial files remain exact. All356 keys and
+assertion bodies are unchanged. One observed/plain/deferred source batch is
+authorized in a separate packet. That sole2.010s batch measured126/151 with
+all68 producer checks andeight neutrality checks passing. Allfour producers
+are qualified;25 source failures match the missing gain/loss/refund logic.
+The same-level control's complete row andfive stream hashes are fixed. No
+candidate or C recording is authorized yet. Leibniz is sealing the result and
+preparing input-identical C metadata and physical menu windows for review.
+
+Another source-confirmed omission is the potion-only lost-level recovery loop
+in peffect_restore_ability. C restores one lost level for uncursed potions and
+all lost levels for blessed potions. JS omits the loop. The existing real
+drain-life spell recipe suggests a producer; #levelchange alone resets the
+prior peak and cannot establish recoverable loss. Euclid will audit this after
+Sunsword promotion. Its ordinary and native impact remain unverified.
+
+An uncached official feed check after the cleric push returned the same bytes
+as the prior feed, SHA2eba0438f73cac91eab7381478888943b8e3f832fc950c7a8431a0ca782f3e95.
+The receipt is leaderboard-nocache-check-20261129-081953.json in the restart
+cache, HTTP Age0. Public screens remain11405/11405 andheld-out12471/13126;
+the feed has no scored commit SHA. Do not attribute a rank change to these
+new checkpoints until the official data changes.
 
 The preceding camera checkpoint is0316b5682c6c0f8cd40d8de193c949b9990e3b3d. All1258 tested
 files match its Git tree; publication receipt SHA

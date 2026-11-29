@@ -1,0 +1,169 @@
+{
+  "readOnlySavedDataAnalysis": true,
+  "originalPredicatesReplaced": false,
+  "source": "C potion.c618 dopotion, first known effect with dknown and unknown object type, calls more_experienced(0,10); exper.c168 adds rexp to urexp and zero to uexp. JS owners match.",
+  "sourcePredictionError": "Original whole-family expected score omitted two potion-identification increments, before any ray.",
+  "observedEvidence": "Every family has urexp10 at entry278,20 after first healing286,30 after first energy294. XP stays100000000. Camera later adds196 score and49 XP at its actual hit.",
+  "limit": "The passive snapshot did not include dknown/oc_name_known. The exact identification guard values are source-based attribution, not separately observed internal flags or native proof.",
+  "cases": [
+    {
+      "index": 0,
+      "savedScoreBoundaries": [
+        {
+          "step": 278,
+          "turn": 2,
+          "uexp": 100000000,
+          "urexp": 10
+        },
+        {
+          "step": 286,
+          "turn": 3,
+          "uexp": 100000000,
+          "urexp": 20
+        },
+        {
+          "step": 294,
+          "turn": 4,
+          "uexp": 100000000,
+          "urexp": 30
+        },
+        {
+          "step": 310,
+          "turn": 6,
+          "uexp": 100000000,
+          "urexp": 30
+        }
+      ],
+      "firstHealing": {
+        "letter": "d",
+        "before": 278,
+        "after": 286
+      },
+      "firstEnergy": {
+        "letter": "c",
+        "before": 286,
+        "after": 294
+      },
+      "originalScorePredicate": {
+        "kind": "source",
+        "name": "C score delta",
+        "pass": false,
+        "detail": {
+          "actual": 20,
+          "expected": 0,
+          "producerQualified": false
+        }
+      },
+      "originalCaseSHA256": "20cf893edc52732f2c26905559d25e2439a15654dd97a2d5d04fe946b7cb6e5a",
+      "wholeEndScoreDelta": 20,
+      "identifiedPotionScoreSourceAmount": 20,
+      "actionOnlyScoreExcludingEarlierTwoQuaffIncrements": 0
+    },
+    {
+      "index": 1,
+      "savedScoreBoundaries": [
+        {
+          "step": 278,
+          "turn": 2,
+          "uexp": 100000000,
+          "urexp": 10
+        },
+        {
+          "step": 286,
+          "turn": 3,
+          "uexp": 100000000,
+          "urexp": 20
+        },
+        {
+          "step": 294,
+          "turn": 4,
+          "uexp": 100000000,
+          "urexp": 30
+        },
+        {
+          "step": 310,
+          "turn": 6,
+          "uexp": 100000000,
+          "urexp": 30
+        }
+      ],
+      "firstHealing": {
+        "letter": "d",
+        "before": 278,
+        "after": 286
+      },
+      "firstEnergy": {
+        "letter": "c",
+        "before": 286,
+        "after": 294
+      },
+      "originalScorePredicate": {
+        "kind": "source",
+        "name": "C score delta",
+        "pass": false,
+        "detail": {
+          "actual": 216,
+          "expected": 196,
+          "producerQualified": true
+        }
+      },
+      "originalCaseSHA256": "f5b4f667cd1905eb43f0c05118264118f6008a1a3987a83997445020a6c9ae00",
+      "wholeEndScoreDelta": 216,
+      "identifiedPotionScoreSourceAmount": 20,
+      "actionOnlyScoreExcludingEarlierTwoQuaffIncrements": 196
+    },
+    {
+      "index": 2,
+      "savedScoreBoundaries": [
+        {
+          "step": 278,
+          "turn": 2,
+          "uexp": 100000000,
+          "urexp": 10
+        },
+        {
+          "step": 286,
+          "turn": 3,
+          "uexp": 100000000,
+          "urexp": 20
+        },
+        {
+          "step": 294,
+          "turn": 4,
+          "uexp": 100000000,
+          "urexp": 30
+        },
+        {
+          "step": 310,
+          "turn": 6,
+          "uexp": 100000000,
+          "urexp": 30
+        }
+      ],
+      "firstHealing": {
+        "letter": "d",
+        "before": 278,
+        "after": 286
+      },
+      "firstEnergy": {
+        "letter": "c",
+        "before": 286,
+        "after": 294
+      },
+      "originalScorePredicate": {
+        "kind": "source",
+        "name": "C score delta",
+        "pass": false,
+        "detail": {
+          "actual": 20,
+          "expected": 0,
+          "producerQualified": false
+        }
+      },
+      "originalCaseSHA256": "ea5ad25c10d6f23530a084fb91e5aa70fcbf32d24a0c228b276841a66eb87b79",
+      "wholeEndScoreDelta": 20,
+      "identifiedPotionScoreSourceAmount": 20,
+      "actionOnlyScoreExcludingEarlierTwoQuaffIncrements": 0
+    }
+  ]
+}

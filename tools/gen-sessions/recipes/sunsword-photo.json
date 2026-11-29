@@ -1,0 +1,87 @@
+{
+  "name": "sunsword-photo-menu-source-01",
+  "description": "Separate ordinary menu producer, fixed5843. Insert only the exact34-key optionsfull debug_mongen toggle at52. Three previous names/seeds/dates/RC unchanged, all1930 previous keys retained. No C or runtime candidate.",
+  "segments": [
+    {
+      "name": "sunsword-visible-jelly-no-photo",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\nMSGTYPE=hide \"^You feel drained\"\nMSGTYPE=hide \"^You are blasted by\"\n",
+      "moves": " #levelchange\r30\r                             \u001b\u001b\u001b\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed Sunsword\r\u001b\u001b\u001b\u001b\u001b\u001b\u001724 blessed potions of gain energy\r\u001b\u001b\u001b\u001b\u001b\u001b\u00178 blessed potions of full healing\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001bre  *\r\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rbh\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rby\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rbk\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rbu\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rbl\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rbn\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rbj\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rbb\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "camera-visible-jelly-photo-control",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\nMSGTYPE=hide \"^You feel drained\"\nMSGTYPE=hide \"^You are blasted by\"\n",
+      "moves": " #levelchange\r30\r                             \u001b\u001b\u001b\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed Sunsword\r\u001b\u001b\u001b\u001b\u001b\u001b\u001724 blessed potions of gain energy\r\u001b\u001b\u001b\u001b\u001b\u001b\u00178 blessed potions of full healing\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001bre  *\r\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baah\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baay\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baak\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baau\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baal\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baan\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baaj\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001baab\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "sunsword-direction-cancel-control",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\nMSGTYPE=hide \"^You feel drained\"\nMSGTYPE=hide \"^You are blasted by\"\n",
+      "moves": " #levelchange\r30\r                             \u001b\u001b\u001b\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed Sunsword\r\u001b\u001b\u001b\u001b\u001b\u001b\u001724 blessed potions of gain energy\r\u001b\u001b\u001b\u001b\u001b\u001b\u00178 blessed potions of full healing\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001bre  *\r\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001bqd\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001bqc\u001b\u001b\u001b\u001b\u001b\u001b#invoke\rb\u001b\u001b\u001b\u001b\u001b\u001b\u001b"
+    }
+  ],
+  "version": 5,
+  "source": "c",
+  "coverage": [
+    "mode.debug"
+  ],
+  "branches": [
+    "artifact.blinding-ray.sunsword-no-photo",
+    "artifact.blinding-ray.camera-photo-control",
+    "artifact.blinding-ray.direction-cancel"
+  ],
+  "requireBranchAssertions": true,
+  "branchAssertions": [
+    {
+      "branch": "artifact.blinding-ray.sunsword-no-photo",
+      "segment": 0,
+      "cFile": "src/apply.c",
+      "cFunction": "do_blinding_ray",
+      "screenIncludes": [
+        "'debug_mongen' option toggled on.",
+        "blue jelly",
+        "Xp:30/100000000"
+      ],
+      "screenExcludes": [
+        "You are blasted by",
+        "You feel drained"
+      ]
+    },
+    {
+      "branch": "artifact.blinding-ray.camera-photo-control",
+      "segment": 1,
+      "cFile": "src/apply.c",
+      "cFunction": "do_blinding_ray",
+      "screenIncludes": [
+        "'debug_mongen' option toggled on.",
+        "blue jelly",
+        "Xp:30/100000049"
+      ],
+      "screenExcludes": [
+        "You are blasted by",
+        "You feel drained"
+      ]
+    },
+    {
+      "branch": "artifact.blinding-ray.direction-cancel",
+      "segment": 2,
+      "cFile": "src/artifact.c",
+      "cFunction": "invoke_blinding_ray",
+      "screenIncludes": [
+        "'debug_mongen' option toggled on.",
+        "Never mind.",
+        "Xp:30/100000000"
+      ],
+      "screenExcludes": [
+        "You are blasted by",
+        "You feel drained",
+        "The flash of light shines on the blue jelly.",
+        "The blue jelly is illuminated."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "sourceAudit": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit",
+    "sealSHA256": "5c43dff30d302d358a6cea92dce40076c45993bcbd6a78242d97e34762ef620c",
+    "manifestSHA256": "b33991462efeacf1811d83fe06a831e44a045e6b18f8058084a093153d81e3af",
+    "members": 15,
+    "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270"
+  },
+  "originalOrdinary": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source",
+    "sealSHA256": "2c0bbb5b021d2afc42d711a935c0ff113f39afd774ac383ca84830627dcb85ec",
+    "manifestSHA256": "81790d76943e3ca2f5a5060d3436a9e0b32bca762ca0fb56d41158f5f99f7278",
+    "members": 29,
+    "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270"
+  },
+  "message": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source",
+    "sealSHA256": "f2fea9b77c87fe0b341ae5fd984d994ab904f30422fef33a6d76b33dc54af99e",
+    "manifestSHA256": "c2eaf3c93ebabc0012bb76daae65314cef1a9988dc1b3df46fa0c8d9cde13e9a",
+    "members": 38,
+    "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270"
+  },
+  "menu": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source",
+    "sealSHA256": "1bab10036d653ac4e03b7459545cb4aa29395e4984e466ce55571328a736a809",
+    "manifestSHA256": "70be3c336ab511e61837430c80db222507d677ef6773e9200106b882af34d13f",
+    "members": 44,
+    "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270"
+  },
+  "nativeInput": {
+    "path": ".cache/restart-20261122/sunsword-photo-native-input-lock",
+    "sealSHA256": "fe7fd47018264da3c41bf20167f2e0e8e88187cf1db9ea3e336fdb1a223cb709",
+    "manifestSHA256": "0f8e6d2324d754c0a46b7b8516e08522a91734c585d76ed78f1e0fc1eb408d77",
+    "members": 10,
+    "runtimeSHA256": null
+  },
+  "candidate": {
+    "path": ".cache/restart-20261122/sunsword-photo-candidate",
+    "sealSHA256": "57e5d9c4eaee272e2a2d3500805cdfa389e68322e491a1a9491849d0c38ee0c1",
+    "manifestSHA256": "630c25267a436e071026d1a7241ac1ed9b216f27ec8c0438dd46e9ca801d40e9",
+    "members": 334,
+    "runtimeSHA256": "9aec2da29a05968707bea3957a6714bdd5266d6ced90f76fdcec76c68f569b02"
+  },
+  "composed": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-composed",
+    "sealSHA256": "28ff6b039f02e4724a291e85f684b5bcfe1dad0c7bec4463f641c2694b6389ba",
+    "manifestSHA256": "c0ebecbae05e2279b4ebb94672b3c1fa1cd6fa122922c1af3e38f303b8ea44b4",
+    "members": 332,
+    "runtimeSHA256": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959"
+  },
+  "rawSHA256": "250878eeee15a52cc9a2e9c1cce4188c24a9434d7a2309a4d79e14cdb754b1ed",
+  "runtimePayloads": [],
+  "nativeBefore": [
+    false,
+    true,
+    true
+  ],
+  "nativeAfter": [
+    true,
+    true,
+    true
+  ]
+}

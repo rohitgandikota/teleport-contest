@@ -1,0 +1,44 @@
+[
+  {
+    "index": 0,
+    "name": "sunsword-visible-jelly-no-photo",
+    "caseSHA256": "fd3ee40940c7544360d2ff1675091ce1c32bc7941512e01a3de3a15afd792d45",
+    "statesSHA256": "6f381185b4e3604d4a5b1283b5e5ba3b36edb9c9b085d19d27cf2206d6ee4902",
+    "hashes": {
+      "screens": "529d8f0c945110f1d1b8e98ff319557842049064cd7253453fb52d7afb5fb0f5",
+      "cursors": "05a26fed22185d43629893c71801bc39c6cf564c76280a306f81a133890cc402",
+      "calls": "34a2a53b14ab75958b8c27d6cfbfe75dc57a138b3d590a24a9efb5fb17b6aa83",
+      "slices": "9b2d7224539d2cbe3f7fde030b93fbfc563aed81b0f7d27c3f98a45fa8d2b4a2",
+      "frames": "18b788e532fbb79a4df1ee74601115dd641b8b475a1ad6285fc1e786952fe82f"
+    },
+    "negative": false
+  },
+  {
+    "index": 1,
+    "name": "camera-visible-jelly-photo-control",
+    "caseSHA256": "54bdeecd6412f511895e06c9a38d08d80c6a77dee39f5b6ba3593395ad10ab8e",
+    "statesSHA256": "ab34933622de11ddd21d02793fa4868210f3dd0b934b5298b85343e447777594",
+    "hashes": {
+      "screens": "523dffbea5934cd594d30a02b8772135a4b9ebf1981fbbc32f6e024300759d8d",
+      "cursors": "6757d45af302715d7b8b00dd4ebca1254bf80c4b14101844e3f066d1133fb339",
+      "calls": "9ac26259c0d229a8f05b3ba71b945e46ed1cc69bc6baedd6306d3a09f0ac4a1d",
+      "slices": "ea29e160dea31e4008f37edafa4b3bbc334105a57df2eef162ea4f22f2e5b16b",
+      "frames": "34d3151c5f27907c431badfa5a6f040215788d42e60d596ba2d2cf301929e992"
+    },
+    "negative": true
+  },
+  {
+    "index": 2,
+    "name": "sunsword-direction-cancel-control",
+    "caseSHA256": "bec05ad0b760fcf1de6d530953318e3f3d6a942fa32ddf0701c7bd286f89e91d",
+    "statesSHA256": "70053e44130625334698f13e91d0c8d3b6d76698779325df34ae749dd03ce825",
+    "hashes": {
+      "screens": "4333c44edb6484ad7c17cb55382bef55af73b723133654b5ee8c701e3dd4872f",
+      "cursors": "05a26fed22185d43629893c71801bc39c6cf564c76280a306f81a133890cc402",
+      "calls": "28054a5036d25b01afee8fb4cb003ed24389bd734191557269a5c56359c76d37",
+      "slices": "65eaa1a557d5d111826984e629adac271bf6c37bc74745d48b9efe6a91e84175",
+      "frames": "92501fc317732336e1d0c7c7eac4df9fdc23da8cd92b48ef453414440991dd9d"
+    },
+    "negative": true
+  }
+]

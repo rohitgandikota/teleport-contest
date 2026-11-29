@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "case-0.json whole bytes equal334",
+      "pass": true
+    },
+    {
+      "name": "case-1.json whole bytes equal334",
+      "pass": true
+    },
+    {
+      "name": "case-2.json whole bytes equal334",
+      "pass": true
+    },
+    {
+      "name": "case-hashes.json whole bytes equal334",
+      "pass": true
+    },
+    {
+      "name": "negative-hashes.json whole bytes equal334",
+      "pass": true
+    },
+    {
+      "name": "checks.json only declared metadata differs",
+      "pass": true
+    },
+    {
+      "name": "checks.json both declared graph hashes exact",
+      "pass": true
+    },
+    {
+      "name": "preflight.json only declared metadata differs",
+      "pass": true
+    },
+    {
+      "name": "preflight.json both declared graph hashes exact",
+      "pass": true
+    },
+    {
+      "name": "native.json only declared metadata differs",
+      "pass": true
+    },
+    {
+      "name": "native.json both declared graph hashes exact",
+      "pass": true
+    },
+    {
+      "name": "403/403 all qualified",
+      "pass": true
+    },
+    {
+      "name": "native3 exact",
+      "pass": true
+    },
+    {
+      "name": "original ordinary control1 exact",
+      "pass": true
+    },
+    {
+      "name": "original native control1 exact",
+      "pass": true
+    },
+    {
+      "name": "original ordinary control2 exact",
+      "pass": true
+    },
+    {
+      "name": "original native control2 exact",
+      "pass": true
+    },
+    {
+      "name": "all10 original negative hashes exact",
+      "pass": true
+    },
+    {
+      "name": "case0 full neutral hashes and native replay match",
+      "pass": true
+    },
+    {
+      "name": "case1 full neutral hashes and native replay match",
+      "pass": true
+    },
+    {
+      "name": "case2 full neutral hashes and native replay match",
+      "pass": true
+    }
+  ],
+  "metadataDifferences": [
+    {
+      "file": "checks.json",
+      "changes": {
+        "runtimeSHA256": {
+          "isolated": "9aec2da29a05968707bea3957a6714bdd5266d6ced90f76fdcec76c68f569b02",
+          "composed": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959"
+        }
+      }
+    },
+    {
+      "file": "preflight.json",
+      "changes": {
+        "runtimeSHA256": {
+          "isolated": "9aec2da29a05968707bea3957a6714bdd5266d6ced90f76fdcec76c68f569b02",
+          "composed": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959"
+        }
+      }
+    },
+    {
+      "file": "native.json",
+      "changes": {
+        "runtimeSHA256": {
+          "isolated": "9aec2da29a05968707bea3957a6714bdd5266d6ced90f76fdcec76c68f569b02",
+          "composed": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959"
+        }
+      }
+    }
+  ],
+  "comparisonLockSHA256": "bed738ca35bf36a6ad1a53eb8cf2b1ec828746d6ec2e7e83e5f957b5a717169f",
+  "isolatedSealSHA256": "57e5d9c4eaee272e2a2d3500805cdfa389e68322e491a1a9491849d0c38ee0c1",
+  "runtimeSHA256": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959",
+  "nativeSHA256": "65a6f4a420f15f222d48cc75dfe591357c2035e33a695a627334acc999654a20",
+  "all3WholeCaseRowsExact": true,
+  "negativeHashesSHA256": "d6b652f9f67526d9b6b78eb18a760a3ef14f9a411448cd6bf72e94bcb88b5775",
+  "newGameplay": 0
+}

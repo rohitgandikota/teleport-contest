@@ -1,0 +1,288 @@
+{
+  "originalTotal": "340/356",
+  "producer": "316/329",
+  "source": "18/21",
+  "neutrality": "6/6",
+  "allProducerFailuresPreserved": 13,
+  "sourcePredicatesEdited": false,
+  "inputsEdited": false,
+  "newGameplay": false,
+  "CAndJSOrdering": "touch_artifact may print blast; arti_invoke_cost may print drained; getdir calls tty_yn_function; pending message is acknowledged through more/xwaitforspace before direction is read. A movement letter is consumed but rejected at More. Escape acknowledges More; following Escape cancels getdir.",
+  "case0TargetProof": "The jelly is at52,12 and hero52,13. Fixed k phase2 is target-facing, but feedback includes blast More and Never mind, time15 remains15, no hit. Phase4 separately records drained More with25 power charged then direction cancellation.",
+  "case2Limit": "All eight actions ultimately cancel; phase5 has the real prompt later than the originally predicted boundary because of a blast More. Its original one producer failure stays failed.",
+  "cases": [
+    {
+      "index": 0,
+      "producerQualified": false,
+      "allProducerFailures": [
+        {
+          "kind": "producer",
+          "name": "phase1 actual direction prompt",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase1 actual artifact cost before direction",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase1 action time and camera charge",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase2 actual direction prompt",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase2 action time and camera charge",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase2 independently proved target hit",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase4 actual direction prompt",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase4 action time and camera charge",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase5 actual direction prompt",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase5 action time and camera charge",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase6 actual direction prompt",
+          "pass": false
+        },
+        {
+          "kind": "producer",
+          "name": "phase6 action time and camera charge",
+          "pass": false
+        }
+      ],
+      "phaseMessages": [
+        {
+          "phase": 1,
+          "plannedDirection": "y",
+          "directionPromptStep": 367,
+          "plannedDirectionConsumedStep": 368,
+          "actualAim": false,
+          "hitFeedback": false,
+          "turns": [
+            11,
+            11
+          ],
+          "power": [
+            167,
+            167,
+            142
+          ],
+          "age": [
+            309,
+            309,
+            11
+          ],
+          "feedback": [
+            "\n",
+            "#\n",
+            "# invoke\n",
+            "What do you want to invoke? [b or ?*]\n",
+            "You are blasted by the long sword named Sunsword's power!--More--\n",
+            "In what direction?\n",
+            "Never mind.\n"
+          ]
+        },
+        {
+          "phase": 2,
+          "plannedDirection": "k",
+          "directionPromptStep": 415,
+          "plannedDirectionConsumedStep": 416,
+          "actualAim": true,
+          "hitFeedback": false,
+          "turns": [
+            15,
+            15
+          ],
+          "power": [
+            193,
+            193,
+            193
+          ],
+          "age": [
+            11,
+            83,
+            15
+          ],
+          "feedback": [
+            "\n",
+            "#\n",
+            "# invoke\n",
+            "What do you want to invoke? [b or ?*]\n",
+            "You are blasted by the long sword named Sunsword's power!--More--\n",
+            "In what direction?\n",
+            "Never mind.\n"
+          ]
+        },
+        {
+          "phase": 4,
+          "plannedDirection": "l",
+          "directionPromptStep": 511,
+          "plannedDirectionConsumedStep": 512,
+          "actualAim": false,
+          "hitFeedback": false,
+          "turns": [
+            24,
+            24
+          ],
+          "power": [
+            253,
+            228,
+            228
+          ],
+          "age": [
+            227,
+            227,
+            24
+          ],
+          "feedback": [
+            "\n",
+            "#\n",
+            "# invoke\n",
+            "What do you want to invoke? [b or ?*]\n",
+            "You feel drained...--More--\n",
+            "In what direction?\n",
+            "Never mind.\n"
+          ]
+        },
+        {
+          "phase": 5,
+          "plannedDirection": "n",
+          "directionPromptStep": 559,
+          "plannedDirectionConsumedStep": 560,
+          "actualAim": false,
+          "hitFeedback": false,
+          "turns": [
+            28,
+            28
+          ],
+          "power": [
+            282,
+            282,
+            282
+          ],
+          "age": [
+            24,
+            170,
+            28
+          ],
+          "feedback": [
+            "\n",
+            "#\n",
+            "# invoke\n",
+            "What do you want to invoke? [b or ?*]\n",
+            "You are blasted by the long sword named Sunsword's power!--More--\n",
+            "In what direction?\n",
+            "Never mind.\n"
+          ]
+        },
+        {
+          "phase": 6,
+          "plannedDirection": "j",
+          "directionPromptStep": 607,
+          "plannedDirectionConsumedStep": 608,
+          "actualAim": false,
+          "hitFeedback": false,
+          "turns": [
+            32,
+            32
+          ],
+          "power": [
+            320,
+            320,
+            320
+          ],
+          "age": [
+            28,
+            325,
+            32
+          ],
+          "feedback": [
+            "\n",
+            "#\n",
+            "# invoke\n",
+            "What do you want to invoke? [b or ?*]\n",
+            "You are blasted by the long sword named Sunsword's power!--More--\n",
+            "In what direction?\n",
+            "Never mind.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "producerQualified": true,
+      "allProducerFailures": [],
+      "phaseMessages": []
+    },
+    {
+      "index": 2,
+      "producerQualified": false,
+      "allProducerFailures": [
+        {
+          "kind": "producer",
+          "name": "phase5 actual direction prompt",
+          "pass": false
+        }
+      ],
+      "phaseMessages": [
+        {
+          "phase": 5,
+          "plannedDirection": null,
+          "directionPromptStep": 559,
+          "plannedDirectionConsumedStep": 560,
+          "actualAim": false,
+          "hitFeedback": false,
+          "turns": [
+            26,
+            26
+          ],
+          "power": [
+            296,
+            296,
+            296
+          ],
+          "age": [
+            22,
+            76,
+            26
+          ],
+          "feedback": [
+            "\n",
+            "#\n",
+            "# invoke\n",
+            "What do you want to invoke? [b or ?*]\n",
+            "You are blasted by the long sword named Sunsword's power!--More--\n",
+            "In what direction?\n",
+            "Never mind.\n"
+          ]
+        }
+      ]
+    }
+  ]
+}

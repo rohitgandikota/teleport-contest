@@ -1,0 +1,273 @@
+{
+  "beforeGameplay": true,
+  "recordedUTC": "2026-11-29T07:56:43.536541+00:00",
+  "oldFiles": {
+    "attempt1-batch-lock.json": "c9cd8d938ec00caca428b86aa1357638e229e4dc99b8ddac0aa7f8d165b9b01f",
+    "attempt1-error.txt": "6a645b11137fce713638f7522a6d05ddb61fa25ae5b162e4410c4e24c31aaa9f",
+    "attempt1-verify-input.py": "784f0fd2af8725c3e6bbdcfcfc4939b3d00eaae80bb03e86e830d1f6ebab30c4",
+    "attempt1-SOURCE-REVIEW.md": "2d625391d20ea5050b458df9be495947384707792b502e6a45c237a5920d70b6"
+  },
+  "cause": "Local metadata check incorrectly required baseline positive animationExact, although parent reported RNG/slice equality and whole negative equality only.",
+  "actualBaselineAnimationExact": [
+    false,
+    true,
+    true
+  ],
+  "actualPositiveFrames": {
+    "expected": 6,
+    "actual": 6,
+    "expectedSlices": 697,
+    "actualSlices": 697,
+    "countMismatches": [],
+    "fullStyleMatches": 0,
+    "cursorMatches": 6,
+    "styleDifferences": [
+      {
+        "step": 498,
+        "frame": 0,
+        "frozenEqual": false,
+        "fullStyleEqual": false,
+        "totalCells": 1920,
+        "matchingStyleCells": 1918,
+        "blankStyleMismatches": 0,
+        "nonblankStyleMismatches": 0,
+        "glyphMismatches": 2,
+        "firstFullStyleDifference": {
+          "x": 54,
+          "y": 23,
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        },
+        "firstFrozenDifference": {
+          "x": 54,
+          "y": 23,
+          "kind": "ch",
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        }
+      },
+      {
+        "step": 498,
+        "frame": 1,
+        "frozenEqual": false,
+        "fullStyleEqual": false,
+        "totalCells": 1920,
+        "matchingStyleCells": 1918,
+        "blankStyleMismatches": 0,
+        "nonblankStyleMismatches": 0,
+        "glyphMismatches": 2,
+        "firstFullStyleDifference": {
+          "x": 54,
+          "y": 23,
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        },
+        "firstFrozenDifference": {
+          "x": 54,
+          "y": 23,
+          "kind": "ch",
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        }
+      },
+      {
+        "step": 546,
+        "frame": 0,
+        "frozenEqual": false,
+        "fullStyleEqual": false,
+        "totalCells": 1920,
+        "matchingStyleCells": 1918,
+        "blankStyleMismatches": 0,
+        "nonblankStyleMismatches": 0,
+        "glyphMismatches": 2,
+        "firstFullStyleDifference": {
+          "x": 54,
+          "y": 23,
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        },
+        "firstFrozenDifference": {
+          "x": 54,
+          "y": 23,
+          "kind": "ch",
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        }
+      },
+      {
+        "step": 546,
+        "frame": 1,
+        "frozenEqual": false,
+        "fullStyleEqual": false,
+        "totalCells": 1920,
+        "matchingStyleCells": 1918,
+        "blankStyleMismatches": 0,
+        "nonblankStyleMismatches": 0,
+        "glyphMismatches": 2,
+        "firstFullStyleDifference": {
+          "x": 54,
+          "y": 23,
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        },
+        "firstFrozenDifference": {
+          "x": 54,
+          "y": 23,
+          "kind": "ch",
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        }
+      },
+      {
+        "step": 594,
+        "frame": 0,
+        "frozenEqual": false,
+        "fullStyleEqual": false,
+        "totalCells": 1920,
+        "matchingStyleCells": 1918,
+        "blankStyleMismatches": 0,
+        "nonblankStyleMismatches": 0,
+        "glyphMismatches": 2,
+        "firstFullStyleDifference": {
+          "x": 54,
+          "y": 23,
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        },
+        "firstFrozenDifference": {
+          "x": 54,
+          "y": 23,
+          "kind": "ch",
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        }
+      },
+      {
+        "step": 642,
+        "frame": 0,
+        "frozenEqual": false,
+        "fullStyleEqual": false,
+        "totalCells": 1920,
+        "matchingStyleCells": 1918,
+        "blankStyleMismatches": 0,
+        "nonblankStyleMismatches": 0,
+        "glyphMismatches": 2,
+        "firstFullStyleDifference": {
+          "x": 54,
+          "y": 23,
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        },
+        "firstFrozenDifference": {
+          "x": 54,
+          "y": 23,
+          "kind": "ch",
+          "c": {
+            "ch": "0",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": "4",
+            "color": 8,
+            "attr": 0
+          }
+        }
+      }
+    ]
+  },
+  "correction": "Require actual baseline false,true,true and retain all six two-glyph frame differences; candidate still requires all native streams exact.",
+  "runtimeChanged": false,
+  "inputsChanged": false,
+  "assertion403BodyChanged": false,
+  "rawChanged": false,
+  "gameplayExecutions": 0
+}

@@ -1,0 +1,39 @@
+{
+  "cases": 3,
+  "qualifiedCases": 3,
+  "producer": {
+    "passed": 329,
+    "total": 329
+  },
+  "source": {
+    "passed": 21,
+    "total": 21
+  },
+  "neutrality": {
+    "passed": 6,
+    "total": 6
+  },
+  "prerequisite": {
+    "passed": 32,
+    "total": 32
+  },
+  "menu": {
+    "passed": 15,
+    "total": 15
+  },
+  "passed": 403,
+  "total": 403,
+  "failures": [],
+  "runtimeSHA256": "9aec2da29a05968707bea3957a6714bdd5266d6ced90f76fdcec76c68f569b02",
+  "originalAssertionBodyUnchanged": true,
+  "gameplayBatches": 1,
+  "observedPlainDeferredRuns": 9,
+  "nativeExecutions": 0,
+  "runtimeEdits": 1,
+  "negativeIndexes": [
+    1,
+    2
+  ],
+  "negativeHashes": 10,
+  "sourceClaimsRequireQualifiedProducer": true
+}

@@ -1,0 +1,217 @@
+{
+  "ordinary-original.mjs": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/probe.mjs",
+    "sha256": "739363c44c80e8b091a1b73f1ff9ecef08322cf02c1958ba1f02224482480c04",
+    "bytes": 26398
+  },
+  "initial-probe.mjs": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit/probe.mjs",
+    "sha256": "87a1db1f9f36bc9e8befbba9ca0150b84a8060de497b0813568584e5c58ba2cf",
+    "bytes": 17408
+  },
+  "initial-recipe.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit/recipe.json",
+    "sha256": "64a03ff795af50d90ddb252a7aff3496e01bb9c49415d2ed5290799bf06a1a11",
+    "bytes": 7930
+  },
+  "initial-predictions.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-source-audit/predictions.json",
+    "sha256": "6fa5032d7326803fa6c1ba011c34a964f138134cc459305a9353a34473d38fbe",
+    "bytes": 21482
+  },
+  "initial-summary.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/checks.json",
+    "sha256": "5daf046fded978cdf806456761395552888afbf006bd4fabbd7252059fcb130a",
+    "bytes": 2922
+  },
+  "initial-case-hashes.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/case-hashes.json",
+    "sha256": "a5d8ca850f87d50b0195cdf8a02929b7f505d5a39f0a2dfbccb7e5e01a24fd92",
+    "bytes": 2139
+  },
+  "initial-negative-hashes.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/negative-hashes.json",
+    "sha256": "5b51f5f35e728ceff2565440b7197536701f3d38a9196d67e889272dc45415fd",
+    "bytes": 1036
+  },
+  "initial-failure-attribution.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/failure-attribution.json",
+    "sha256": "8acba240f7623090a2eaf1df38f38f32ad600ca3901a96794fc9ad11729e0c28",
+    "bytes": 7607
+  },
+  "initial-score-attribution.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-ordinary-source/score-attribution.json",
+    "sha256": "346ee4b0c197c77198226e2839f13a6e86977047ecc0d166bb4b582594fe548d",
+    "bytes": 4438
+  },
+  "message-recipe.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/recipe.json",
+    "sha256": "fb43b7872b5a202942db745657ef534d5de74ebd60083df0ba0f3cde72e6283a",
+    "bytes": 8207
+  },
+  "message-input-derivation.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/input-derivation.json",
+    "sha256": "314c393243b45e4533e24639ad803288dd1fb7b0a8e10b6a329fd4e35948a3ad",
+    "bytes": 2844
+  },
+  "message-summary.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/checks.json",
+    "sha256": "42cb278c238a3f5842cd38651129bb7841b0f55717cedd5ed65a833421c5ffcf",
+    "bytes": 1698
+  },
+  "message-case-hashes.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/case-hashes.json",
+    "sha256": "18fa117862267ab7bba6e77a8fdb3490362e05cd1a6d3f6374959275a730bdcb",
+    "bytes": 2139
+  },
+  "message-negative-hashes.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-message-source/negative-hashes.json",
+    "sha256": "39dc89472a51bdfc49aacf25dce4bb496adfb31d14323d14017bce11d546bd00",
+    "bytes": 1036
+  },
+  "menu-input.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/menu-input.json",
+    "sha256": "68625a533fcc3b21fddee794cc1c15479010cd3b712b5346a897ec224a16379a",
+    "bytes": 285
+  },
+  "menu-input-derivation.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/input-derivation.json",
+    "sha256": "11f7f35fc350f00eefb3944571e195181413a3e0f60f5750459092d25f37ca62",
+    "bytes": 3534
+  },
+  "original-recipe.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/recipe.json",
+    "sha256": "1c96f2fdca3048c1e1273edf0d0b22158a34ad22cbef2e1b986fcdaf8a5975f0",
+    "bytes": 8410
+  },
+  "input-lock.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/input-lock.json",
+    "sha256": "42e8028b4350c82544ffa4e8617dfdc4cf43348daea26552464b6d99515abd2b",
+    "bytes": 31398
+  },
+  "predictions.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/predictions.json",
+    "sha256": "35c2bcfed69d78f7be741023fe158248792fa377f1fc32d9140e9fd2f4467a49",
+    "bytes": 21984
+  },
+  "source-summary.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/checks.json",
+    "sha256": "23c7abb795585c65f4d36d5a8e646f9da303c2749f52a33b6db5eb82b8b13a62",
+    "bytes": 1593
+  },
+  "source-case-hashes.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/case-hashes.json",
+    "sha256": "bd170da9f3816851f93404c657901897b3644ca156fcde5d32180534565f58a4",
+    "bytes": 2139
+  },
+  "original-negative-hashes.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/negative-hashes.json",
+    "sha256": "d6b652f9f67526d9b6b78eb18a760a3ef14f9a411448cd6bf72e94bcb88b5775",
+    "bytes": 1036
+  },
+  "source-spawn-attribution.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/spawn-attribution.json",
+    "sha256": "b64400a69e2215e85017ba296b65969e23e4f160c64d1c62204fb1f6f4eaf463",
+    "bytes": 6497
+  },
+  "source-body-lock.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/assertion-body-lock.json",
+    "sha256": "5236626e5095b33f52f1b151cafd4b71da508da2e2c90766d21b4194d892ae21",
+    "bytes": 2080
+  },
+  "window-predicates.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-native-input-lock/window-predicates.json",
+    "sha256": "008920f34ee33e34307f4b7baada60de5002f4ccbbeca71e5a3fdf35cf22266c",
+    "bytes": 18815
+  },
+  "metadata-derivation.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-native-input-lock/derivation-lock.json",
+    "sha256": "fd53e00c214b5780fc0d8991984e656e0b9e1b9e5a5d62a9b248ca15c86af785",
+    "bytes": 3115
+  },
+  "native-input-verifier.mjs": {
+    "path": ".cache/restart-20261122/sunsword-photo-native-input-lock/verify.mjs",
+    "sha256": "8cd063f5d1e45a030a28d1de0ba5f5d01ba824f91fcc7607f150853faa74f1e5",
+    "bytes": 10069
+  },
+  "parent-input-lock.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-input-lock.json",
+    "sha256": "b5b75e7e5f78462b363f773bbba20e170aed3089e388afa902d2ac8cb57ea2b3",
+    "bytes": 452
+  },
+  "parent-recording.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-native-recording.json",
+    "sha256": "c45084a2394ac0ebae78f809190ec82be08bcf45c240e2ab5ef815b203ac892d",
+    "bytes": 1664
+  },
+  "parent-recording.log": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-native-recording.log",
+    "sha256": "2430a35e1cba60b4462bb7f76012220e49e75df8e0e697d54e8bd3785467444b",
+    "bytes": 208
+  },
+  "parent-preflight.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-native-preflight.json",
+    "sha256": "ccb1381b735c4b908eb18a88eb1c2bff7fb63e8506185704fb570fb80e7a0bdd",
+    "bytes": 6272
+  },
+  "baseline-native.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-native-baseline.json",
+    "sha256": "34a4e49b9ea085cad2a2ba89ce7a65d42aaf2fbb58dffce09ced0d80ec297212",
+    "bytes": 245485
+  },
+  "baseline-native-receipt.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-native-baseline-receipt.json",
+    "sha256": "61e293dd3f1bdd155d2f166d13175c070341b343f17b1defbb29504f07af09be",
+    "bytes": 445
+  },
+  "candidate-summary.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-candidate/checks.json",
+    "sha256": "ee48871d3c0b15196d823be8ecfc4f2e9a5641a5d8913829442e11564de3cc4f",
+    "bytes": 712
+  },
+  "candidate-native.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-candidate/native.json",
+    "sha256": "e2be14da0d463f819f86b84331342f79e92ccb4d48d5b1cbf1e8475a9efe528f",
+    "bytes": 8014
+  },
+  "candidate-comparison.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-candidate/comparison.json",
+    "sha256": "d2598f5f5f797a4d0e0070d525cfb00637ec6b0fb601b68f85e4e8802675a022",
+    "bytes": 2761
+  },
+  "composition-summary.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-composed/checks.json",
+    "sha256": "9996a99c66c8e8102a6a9c2b295573cf052309838e4d8ec7c83f68e2ba861043",
+    "bytes": 712
+  },
+  "composition-native.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-composed/native.json",
+    "sha256": "65a6f4a420f15f222d48cc75dfe591357c2035e33a695a627334acc999654a20",
+    "bytes": 8014
+  },
+  "composition-comparison.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-composed/comparison.json",
+    "sha256": "886434128177e2b2cc2834c00a8dc0c81096e8e7378fbf8939c38c91e6884572",
+    "bytes": 3264
+  },
+  "composition-receipt.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-parent-composed/run-receipt.json",
+    "sha256": "ab737874912115a746735ba7701941629ff96e6ca8ba13d9bb122efa4f1c3413",
+    "bytes": 820
+  },
+  "metadata-setup-failure.txt": {
+    "path": ".cache/restart-20261122/sunsword-photo-candidate/preparation/attempt1-error.txt",
+    "sha256": "6a645b11137fce713638f7522a6d05ddb61fa25ae5b162e4410c4e24c31aaa9f",
+    "bytes": 252
+  },
+  "metadata-correction.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-candidate/preparation/correction.json",
+    "sha256": "74c176595f36bb7cabb06822fe16ec8cef7e20eaf463c1a4cc6bb5378c6217dd",
+    "bytes": 6531
+  },
+  "cleanup-diagnostic.json": {
+    "path": ".cache/restart-20261122/sunsword-photo-menu-source/cleanup-diagnostic.json",
+    "sha256": "1a81427e6753075d667b566a1c608f4ab044a4be9c94bd3d9fbbeac1e9dcaef1",
+    "bytes": 723
+  }
+}

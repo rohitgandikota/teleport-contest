@@ -1,0 +1,6 @@
+Command: python3 .cache/restart-20261122/sunsword-photo-candidate/verify-input.py
+Exit: 1
+File verify-input.py, line 54
+assert all(r['fullRngExact'] and r['animationExact'] for r in baseline['results'])
+AssertionError
+No gameplay imported or executed.

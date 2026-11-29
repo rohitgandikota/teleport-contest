@@ -1,0 +1,333 @@
+{
+  "runtimeSHA256": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959",
+  "candidateSealSHA256": "57e5d9c4eaee272e2a2d3500805cdfa389e68322e491a1a9491849d0c38ee0c1",
+  "compositionSealSHA256": "28ff6b039f02e4724a291e85f684b5bcfe1dad0c7bec4463f641c2694b6389ba",
+  "promotionSealSHA256": "d94cc8ff6455cc244c771ba4ef5b608a555668c09a92ce36b4baf81b64ec5e64",
+  "nativeSHA256": "250878eeee15a52cc9a2e9c1cce4188c24a9434d7a2309a4d79e14cdb754b1ed",
+  "nativeBytesUnchanged": true,
+  "installedGate": {
+    "command": [
+      "node",
+      "--max-old-space-size=512",
+      "tools/sunsword-photo-gate.mjs",
+      ".cache/restart-20261122/sunsword-photo-main-report.json"
+    ],
+    "exit": 0,
+    "seconds": 3.266,
+    "logSHA256": "74346c9f55b896f3b7b27c537853245d0a931de2a6a6b436e808648333cac3cc",
+    "reportSHA256": "952aac73138ecbf2bf2783ac6bca731befc0ff4987bf9484cd641b4d29db31ff",
+    "inheritedExpectedReportBytesExact": true,
+    "firstFreshPortableGate": true
+  },
+  "focused": {
+    "checks": "403/403",
+    "native": "3/3",
+    "producerQualified": 3,
+    "neutrality": "6/6",
+    "allThreeWholeCaseRowsExact": true,
+    "wholeControlsUnchanged": [
+      1,
+      2
+    ],
+    "negativeHashesUnchanged": 10
+  },
+  "originalDiagnostics": {
+    "source": "340/356",
+    "messageSource": "383/388",
+    "correctedMenuSource": "399/403",
+    "native": "2/3",
+    "candidateFrameAccountingFailurePreserved": true
+  },
+  "promotionValidation": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "syntax",
+        "exitCode": 0,
+        "seconds": 0.176,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "preflight",
+        "exitCode": 0,
+        "seconds": 0.148,
+        "stdoutSHA256": "6b8374a3a3ffce629f6712ec1d443fa6f1c28ded8b96f070faa454b8ddee2375",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "linkedRootDefaultPreflightNoWrites": true,
+    "filesBefore": 59,
+    "filesAfter": 59,
+    "rootContainsGame": false,
+    "rootContainsC": false,
+    "freshGameplayRuns": 0,
+    "validationScope": "syntax and exact data preflight only; parent requested no extra gameplay"
+  },
+  "expectedReportProvenance": {
+    "kind": "inherited derived data, not fresh promotion gameplay",
+    "freshGameplayRuns": 0,
+    "sourceRuntimeSHA256": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959",
+    "sourceCaseSHA256": [
+      "ac993eeeefc50412d31de34c1f69f562b2ba0fdc14e2d00882fa595ab690c0dd",
+      "96ac695d69538522c3bb9ed803414d16dd3a0d0c1f32468d719683a003452ffd",
+      "6a9ab12a909f9f7bf7c3b6063087311af0a56b7af70ff4017edfb7b03dc9674e"
+    ],
+    "sourceNativeSHA256": "65a6f4a420f15f222d48cc75dfe591357c2035e33a695a627334acc999654a20",
+    "expectedReportSHA256": "952aac73138ecbf2bf2783ac6bca731befc0ff4987bf9484cd641b4d29db31ff",
+    "derivationScriptSHA256": "02490babfc202929a577bd4c685dc2900e511751c92c7616908be2f768e369e0",
+    "method": "Same portable report assembly applied to previously recorded whole case rows and native results. No game imported or run.",
+    "freshInstalledGateRequired": true
+  },
+  "parentInstallPreflightFailure": {
+    "operation": "Parent installer preflight only",
+    "exit": 1,
+    "error": "verify-promotion.py exact membership assertion failed before all payload or registry writes and before game imports",
+    "extra": [],
+    "missing": [
+      "preparation/attempt1/MANIFEST.json",
+      "preparation/attempt1/SEAL.json"
+    ],
+    "promotionSealSHA256": "d94cc8ff6455cc244c771ba4ef5b608a555668c09a92ce36b4baf81b64ec5e64",
+    "manifestSHA256": "d708f1634b80884e59a75fa905f941116a584753af7bf8271c7481703fefb2d9",
+    "runtimeUnchanged": true,
+    "registryUnchanged": true,
+    "gameplayRuns": 0
+  },
+  "parentInstallPreflightResolution": {
+    "prior": "sunsword-photo-main-install-preflight-failure.json",
+    "currentVerifierPasses": true,
+    "promotionSealSHA256": "d94cc8ff6455cc244c771ba4ef5b608a555668c09a92ce36b4baf81b64ec5e64",
+    "verifierSHA256": "35b2a3b65697f718fc4b285bf8877934cab363e0e56cdd5c54772e9c8ce940d9",
+    "correction": "Verifier excludes root control files only; nested historical controls are checked.",
+    "attribution": "Parent preflight overlapped final agent packaging. The first receipt pins the packet inspected after failure, not the verifier bytes at subprocess entry. The failed membership assertion is preserved; exact temporal attribution to that seal is unverified.",
+    "payloadAndRegistryWritesDuringFailure": 0,
+    "gameplayDuringFailure": 0
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T08:21:52.015065+00:00",
+    "sessions": 970,
+    "passed": 970,
+    "failures": [],
+    "totals": {
+      "screens": 994134,
+      "cursors": 994134,
+      "rngCalls": 21315554,
+      "animFrames": 34521
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 970,
+    "allFilesFixed": 1261,
+    "allFilesSHA256": "dae98565d9cdc2e9ad30423b5d3d5b8e366d202ab98a65f96ff754ff26bfbbaa",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T08:11:03.562954+00:00",
+      "workers": 2,
+      "pid": 4120260,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.15869140625,
+        1.4326171875,
+        2.0625
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "dae98565d9cdc2e9ad30423b5d3d5b8e366d202ab98a65f96ff754ff26bfbbaa"
+    },
+    "logs": {
+      "shard-0.log": "bab829244f4a6bc59ba34774a6b45de3070e352db3e7bd8b4c0f256cbbcfb86e",
+      "shard-1.log": "ef88a82a42d5f0e457dce465f1b5205a3b7110622fe5630405edc738457a7230"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "12efeaffe18d7085e1822382c185f9bf6430c2dfc4d710a77d423caeba4ef15d",
+  "retained": [
+    {
+      "name": "nearby-monster-closeup-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/nearby-monster-closeup-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.046,
+      "log": ".cache/restart-20261122/sunsword-photo-retained-nearby-monster-closeup-gate.log",
+      "sha256": "538579202293291f213b1460cdd6611572b15960bb688d67294dbb7144d107c8"
+    },
+    {
+      "name": "camera-light-cleanup-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/camera-light-cleanup-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.014,
+      "log": ".cache/restart-20261122/sunsword-photo-retained-camera-light-cleanup-gate.log",
+      "sha256": "d77214b32adbc05c0b800bebd55b445c10e90bdb8c5a127fb6bffe247220983c"
+    },
+    {
+      "name": "gremlin-light-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/gremlin-light-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.329,
+      "log": ".cache/restart-20261122/sunsword-photo-retained-gremlin-light-gate.log",
+      "sha256": "aa60e7aba744a3dc97fc187001c7248dd31a92b0406e5ca36d739ab54516505c"
+    },
+    {
+      "name": "artifact-invoke-loss-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/artifact-invoke-loss-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.65,
+      "log": ".cache/restart-20261122/sunsword-photo-retained-artifact-invoke-loss-input-gate.log",
+      "sha256": "d360019130700c12b33b18242a14db2e6cde9ec8457830a105012a50036a9921"
+    },
+    {
+      "name": "artifact-touch-alignment-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/artifact-touch-alignment-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.606,
+      "log": ".cache/restart-20261122/sunsword-photo-retained-artifact-touch-alignment-state-gate.log",
+      "sha256": "987232da766352d8fdedfdbe8f9caa78261a9b4beee0d956ae76f84beb6627ed"
+    },
+    {
+      "name": "cleric-blindness-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/cleric-blindness-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.746,
+      "log": ".cache/restart-20261122/sunsword-photo-retained-cleric-blindness-gate.log",
+      "sha256": "6671153770dd3d9cf52caa0387dfeb78cebdec4c178fa3182bf3c4e40bceb41d"
+    }
+  ],
+  "strictPublic": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/sunsword-photo.session.json"
+    ],
+    "exit": 0,
+    "seconds": 32.827,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/sunsword-photo-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAudit": {
+    "command": [
+      "node",
+      "tools/source-audit.mjs",
+      "--json"
+    ],
+    "exit": 0,
+    "seconds": 1.642,
+    "findingCount": 0,
+    "logSHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "scope": "Static scope/import validation only, not C semantic coverage.",
+    "initialWrapperFailurePreserved": true
+  },
+  "sourceAuditWrapperFailure": {
+    "command": [
+      "node",
+      "tools/source-audit.mjs",
+      "js/apply.js"
+    ],
+    "wrapperExit": 1,
+    "auditOutput": "0 scope/import finding(s) in 277 non-frozen modules.\n",
+    "auditLogSHA256": "68f16d61eb7d8aaf90d74b52548607a206f2e960f3f89784db4c8be1e939feea",
+    "failure": "Parent wrapper incorrectly parsed default human-readable audit output as JSON. No gameplay was run."
+  },
+  "installation": {
+    "payloads": 53,
+    "manifestSHA256": "f2110cb9ad1c8aa840002280511c8d287da655faa4d17f7e715f8621f087b891",
+    "promotionSealSHA256": "d94cc8ff6455cc244c771ba4ef5b608a555668c09a92ce36b4baf81b64ec5e64",
+    "registryBeforeSHA256": "cbe391d86244e220e065f0ac3ab1eb05f5c461bc7f9c15b694ae00b9328df068",
+    "registryAfterSHA256": "be09a3a0baa31c0e76cf6161ebc3a37267ec3a8ff268251eaa042b79f3eb9cb4",
+    "registryRowsBefore": 4864,
+    "registryRowsAfter": 4867,
+    "coverageSHA256": "97a15d6cb89c81a5c5d8ebf38d9efabe6b5adb3ddccf1221640a86ffc23f2197",
+    "rawSHA256": "250878eeee15a52cc9a2e9c1cce4188c24a9434d7a2309a4d79e14cdb754b1ed"
+  },
+  "limits": [
+    "Scored corpus parity is not literal serialized-byte or whole-port proof.",
+    "The three cases use real message-hide options and disable random generation through the in-game menu.",
+    "Default artifact messages and unrestricted generation were not certified by this focused family.",
+    "Private C photo and score state is source-inferred; native status, calls and frames are recorded.",
+    "The separate camera cleanup remains intact; this change only gates photograph credit by object type.",
+    "No official held-out improvement is inferred from local results."
+  ]
+}

@@ -52,8 +52,11 @@ recorder patches. The normative contracts are in `phase2/`.
    focused checks and all 453 C boundaries pass under restricted Node 25.
    Dungeon topology and level overview now pass eight groups on Node 25,
    including both external records and ordinary base state. Five topology
-   reinstalls preserve 41 following observations. Remaining knowledge,
-   progress, overlays and context still need native projection.
+   reinstalls preserve 41 following observations. Progress and egg knowledge
+   now use native quest, artifact, vitality, oracle and killer owners. Six groups
+   pass on restricted Node 25, including three reinstalls preserving 16 following
+   observations and all 1,296 C boundaries. Remaining knowledge, overlays,
+   identity/time/options and context still need native projection.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

@@ -2,6 +2,15 @@
 
 ## Phase Two is now the ranking target
 
+Progress state now projects into the actual quest, artifact, species, oracle
+and killer owners. Egg knowledge shares species vitality flags; oracle file
+offsets retain their current removal order. All six groups pass under restricted
+Node 25, including both external records, full ordinary-base state and three
+reinstalls preserving 16 following observations without RNG or display effects.
+Six selected regression suites pass, including all 1,296 C boundaries. Receipt:
+p2ref/js-checks/progress-current-result.json. Identity/time/options are next;
+remaining knowledge, overlays, context and paging still block full import/undo.
+
 Quendor's first lever now moves the Mirror Box through the generic rectangle
 API. Terrain, entities, room/arrival bounds, native coordinate owners and
 ice timers move together after validation; captured glyphs supply animation.

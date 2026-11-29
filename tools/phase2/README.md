@@ -15,6 +15,7 @@ node tools/phase2-level-owners-test.mjs
 node tools/phase2-properties-test.mjs
 node tools/phase2-themes-test.mjs
 node tools/phase2-dungeon-test.mjs
+node tools/phase2-progress-test.mjs
 node tools/phase2-engraving-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
@@ -42,6 +43,14 @@ masks and consistency failures. Ordinary base play matches the full external
 state. Five topology reinstalls preserve 41 following observations. All eight
 groups and six selected regressions pass under restricted Node 25, including
 all 453 C boundaries. Receipt: `p2ref/js-checks/dungeon-current-result.json`.
+
+The progress suite covers both external records, all quest fields and artifact
+flags, species counters, egg recognition, static corpse flags, all 21 oracle
+identities and ordered native killer updates. Ordinary base play matches the
+external state. Three reinstalls preserve 16 following observations without
+capture or install effects. All six groups and six selected regression suites
+pass under restricted Node 25, including all 1,296 C boundaries. Receipt:
+`p2ref/js-checks/progress-current-result.json`.
 
 The engraving suite covers arbitrary UTF-8 backing prefixes, independent byte
 offsets, actual read/append/wipe/sanitize operations, historical save/reload

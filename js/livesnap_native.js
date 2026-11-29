@@ -42,6 +42,7 @@ export function nativeTables(registry, { objects, mons, dungeons, dungeonKeys, e
         requireNative(row, `${kind}.${key}`, 'type is not registered'); return row;
     };
     return { registry, objects, mons, dungeons, dungeonKeys, lookup,
+        entries(kind) { return enums[kind].values(); },
         index(kind, key) {
             const row = lookup(kind, key);
             requireNative(Number.isInteger(row.cIndex), key, 'type has no native index'); return row.cIndex;

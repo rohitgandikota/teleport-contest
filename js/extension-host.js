@@ -12,6 +12,7 @@ import { getmap, canSee, isLit, setStructure, reflect, unreflect } from './exten
 import { createMonsterAPI, step, shove } from './extension-actors.js';
 import { permuteRectangles } from './extension-permutation.js';
 import { hurtle } from './dothrow.js';
+import { teleport, transfer } from './extension-travel.js';
 
 // Parent startup calls after chargen and before the native table resets.
 // Restore calls before installing saved native state, then restores state maps.
@@ -30,7 +31,8 @@ export async function installGameExtensions() {
             on: (event, callback) => hooks.on(choice.id, event, callback),
             hero, monsters, monsterAt, createObject, objects_at, moveObject, ...createBuilders(),
             map: { getmap, canSee, isLit, setStructure, reflect, unreflect, permuteRectangles },
-            monster: createMonsterAPI(choice.id), step, shove,
+            monster: createMonsterAPI(choice.id), step, shove, teleport,
+            transfer: (levelId, message, at) => transfer(choice.id, levelId, message, at),
             hurtle: (dx, dy, distance) => hurtle(dx, dy, distance, false) };
         host.states.set(choice.id, state);
         host.apis.set(choice.id, api);

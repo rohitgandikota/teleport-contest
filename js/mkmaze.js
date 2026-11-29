@@ -189,7 +189,7 @@ function bad_location(x, y, nlx, nly, nhx, nhy) {
 
 // src/mkmaze.c:413 put_lregion_here() — one attempt at placing the region
 // object (or the hero) at x,y.
-async function put_lregion_here(x, y, nlx, nly, nhx, nhy, rtype, oneshot, lev) {
+async function put_lregion_here(x, y, nlx, nly, nhx, nhy, rtype, oneshot, lev, placeHero) {
     if (bad_location(x, y, nlx, nly, nhx, nhy)
         || is_exclusion_zone(rtype, x, y)) {
         if (!oneshot) {
@@ -226,7 +226,9 @@ async function put_lregion_here(x, y, nlx, nly, nhx, nhy, rtype, oneshot, lev) {
                 return false;
             }
         }
-        {
+        if (placeHero) {
+            await placeHero(x, y);
+        } else {
             const { u_on_newpos } = await import('./teleport.js');
             await u_on_newpos(x, y);
         }
@@ -248,12 +250,14 @@ async function put_lregion_here(x, y, nlx, nly, nhx, nhy, rtype, oneshot, lev) {
 
 // src/mkmaze.c:356 place_lregion() — 200 probabilistic tries (two rn1 draws
 // each), then an exhaustive scan.
-export async function place_lregion(lx, ly, hx, hy, nlx, nly, nhx, nhy, rtype, lev) {
+// Extension teleport uses the same chooser with teleds as the landing owner.
+// Native arrivals omit placeHero and retain u_on_newpos.
+export async function place_lregion(lx, ly, hx, hy, nlx, nly, nhx, nhy, rtype, lev, placeHero) {
     if (!lx) { /* default to whole level */
         if (rtype === LR_BRANCH && game.level.nroom) {
             /* let place_branch choose, avoiding corridors */
             mkmaze_mklev_fns?.place_branch?.(Is_branchlev_here(), 0, 0);
-            return;
+            return true;
         }
         lx = 1;
         hx = COLNO - 1;
@@ -273,18 +277,19 @@ export async function place_lregion(lx, ly, hx, hy, nlx, nly, nhx, nhy, rtype, l
         const x = rn1((hx - lx) + 1, lx);
         const y = rn1((hy - ly) + 1, ly);
         if (await put_lregion_here(x, y, nlx, nly, nhx, nhy,
-                                   rtype, oneshot, lev))
-            return;
+                                   rtype, oneshot, lev, placeHero))
+            return true;
     }
 
     /* then a deterministic one */
     for (let x = lx; x <= hx; x++)
         for (let y = ly; y <= hy; y++)
             if (await put_lregion_here(x, y, nlx, nly, nhx, nhy,
-                                       rtype, true, lev))
-                return;
+                                       rtype, true, lev, placeHero))
+                return true;
 
-    void impossible(`Couldn't place lregion type ${rtype}!`);
+    await impossible(`Couldn't place lregion type ${rtype}!`);
+    return false;
 }
 
 /* mkstairs/place_branch live in js/mklev.js, which imports this file;

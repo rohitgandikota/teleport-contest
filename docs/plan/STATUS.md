@@ -2,6 +2,20 @@
 
 ## Phase Two is now the ranking target
 
+Extension teleport and deferred transfer now use native location selection,
+trap and ball handling, level save/reload, pets and arrival callbacks. Requested
+landings occur after arrival listeners without a second trap or pickup pass.
+The port also restores three missing native teleport steps and destination-field
+reset. All 25 focused groups and nine selected suites pass on restricted Node 25,
+including all 1,296 C boundaries and the unchanged official 59-key prefix.
+The six-fixture timeout gate and actual 843-boundary worker pass. Receipts:
+p2ref/js-checks/travel-current-result.json and travel-hang-current-result.json.
+The API's failed random-placement message says type 4; the pinned C enum is 5,
+which the native owner retains. A transfer scheduled after a free command can
+survive to the next input; its portable representation still needs resolution.
+Full Livesnap and undo remain unsupported. These constructed travel checks do
+not establish ordinary continuation past the official undo boundary.
+
 Script state now retains native callback registration, consumed tutorial gates
 and quest-text readiness without initializing scripts. Continuous and C-load
 policies remain distinct. The tests exposed a disk-load bug: tutorial gates were

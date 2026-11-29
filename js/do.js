@@ -1,5 +1,7 @@
 import { getlev } from './restore.js';
 import { restoreExtensionReflections } from './extension-host.js';
+import { extension_water_support_at } from './extension-queries.js';
+import { ACCESSIBLE } from './const.js';
 import { nh_callback_run } from './nhlua.js';
 import { savelev } from './save.js';
 import { assign_graphics, PRIMARYSET, ROGUESET } from './symbols.js';
@@ -1199,6 +1201,8 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
         recbranch_mapseen(game.u.uz, newlevel);
     }
     game.u.uz = { dnum: newlevel.dnum, dlevel: newlevel.dlevel };
+    game.u.utolev = { ...game.u.uz };
+    game.u.utotype = UTOTYPE_NONE;
     (game.visited_ledgers ||= new Set());
 
     /* src/do.c:1678 — track the deepest level reached in this dungeon
@@ -1759,6 +1763,7 @@ export function schedule_goto(tolev, utotype_flags, pre_msg, post_msg) {
 // src/do.c deferred_goto() — carry out a scheduled level change.
 export async function deferred_goto() {
     const uz = game.u.uz, to = game.u.utolev;
+    const transfer = game.context.extensionTransfer;
 
     if (!(uz.dnum === to.dnum && uz.dlevel === to.dlevel)) {
         const typmask = game.u.utotype;   /* goto_level zeroes it */
@@ -1771,6 +1776,26 @@ export async function deferred_goto() {
         await goto_level(dest, !!(typmask & UTOTYPE_ATSTAIRS),
                          !!(typmask & UTOTYPE_FALLING),
                          !!(typmask & UTOTYPE_PORTAL));
+
+        // API.md:1854-1863. Native arrival and level_travel listeners finish
+        // before the optional requested landing, then the native post-message.
+        if (transfer?.at && on_level(transfer, game.u.uz)) {
+            const { enexto, u_on_newpos } = await import('./teleport.js');
+            const { vision_recalc } = await import('./vision.js');
+            const cc = { x: transfer.at[0], y: transfer.at[1] };
+            const usable = !m_at(cc.x, cc.y)
+                && (ACCESSIBLE(game.level.at(cc.x, cc.y).typ)
+                    || extension_water_support_at(cc.x, cc.y));
+            if (usable || enexto(cc, cc.x, cc.y, null)) {
+                const ox = game.u.ux, oy = game.u.uy;
+                await u_on_newpos(cc.x, cc.y);
+                newsym(ox, oy);
+                newsym(cc.x, cc.y);
+                vision_recalc(0);
+            } else {
+                await impossible('extension hero transfer could not use its requested landing');
+            }
+        }
 
         if (typmask & UTOTYPE_RMPORTAL) { /* remove portal */
             const t = t_at(game.u.ux, game.u.uy);
@@ -1790,6 +1815,7 @@ export async function deferred_goto() {
     game.u.utotype = UTOTYPE_NONE;      /* the caller keys off this */
     game.dfr_pre_msg = null;
     game.dfr_post_msg = null;
+    delete game.context.extensionTransfer;
 }
 
 // src/do.c dropz() — put the object on the floor (or into the engulfer).

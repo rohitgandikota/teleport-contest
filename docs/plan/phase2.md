@@ -93,6 +93,12 @@ recorder patches. The normative contracts are in `phase2/`.
    five Quendor level builders run through native generation. Public branch
    entry and the first lever match the supplied 2,557-call RNG prefix and all
    five animation frames in each enabled game.
+   Exact/random teleport and deferred transfer now reuse native placement,
+   ball/trap effects, level reload, pet migration and arrival listeners.
+   Twenty-five focused groups, nine selected suites and the timeout gate pass
+   on Node 25, including all 1,296 C boundaries. The official prefix remains
+   unchanged. A transfer scheduled after a free command remains pending at
+   input, so its State representation is still an explicit integration gap.
    Native command, movement
    and completed-turn hooks now run; map/actor operations and reflections pass
    49 groups, including actual Quendor callbacks and native level travel.

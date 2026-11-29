@@ -27,7 +27,7 @@ import { inhishop, dochugw } from './monmove.js';
 import { make_angry_shk, onshopbill } from './shk.js';
 import { mintrap } from './trap.js';
 import { NO_TRAP_FLAGS } from './const.js';
-import { check_special_room } from './hack.js';
+import { check_special_room, nomul, switch_terrain } from './hack.js';
 import { engulfing_u, In_mines, NO_KILLER_PREFIX, DIED, MAX_TYPE } from './const.js';
 import { place_object } from './mkobj.js';
 import { stolen_value, u_left_shop } from './shk.js';
@@ -1017,6 +1017,8 @@ async function teleok(x, y, trapok) {
 // place while moving the chain, or drag both pieces for an allowed short move.
 export async function teleds(nux, nuy, teleds_flags) {
     const is_teleport = !!(teleds_flags & TELEDS_TELEPORT);
+    if (game.u.utraptype === TT_BURIEDBALL)
+        await buried_ball_to_punishment();
     const ball = game.u.uball;
     let ballActive = !!(ball && game.u.uchain && ball.where !== OBJ_FREE);
     let ballStillInRange = false;
@@ -1102,6 +1104,8 @@ export async function teleds(nux, nuy, teleds_flags) {
     update_player_regions();
     newsym(ux0, uy0);           /* clear the old position */
     await see_monsters();       /* clear or redraw old sensing glyphs */
+    game.vision_full_recalc = 1;
+    nomul(0);
     notice_mon_off();
     vision_recalc(0);           /* vision before effects */
 
@@ -1109,6 +1113,9 @@ export async function teleds(nux, nuy, teleds_flags) {
         await You(`materialize in ${
             (nux === ux0 && nuy === uy0) ? 'the same'
                                          : 'a different'} location!`);
+
+    if (game.level.at(nux, nuy).typ !== game.level.at(ux0, uy0).typ)
+        await switch_terrain();
 
     if (vaultGuard) {
         const savedRooms = game.u.urooms;

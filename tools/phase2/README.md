@@ -20,6 +20,7 @@ node tools/phase2-progress-test.mjs
 node tools/phase2-identity-test.mjs
 node tools/phase2-knowledge-test.mjs
 node tools/phase2-script-test.mjs
+node tools/phase2-extension-travel-test.mjs
 node tools/phase2-engraving-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
@@ -33,6 +34,17 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The travel suite covers exact/random teleport, buried punishment equipment,
+trap and terrain effects, exclusions, fallback placement, deferred transfers,
+callback order, revisits and pets. It distinguishes pending transfers after
+timed and free commands. All 25 focused groups and nine selected suites pass
+under restricted Node 25, including all 1,296 C boundaries and the unchanged
+official extension prefix. The six-fixture timeout gate and actual 843-boundary
+worker pass. Receipts: `p2ref/js-checks/travel-current-result.json` and
+`travel-hang-current-result.json`. These are constructed native-owner checks,
+not new independent C recordings or complete State/undo verification. The
+native failed-placement enum remains 5 despite the API's literal type 4.
 
 The level-restore suite covers native saved chain order, stasis and idle time,
 pet hunger before catch-up, shop residency before floor placement and terrain

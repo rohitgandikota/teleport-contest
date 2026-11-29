@@ -6,6 +6,7 @@ Run the maintained color cases with:
 node tools/phase2-reference-check.mjs tools/phase2/terminal-colors.session.json.gz
 node tools/phase2-session-test.mjs
 node tools/phase2-calendar-test.mjs
+node tools/phase2-config-path-test.mjs
 ```
 
 The reference checker compares every cell, cursor, core RNG call and complete

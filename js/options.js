@@ -4,7 +4,7 @@
 
 import { check_gold_symbol } from './botl.js';
 import { game } from './gstate.js';
-import { choose_random_part, free_config_sections, handle_config_section } from './cfgfiles.js';
+import { choose_random_part, free_config_sections, handle_config_section, get_configfile } from './cfgfiles.js';
 import { parse_status_hl1, clear_status_hilites, reset_status_hilites, status_initialize } from './botl.js';
 import { new_status_window } from './tty/wintty.js';
 import { notice_all_mons_flush } from './hack.js';
@@ -1349,17 +1349,11 @@ export function set_playmode() {
 
 /* ---- the '?g' options help window (src/options.c:9429-9560) ---- */
 
-/* src/options.c:9429 opt_intro[] — CONFIG_SLOT is filled at run time with
-   "Set options as OPTIONS=<options> in <configfile>". get_configfile() in
-   the reference recorder build resolves to the path below; the tty renderer
-   clips it at 80 columns, so the clipped form is all that can ever show. */
-const OPT_INTRO_CONFIG =
-    'Set options as OPTIONS=<options> in '
-    + '/Users/davidbau/git/mazesofmenace/teleport/maud/test/comparison/c-harness/resul';
+/* src/options.c:9472 opt_intro[]: CONFIG_SLOT is filled at run time. */
 const opt_intro = [
     '',
     '                 NetHack Options Help:', '',
-    OPT_INTRO_CONFIG,
+    null,
     'or use `NETHACKOPTIONS="<options>"\' in your environment',
     '(<options> is a list of options separated by commas)',
     'or press "O" while playing and use the menu.',
@@ -1501,7 +1495,7 @@ export function option_help_lines() {
     const wizard = !!game.wizard;
 
     for (const line of opt_intro)
-        putline(line);
+        putline(line ?? `Set options as OPTIONS=<options> in ${get_configfile()}`.slice(0, BUFSZ - 1));
 
     /* Boolean options; consecutive duplicate names come from the header's
        set_in_game/set_in_config paired declarations (C compiles only one) */

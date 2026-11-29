@@ -46,7 +46,7 @@ export function savefruitchn(release = false) {
 export const SAVE_SKIP_KEYS = new Set([
     'nhDisplay', 'coreCtx', 'dispCtx', 'storage',
     '_preNhgetchHook', '_pendingDisplay', 'coder', 'rc', 'unported',
-    'currentSeed', 'fixed_datetime', 'animationFrame',
+    'currentSeed', 'fixed_datetime', 'fixed_tzOffset', 'configfile_path', 'animationFrame',
     'program_state', 'luacore', 'wportal',
     // include/decl.h:536: lastinvnr is never saved or restored.
     'lastinvnr',

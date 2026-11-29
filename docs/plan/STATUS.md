@@ -26,7 +26,7 @@ offsets, saved birthday values and unchanged local calendar behavior. The
 31 checks pass locally and on Node 25.6.0 under UTC and Pacific/Auckland.
 This clock change is pushed as `e85fd34e`.
 
-The next checkpoint fixes Phase Two black colors. termcap preserves raw
+Black colors are pushed as `f84482dc`. termcap preserves raw
 NetHack black until the structured snapshot resolves it to ANSI8 or, with
 use_darkgray disabled, the recorder's default. Ten new C cases match all42
 screens/cursors/RNG slices and six animation frames locally. The original
@@ -41,8 +41,22 @@ See tools/phase2/README.md. The bulk-driver consistency test now explicitly
 converts its raw NetHack black to the Phase Two palette; the independent new-C
 comparison checks actual colors without normalization. Node25 final checks
 pass all42 native boundaries/six frames, 285 driver observations/nine frames
-and31 calendar checks. Publication is next. Parent owns colors; Sartre now owns exclusive
+and31 calendar checks. Parent owns colors; Sartre now owns exclusive
 use of the new C recorder for base migration verification.
+
+Configured options-file paths now replace the hardcoded help pathname.
+cfgfiles owns the C byte-buffer getter/setter; startup supplies the Phase Two
+default or the requested path, and option_help fills its CONFIG_SLOT at run
+time. The path and timezone are excluded from legacy disk saves so a restored
+hero keeps its birthday while using the new launch's file and clock settings.
+All31 focused path checks pass locally and on Node25, including seven path
+cases, UTF8 byte limits, NUL termination, actual help output and save/restore.
+An initial test expected long help lines to clip before wrapping; source
+review confirmed tty_putstr's word break and79-column continuation, and the
+test now checks that behavior. Driver285/nine frames, calendar31 and all42
+new-C color boundaries/six frames also pass. Native configured-path help
+recording is requested from Sartre; no whole new-help-menu parity is claimed.
+Publish this verified path checkpoint next.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

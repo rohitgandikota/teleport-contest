@@ -30,6 +30,7 @@ import { reset_windows } from './tty/wintty.js';
 import { init_rect_globals } from './rect.js';
 import { reset_role_globals } from './role.js';
 import { reset_mkmaze } from './mkmaze.js';
+import { set_configfile_name } from './cfgfiles.js';
 
 // ── NethackGame ──
 // Wraps a single game session with replay infrastructure.
@@ -38,6 +39,7 @@ export class NethackGame {
         this._seed = opts.seed || 0;
         this._datetime = opts.datetime || null;
         this._tzOffset = opts.tzOffset;
+        this._configfilePath = opts.configfile_path ?? '/home/rodney/.nethackrc';
         this._nethackrc = opts.nethackrc || '';
         // Cross-segment persistence handle. The judge sandbox passes a
         // shared Web-Storage-shaped object here so save / record /
@@ -131,6 +133,7 @@ export class NethackGame {
         // it ran.
         g.fixed_datetime = this._datetime;
         g.fixed_tzOffset = this._tzOffset;
+        set_configfile_name(this._configfilePath);
 
         /* src/symbols.c:85 init_symbols(): the SYMBOLS= overrides start
            empty before the config file is read */
@@ -377,14 +380,14 @@ export class NethackGame {
 // this segment. The harness concatenates them itself. Cross-segment
 // C-side state (bones, record file, save) lives in `input.storage`.
 export async function runSegment(input) {
-    const { seed, datetime, tzOffset, nethackrc, storage } = input;
+    const { seed, datetime, tzOffset, configfile_path, nethackrc, storage } = input;
     const moves = input.moves || '';
 
     // datetime must be threaded through: src/calendar.c reads it for moon
     // phase, Friday-the-13th luck, night/midnight and shopkeeper greetings,
     // and js/calendar.js throws rather than silently falling back to the host
     // clock if it is missing.
-    const nhGame = new NethackGame({ seed, datetime, tzOffset, nethackrc, storage });
+    const nhGame = new NethackGame({ seed, datetime, tzOffset, configfile_path, nethackrc, storage });
 
     const display = new GameDisplay(null);
     display.onEmptyQueue = () => { throw new Error('Input queue empty - test may be missing keystrokes'); };

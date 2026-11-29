@@ -1,0 +1,139 @@
+{
+  "referenceC": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "binarySHA256": "7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919",
+  "recorderSHA256": "446ee6cd92a2f4ec3b9f218d259a9be61b2c8d242dfdade205a37f34d605322d",
+  "nodeSHA256": "4df4b402549f4499c4d1994f10d4540b130db0183e1c678142f8b20e1684bde5",
+  "native": {
+    "path": "tools/phase2/tutorial-ludios.session.json.gz",
+    "gzipSHA256": "66aa28e8d8c816e728db4173b2fe01650ed9b25cfb4485e94116f8e47be79378",
+    "gzipBytes": 128525,
+    "rawSHA256": "5073dde5e36385875cc4e8ff76a4050ef87e0fb8a9c092234ea9ae52e1dc64c5",
+    "rawBytes": 2426557,
+    "rawNFS": "/share/NFS/u/rohit/research/contest/p2ref/tutorial-ludios/native.session.json",
+    "singleRecording": true,
+    "gzipDecodesToExactOriginalRaw": true
+  },
+  "inputs": {
+    "path": "tools/phase2/tutorial-ludios-inputs.json",
+    "sha256": "2773ef87e6cba8d727b4a3d050550a955f8352affa8c52f4ebcf3bbc894279c6",
+    "version": 5,
+    "cases": 6,
+    "keys": 1366,
+    "allFieldsAndKeysUnchanged": true,
+    "configHomeBytes": 62
+  },
+  "CSource": [
+    {
+      "repo": "C",
+      "revision": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+      "path": "dat/tut-1.lua",
+      "sha256": "7010d0a80d43ae1772f5a6cdf56c68a0ecf6768f9ddb0fe147a03598276e0b77",
+      "bytes": 15343
+    },
+    {
+      "repo": "C",
+      "revision": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+      "path": "dat/knox.lua",
+      "sha256": "01cf4b37938586f611caf0b5a6fd2fbde7ff87f2d9eeaa73c1c989755893361d",
+      "bytes": 7261
+    },
+    {
+      "repo": "C",
+      "revision": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+      "path": "src/cmd.c",
+      "sha256": "3976713d3f433f58ab19881fdaeb5d88ab2ec6f3a264d1883b5f7effae699e89",
+      "bytes": 192766
+    },
+    {
+      "repo": "C",
+      "revision": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+      "path": "src/nhlua.c",
+      "sha256": "70808bd4a1a16635f88e72becf1f5c1f9fd3a4ace2ef8e3d02821f5bd7ddfbab",
+      "bytes": 87168
+    },
+    {
+      "repo": "C",
+      "revision": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+      "path": "src/sp_lev.c",
+      "sha256": "bf23969a4dc3c87b96f7bd03c10365b15bb21e8830de50ef8091ade4c00044ce",
+      "bytes": 199213
+    },
+    {
+      "repo": "C",
+      "revision": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+      "path": "src/mkmaze.c",
+      "sha256": "e53da70476291b656728a01d33bc8c394e14d015cc82a2b4fb77061a894261f9",
+      "bytes": 69007
+    },
+    {
+      "repo": "C",
+      "revision": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+      "path": "src/dungeon.c",
+      "sha256": "30039306ce940b9871a60076142dc3995e17e00f7aee7edcd343a2849f6e3809",
+      "bytes": 123842
+    }
+  ],
+  "scope": {
+    "patchSHA256": "2ee3525e6fd35b7453557e316a037a69166f00b55c606a5fefb2ca143e3cc17e",
+    "owners": [
+      "js/dat/tut-1.js",
+      "js/dat/knox.js",
+      "js/sp_lev.js",
+      "js/cmd.js"
+    ],
+    "sourceCandidateSealSHA256": "e9c578220fe3fbb9009e20651744d65142cc8c34c2563bc3a7a577901e966006",
+    "composedRuntimeSHA256": "21c41ac45509e4d8a53b0b7a9aab47e631209367448bc88f174d7d9d7eb83701",
+    "originalRuntimeCommit": "654b2f823dfc3cc1fae9d0a3b2d14afbec1f87e0"
+  },
+  "checks": {
+    "beforeNative": [
+      1,
+      6
+    ],
+    "afterNative": [
+      6,
+      6
+    ],
+    "boundaries": 1372,
+    "rngCalls": 34031,
+    "frames": 3,
+    "currentSourceChecks": [
+      18,
+      18
+    ],
+    "helperControls": 17,
+    "wholeUnaffectedControlIndex": 5,
+    "wholeUnaffectedStreamHashes": 5
+  },
+  "history": {
+    "originalObserverSource": [
+      11,
+      18
+    ],
+    "correctedBaselineSource": [
+      12,
+      18
+    ],
+    "observerCorrection": "Canonical blue-jelly species enum replaces null male-name slot; all gameplay hashes unchanged.",
+    "originalNegativeIndexes": [
+      3,
+      5
+    ],
+    "index3": "Adjacent-visibility positive, original negative premise preserved. Required new engraving glyph changes screens; old weight message and other four streams unchanged.",
+    "helperFailure": "Original raw RNG object-presence test rejected lazy untouched streams after import. Corrected control compares all serialized RNG states plus live core and no returned draws/frames.",
+    "evidencePacket": "/Users/rohit/research/code/contest/.cache/phase2-tutorial-ludios-candidate"
+  },
+  "limits": [
+    "Old tutorial key hints are unchanged.",
+    "Alternate Ludios level flips are source-reviewed only.",
+    "The second requested Ludios teleport did not land at its intended point; no input or assertion was adapted.",
+    "These constructed helper checks are distinct from six recorded ordinary C cases."
+  ],
+  "currentVerification": {
+    "artifact": "/share/NFS/u/rohit/research/contest/p2ref/ludios-current/ludios-current-result.json",
+    "composition": "published 47510d8b plus the four reviewed runtime owners",
+    "relocatedHelperPassed": true,
+    "commands": 26,
+    "maintainedCBoundaries": 8151
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": 5,
+  "source": "c",
+  "name": "phase2-tutorial-ludios",
+  "segments": [
+    {
+      "name": "tutorial-default",
+      "seed": 6108,
+      "datetime": "20260525144414",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tutorial-ludios/home/.nethackrc",
+      "moves": " #levelchange\n30\n\u001b\u001b#wizloaddes\ntut-1\n\u001b\u001b\u0014hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkkkkkkkkkkkkkkkkkkkkklllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllljjjjjjjjjjjjjjjj.\u001b\u001b:\u001b\u001b"
+    },
+    {
+      "name": "tutorial-control-key",
+      "seed": 6108,
+      "datetime": "20260525144414",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nBINDINGS=D:nothing,^X:droptype\n",
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tutorial-ludios/home/.nethackrc",
+      "moves": " #levelchange\n30\n\u001b\u001b#wizloaddes\ntut-1\n\u001b\u001b\u0014hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkkkkkkkkkkkkkkkkkkkkklllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllljjjjjjjjjjjjjjjj.\u001b\u001b:\u001b\u001b"
+    },
+    {
+      "name": "tutorial-unbound",
+      "seed": 6108,
+      "datetime": "20260525144414",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nBINDINGS=D:nothing\n",
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tutorial-ludios/home/.nethackrc",
+      "moves": " #levelchange\n30\n\u001b\u001b#wizloaddes\ntut-1\n\u001b\u001b\u0014hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkkkkkkkkkkkkkkkkkkkkklllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllljjjjjjjjjjjjjjjj.\u001b\u001b:\u001b\u001b"
+    },
+    {
+      "name": "tutorial-weight-negative",
+      "seed": 6108,
+      "datetime": "20260525144414",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tutorial-ludios/home/.nethackrc",
+      "moves": " #levelchange\n30\n\u001b\u001b#wizloaddes\ntut-1\n\u001b\u001b\u0014hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkkkkkkkkkkkkkkkkkkkkkllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllljjjjjjjjjjjjjjj.\u001b\u001b:\u001b\u001b"
+    },
+    {
+      "name": "ludios-nearby-spawn",
+      "seed": 6108,
+      "datetime": "20260525144414",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tutorial-ludios/home/.nethackrc",
+      "moves": " #levelchange\n30\n\u001b\u001b#wizloaddes\nknox\n\u001b\u001b\u0014hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkkkkkkkkkkkkkkkkkkkkkllllllllllllllllllllllllllllllljjjjjjjjjj.\u001b\u001b\u0007peaceful blue jelly\n\u001b\u001b\u0014hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkkkkkkkkkkkkkkkkkkkkkllllllllllllllllllllllllllllllllllllllllllllllljjjjjjjjjj.\u001b\u001b\u0007peaceful blue jelly\n\u001b\u001b:\u001b\u001b"
+    },
+    {
+      "name": "load-cancel-negative",
+      "seed": 6108,
+      "datetime": "20260525144414",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tutorial-ludios/home/.nethackrc",
+      "moves": " #levelchange\n30\n\u001b\u001b#wizloaddes\n\u001b\u001b"
+    }
+  ]
+}

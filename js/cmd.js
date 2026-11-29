@@ -4442,6 +4442,17 @@ export function cmd_from_func(name, owner = game) {
     return ret;
 }
 
+// src/cmd.c:3087 cmd_from_ecname()
+export function cmd_from_ecname(ecname) {
+    for (const extcmd of extcmdlist) {
+        if (extcmd.ef_txt === ecname) {
+            const key = cmd_from_func(extcmd.ef_txt);
+            return key !== '\0' ? visctrl(key) : `#${ecname}`;
+        }
+    }
+    return '';
+}
+
 // src/cmd.c:985 makemap_prepost() — the work before (pre) and after
 // replacing the current level in place: #wizmakemap, and the des-file test
 // loader (sp_lev.c lspo_reset_level()/lspo_finalize_level())

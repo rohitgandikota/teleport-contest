@@ -88,6 +88,11 @@ are in `phase2/`.
    quest imports preserve the complete state and subsequent observations.
    A broader single-process fixture order exposes an older message-reset gap
    in the vault case, also reproduced on 89804f0b and recorded in STATUS.md.
+   The tutorial's drop hint follows the current command binding. Ludios adds
+   five monster-generation exclusions, kept in C's prepend order through saves.
+   Six independent C cases pass all 1,372 boundaries; the maintained corpus
+   reaches 8,151. The composed update passes 26 restricted Node 25 checks,
+   including native playback, binding/exclusion controls, fresh imports and undo.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

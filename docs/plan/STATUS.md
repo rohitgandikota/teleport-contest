@@ -65,6 +65,19 @@ RNG, cursors and animation frames still match. Preserve quest-current-1.log and
 quest-order-898-baseline.json while diagnosing the missing reset. This prevents
 claiming arbitrary session-order parity from the passing grouped corpus.
 
+The tutorial now includes the drop-multiple-items engraving with the actual
+key binding. Ludios has C's five monster-generation exclusion rectangles, and
+the exclusion owner preserves native prepend order through export and import.
+Six unchanged C recipes improve from one to six exact cases: 1,372 boundaries,
+34,031 RNG calls and three frames. The combined source passes 26 restricted
+Node 25 commands, including all 8,151 maintained C boundaries, 17 owner checks,
+ordinary and quest imports, missing-map imports, retained levels and undo.
+Receipt: p2ref/ludios-current/ludios-current-result.json.
+Separate older level-restore controls still report four capture-validation
+failures on both baseline and candidate. The full tutorial-state test exceeds
+the study's 55-second bound on both; its C trace comparison passes. Those
+broader test limits remain in p2ref/tutorial-ludios-composed-frozen/.
+
 Ordinary Livesnap imports now reconstruct a missing drawn map from installed
 native owners without RNG or knowledge writes. Shared display selectors keep
 gameplay and restoration decisions together. An absent presentation uses the

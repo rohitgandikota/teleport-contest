@@ -43,8 +43,15 @@ The camera changes now match all five original C recordings, including all50
 animation frames, and pass186 focused checks. Five retained gates, the updated
 Rogue gate and45 strict workers pass. All967 maintained recordings pass on NFS.
 The installed portable camera gate reproduces the complete verified report.
-The58-path checkpoint is ready to push. Separate audits cover cleric blindness
-selection, Sunsword flashes and camera transient-light cleanup.
+Commit `0316b568` is pushed, with all1,258 tested files verified. Camera light
+cleanup now passes214 focused checks and all968 recordings, with1,259 tested
+files. Five related gates and45 strict workers pass. The installed portable
+gate reproduces the isolated report. Its three native cases already matched
+before the fix; the improvement is private light state after each flash.
+Cleric blindness selection now passes95 checks and all three C cases in both
+the isolated and combined candidates, versus two native cases before. Full
+regression and publication are next. A separate Sunsword audit has three
+qualified producers and is preparing original C confirmation.
 See STATUS for exact evidence and limits.
 
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the

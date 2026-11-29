@@ -1,0 +1,77 @@
+[
+  {
+    "index": 0,
+    "name": "sighted-dark-horizontal-camera",
+    "negative": false,
+    "caseSHA256": "b30e8d467f0c7a80eaa7cf8f7830a23491f8366966d62bc321c9f03e2ed29d00",
+    "statesSHA256": "2d487d8697f3d45cc31f0890028d6b5b94403c57ee349318e1b73b2366f0c05c",
+    "observedStates": 257,
+    "hashes": {
+      "screens": "71cca3808abf2630b50228c3e28d426b73f8fb65000942d09696c5c0489c9fd0",
+      "cursors": "d5c80188967ec863fe887ea25ec66cb6dfd4a3d15020e0dfdc82bc08a068b0d4",
+      "calls": "797678684146dc2e672594bd98bd86a2f7552108619fa5a06f04ce8e9131af7c",
+      "slices": "2761edabe26fc74e7b4adbabdff84171e01b0baddcc1454a2dbc2baf48f82356",
+      "frames": "f14e17d7c92605d0e11d9307738c11a1ae770c28fe5424c561fe6b4dd6df8e5b"
+    },
+    "originalCaseSHA256": "85ba26a5c04ce0ed0c52eb2f9beb38dacad3c6f3d8134a9d5ad43ed0e0029e61",
+    "originalStatesSHA256": "0ecea7e664d4e8e348a3591683da65b9753d17a8424666affbdb0602836801c9",
+    "originalHashes": {
+      "screens": "71cca3808abf2630b50228c3e28d426b73f8fb65000942d09696c5c0489c9fd0",
+      "cursors": "d5c80188967ec863fe887ea25ec66cb6dfd4a3d15020e0dfdc82bc08a068b0d4",
+      "calls": "797678684146dc2e672594bd98bd86a2f7552108619fa5a06f04ce8e9131af7c",
+      "slices": "2761edabe26fc74e7b4adbabdff84171e01b0baddcc1454a2dbc2baf48f82356",
+      "frames": "f14e17d7c92605d0e11d9307738c11a1ae770c28fe5424c561fe6b4dd6df8e5b"
+    },
+    "wholeOriginalCaseUnchanged": false
+  },
+  {
+    "index": 1,
+    "name": "sighted-dark-vertical-camera",
+    "negative": true,
+    "caseSHA256": "dcc024501ff6b6747ffa15ddd5dd826dbf12e5d4ae37ba823e979d7c0632555a",
+    "statesSHA256": "ca455f6e52367c7e839809f1d331b6610c18f4a6cb11fa30991741305405697d",
+    "observedStates": 257,
+    "hashes": {
+      "screens": "c19d5d4708ffae401e5feed55c8dbf8f8ee33e769a5899150bef59c4cdad9048",
+      "cursors": "ad035a18ff3a8b076d13eee6cbafd9590005a0538de2d5e69b1d0cf538139c6e",
+      "calls": "797678684146dc2e672594bd98bd86a2f7552108619fa5a06f04ce8e9131af7c",
+      "slices": "2dcd7c21be6750da80be5a7d6b3341207aeacc094d660fc1a0ec3c42ed16f20b",
+      "frames": "147bf688e33f39624621fed9cc253e045f19cd757a1ed84b01f4a3546a37bafa"
+    },
+    "originalCaseSHA256": "dcc024501ff6b6747ffa15ddd5dd826dbf12e5d4ae37ba823e979d7c0632555a",
+    "originalStatesSHA256": "ca455f6e52367c7e839809f1d331b6610c18f4a6cb11fa30991741305405697d",
+    "originalHashes": {
+      "screens": "c19d5d4708ffae401e5feed55c8dbf8f8ee33e769a5899150bef59c4cdad9048",
+      "cursors": "ad035a18ff3a8b076d13eee6cbafd9590005a0538de2d5e69b1d0cf538139c6e",
+      "calls": "797678684146dc2e672594bd98bd86a2f7552108619fa5a06f04ce8e9131af7c",
+      "slices": "2dcd7c21be6750da80be5a7d6b3341207aeacc094d660fc1a0ec3c42ed16f20b",
+      "frames": "147bf688e33f39624621fed9cc253e045f19cd757a1ed84b01f4a3546a37bafa"
+    },
+    "wholeOriginalCaseUnchanged": true
+  },
+  {
+    "index": 2,
+    "name": "blind-dark-horizontal-camera",
+    "negative": true,
+    "caseSHA256": "eeea865e476f0db0bbf5665f82a9e3f6df61854e8e5e5bca41d10102063fee8d",
+    "statesSHA256": "182e248750dc4e3199383f87543b160cebf3e82e0efab36f17d7843d989f0ada",
+    "observedStates": 265,
+    "hashes": {
+      "screens": "ad23090b9716df0567633d6158a6387fa1349703c7cd53146326107e7d2ee884",
+      "cursors": "cd54d0f8abc50f8e096cc5e8d05f8ed3bccccb4796bf4746f9d1712f00049715",
+      "calls": "830f1e7bb9d0cbd29b15fac275647fb6884c6661f1e5d85f055eb65387ec568e",
+      "slices": "bdd02daf72fecaf68ed8fc4475d901e85061c1a081a6c8a35732763410156fdd",
+      "frames": "559e2227cc6b9d6634c29c3b13d604c8ce6ccf78ae269a4b8d670a5327737076"
+    },
+    "originalCaseSHA256": "eeea865e476f0db0bbf5665f82a9e3f6df61854e8e5e5bca41d10102063fee8d",
+    "originalStatesSHA256": "182e248750dc4e3199383f87543b160cebf3e82e0efab36f17d7843d989f0ada",
+    "originalHashes": {
+      "screens": "ad23090b9716df0567633d6158a6387fa1349703c7cd53146326107e7d2ee884",
+      "cursors": "cd54d0f8abc50f8e096cc5e8d05f8ed3bccccb4796bf4746f9d1712f00049715",
+      "calls": "830f1e7bb9d0cbd29b15fac275647fb6884c6661f1e5d85f055eb65387ec568e",
+      "slices": "bdd02daf72fecaf68ed8fc4475d901e85061c1a081a6c8a35732763410156fdd",
+      "frames": "559e2227cc6b9d6634c29c3b13d604c8ce6ccf78ae269a4b8d670a5327737076"
+    },
+    "wholeOriginalCaseUnchanged": true
+  }
+]

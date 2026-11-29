@@ -1,0 +1,32 @@
+{
+  "sourceAudit": {
+    "path": ".cache/restart-20261122/camera-light-cleanup-source-audit",
+    "sealSHA256": "00045447ac8d0d0b8e986cf54499a3c2deeb8a9bb23fbb7056b9a995826a1afc",
+    "members": 19
+  },
+  "ordinarySource": {
+    "path": ".cache/restart-20261122/camera-light-cleanup-ordinary-source",
+    "sealSHA256": "48deb666f119839b0911b3fe41451273dd57a19b08ff5c289a819804d1a6c9b4",
+    "members": 28,
+    "checks": "189/214",
+    "failures": 25
+  },
+  "nativeInputLock": {
+    "path": ".cache/restart-20261122/camera-light-cleanup-native-input-lock",
+    "sealSHA256": "5ddc6e938e4a6f5d5155d040bd9a96fe874744e509978bd5ced3672f823ba61b",
+    "members": 10
+  },
+  "candidate": {
+    "path": ".cache/restart-20261122/camera-light-cleanup-candidate",
+    "sealSHA256": "b702d80389f96600eba34e45298fe8d9faca7ece3c4eae9ba96ae59c68db22a6",
+    "members": 320,
+    "runtimeSHA256": "c3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5",
+    "patchSHA256": "619ad4e18b2defc6ed5d04a0233be946aff55f190ff8899fef4140131ac2ac4d",
+    "checks": "214/214"
+  },
+  "rawSHA256": "9c8fe4948b743d1dcfbd159ce7cbd6a534e3e114c7000ddf2faa4936b4393d8d",
+  "nativeBaseline": "3/3",
+  "nativeCandidate": "3/3",
+  "allNativeRowsUnchanged": true,
+  "noNativeOutputGain": true
+}

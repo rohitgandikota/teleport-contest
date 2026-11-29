@@ -1,0 +1,128 @@
+{
+  "createdAt": "2026-11-29T07:21:18.968833+00:00",
+  "onlyRootAdditions": [
+    "version",
+    "source",
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "sourceAuditSealSHA256": "00045447ac8d0d0b8e986cf54499a3c2deeb8a9bb23fbb7056b9a995826a1afc",
+  "sourceBatchSealSHA256": "48deb666f119839b0911b3fe41451273dd57a19b08ff5c289a819804d1a6c9b4",
+  "originalRecipeSHA256": "d9ab520daaf01f477d815ecbd5fc0123efc9ad108d79cadbc503311cc4796579",
+  "primaryRecipeSHA256": "6a07dee83a5439df0ad05346650502f151ffe28cd574b3b547241828b367bdb5",
+  "windowPredicatesSHA256": "d77719443a5de42de77175b82eafbcc57bfd1a7588f3a99dfc65683e74fbf08c",
+  "originalInputLockSHA256": "343c62051dedce87ef22059064b44f1900842059f2e771fd27389b773d6afbdb",
+  "originalProbeSHA256": "03c5db5813f446a9510c055946093b0442a401645c1628f7035ef3ea2de7573c",
+  "negativeHashesSHA256": "2624bd2b8151ccf3ffcf6859aebf94a41a5c8736d4a95997308d503808e48c48",
+  "negativeRowsSHA256": "2fa8de981b30eef80e87912f43ac18be54df53d0bf4ae017f6e8d4783835b6b3",
+  "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "keyCounts": [
+    256,
+    256,
+    264
+  ],
+  "totalKeys": 776,
+  "boundaryCounts": [
+    257,
+    257,
+    265
+  ],
+  "rawSHA256": null,
+  "nativeStatus": "not recorded; parent only",
+  "supportPins": {
+    "tools/gen-sessions/assertions.mjs": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc",
+    "tools/gen-sessions/screen-decode.mjs": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0"
+  },
+  "reviewedSourceRanges": [
+    {
+      "path": "nethack-c/upstream/src/apply.c",
+      "first": 60,
+      "last": 109,
+      "owner": "do_blinding_ray/use_camera",
+      "fileSHA256": "3599e3ce2ea7ce4dac10730dc1a5496114a363dc951d5c1f0289a8575b40e24b",
+      "rangeSHA256": "5362c66b5f3880af340bcd2f4771a5de0651a8e196c9eee1051afe20857c0720"
+    },
+    {
+      "path": "nethack-c/upstream/src/light.c",
+      "first": 257,
+      "last": 371,
+      "owner": "transient light creation/cleanup",
+      "fileSHA256": "d1d81c386a3ad2005f09c64425f584ba444fdb4c13df23ef81db35c4aa3328d1",
+      "rangeSHA256": "ccd9188c31f11263399c3e2e5278f74d902d1ee53b9baade4628cc7b169e8fe7"
+    },
+    {
+      "path": "nethack-c/upstream/src/read.c",
+      "first": 2471,
+      "last": 2636,
+      "owner": "set_lit/litroom",
+      "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+      "rangeSHA256": "a7565c601618509344c71e41a1f396840e5d73ec14c7ae9b713c2a11a9c32bc7"
+    },
+    {
+      "path": "nethack-c/upstream/src/mon.c",
+      "first": 5971,
+      "last": 6027,
+      "owner": "see_monster_closeup",
+      "fileSHA256": "0ab56f908ac2147a5e57970250b99f90d47f2ec32fbdfb1a6fab04c33167bd01",
+      "rangeSHA256": "78ab5959aa414fb86810a8611e9986eb6ba1f786b9c325a612cd867a835ea1ab"
+    },
+    {
+      "path": "nethack-c/upstream/src/exper.c",
+      "first": 13,
+      "last": 23,
+      "owner": "newuexp",
+      "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+      "rangeSHA256": "f97660eff5d465837586d27fba47c6612c613febabc47bc02e9245d4631279db"
+    },
+    {
+      "path": "nethack-c/upstream/src/exper.c",
+      "first": 83,
+      "last": 202,
+      "owner": "experience/more_experienced",
+      "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+      "rangeSHA256": "e3988588493e64077198e74ce2af74e0d08fedc8c319c72ad48136b521bfa47e"
+    },
+    {
+      "path": "nethack-c/upstream/src/exper.c",
+      "first": 299,
+      "last": 304,
+      "owner": "newexplevel",
+      "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+      "rangeSHA256": "ae48cf1dc13898a097ce7ac4d544ed248743c8bf2afba318132c51cfbc67544a"
+    },
+    {
+      "path": "nethack-c/upstream/src/dungeon.c",
+      "first": 1713,
+      "last": 1791,
+      "owner": "ceiling/surface",
+      "fileSHA256": "4b3e7b2a8afa70fc442a99fd79551982836def70864f738085926f3f326906e9",
+      "rangeSHA256": "8f4e258fff859a0b1a7f76b1f13192a32a82bb11becb689f2d5359ee486c40a3"
+    },
+    {
+      "path": "nethack-c/upstream/src/uhitm.c",
+      "first": 6339,
+      "last": 6426,
+      "owner": "flash_hits_mon",
+      "fileSHA256": "4cc2f8a0ffe0121801a777978a9a555a063db720e0fe972308fb6ab0e96feb12",
+      "rangeSHA256": "5d5ba162aa968faccbf8affec80bb6e7f0f498b969a7a942995233b00e27722e"
+    },
+    {
+      "path": "nethack-c/upstream/include/monsters.h",
+      "first": 591,
+      "last": 600,
+      "owner": "blue jelly",
+      "fileSHA256": "c63db922770c96a9956d221f364ba4368a9f81f81c8d64ed28251a0506d4a906",
+      "rangeSHA256": "a1021c65a7bd92eb6ac1086b65812fa27b54ee182c5dca2a404261e56d532009"
+    }
+  ],
+  "sourcePredictions": "C camera photo passes experience(mtmp,0); level3 blue jelly contributes1+3*3+2*3=16, below level1 threshold20. Blind without ESP returns before photo credit. Flash feedback precedes photo credit and cleanup. Source actual healthy HP10(10), dark terrain, charge use and target qualify the pending C window checks."
+}

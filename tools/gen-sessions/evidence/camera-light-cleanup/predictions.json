@@ -1,0 +1,317 @@
+[
+  {
+    "index": 0,
+    "name": "sighted-dark-horizontal-camera",
+    "negative": false,
+    "blind": false,
+    "vertical": false,
+    "steps": {
+      "wishesEnd": 128,
+      "cleanupEnd": 140,
+      "beforeDark": 176,
+      "darkEnd": 184,
+      "entry": 184,
+      "end": 256
+    },
+    "phases": [
+      {
+        "index": 0,
+        "direction": "h",
+        "before": 184,
+        "after": 193,
+        "expectedCameraSpe": 19,
+        "horizontal": true
+      },
+      {
+        "index": 1,
+        "direction": "y",
+        "before": 193,
+        "after": 202,
+        "expectedCameraSpe": 18,
+        "horizontal": true
+      },
+      {
+        "index": 2,
+        "direction": "k",
+        "before": 202,
+        "after": 211,
+        "expectedCameraSpe": 17,
+        "horizontal": true
+      },
+      {
+        "index": 3,
+        "direction": "u",
+        "before": 211,
+        "after": 220,
+        "expectedCameraSpe": 16,
+        "horizontal": true
+      },
+      {
+        "index": 4,
+        "direction": "l",
+        "before": 220,
+        "after": 229,
+        "expectedCameraSpe": 15,
+        "horizontal": true
+      },
+      {
+        "index": 5,
+        "direction": "n",
+        "before": 229,
+        "after": 238,
+        "expectedCameraSpe": 14,
+        "horizontal": true
+      },
+      {
+        "index": 6,
+        "direction": "j",
+        "before": 238,
+        "after": 247,
+        "expectedCameraSpe": 13,
+        "horizontal": true
+      },
+      {
+        "index": 7,
+        "direction": "b",
+        "before": 247,
+        "after": 256,
+        "expectedCameraSpe": 12,
+        "horizontal": true
+      }
+    ],
+    "equipment": {
+      "camera": "a",
+      "blindfold": "b",
+      "lightScroll": "c",
+      "genocideScroll": "d",
+      "initialCharges": 20,
+      "finalCharges": 12
+    },
+    "target": {
+      "species": 56,
+      "actualLevel": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096
+    },
+    "CSourcePrediction": {
+      "completedPhaseNullObjectLights": 0,
+      "completedPhaseMtemplit": 0,
+      "completedPhaseTempLit": 0,
+      "completedPhaseUnlitVisibleBeyondNightRange": 0
+    },
+    "positiveProducer": "Sighted horizontal ray traverses unlit cells; null-ID LS_OBJECT lights are observed at a real pending illumination message or after the source action.",
+    "nativeVisibleStatus": "unproven; source-only state and ordinary-output evidence"
+  },
+  {
+    "index": 1,
+    "name": "sighted-dark-vertical-camera",
+    "negative": true,
+    "blind": false,
+    "vertical": true,
+    "steps": {
+      "wishesEnd": 128,
+      "cleanupEnd": 140,
+      "beforeDark": 176,
+      "darkEnd": 184,
+      "entry": 184,
+      "end": 256
+    },
+    "phases": [
+      {
+        "index": 0,
+        "direction": ">",
+        "before": 184,
+        "after": 193,
+        "expectedCameraSpe": 19,
+        "horizontal": false
+      },
+      {
+        "index": 1,
+        "direction": "<",
+        "before": 193,
+        "after": 202,
+        "expectedCameraSpe": 18,
+        "horizontal": false
+      },
+      {
+        "index": 2,
+        "direction": ">",
+        "before": 202,
+        "after": 211,
+        "expectedCameraSpe": 17,
+        "horizontal": false
+      },
+      {
+        "index": 3,
+        "direction": "<",
+        "before": 211,
+        "after": 220,
+        "expectedCameraSpe": 16,
+        "horizontal": false
+      },
+      {
+        "index": 4,
+        "direction": ">",
+        "before": 220,
+        "after": 229,
+        "expectedCameraSpe": 15,
+        "horizontal": false
+      },
+      {
+        "index": 5,
+        "direction": "<",
+        "before": 229,
+        "after": 238,
+        "expectedCameraSpe": 14,
+        "horizontal": false
+      },
+      {
+        "index": 6,
+        "direction": ">",
+        "before": 238,
+        "after": 247,
+        "expectedCameraSpe": 13,
+        "horizontal": false
+      },
+      {
+        "index": 7,
+        "direction": "<",
+        "before": 247,
+        "after": 256,
+        "expectedCameraSpe": 12,
+        "horizontal": false
+      }
+    ],
+    "equipment": {
+      "camera": "a",
+      "blindfold": "b",
+      "lightScroll": "c",
+      "genocideScroll": "d",
+      "initialCharges": 20,
+      "finalCharges": 12
+    },
+    "target": {
+      "species": 56,
+      "actualLevel": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096
+    },
+    "CSourcePrediction": {
+      "completedPhaseNullObjectLights": 0,
+      "completedPhaseMtemplit": 0,
+      "completedPhaseTempLit": 0,
+      "completedPhaseUnlitVisibleBeyondNightRange": 0
+    },
+    "positiveProducer": "Vertical branch never enters bhit.",
+    "nativeVisibleStatus": "unproven; source-only state and ordinary-output evidence"
+  },
+  {
+    "index": 2,
+    "name": "blind-dark-horizontal-camera",
+    "negative": true,
+    "blind": true,
+    "vertical": false,
+    "steps": {
+      "wishesEnd": 128,
+      "cleanupEnd": 140,
+      "beforeDark": 176,
+      "darkEnd": 184,
+      "entry": 192,
+      "end": 264
+    },
+    "phases": [
+      {
+        "index": 0,
+        "direction": "h",
+        "before": 192,
+        "after": 201,
+        "expectedCameraSpe": 19,
+        "horizontal": true
+      },
+      {
+        "index": 1,
+        "direction": "y",
+        "before": 201,
+        "after": 210,
+        "expectedCameraSpe": 18,
+        "horizontal": true
+      },
+      {
+        "index": 2,
+        "direction": "k",
+        "before": 210,
+        "after": 219,
+        "expectedCameraSpe": 17,
+        "horizontal": true
+      },
+      {
+        "index": 3,
+        "direction": "u",
+        "before": 219,
+        "after": 228,
+        "expectedCameraSpe": 16,
+        "horizontal": true
+      },
+      {
+        "index": 4,
+        "direction": "l",
+        "before": 228,
+        "after": 237,
+        "expectedCameraSpe": 15,
+        "horizontal": true
+      },
+      {
+        "index": 5,
+        "direction": "n",
+        "before": 237,
+        "after": 246,
+        "expectedCameraSpe": 14,
+        "horizontal": true
+      },
+      {
+        "index": 6,
+        "direction": "j",
+        "before": 246,
+        "after": 255,
+        "expectedCameraSpe": 13,
+        "horizontal": true
+      },
+      {
+        "index": 7,
+        "direction": "b",
+        "before": 255,
+        "after": 264,
+        "expectedCameraSpe": 12,
+        "horizontal": true
+      }
+    ],
+    "equipment": {
+      "camera": "a",
+      "blindfold": "b",
+      "lightScroll": "c",
+      "genocideScroll": "d",
+      "initialCharges": 20,
+      "finalCharges": 12
+    },
+    "target": {
+      "species": 56,
+      "actualLevel": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096
+    },
+    "CSourcePrediction": {
+      "completedPhaseNullObjectLights": 0,
+      "completedPhaseMtemplit": 0,
+      "completedPhaseTempLit": 0,
+      "completedPhaseUnlitVisibleBeyondNightRange": 0
+    },
+    "positiveProducer": "Actual blindfold makes bhit skip show_transient_light.",
+    "nativeVisibleStatus": "unproven; source-only state and ordinary-output evidence"
+  }
+]

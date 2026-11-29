@@ -1,12 +1,48 @@
 # STATUS — live handoff board
 
-## Camera checkpoint ready for publication
+## Camera cleanup verified; cleric and Sunsword work continues
 
-Published main is242fb4d225e28281fc25fabd13390972604e28a1. All1257 tested
+Current uncommitted runtime is camera cleanupc3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5.
+Only apply.js adds the existing cleanup import and awaited call after the ray.
+Candidate320 is sealedb702d80389f96600eba34e45298fe8d9faca7ece3c4eae9ba96ae59c68db22a6:
+214/214, six neutrality checks, native3/3, all original native result rows
+unchanged. Both complete ordinary controls and ten hashes remain exact.
+Parent installed the exact runtime and unchanged C fixture9c8fe494... locally.
+Five retained gates and45 strict workers pass; static scope/import audit has
+zero findings. Full968 passes968/968 with989220 screens/cursors,21288421 random
+calls and34209 frames. NFS path is artifacts/2026-11-22/camera-light-cleanup-full968-js-checkpoint01,
+PID4101153,1259 files, all-files SHA
+4e4f6d1ef15c729be70c4d396f5a92e0b148922f69d8cc805c8dd4d97803890f.
+Exact compact verification SHA
+ebabf7d2011e5ad86a00df1c33ec80027c31a31d0f115d9ded7ebb42262e36a7.
+Promotion84 is sealed314ebb2f01dfee936f0700156a564a0d4dbd21224a85e66cbc340d0f850f1c31.
+All29 payloads andthree rows are installed, registry4861, coverage111 unchanged.
+Fresh installed gate passes in2.358s and exactly reproduces report
+ef97fa86f57efdc079db3a6e3d4c518e6b2781b294135a515dfe6f385611216e.
+An initial parent registry-key error stopped installation before writes; the
+dependent missing-gate command imported no gameplay. Both failures are retained.
+Parent verification SHA55f2938492c40a100d3221384ad61c6dcd95cd7cdf328a75203c340179d53d54.
+The35 reviewed paths are ready to commit and push. Do not claim native-output
+improvement: the original three native cases already matched.
+
+Cleric candidate325 is sealedb136c8da963fbd8a78050826e50e0b723347e43a351663fcbfaac37691b97e78.
+Its canonical Blinded predicate passes95/95 andnative3/3, versusbaseline2/3.
+Parent composition onto camera cleanup is sealed323, SHA
+93fc7d1df87340163a64e63346e77ed58e3869323ca47498259d19627f116b3d,
+runtime2be8f7c200ca38f8d4735822fc3dbd82f831a3def92a38be66099bc457cacde7.
+The4.587s composition batch passes95/95,native3/3 andall11 comparison checks.
+All three source case rows and ten negative hashes remain byte-identical to the
+isolated candidate. Only declared report runtime/hash metadata differs. Main
+does not yet contain this change. Sartre is deriving a separately labelled
+canonical fixture with only the corrected sighted root predicate, preserving
+every original recorded step and the inverse original-raw hash, then preparing
+promotion on registry4861. Parent will run full969 before its later push.
+
+Published main is0316b5682c6c0f8cd40d8de193c949b9990e3b3d. All1258 tested
 files match its Git tree; publication receipt SHA
-01b1b6fef6133677dbede4380f9c3e001e6892a1956a06cb40f523a75e3f3b56.
-Main now has the unpublished three-file camera composition in allmain.js,
-mon.js and zap.js. Runtime map SHA
+d895653a27c15926a4135d121d58556b4812c284fb139c70aa4cb4abd8b32497.
+The published three-file camera composition changes allmain.js, mon.js and
+zap.js. Runtime map SHA
 5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270;
 composition331 seal8dba1ba8960941d2bd3bdbcadd01aaf34de6f83bc49271531dc3ad3de3f784db.
 Nearby sightings and the blind telepathy guard pass186/186 source checks and
@@ -37,13 +73,90 @@ The fresh installed gate passes186/186 andnative5/5 in3.174s. Its full report
 equals the promotion report, SHA
 75ad1026cfd1d6c0512b3f7660cbaea0b3446dd9b69c299580b244f5b28775bf.
 Parent proof SHA019920f4a74cb9810b7fd927f82f5039bab3a060692ae93b929ad25855a66ea0.
-Commit and push the58 reviewed paths, then verify all1258 tested Git blobs.
+All58 reviewed paths were committed and pushed in0316b568; all1258 tested
+Git blobs match the published tree. Runtime and registry are clean.
 
 Sartre owns the fixed96-cycle cleric blindness source batch. It distinguishes
 timed blindness from blindfold-only blindness using an actual acolyte's
 AD_CLRC selector. Euclid owns the Sunsword photo source audit and one fixed
 ordinary batch. Leibniz now owns camera transient-light cleanup source review
 and one fixed dark-room batch. These investigations have no runtime changes.
+
+The corrected cleric menu39 packet is sealed and independently verified:
+94/95 checks, all three producers qualified,4/4/1 successful selector6 casts,
+and ten fixed negative hashes. Only blindfold-only spell eligibility fails.
+Its real in-game option toggle and2876 keys are fixed. Native metadata and
+first-cast windows are being sealed before parent-owned original C recording.
+No runtime candidate has been applied.
+
+Parent recorded the cleric C family once: rawSHA
+93ae6ca7a5c933e8a0dccdcc2944db723321d4b6334e7fe0d44937311f331ea2,
+2879 boundaries,18452 calls and300 frames. Metadata16 is sealed. Its native
+preflight stops before JS imports because the sighted control never prints
+the predicted scales text. The fixed selector6/fumble32 window does change
+sighted status to Blind after Escape dismisses melee More. Blindfold-only C
+prints scales at351; the timed control prints stiffen at498. Sartre is checking
+C message suppression and preparing a separate observable-predicate correction.
+Original metadata, raw bytes, failed preflight and all inputs stay unchanged.
+Correction26 is now sealed47c0c2371d526b6548219b47feb02c879fcfffa57421b63a098ba4ac634738c3.
+Parent verifies its3/3 data preflight. C tty WIN_STOP explains the suppressed
+physical scales text; all source assertions remain unchanged. Parent's first
+JS comparison attempt had a harness field error after one case, comparing to
+absent case.hashes rather than modes.observed.hashes. The failed script/log
+and receipt are preserved. Corrected2.177s baseline reproduces all three source
+hash sets and is native2/3: positive first differs at351, controls are exact.
+Sartre is now authorized for the isolated canonical Blinded predicate change
+on084, preserving all95 checks, original raw bytes and both whole controls.
+
+The cleric source31 packet is sealed and independently verified:72/86,0/3
+qualified, all modes neutral. Its RC debug_mongen request is correctly rejected
+by C/JS because set_wiznofuz is in-game only. All original failures and13
+unqualified successful6 traces remain fixed. Parent authorized one new menu
+family with the same084 runtime, seed/date/96 waits and items: remove only that
+RC line and insert #optionsfull, search debug_mongen, confirm through the real
+menu after level30. Preserve all86 original semantic checks. No C/candidate yet.
+
+The Sunsword source family is340/356, only the camera control qualified.
+Cost/touch More prompts consume some direction keys; all three original score
+predicates also omit20 discovery points. Keep every original failure. Parent
+authorized one new family with the same584 runtime and every key unchanged,
+adding only real MSGTYPE hide rules for drained/blasted feedback. Actual damage,
+Pw, directions, target hits and all photo output remain checked. Correct the
+new score expectation only after C dopotion/discovery source proof. No original
+output is normalized, and ordinary default message behavior is outside that
+corrected family. Its sealed message-source38 result is383/388. All32 new
+message/discovery checks and six neutrality checks pass. Both controls qualify;
+the positive remains unqualified because a woodland elf appears at the final
+boundary. The earlier Sunsword hit incorrectly grants49 photograph XP, but the
+whole-window producer failure remains recorded. Parent authorized source
+attribution of that spawn, followed by one separate real-menu generation toggle
+family only if ordinary generation is the cause. Preserve all inputs apart from
+that declared menu insertion and keep all predicates unchanged. No C/candidate.
+The separate menu family now measures399/403 with all three producers qualified:
+329/329 producer,32/32 message/discovery,15/15 menu and6/6 neutrality checks.
+Only the four expected Sunsword photo/XP/score predicates fail. Euclid is sealing
+that result and preparing native metadata for parent C recording. Earlier setup
+failures remain fixed, including the late generated monster.
+
+Camera cleanup ordinary28 is sealed and independently verified:189/214,
+112/112 producer checks,71/96 source checks and6/6 neutrality checks. All three
+cases qualify. All25 expected failures are in the sighted horizontal-ray case:
+null-object flash lights, temporary visibility and monster illumination persist
+after the ray. Both complete controls and ten negative hashes are fixed. Native
+metadata is being prepared; private light fields remain source observations.
+Its metadata10 now passes parent verification. Parent recorded C once, rawSHA
+9c8fe4948b743d1dcfbd159ce7cbd6a534e3e114c7000ddf2faa4936b4393d8d,
+779 boundaries,7876 calls and18 frames. All three native branches and249
+status windows pass. Native baseline is already3/3 exact, including styles,
+cursors, random calls, slices and frames. This family proves private cleanup
+state divergence, not a visible-output deficit. Leibniz is authorized to test
+only the missing existing transient_light_cleanup caller in apply.js. Preserve
+all214 checks, whole controls and hashes; helper-flush behavior stays separate.
+
+Public GitHub Actions API still lists zero runs for0316b568. The CLI has no
+authentication. Neither finding changes the verified NFS result or proves a
+new official judge result. Latest official evidence remains the prior655-gap
+snapshot until the next judge update is actually observed.
 
 ## Tower boundary checkpoint published
 

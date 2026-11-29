@@ -1,0 +1,17 @@
+{
+  "exitCode": 1,
+  "timedOut": false,
+  "seconds": 1.942,
+  "runtimeUnchanged": true,
+  "batchLockSHA256": "002dcab13a3fbeb2f8b4d1d80c2ed90921e7ceacc5e274126e4621fa01c0880a",
+  "logSHA256": "ba0e93ce361f83798716d734ede61cc860ac1b1028080f917dfbce387ad88050",
+  "sourceSealSHA256": "00045447ac8d0d0b8e986cf54499a3c2deeb8a9bb23fbb7056b9a995826a1afc",
+  "completedCases": [
+    0,
+    1,
+    2
+  ],
+  "gameplayBatches": 1,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0
+}

@@ -5983,6 +5983,33 @@
     {"group":"Nearby monster closeup and camera","id":"monster.closeup.blind-esp-mindless-camera","cFile":"src/mon.c","cFunction":"see_monster_closeup","description":"Real blindfold and worn ESP permit a mindless blue jelly photo, award16 XP once, and suppress blind beam drawing while retaining frame timing.","minimumSessions":1,"normalModeRequired":false},
     {"group":"Nearby monster closeup and camera","id":"monster.closeup.blind-carried-esp-camera","cFile":"src/mon.c","cFunction":"see_monster_closeup","description":"Real blindfold with carried ESP keeps photo state and XP zero; blind camera frames match C and are an animation positive.","minimumSessions":1,"normalModeRequired":false},
     {"group":"Nearby monster closeup and camera","id":"monster.closeup.sighted-esp-camera","cFile":"src/mon.c","cFunction":"see_monster_closeup","description":"Real sighted worn ESP camera photos award16 XP once; complete ordinary and native outputs are unchanged.","minimumSessions":1,"normalModeRequired":false},
-    {"group":"Nearby monster closeup and camera","id":"monster.closeup.blind-esp-no-photo","cFile":"src/mon.c","cFunction":"see_nearby_monsters","description":"Real blindfold and worn ESP without camera use preserve zero closeup/photo state and XP; the whole negative is unchanged.","minimumSessions":1,"normalModeRequired":false}
+    {"group":"Nearby monster closeup and camera","id":"monster.closeup.blind-esp-no-photo","cFile":"src/mon.c","cFunction":"see_nearby_monsters","description":"Real blindfold and worn ESP without camera use preserve zero closeup/photo state and XP; the whole negative is unchanged.","minimumSessions":1,"normalModeRequired":false},
+    {
+      "group": "Camera transient light cleanup",
+      "id": "light.camera-cleanup.sighted-dark-horizontal",
+      "cFile": "src/apply.c",
+      "cFunction": "do_blinding_ray",
+      "description": "Sighted fixed camera sweep in real cursed-scroll darkness clears private transient lights after hit and misses; native hit feedback/16XP and all output remain exact.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Camera transient light cleanup",
+      "id": "light.camera-cleanup.sighted-dark-vertical",
+      "cFile": "src/apply.c",
+      "cFunction": "use_camera",
+      "description": "Sighted vertical camera applications in real darkness consume charges and print stairs/ceiling feedback without entering the ray; complete control remains unchanged.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Camera transient light cleanup",
+      "id": "light.camera-cleanup.blind-dark-horizontal",
+      "cFile": "src/apply.c",
+      "cFunction": "do_blinding_ray",
+      "description": "Blind horizontal camera sweep in real darkness skips transient illumination and photo XP without ESP; complete control remains unchanged.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    }
   ]
 }

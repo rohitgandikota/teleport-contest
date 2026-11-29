@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "sealed": true,
+  "members": 10,
+  "sourceMembers": 19,
+  "ordinaryMembers": 28,
+  "tuples": 3,
+  "keys": [
+    256,
+    256,
+    264
+  ],
+  "totalKeys": 776,
+  "totalBoundaries": 779,
+  "primaryBranches": 3,
+  "sourceDiagnostics": "189/214; all 25 positive failures retained",
+  "producerChecks": "112/112",
+  "sourceAssertions": "71/96",
+  "neutrality": "6/6",
+  "negativeRows": 2,
+  "negativeHashes": 10,
+  "syntheticDataControls": {
+    "accepted": 1,
+    "rejected": [
+      "absent C source",
+      "changed C version",
+      "absent original field",
+      "changed input tuple",
+      "changed recorded key",
+      "missing boundary",
+      "invalid recorder cursor",
+      "late photo XP",
+      "negative gains XP",
+      "lost Blind guard",
+      "HP interference",
+      "XP only in message area",
+      "darkness message outside window",
+      "photo credit before flash acknowledgement"
+    ],
+    "windows": [
+      {
+        "segment": 0,
+        "statusBoundaries": 83,
+        "messageWindows": 2,
+        "finalXP": 16,
+        "privateLightStateObserved": false,
+        "cameraChargesObserved": false
+      },
+      {
+        "segment": 1,
+        "statusBoundaries": 83,
+        "messageWindows": 9,
+        "finalXP": 0,
+        "privateLightStateObserved": false,
+        "cameraChargesObserved": false
+      },
+      {
+        "segment": 2,
+        "statusBoundaries": 83,
+        "messageWindows": 1,
+        "finalXP": 0,
+        "privateLightStateObserved": false,
+        "cameraChargesObserved": false
+      }
+    ]
+  },
+  "gameplayRuns": 0,
+  "nativeExecutions": 0,
+  "nativeDataValidation": "all three primary branches and native windows PASS",
+  "primaryRecipeSHA256": "6a07dee83a5439df0ad05346650502f151ffe28cd574b3b547241828b367bdb5",
+  "sealSHA256": "5ddc6e938e4a6f5d5155d040bd9a96fe874744e509978bd5ced3672f823ba61b",
+  "nativeWindows": [
+    {
+      "segment": 0,
+      "statusBoundaries": 83,
+      "messageWindows": 2,
+      "finalXP": 16,
+      "privateLightStateObserved": false,
+      "cameraChargesObserved": false
+    },
+    {
+      "segment": 1,
+      "statusBoundaries": 83,
+      "messageWindows": 9,
+      "finalXP": 0,
+      "privateLightStateObserved": false,
+      "cameraChargesObserved": false
+    },
+    {
+      "segment": 2,
+      "statusBoundaries": 83,
+      "messageWindows": 1,
+      "finalXP": 0,
+      "privateLightStateObserved": false,
+      "cameraChargesObserved": false
+    }
+  ],
+  "rawSHA256": "9c8fe4948b743d1dcfbd159ce7cbd6a534e3e114c7000ddf2faa4936b4393d8d"
+}

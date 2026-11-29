@@ -1,0 +1,249 @@
+{
+  "runtimeSHA256": "c3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5",
+  "candidateSealSHA256": "b702d80389f96600eba34e45298fe8d9faca7ece3c4eae9ba96ae59c68db22a6",
+  "promotionSealSHA256": "314ebb2f01dfee936f0700156a564a0d4dbd21224a85e66cbc340d0f850f1c31",
+  "nativeSHA256": "9c8fe4948b743d1dcfbd159ce7cbd6a534e3e114c7000ddf2faa4936b4393d8d",
+  "installedGate": {
+    "command": [
+      "node",
+      "--max-old-space-size=512",
+      "tools/camera-light-cleanup-gate.mjs",
+      ".cache/restart-20261122/camera-light-cleanup-main-report.json"
+    ],
+    "exit": 0,
+    "seconds": 2.358,
+    "logSHA256": "d77214b32adbc05c0b800bebd55b445c10e90bdb8c5a127fb6bffe247220983c",
+    "reportSHA256": "ef97fa86f57efdc079db3a6e3d4c518e6b2781b294135a515dfe6f385611216e",
+    "promotionReportBytesExact": true
+  },
+  "focused": {
+    "checks": "214/214",
+    "producer": "112/112",
+    "source": "96/96",
+    "neutrality": "6/6",
+    "native": "3/3",
+    "negativeHashesUnchanged": 10,
+    "wholeControlsUnchanged": [
+      1,
+      2
+    ]
+  },
+  "originalDiagnostics": {
+    "source": "189/214",
+    "preservedFailures": 25,
+    "native": "3/3",
+    "allNativeResultRowsUnchanged": true,
+    "noNativeOutputGain": true
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T07:44:15.924095+00:00",
+    "sessions": 968,
+    "passed": 968,
+    "failures": [],
+    "totals": {
+      "screens": 989220,
+      "cursors": 989220,
+      "rngCalls": 21288421,
+      "animFrames": 34209
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 968,
+    "allFilesFixed": 1259,
+    "allFilesSHA256": "4e4f6d1ef15c729be70c4d396f5a92e0b148922f69d8cc805c8dd4d97803890f",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T07:33:40.445311+00:00",
+      "workers": 2,
+      "pid": 4101153,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.248046875,
+        1.11572265625,
+        1.16943359375
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "4e4f6d1ef15c729be70c4d396f5a92e0b148922f69d8cc805c8dd4d97803890f"
+    },
+    "logs": {
+      "shard-0.log": "b8049d3b5e71533bfc90f94a75973e5855be222927229e663a30661eed1d83ae",
+      "shard-1.log": "963dcd1674b741d587b718de4441490a0299297e8aa995bcc48220f006f16df1"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "ebabf7d2011e5ad86a00df1c33ec80027c31a31d0f115d9ded7ebb42262e36a7",
+  "retained": [
+    {
+      "name": "nearby-monster-closeup-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/nearby-monster-closeup-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.302,
+      "log": ".cache/restart-20261122/camera-light-cleanup-retained-nearby-monster-closeup-gate.log",
+      "sha256": "538579202293291f213b1460cdd6611572b15960bb688d67294dbb7144d107c8"
+    },
+    {
+      "name": "gremlin-light-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/gremlin-light-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.354,
+      "log": ".cache/restart-20261122/camera-light-cleanup-retained-gremlin-light-gate.log",
+      "sha256": "aa60e7aba744a3dc97fc187001c7248dd31a92b0406e5ca36d739ab54516505c"
+    },
+    {
+      "name": "saved-monster-traits-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/saved-monster-traits-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.086,
+      "log": ".cache/restart-20261122/camera-light-cleanup-retained-saved-monster-traits-input-gate.log",
+      "sha256": "6acd633f2e82ade3ecca35bcba769b64057b35558e7041f743b9302302a4a010"
+    },
+    {
+      "name": "fire-light-source-ignition-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/fire-light-source-ignition-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.75,
+      "log": ".cache/restart-20261122/camera-light-cleanup-retained-fire-light-source-ignition-state-gate.log",
+      "sha256": "d233e04a410a7a7a4ed6d91ce678695d2bcbf58c1632b94088a3a4b0abcdba11"
+    },
+    {
+      "name": "artifact-invoke-loss-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/artifact-invoke-loss-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.7,
+      "log": ".cache/restart-20261122/camera-light-cleanup-retained-artifact-invoke-loss-input-gate.log",
+      "sha256": "d360019130700c12b33b18242a14db2e6cde9ec8457830a105012a50036a9921"
+    }
+  ],
+  "strictPublic": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/camera-light-cleanup.session.json"
+    ],
+    "exit": 0,
+    "seconds": 32.462,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/camera-light-cleanup-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAudit": {
+    "command": [
+      "node",
+      "tools/source-audit.mjs",
+      "js/apply.js"
+    ],
+    "exit": 0,
+    "findingCount": 0,
+    "modules": 277,
+    "logSHA256": "68f16d61eb7d8aaf90d74b52548607a206f2e960f3f89784db4c8be1e939feea",
+    "scope": "Static scope/import validation only, not C semantic coverage."
+  },
+  "registry": {
+    "payloads": 29,
+    "installManifestSHA256": "e6a488cce20ab02044fa98c6296615020a217847caa01bc7c4b137d211ca3ee7",
+    "promotionSealSHA256": "314ebb2f01dfee936f0700156a564a0d4dbd21224a85e66cbc340d0f850f1c31",
+    "registryBeforeSHA256": "855f2544a41717d340366aa185820c58b163874ea57c6469e050ada2c1f5058c",
+    "registryAfterSHA256": "b5c082f1ce3c50d100689f60da85cdabee1e9bca92d5762a0c0bd591df24d122",
+    "registryRowsBefore": 4858,
+    "registryRowsAfter": 4861,
+    "coverageSHA256": "97a15d6cb89c81a5c5d8ebf38d9efabe6b5adb3ddccf1221640a86ffc23f2197",
+    "rawSHA256": "9c8fe4948b743d1dcfbd159ce7cbd6a534e3e114c7000ddf2faa4936b4393d8d",
+    "initialPreparationFailure": "Wrong parent registry key stopped before any writes. Subsequent missing-gate process had zero gameplay imports. Original failure log/receipt retained."
+  },
+  "limits": [
+    "This checkpoint restores the original private light cleanup state. Its original native baseline was already3/3 exact.",
+    "The helper final flush condition and Sunsword photograph guard are separate source leads.",
+    "Native terminal output does not directly expose light lists, mtemplit or TEMP_LIT.",
+    "All968 recordings passing does not prove whole-port or held-out completeness.",
+    "No new official score or rank is inferred."
+  ],
+  "preparationFailure": {
+    "stage": "parent installation before writes",
+    "cause": "Registry key requirements was initially addressed as branches. A dependent gate command then failed before imports because no payloads had installed.",
+    "failedGateReceiptSHA256": "7cfe5c449c5be0f8087ef04e8e230462d4df3f34c826bce87a071266abc81884",
+    "failedGateLogSHA256": "212b460b4ae6cbe141abee8fa81cbb95cf71c038071739101ef5781f638c605b",
+    "runtimeImports": 0,
+    "gameplayRuns": 0,
+    "correctedInstalledGateReportExact": true
+  }
+}

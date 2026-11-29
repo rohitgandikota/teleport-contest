@@ -1,0 +1,293 @@
+{
+  "beforeOriginalC": true,
+  "nativeObserved": false,
+  "statusRows": [
+    22,
+    23
+  ],
+  "cases": [
+    {
+      "segment": 0,
+      "name": "sighted-dark-horizontal-camera",
+      "branch": "light.camera-cleanup.sighted-dark-horizontal",
+      "negative": false,
+      "entry": 184,
+      "end": 256,
+      "expectedHP": [
+        10,
+        10
+      ],
+      "expectedLevel": 1,
+      "expectedFinalXP": 16,
+      "statusWindows": [
+        {
+          "from": 140,
+          "through": 140,
+          "xp": [
+            0
+          ],
+          "blind": false
+        },
+        {
+          "from": 176,
+          "through": 184,
+          "xp": [
+            0
+          ],
+          "blind": false
+        },
+        {
+          "from": 184,
+          "through": 229,
+          "xp": [
+            0
+          ],
+          "blind": false
+        },
+        {
+          "from": 230,
+          "through": 237,
+          "xp": [
+            0,
+            16
+          ],
+          "blind": false
+        },
+        {
+          "from": 238,
+          "through": 256,
+          "xp": [
+            16
+          ],
+          "blind": false
+        }
+      ],
+      "messageWindows": [
+        {
+          "from": 176,
+          "through": 184,
+          "includes": "You are surrounded by darkness!"
+        },
+        {
+          "from": 230,
+          "through": 238,
+          "includes": "The blue jelly is illuminated.",
+          "pendingMoreXP": 0
+        }
+      ],
+      "actionExcludes": [],
+      "sourceOnly": {
+        "initialCharges": 20,
+        "completedCharges": [
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "targetSpecies": 56,
+        "targetActualLevel": 3,
+        "headHitPhases": [
+          5
+        ],
+        "nativeHeadHitObservable": true,
+        "completedNullObjectLights": 0,
+        "completedMtemplit": 0,
+        "completedTempLit": 0,
+        "completedUnlitVisibleBeyondNightRange": 0
+      }
+    },
+    {
+      "segment": 1,
+      "name": "sighted-dark-vertical-camera",
+      "branch": "light.camera-cleanup.sighted-dark-vertical",
+      "negative": true,
+      "entry": 184,
+      "end": 256,
+      "expectedHP": [
+        10,
+        10
+      ],
+      "expectedLevel": 1,
+      "expectedFinalXP": 0,
+      "statusWindows": [
+        {
+          "from": 140,
+          "through": 140,
+          "xp": [
+            0
+          ],
+          "blind": false
+        },
+        {
+          "from": 176,
+          "through": 184,
+          "xp": [
+            0
+          ],
+          "blind": false
+        },
+        {
+          "from": 184,
+          "through": 256,
+          "xp": [
+            0
+          ],
+          "blind": false
+        }
+      ],
+      "messageWindows": [
+        {
+          "from": 176,
+          "through": 184,
+          "includes": "You are surrounded by darkness!"
+        },
+        {
+          "from": 185,
+          "through": 193,
+          "includes": "You take a picture of the stairs."
+        },
+        {
+          "from": 194,
+          "through": 202,
+          "includes": "You take a picture of the ceiling."
+        },
+        {
+          "from": 203,
+          "through": 211,
+          "includes": "You take a picture of the stairs."
+        },
+        {
+          "from": 212,
+          "through": 220,
+          "includes": "You take a picture of the ceiling."
+        },
+        {
+          "from": 221,
+          "through": 229,
+          "includes": "You take a picture of the stairs."
+        },
+        {
+          "from": 230,
+          "through": 238,
+          "includes": "You take a picture of the ceiling."
+        },
+        {
+          "from": 239,
+          "through": 247,
+          "includes": "You take a picture of the stairs."
+        },
+        {
+          "from": 248,
+          "through": 256,
+          "includes": "You take a picture of the ceiling."
+        }
+      ],
+      "actionExcludes": [
+        "The blue jelly is illuminated."
+      ],
+      "sourceOnly": {
+        "initialCharges": 20,
+        "completedCharges": [
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "targetSpecies": 56,
+        "targetActualLevel": 3,
+        "headHitPhases": [],
+        "nativeHeadHitObservable": false,
+        "completedNullObjectLights": 0,
+        "completedMtemplit": 0,
+        "completedTempLit": 0,
+        "completedUnlitVisibleBeyondNightRange": 0
+      }
+    },
+    {
+      "segment": 2,
+      "name": "blind-dark-horizontal-camera",
+      "branch": "light.camera-cleanup.blind-dark-horizontal",
+      "negative": true,
+      "entry": 192,
+      "end": 264,
+      "expectedHP": [
+        10,
+        10
+      ],
+      "expectedLevel": 1,
+      "expectedFinalXP": 0,
+      "statusWindows": [
+        {
+          "from": 140,
+          "through": 140,
+          "xp": [
+            0
+          ],
+          "blind": false
+        },
+        {
+          "from": 176,
+          "through": 184,
+          "xp": [
+            0
+          ],
+          "blind": false
+        },
+        {
+          "from": 192,
+          "through": 264,
+          "xp": [
+            0
+          ],
+          "blind": true
+        }
+      ],
+      "messageWindows": [
+        {
+          "from": 176,
+          "through": 184,
+          "includes": "You are surrounded by darkness!"
+        }
+      ],
+      "actionExcludes": [
+        "The blue jelly is illuminated."
+      ],
+      "sourceOnly": {
+        "initialCharges": 20,
+        "completedCharges": [
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12
+        ],
+        "targetSpecies": 56,
+        "targetActualLevel": 3,
+        "headHitPhases": [
+          5
+        ],
+        "nativeHeadHitObservable": false,
+        "completedNullObjectLights": 0,
+        "completedMtemplit": 0,
+        "completedTempLit": 0,
+        "completedUnlitVisibleBeyondNightRange": 0
+      }
+    }
+  ],
+  "observability": {
+    "native": "Original darkness/vertical/illumination messages, HP, XP and Blind status. Every original key is checked. Photo XP is checked after the fixed hit window, not assigned a guessed C key.",
+    "sourceOnly": "Camera charges20 through12, actual loc.lit, null-ID LS_OBJECT sources, mtemplit, TEMP_LIT, target actual level and blind head hit are private and not printed by these inputs. Sealed passive observations qualify them; native windows do not pretend to read them.",
+    "cleanupFlush": "Separate helper flush-condition diagnostic remains untested and outside scope."
+  }
+}

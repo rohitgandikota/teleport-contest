@@ -1,0 +1,17 @@
+{
+  "phase": "data-only preflight before fresh batch lock",
+  "initialEvidencePinsSHA256": "260234f548bede467e154b540e02788928d6c1e5e8b7aeca4ed5af306efecd13",
+  "initialGateSHA256": "083d37c90831419b688db287ce08602288ead23ebe375c7ee87eefad5019e77a",
+  "initialEntry": {
+    "pins.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "actualPinsSHA256": "260234f548bede467e154b540e02788928d6c1e5e8b7aeca4ed5af306efecd13",
+  "failure": "AssertionError: pins.json actual file hash differs from expected empty-file hash",
+  "cause": "The output file was opened before enumerating its directory, so it was included with its empty-file hash.",
+  "correction": "Exclude pins.json from its own member list; pin the completed evidence manifest in the gate.",
+  "originalAssertionBodyChanges": 0,
+  "runtimeImports": 0,
+  "gameplayRuns": 0,
+  "nativeExecutions": 0,
+  "originalRawChanges": 0
+}

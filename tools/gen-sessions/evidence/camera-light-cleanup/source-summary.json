@@ -1,0 +1,276 @@
+{
+  "cases": 3,
+  "qualifiedCases": 3,
+  "producer": {
+    "passed": 112,
+    "total": 112
+  },
+  "sourceAssertions": {
+    "passed": 71,
+    "total": 96
+  },
+  "neutrality": {
+    "passed": 6,
+    "total": 6
+  },
+  "passed": 189,
+  "total": 214,
+  "failures": [
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase0 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 1,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase0 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 1,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase1 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 2,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase1 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 2,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase2 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 7,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase2 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 7,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase2 C unlit cells outside night vision are unseen",
+      "pass": false,
+      "detail": {
+        "actual": 3,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase3 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 10,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase3 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 10,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase3 C unlit cells outside night vision are unseen",
+      "pass": false,
+      "detail": {
+        "actual": 4,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase4 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 13,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase4 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 13,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase4 C unlit cells outside night vision are unseen",
+      "pass": false,
+      "detail": {
+        "actual": 5,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase5 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 14,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase5 C completed action clears mtemplit",
+      "pass": false,
+      "detail": {
+        "actual": 1,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase5 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 14,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase5 C unlit cells outside night vision are unseen",
+      "pass": false,
+      "detail": {
+        "actual": 5,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase6 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 16,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase6 C completed action clears mtemplit",
+      "pass": false,
+      "detail": {
+        "actual": 1,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase6 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 16,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase6 C unlit cells outside night vision are unseen",
+      "pass": false,
+      "detail": {
+        "actual": 5,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase7 C completed ray has zero null-ID lights",
+      "pass": false,
+      "detail": {
+        "actual": 17,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase7 C completed action clears mtemplit",
+      "pass": false,
+      "detail": {
+        "actual": 1,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase7 C completed action has no temporary lighting",
+      "pass": false,
+      "detail": {
+        "actual": 17,
+        "expected": 0
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "phase7 C unlit cells outside night vision are unseen",
+      "pass": false,
+      "detail": {
+        "actual": 5,
+        "expected": 0
+      }
+    }
+  ],
+  "skipped": 0,
+  "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+  "runtimeUnchanged": true,
+  "gameplayBatches": 1,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0
+}

@@ -1,0 +1,15 @@
+{
+  "originalProbeSHA256": "03c5db5813f446a9510c055946093b0442a401645c1628f7035ef3ea2de7573c",
+  "originalBodyStart": "const directions=",
+  "originalBodyEnd": "const rows=[];",
+  "ordinaryBodySHA256": "db4921c164734b0ca558881ff9d719c141460767c481cd6463c3a7cf967099b8",
+  "originalNativePreflightPath": ".cache/restart-20261122/camera-light-cleanup-native-input-lock/verify.mjs",
+  "originalNativePreflightFileSHA256": "be6afcb0b3279d76efe871467fc6829184bd1c8675c0ccb4aa93883ea6a53a31",
+  "nativePreflightSHA256": "a2ef04de972a21824e7d75b702590d4c6b2192b0a47cb58324b60957a6fe3148",
+  "nativeComparatorOrigin": ".cache/restart-20261122/wizard-intervention-native-baseline/compare-native.mjs",
+  "nativeComparatorOriginalSHA256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+  "nativeComparatorBodySHA256": "102a407991ad8356bf2ea0d4bce4529e5989cad313a1e07a8352c719beec6eea",
+  "ordinaryChecks": 214,
+  "neutrality": 6,
+  "adaptation": "Only imports, preflight and output wrapper change. Original observer and assertion body, both native preflight functions and comparator body are exact."
+}

@@ -1,0 +1,18 @@
+{
+  "exitCode": 0,
+  "timedOut": false,
+  "seconds": 2.568,
+  "runtimeUnchanged": true,
+  "batchLockSHA256": "37e9ece10e3c8ba1ad4554215e7e2fc0dfc832949176748dfb32e27292c80c1f",
+  "logSHA256": "3dd12c1476748f8a509066a9d8134ef18d64eeae040289c2fb2990ef54d361d0",
+  "completedCases": [
+    0,
+    1,
+    2
+  ],
+  "nativeReportWritten": true,
+  "gameplayBatches": 1,
+  "ordinaryPasses": 9,
+  "nativeJSReplays": 3,
+  "nativeExecutions": 0
+}

@@ -1,0 +1,443 @@
+[
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/apply.c",
+    "first": 60,
+    "last": 109,
+    "scope": "complete do_blinding_ray and use_camera",
+    "fileSHA256": "3599e3ce2ea7ce4dac10730dc1a5496114a363dc951d5c1f0289a8575b40e24b",
+    "rangeSHA256": "5362c66b5f3880af340bcd2f4771a5de0651a8e196c9eee1051afe20857c0720"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/light.c",
+    "first": 1,
+    "last": 371,
+    "scope": "complete light creation/delete/do_light_sources/show/cleanup/discard owners",
+    "fileSHA256": "d1d81c386a3ad2005f09c64425f584ba444fdb4c13df23ef81db35c4aa3328d1",
+    "rangeSHA256": "51506a89af9cbbc96d482cc18cfc4e24574cb573c4f9544b55a407e9838d26b4"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/light.c",
+    "first": 419,
+    "last": 436,
+    "scope": "save discards camera flashes, unexecuted alternative cleanup",
+    "fileSHA256": "d1d81c386a3ad2005f09c64425f584ba444fdb4c13df23ef81db35c4aa3328d1",
+    "rangeSHA256": "0f04793e746f5c8c9181c6f0d822d606b68c3021315eedc50a4c13069afdddc6"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/zap.c",
+    "first": 3804,
+    "last": 4140,
+    "scope": "complete bhit and explicit caller cleanup contract",
+    "fileSHA256": "8ee02bd7aa29b026d6b5a2e0017ddf402fcfc6fc81037e35ceda2d86467547cb",
+    "rangeSHA256": "3fce4b8a500d802848530bad150df1364ec5c0923e33eb3463e88460e22971a3"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/uhitm.c",
+    "first": 6339,
+    "last": 6426,
+    "scope": "complete flash_hits_mon",
+    "fileSHA256": "4cc2f8a0ffe0121801a777978a9a555a063db720e0fe972308fb6ab0e96feb12",
+    "rangeSHA256": "5d5ba162aa968faccbf8affec80bb6e7f0f498b969a7a942995233b00e27722e"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/read.c",
+    "first": 1740,
+    "last": 1787,
+    "scope": "complete seffect_light",
+    "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+    "rangeSHA256": "87ada092eb4a31dc72f4a36e0d63bd1f027a88ced83f34eabeca06d1d9103a67"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/read.c",
+    "first": 2471,
+    "last": 2636,
+    "scope": "complete set_lit and litroom",
+    "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+    "rangeSHA256": "a7565c601618509344c71e41a1f396840e5d73ec14c7ae9b713c2a11a9c32bc7"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/read.c",
+    "first": 2638,
+    "last": 2821,
+    "scope": "complete do_class_genocide",
+    "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+    "rangeSHA256": "a124dcac3630261dbe0f7f23ac475796a7690b711c06ae2e9b986ab1b7c6128d"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/read.c",
+    "first": 3137,
+    "last": 3410,
+    "scope": "complete create_particular parser/creation/caller",
+    "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+    "rangeSHA256": "acc9f5f87bf5b566b119e713fe1f93cfa33a9a839ee53cd141ee9455cd312713"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/vision.c",
+    "first": 512,
+    "last": 857,
+    "scope": "complete vision_recalc",
+    "fileSHA256": "88578aa26076563be5f41a0cda0710149eb13b22ee08b53a116f51c0068ead31",
+    "rangeSHA256": "8807b0b27af7f51594395e25673e1a2d4f2fe58f5a7a5d2bebfc69a8193194ea"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/vision.c",
+    "first": 2095,
+    "last": 2150,
+    "scope": "complete do_clear_area",
+    "fileSHA256": "88578aa26076563be5f41a0cda0710149eb13b22ee08b53a116f51c0068ead31",
+    "rangeSHA256": "765664da96c4ce1a7894935cfe24ba7d0a0c5b59ae8ef8ddde37a5806ae242a6"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/do_wear.c",
+    "first": 1460,
+    "last": 1493,
+    "scope": "complete Blindf_on",
+    "fileSHA256": "cf33ad9f5b18bcdfffd09d4e99867590802735a9ae2d34b9eb2b64880fa459c7",
+    "rangeSHA256": "55b013a28162181d84672d69d13c660d9b3969f5f1eaba3df79e536022ad8862"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/cmd.c",
+    "first": 3958,
+    "last": 4119,
+    "scope": "complete getdir",
+    "fileSHA256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce",
+    "rangeSHA256": "c62324098a349fd41df1a4ec5df4676184de65a46484a1543025cd9b5da3ec10"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/wizcmds.c",
+    "first": 30,
+    "last": 44,
+    "scope": "complete wiz_wish",
+    "fileSHA256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f",
+    "rangeSHA256": "76e844628cb1c99cb947be7f99ea670dce60e75108d1a14e6e8af3480388ebe7"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/zap.c",
+    "first": 6314,
+    "last": 6422,
+    "scope": "complete makewish",
+    "fileSHA256": "8ee02bd7aa29b026d6b5a2e0017ddf402fcfc6fc81037e35ceda2d86467547cb",
+    "rangeSHA256": "f0168a900c280b3d97916f2de4076239c19bbcd95d6e9a0bfc47f13b67346bb8"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/objnam.c",
+    "first": 3984,
+    "last": 4005,
+    "scope": "explicit charge/beatitude parsing branch",
+    "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+    "rangeSHA256": "032113b9a25e1816762da206af86017196229c3fdbf49554e3277faa0eabfbfe"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/objnam.c",
+    "first": 5093,
+    "last": 5123,
+    "scope": "wizard explicit charge branch",
+    "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+    "rangeSHA256": "92f6346f4fdab0bc9ba7fb72500f428fb1ffe6b075d9e5273b4e6ba811a069e8"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/objnam.c",
+    "first": 5180,
+    "last": 5191,
+    "scope": "default charge assignment",
+    "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+    "rangeSHA256": "ba209eba8f82ad17d74a507bd3f69f505af244d128bf4514cb9069eef4765193"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/objnam.c",
+    "first": 5255,
+    "last": 5270,
+    "scope": "explicit beatitude assignment",
+    "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+    "rangeSHA256": "ad5bda5f6b843c3a832f588954318ec588acf0e64628ec220ea9357d6ebcd6d0"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/vision.h",
+    "first": 8,
+    "last": 62,
+    "scope": "vision masks, light types, circle accessor",
+    "fileSHA256": "415b7e5751194cb7de57c192103d396a2971400e603fd62bf56330304014ac13",
+    "rangeSHA256": "3229929feeeff0659b0333ccce3852defa3e0b089fbbe64025aa2b59c2d2fb7c"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/rm.h",
+    "first": 120,
+    "last": 129,
+    "scope": "ZAP_POS macro",
+    "fileSHA256": "da2ae88d704a358474c6986a3f4763e62053b96a6e60a475879029e658996af7",
+    "rangeSHA256": "0f6752ccb822fe7eff864ff6a44e26441b004a1a870a654827a25accd404a2ec"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/youprop.h",
+    "first": 88,
+    "last": 104,
+    "scope": "Blind/Blindfold property macros, prior complete macro review",
+    "fileSHA256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+    "rangeSHA256": "471b968351488e10c0bac6276fc1d78dec5e98c827f3e64eb1feea4b6e87613a"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/monsters.h",
+    "first": 591,
+    "last": 600,
+    "scope": "complete blue jelly definition",
+    "fileSHA256": "c63db922770c96a9956d221f364ba4368a9f81f81c8d64ed28251a0506d4a906",
+    "rangeSHA256": "a1021c65a7bd92eb6ac1086b65812fa27b54ee182c5dca2a404261e56d532009"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/monflag.h",
+    "first": 88,
+    "last": 104,
+    "scope": "exact M1_NOEYES4096 and M1_MINDLESS65536 masks",
+    "fileSHA256": "89e4ef1dc1cd46fa8d81ff833351934c666420abdf902286bdacdca0bb171d88",
+    "rangeSHA256": "7736ea917b3342ace581879d2651638266af8b784e452ab67f5fa78257b38194"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/apply.js",
+    "first": 2255,
+    "last": 2307,
+    "scope": "complete charge and camera/ray owners",
+    "fileSHA256": "800ddff0c6168390e4c0c566e06f1c8de33962e7ac2e898f012c36f5d17bf6e4",
+    "rangeSHA256": "a306eeec679bcfa1b403e428071a3c70a72c67d768a10c1211584a90ceb971f0"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/light.js",
+    "first": 1,
+    "last": 398,
+    "scope": "complete storage/create/delete/show/cleanup; other light APIs not claimed complete",
+    "fileSHA256": "f3d8612b2e633200faa0dd65dc56e97d8f21865d6f8ea0e560c794b5a7febd86",
+    "rangeSHA256": "4254f471b2bb4f4c14a6ca2f6c453437f006990bf4386105af5df8be151c6615"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/zap.js",
+    "first": 5713,
+    "last": 6108,
+    "scope": "complete fixed bhit",
+    "fileSHA256": "8f4de21cb72856ca3053862b4410eceff2030ac1632a4582ea5be49c29af1787",
+    "rangeSHA256": "3e68db13f948da2a65affacd1bf9f7b8fff497ca4900a45b97ef00bd84f90bb8"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/uhitm.js",
+    "first": 446,
+    "last": 541,
+    "scope": "complete flash_hits_mon",
+    "fileSHA256": "a693c563901767e1160958e0651bf3b0ccb6766aecfcd6054e4c5a9618c94f7d",
+    "rangeSHA256": "599c6e35537d6ae102b7d3b01c3c928a2e30585bcb20ffe8a0dd55ffeb16ca9f"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/read.js",
+    "first": 2406,
+    "last": 2617,
+    "scope": "complete seffect_light/set_lit/litroom",
+    "fileSHA256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f",
+    "rangeSHA256": "41b189fb0cb80bf0596f68b492571a054484a90a8526dfdbe6b7d4ff8e7ce120"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/read.js",
+    "first": 1505,
+    "last": 1677,
+    "scope": "complete class genocide",
+    "fileSHA256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f",
+    "rangeSHA256": "2a96b43c182e6c8f1b292a9fc352d4806dd92f560d18f1031cf5337497294fbe"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/read.js",
+    "first": 2861,
+    "last": 3087,
+    "scope": "complete create_particular parser/creation/caller",
+    "fileSHA256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f",
+    "rangeSHA256": "fb418b675e9e3d7472b742ce4936ab4e3590459b4974a3979b721d023c5fdaa4"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/vision.js",
+    "first": 742,
+    "last": 975,
+    "scope": "complete vision_recalc",
+    "fileSHA256": "a59fe58aea3d944d62128891b0b63f60f5abfc753e88f33fabb8ce46e400ccbd",
+    "rangeSHA256": "b5827740f4e5ade794d76e7c926f6ed672f26c658be07ee06a33c88ab9de3097"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/vision.js",
+    "first": 1080,
+    "last": 1124,
+    "scope": "complete circle_ptr/do_clear_area",
+    "fileSHA256": "a59fe58aea3d944d62128891b0b63f60f5abfc753e88f33fabb8ce46e400ccbd",
+    "rangeSHA256": "091b87ada8d67906aaa9c90c5968b715f6bddc9742b0d6aed6b395eb972fb864"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/do_wear.js",
+    "first": 2022,
+    "last": 2051,
+    "scope": "complete Blindf_on",
+    "fileSHA256": "8dac16ef66901568c041b75b1daa23242ee8d32004f860f1f8a37aa5d2f1ef63",
+    "rangeSHA256": "0671138f95a48b1a7b223c64d6ad1de629de9c549298044ac83adad0a6c57d90"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/cmd.js",
+    "first": 538,
+    "last": 632,
+    "scope": "complete getdir",
+    "fileSHA256": "bb486a6d082e5a7602923d97450b50ba24ecbe1aa0f0176a06666f14bde777f7",
+    "rangeSHA256": "e1ab0ae3f94b835c9d1bccac40f537b0fec6d237dc82696804f3efe696505419"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/cmd.js",
+    "first": 2259,
+    "last": 2275,
+    "scope": "complete reset_cmd_vars",
+    "fileSHA256": "bb486a6d082e5a7602923d97450b50ba24ecbe1aa0f0176a06666f14bde777f7",
+    "rangeSHA256": "56b1c2347dd45af29db550c90cd2c6441befa56154368659463da297fc04f8ad"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/wizcmds.js",
+    "first": 97,
+    "last": 110,
+    "scope": "complete wiz_wish",
+    "fileSHA256": "da98e20cc43514857ef7182eac987ab1e9b4e6cc49a404b3c16387f2f3de76ee",
+    "rangeSHA256": "0928afeab06a21596ebb801d0644b79c60ef2d49d96a6e0c504ecebacd651ebd"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/zap.js",
+    "first": 1968,
+    "last": 2083,
+    "scope": "complete makewish",
+    "fileSHA256": "8f4de21cb72856ca3053862b4410eceff2030ac1632a4582ea5be49c29af1787",
+    "rangeSHA256": "5aa47e4bd773332fadbb5b76ff8d3a772dde4406e58c8b591a4190c45d23ee92"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/objnam.js",
+    "first": 1950,
+    "last": 1979,
+    "scope": "explicit charge/beatitude parsing branch",
+    "fileSHA256": "8cff9960898b3a9f6d4d407158b98bc63ad1f8ee36a478440be06008f1918cc4",
+    "rangeSHA256": "87fa911120d984256b2d5695f5f163cac609cd068b37f1002cd16d0036acd7ca"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/objnam.js",
+    "first": 3498,
+    "last": 3513,
+    "scope": "default charge assignment",
+    "fileSHA256": "8cff9960898b3a9f6d4d407158b98bc63ad1f8ee36a478440be06008f1918cc4",
+    "rangeSHA256": "c0d3cc45ecceb30e372133dd628cbb947d8d404fa1f901df26247b746b71e61e"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/objnam.js",
+    "first": 3585,
+    "last": 3603,
+    "scope": "explicit beatitude assignment",
+    "fileSHA256": "8cff9960898b3a9f6d4d407158b98bc63ad1f8ee36a478440be06008f1918cc4",
+    "rangeSHA256": "39f381cdc6fdeee3bd0353a00b523823c9b233e6702cc046b39e3673d9f0476d"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/display.js",
+    "first": 2809,
+    "last": 2825,
+    "scope": "complete display_nhwindow_message",
+    "fileSHA256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+    "rangeSHA256": "9c35abf01b8689eb22071cd3378b0c0a497f3d3c62c951c5f12836592d84e989"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/display.js",
+    "first": 2853,
+    "last": 2921,
+    "scope": "visibility and sensing helpers",
+    "fileSHA256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+    "rangeSHA256": "0121188f053c3365c386f321c9395653222c03cddc47037a9b5e7ff588bbff66"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/youprop.js",
+    "first": 50,
+    "last": 66,
+    "scope": "Blind and Blindfold accessors",
+    "fileSHA256": "2aebddf3e996e3af726fee291eb6aa0aaac907dcfd4fa549e9c60e3299c9a454",
+    "rangeSHA256": "3430ab8c4c296d78d27a53914575f59ea5bee375b4b022fdafc794ed058d67ef"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/allmain.js",
+    "first": 444,
+    "last": 457,
+    "scope": "human night/xray initialization",
+    "fileSHA256": "98ee0100fb3d6330c33228f9ba75d149ef4d4c3dd0cab14ed1031126b670f394",
+    "rangeSHA256": "65b69ea68a31861c1607ac50a371ffeef94c3c12d594cfc512dc2e532a2fac83"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/jsmain.js",
+    "first": 55,
+    "last": 97,
+    "scope": "complete animation callback, no passive state hook",
+    "fileSHA256": "dda1d824fbd7ea022418b8191aae9bee0adce9ef31b78c1e2a25bc89f2d19f59",
+    "rangeSHA256": "02f7fd5385c96730e662115a9db4638d6cda98309358cf8b70eb23b164b5bbd8"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/jsmain.js",
+    "first": 300,
+    "last": 355,
+    "scope": "complete existing input snapshot and output getters",
+    "fileSHA256": "dda1d824fbd7ea022418b8191aae9bee0adce9ef31b78c1e2a25bc89f2d19f59",
+    "rangeSHA256": "5fabe0217577f6fe6b1b95995bfa2edf04349a38558098d605ceb8b490176970"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/gstate.js",
+    "first": 1,
+    "last": 25,
+    "scope": "complete game reset, no cross-case light source retention",
+    "fileSHA256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d",
+    "rangeSHA256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/const.js",
+    "first": 58,
+    "last": 95,
+    "scope": "terrain and door constants",
+    "fileSHA256": "5dace7ce5a0a917226ff8b762c7de8fb953dc50867e0cfce9ad2f9bf84b52061",
+    "rangeSHA256": "a09a2f126a1b3c2fdce2879978ed8550d3610fa548992a2daca318b957c03e8c"
+  }
+]

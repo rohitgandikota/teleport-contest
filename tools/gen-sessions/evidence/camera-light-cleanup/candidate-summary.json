@@ -1,0 +1,25 @@
+{
+  "cases": 3,
+  "qualifiedCases": 3,
+  "producer": {
+    "passed": 112,
+    "total": 112
+  },
+  "sourceAssertions": {
+    "passed": 96,
+    "total": 96
+  },
+  "neutrality": {
+    "passed": 6,
+    "total": 6
+  },
+  "passed": 214,
+  "total": 214,
+  "failures": [],
+  "skipped": 0,
+  "runtimeSHA256": "c3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5",
+  "runtimeUnchanged": true,
+  "gameplayBatches": 1,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0
+}

@@ -2,6 +2,18 @@
 
 ## Phase Two is now the ranking target
 
+Retained-level collection and installation now preserve inactive native owners
+without running save, load, placement, RNG or callbacks. The live active map
+wins over its stale cache; active bill objects do not reappear from old headers.
+Only actual entry converts a dormant envelope for native getlev effects.
+Nine groups pass on restricted Node 25. Two inactive levels retain four timers
+and their shared targets; overdue effects run only on the selected level.
+Three ordinary route pairs preserve all 15 pinned stream hashes across 36
+observations per variant. All ten selected suites and the timeout gate pass,
+including all 1,296 C boundaries. Receipts: p2ref/js-checks/retained-current-result.json
+and retained-hang-current-result.json. Full Livesnap installation, tutorial
+suspension, presentation and undo remain unfinished.
+
 Command context now stages native interrupted-operation pointers, repeat queues,
 travel memory, warning gates and the same-move monster-alignment cache. Both
 complete external records match. Ten groups pass on restricted Node 25,

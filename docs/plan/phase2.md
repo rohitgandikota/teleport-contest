@@ -72,8 +72,12 @@ recorder patches. The normative contracts are in `phase2/`.
    Ordinary level restoration now preserves native chain order, timestamps,
    pet hunger and shop residency. Ten groups pass on restricted Node 25,
    including three real cases with all 15 pre-change stream hashes retained,
-   all 1,296 C boundaries and traditional save paths. Continuous import still
-   requires the separate pure retained-level bridge.
+   all 1,296 C boundaries and traditional save paths. The retained-level bridge
+   now passes nine groups under restricted Node 25. It keeps inactive owners
+   dormant until actual getlev, with two inactive timer levels and three
+   ordinary route pairs preserving 36 observations and 15 pinned stream hashes.
+   Full state assembly still owns hero, context, scripts, tutorial, presentation
+   and active bubble installation.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

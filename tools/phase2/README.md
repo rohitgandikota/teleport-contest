@@ -13,6 +13,7 @@ node tools/phase2-menu-count-test.mjs
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
 node tools/phase2-level-restore-test.mjs
+node tools/phase2-retained-test.mjs
 node tools/phase2-properties-test.mjs
 node tools/phase2-themes-test.mjs
 node tools/phase2-dungeon-test.mjs
@@ -35,6 +36,16 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The retained-level suite checks detached inactive records, shared timer targets,
+pet and remnant time fields, dormant regions and bubbles, recoverable engraving
+prefixes, and active versus inactive bill ownership. Three ordinary route pairs
+preserve all 15 pinned stream hashes and 36 observations per variant. Inputs,
+hashes and the source-backed safe-wait correction are retained in
+`retained-level-controls.json`. All nine groups, ten selected suites and the
+six-fixture timeout gate pass under restricted Node 25, including all 1,296 C
+boundaries. Receipts: `p2ref/js-checks/retained-current-result.json` and
+`retained-hang-current-result.json`. Full state assembly remains separate.
 
 The context suite checks both complete external records, 40 lock combinations,
 all five run modes, actual box/door and engraving continuation, meal warnings,

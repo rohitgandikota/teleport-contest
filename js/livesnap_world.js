@@ -47,7 +47,8 @@ export function indexNativeEntities(root, levels, freeObjects = []) {
     for (const m of [...(root.migrating_mons || []), ...(root.mydogs || [])]) monster(m, 'global');
     for (const [part, level] of levels) {
         for (const o of [...level.objects, ...(level.buriedobjs || [])]) object(o, part);
-        for (const o of level._saved_billobjs || []) object(o, 'global');
+        if (level !== root.level)
+            for (const o of level._saved_billobjs || []) object(o, 'global');
         for (const m of level.monsters) monster(m, part);
     }
     return entities;

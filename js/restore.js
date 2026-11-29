@@ -40,6 +40,7 @@ import { init_vision_globals, vision_reset } from './vision.js';
 import { assign_graphics, ROGUESET } from './symbols.js';
 import { ledger_no } from './dungeon.js';
 import { max_rank_sz } from './botl.js';
+import { retainedLevelRecord } from './livesnap_retained.js';
 
 // src/restore.c:71 find_lev_obj(). Local chains are rebuilt on getlev().
 export async function find_lev_obj() {
@@ -405,7 +406,8 @@ export async function getlev(record) {
     const state = game.program_state ||= {};
     state.in_getlev = true;
     try {
-        const level = gamestate_decode(gamestate_encode(record));
+        const level = record.kind === 'native level' ? retainedLevelRecord(record)
+            : gamestate_decode(gamestate_encode(record));
         game.level = level;
         const relative = !!level._saved_format;
         const elapsed = game.moves - (level._saved_omoves ?? game.moves);

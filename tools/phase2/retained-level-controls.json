@@ -1,0 +1,109 @@
+{
+  "inputs": {
+    "config": {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,pettype:none,!checkpoint\n"
+    },
+    "cases": [
+      {
+        "name": "two-inactive-leave-wait-return",
+        "groups": [
+          "\u00162\n",
+          "...",
+          "\u0016 3\n",
+          "..",
+          "\u0016 2\n",
+          ".",
+          "\u0016 1\n"
+        ],
+        "levels": [
+          1,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          1
+        ],
+        "elapsed": 6,
+        "installAfterGroup": 2,
+        "inactiveAtInstall": 2
+      },
+      {
+        "name": "leave-immediate-return",
+        "groups": [
+          "\u00162\n",
+          "\u0016 1\n"
+        ],
+        "levels": [
+          1,
+          2,
+          1
+        ],
+        "elapsed": 0,
+        "installAfterGroup": 0,
+        "inactiveAtInstall": 1
+      },
+      {
+        "name": "cancel-no-travel",
+        "groups": [
+          "\u0016\u001b",
+          "..."
+        ],
+        "levels": [
+          1,
+          1,
+          1
+        ],
+        "elapsed": 3,
+        "installAfterGroup": 0,
+        "inactiveAtInstall": 0
+      }
+    ]
+  },
+  "correction": {
+    "inputSha256": "0a5a35a7de3e40d27e049cb111ded5ca7f55b92f7189126e7e98106a94f6bd40",
+    "failedBaselineReportSha256": "a1fcff9f676bc320f557b8cdbc9bdfd363bb3906c4b35dc268a8cd5c09453428",
+    "case": "two-inactive-leave-wait-return",
+    "originalElapsedPrediction": 6,
+    "observedElapsed": 5,
+    "correction": {
+      "elapsed": 5,
+      "zeroTimeGroup": 5,
+      "messagePrefix": "Are you waiting to get hit?"
+    },
+    "source": {
+      "nethack-c/upstream/src/do.c": "2338-2376 danger_uprops/cmd_safety_prevention/donull",
+      "nethack-c/upstream/src/hack.c": "4107-4128 monster_nearby",
+      "baseline/js/do.js": "2506-2544 same owners"
+    },
+    "reason": "A period need not consume a turn: safe_wait can return ECMD_OK. Preserve the original 6 prediction as a failed diagnostic. Authoritative acceptance also requires the actual source message, an unchanged move counter for that precise group, and complete baseline/candidate observation equality. This is a pre-run source-backed attribution prediction, not an observed-message claim yet.",
+    "inputChanges": []
+  },
+  "streams": {
+    "two-inactive-leave-wait-return": {
+      "screens": "2f44093d4fa1554c05dada6818a3833ced7ffdf727722ca257f05a31d95df704",
+      "cursors": "6cfff8c7d152bd01ac6e2989278976fd1b9f91de244dd1e299252a08ea35f946",
+      "rng": "8c3badc3d07a551fd173f6f32d7477051eaaf36f9ef1b26610c62e5cb4f1cece",
+      "slices": "434d2e6545341736953aff084ac81533eebc25d325030a962eacb67559a57c13",
+      "frames": "45a79937473997492a35fe96c7d1767becc5bfcb1919a8e327ef81dbfcd73a51"
+    },
+    "leave-immediate-return": {
+      "screens": "2f9706f966ec6e015ee9d4ad31f5a26cb96a49eb0b626e47867d1b41f849a9d0",
+      "cursors": "c5c67f6930b42c011bd594dc011e4ba2a0ba9a7d4f9918f0d6cee7057ad5cd8d",
+      "rng": "e97b4e51e07b834715c01feaae78fe323d5b5164534ba19daf8a997d4510e361",
+      "slices": "66c2830cef725432c045f5fdb4ffcbb768a7725ecebef175407b1de073e65b87",
+      "frames": "fdbe274dfb6fdf2e63df5fe56c4ef676477280dff1a4758ad13d74cbcbea5954"
+    },
+    "cancel-no-travel": {
+      "screens": "8b87cec2078a459126bc717b4778c1ff0f380d7e79d1ce8b3bdb52a96048e29b",
+      "cursors": "c7fb9d1c912f2f44d6e4eb60cb5f8cd47bba74054febdf80382932c6410f2e7a",
+      "rng": "90464b6f2c3b1b1059dbd42203d13582dea379a68f857f8beeefcaf189301481",
+      "slices": "cfaebc5dc29bb46338b4e77eaf2ff9c730af371fd1aa103d0f6cdfe1f0442718",
+      "frames": "2512cce3fee33a347bbb2519e16d29b883c5daadc74609224cb68215c50f3593"
+    }
+  }
+}

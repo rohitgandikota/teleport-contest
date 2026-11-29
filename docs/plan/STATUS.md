@@ -58,12 +58,16 @@ Receipts: p2ref/tourist-checks/quest-current-0.log, quest-retained-result.json
 and quest-suites-result.json. The quest readiness unit test now selects legacy
 without accidentally adding a duplicate RC option and its diagnostic prompt.
 
-Running all 18 previous fixtures in one process exposed a separate session-order
-bug: the vault case loses 13 matching screens after an earlier game. The same
-failure reproduces on published 89804f0b; grouped vault playback remains exact.
-RNG, cursors and animation frames still match. Preserve quest-current-1.log and
-quest-order-898-baseline.json while diagnosing the missing reset. This prevents
-claiming arbitrary session-order parity from the passing grouped corpus.
+Running all 18 previous fixtures in one process exposed a session-order bug:
+closing inside a jump targeting tip left the validator installed for the next
+game. It added 13 incorrect invalid-target messages in the vault case, also on
+published 89804f0b. Fresh startup now resets both picker callbacks and highlight
+states to C's static initial values. The same complete 18-file order now passes
+all 6,417 boundaries. The smaller C reproduction passes 637 boundaries, and a
+maintained test verifies both a new game and fresh import after the interrupted
+picker. All seven composed checks pass, including 8,151 C boundaries and undo.
+Receipt: p2ref/getpos-current/getpos-current-result.json. The original failures
+remain in tourist-checks/quest-current-1.log and quest-order-898-baseline.json.
 
 The tutorial now includes the drop-multiple-items engraving with the actual
 key binding. Ludios has C's five monster-generation exclusion rectangles, and

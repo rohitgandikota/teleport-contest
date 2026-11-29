@@ -86,8 +86,10 @@ are in `phase2/`.
    quest messages. Ten native cases add 362 matching boundaries; all 6,779
    maintained boundaries pass in their established fixture groups. Five fresh
    quest imports preserve the complete state and subsequent observations.
-   A broader single-process fixture order exposes an older message-reset gap
-   in the vault case, also reproduced on 89804f0b and recorded in STATUS.md.
+   A broader single-process fixture order exposed a picker callback surviving
+   an interrupted game. Fresh hosts now reset the four picker globals; the
+   same 6,417-boundary order passes. New-game and fresh-import continuations
+   after an interrupted targeting prompt match independently started play.
    The tutorial's drop hint follows the current command binding. Ludios adds
    five monster-generation exclusions, kept in C's prepend order through saves.
    Six independent C cases pass all 1,372 boundaries; the maintained corpus

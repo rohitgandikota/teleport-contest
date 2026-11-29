@@ -31,6 +31,7 @@ import { init_rect_globals } from './rect.js';
 import { reset_role_globals, reset_mons } from './role.js';
 import { reset_objects } from './o_init.js';
 import { reset_mkmaze } from './mkmaze.js';
+import { reset_getpos } from './getpos.js';
 import { set_configfile_name, get_configfile } from './cfgfiles.js';
 import { prepareModules } from './extensions.js';
 import { installGameExtensions } from './extension-host.js';
@@ -136,6 +137,7 @@ export class NethackGame {
         init_rect_globals();
         reset_role_globals();
         reset_mkmaze();
+        reset_getpos();
 
         // Parse nethackrc. `rc.opts` is keyed by canonical option name, as
         // resolved against the generated table in js/optlist.js.

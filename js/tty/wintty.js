@@ -22,7 +22,8 @@ import { genl_status, genl_status_init, genl_status_finish, genl_status_enablefi
 /* botl.js wires the status pieces the renderer needs (conditions[],
    cond_idx(), stat_cap_indx(), repad_with_dashes(), status_initialize());
    a static import here closes an evaluation cycle through coloratt.js */
-let botl_fns = {};
+// Preserve registration even when botl completes earlier in an import cycle.
+var botl_fns;
 export function wintty_wire_botl(fns) { botl_fns = fns; }
 const conditions = () => botl_fns.conditions;
 const cond_idx = () => botl_fns.cond_idx();

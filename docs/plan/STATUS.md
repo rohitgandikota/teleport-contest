@@ -2,6 +2,19 @@
 
 ## Phase Two is now the ranking target
 
+Presentation now stages detached symbol tables, options, status rules and exact
+saved glyph identities. Installation paints the saved buffer without vision,
+callbacks or RNG. Both external records match; 23 ordinary reinstalls preserve
+52 observations, including eight hallucinated reinstalls and all three streams.
+All ten focused groups and twelve selected component suites pass on restricted
+Node 25, as do all 3,658 C boundaries and the seven-fixture timeout gate.
+Receipts: p2ref/js-checks/presentation-current-result.json and
+presentation-hang-current-result.json. A missing drawn-glyph list still needs
+the full importer's RNG-free rebuild. Zero-valued symbol overrides reject
+explicitly because the native table uses zero to remove an override.
+Fresh host initialization, vision derivation, module-state installation and
+the full session transaction remain separate from this presentation component.
+
 Livesnap equipment validation now checks independent references and worn masks
 against the registry, including suspended tutorial inventory, embedded skin,
 carried punishment balls and monster armor aggregates. All 31 constructed

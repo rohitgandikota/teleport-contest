@@ -959,6 +959,16 @@ function spcfn_misc_menu_cmd(midx, opts, fromBytes) {
 // gave a bad value at an interactive prompt and the message is shown.
 let config_error_data = null;
 
+// Compile portable option syntax without showing a message or reading input.
+// The same parser reports to an rc result during ordinary startup.
+export function collect_config_errors(parse) {
+    const previous = config_error_data;
+    const result = { errors: [] };
+    config_error_data = result;
+    try { return { value: parse(), errors: result.errors }; }
+    finally { config_error_data = previous; }
+}
+
 async function config_erradd(buf) {
     if (!buf)
         buf = 'Unknown error';

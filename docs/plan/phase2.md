@@ -93,6 +93,11 @@ are in `phase2/`.
    pass on Node 25. The supplied records round trip exactly; the ordinary-base
    comparison documents its two unused zero-glyph differences in the test.
    Full session import still needs presentation, module closures and installation.
+   Presentation now passes ten groups on Node 25, including both external
+   records, 23 reinstalls, eight hallucinated boundaries and 52 unchanged
+   observations. All 3,658 C boundaries remain exact. The component rebuilds
+   saved drawn glyphs without RNG; absent drawn lists still require the full
+   importer's derivation path, along with fresh host and vision initialization.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

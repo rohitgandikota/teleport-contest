@@ -1290,7 +1290,7 @@ export function displayed_glyph_image(x, y) {
     return { ...(gbuf_at(x, y) ?? nul_gbuf) };
 }
 
-function stored_glyph_image(cell) {
+export function stored_glyph_image(cell) {
     const glyph = cell.glyph;
     const number = glyph.glyphnum ?? (glyph.cmap !== undefined ? cmap_to_glyph(glyph.cmap)
         : glyph.kind === 'invis' ? GLYPH_INVIS_OFF : glyph.kind === 'nothing'
@@ -1302,6 +1302,20 @@ function stored_glyph_image(cell) {
         disp_glyph: glyph, disp_glyphnum: number, disp_customcolor: gm?.customcolor ?? 0,
         disp_glyphflags: gm?.glyphflags ?? 0, disp_tileidx: gm?.tileidx ?? 0,
         disp_color256idx: gm?.color256idx ?? 0, disp_u: gm?.u ?? null };
+}
+
+// FIELDS.md PresentationDocument: paint the restored buffer directly. Unlike
+// flush_screen, this does not run status, reflections, vision or map selectors.
+export function paint_saved_glyphs() {
+    const display = game.nhDisplay;
+    for (let y = 0; y < ROWNO; y++) for (let x = 1; x < COLNO; x++) {
+        const g = gbuf_at(x, y) ?? nul_gbuf;
+        _paint_map_cell(display, x, y, g);
+        g.gnew = 0;
+        if (game.level?.at(x, y)) game.level.at(x, y).gnew = 0;
+    }
+    game.gbuf_start = new Array(ROWNO).fill(COLNO - 1);
+    game.gbuf_stop = new Array(ROWNO).fill(0);
 }
 
 export function stone_glyph_image() {
@@ -1564,11 +1578,13 @@ export async function swallowed(first) {
     };
     const put = (x, y, name) => {
         const g = sw(name);
-        const color = Hallucination()
-            ? (game.mons?.[rn2_on_display_rng(NUMMONS)]?.mcolor ?? NO_COLOR)
-            : swcolor;
+        // include/display.h swallow_to_glyph(): retain the species chosen by
+        // this draw, including the hallucinated one, for a pure later repaint.
+        const mnum = Hallucination() ? rn2_on_display_rng(NUMMONS) : u.ustuck.mnum;
+        const color = game.mons?.[mnum]?.mcolor ?? swcolor;
         show_glyph_cell(x, y, g.ch, color, g.dec, 0,
-                        { kind: 'swallow', cmap: g.cmap });
+                        { kind: 'swallow', cmap: g.cmap, mnum,
+                          glyphnum: GLYPH_SWALLOW_OFF + (mnum << 3) + g.cmap - CM.S_sw_tl });
     };
     const left_ok = isok(u.ux - 1, u.uy);
     const rght_ok = isok(u.ux + 1, u.uy);

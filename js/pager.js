@@ -1222,7 +1222,8 @@ export function do_screen_description(cc, looked, sym) {
        right. A warning glyph also hides a boulder at the same location. */
     for (let i = 1; i < WARNCOUNT; i++) {
         const matched = looked
-            ? (glyph?.kind === 'warn' && glyph.wl === i)
+            ? ((sympair.ch.charCodeAt(0) | (sympair.dec ? 0x80 : 0))
+                === (game.warnsyms?.[i] ?? def_warnsyms[i].ch.charCodeAt(0)))
             : (sympair.ch === def_warnsyms[i].ch && !sympair.dec);
         if (!matched)
             continue;

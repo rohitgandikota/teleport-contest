@@ -735,6 +735,46 @@ export function count_status_hilites() {
     return count;
 }
 
+// FIELDS.md PresentationDocument: use the native parser and canonical menu
+// projection. Detached arrays keep compilation separate from installation.
+export function project_status_hilites(rules) {
+    const fields = ['blstats_thresholds', 'cond_hilites', 'iflags'];
+    const saved = fields.map(k => Object.getOwnPropertyDescriptor(game, k));
+    game.blstats_thresholds = {};
+    game.cond_hilites = new Array(HL_ATTCLR_INVERSE + 1).fill(0);
+    game.iflags = {};
+    try {
+        for (const rule of rules)
+            if (!parse_status_hl1(rule, true))
+                throw new Error(`Invalid status highlight rule: ${rule}`);
+        return { blstats_thresholds: game.blstats_thresholds, cond_hilites: game.cond_hilites };
+    } finally {
+        fields.forEach((k, i) => saved[i] ? Object.defineProperty(game, k, saved[i]) : delete game[k]);
+    }
+}
+
+export function capture_status_hilites() {
+    const strings = status_hilite_str, id = status_hilite_str_id;
+    const fields = ['blstats_thresholds', 'cond_hilites'];
+    const saved = fields.map(k => Object.getOwnPropertyDescriptor(game, k));
+    game.blstats_thresholds = structuredClone(game.blstats_thresholds || {});
+    game.cond_hilites = [...game.cond_hilites || new Array(HL_ATTCLR_INVERSE + 1).fill(0)];
+    try {
+        status_hilite_linestr_gather();
+        return status_hilite_str.map(line => line.str);
+    } finally {
+        status_hilite_str = strings; status_hilite_str_id = id;
+        fields.forEach((k, i) => saved[i] ? Object.defineProperty(game, k, saved[i]) : delete game[k]);
+    }
+}
+
+// Restore the independently saved T: value without changing world time.
+export function install_status_time_shown(moves) {
+    const old = game.moves, update = game.update_all;
+    try { game.moves = moves; game.update_all = true; stat_update_time(); }
+    finally { game.moves = old; game.update_all = update; }
+}
+
 // src/botl.c:3488 status_hilite_linestr_gather_conditions()
 function status_hilite_linestr_gather_conditions() {
     const ch = cond_hilites();

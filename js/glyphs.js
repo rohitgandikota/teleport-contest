@@ -32,7 +32,7 @@ import { config_error_add } from './options.js';
 import { unicodeval_to_utf8str } from './hacklib.js';
 import { glyphmap } from './display.js';
 import { gs_symset, gs_symset_which_set, gc_currentgraphics, loadsyms,
-         SYM_PCHAR, SYM_OC, SYM_MON, H_UTF8, MAXPCHARS } from './symbols.js';
+         SYM_PCHAR, SYM_OC, SYM_MON, H_UTF8, MAXPCHARS, reading_symbol_definition } from './symbols.js';
 import { unicode_val, set_map_u, add_custom_urep_entry } from './utf8map.js';
 
 const S = cmap_names;
@@ -174,6 +174,8 @@ function to_custom_symset_entry_callback(glyph, findwhat) {
         if (gs_symset[idx]?.name) {
             add_custom_urep_entry(gs_symset[idx].name, glyph, uval,
                                   utf8str, gs_symset_which_set.v);
+            if (!reading_symbol_definition)
+                retain_custom_glyph(idx, gs_symset[idx].name, glyph, { codePoint: uval });
         } else {
             if (!to_custom_symset_entry_callback.glyphnag++)
                 config_error_add('Unimplemented customization feature,'
@@ -184,6 +186,8 @@ function to_custom_symset_entry_callback(glyph, findwhat) {
         if (gs_symset[idx]?.name) {
             add_custom_nhcolor_entry(gs_symset[idx].name, glyph,
                                      findwhat.color, gs_symset_which_set.v);
+            if (!reading_symbol_definition)
+                retain_custom_glyph(idx, gs_symset[idx].name, glyph, { color: findwhat.color });
         } else {
             if (!to_custom_symset_entry_callback.colornag++)
                 config_error_add('Unimplemented customization feature,'
@@ -383,6 +387,27 @@ export function glyphid_cache_status() {
     return glyphid_cache !== null;
 }
 
+// Portable CUSTOMGLYPH names use the same canonical identity table as the
+// native parser. The cache is derived solely from the compiled ruleset.
+export function canonical_glyph_name(glyph) {
+    if (!glyphid_cache) fill_glyphid_cache();
+    return find_glyphid_in_cache_by_glyphnum(glyph)?.toLowerCase() ?? null;
+}
+export function canonical_glyph_number(name) {
+    if (!glyphid_cache) fill_glyphid_cache();
+    const glyph = find_glyph_in_cache(name);
+    return canonical_glyph_name(glyph) === name ? glyph : -1;
+}
+
+// FIELDS.md keeps named customizations when a different set is selected.
+// Store compiled glyph numbers and native color values, not wire records.
+function retain_custom_glyph(slot, name, glyph, value) {
+    const sets = (game.sym_custom_overrides ||= [new Map(), new Map()])[slot];
+    if (!sets.has(name)) sets.set(name, new Map());
+    const entries = sets.get(name);
+    entries.set(glyph, { ...entries.get(glyph), ...value });
+}
+
 // src/glyphs.c:461 match_glyph() — a "G_..." glyph reference (maybe with a
 // colour attached) from a symset or SYMBOLS= line
 export function match_glyph(buf) {
@@ -469,6 +494,15 @@ export function apply_customizations(which_set, docustomize) {
                 }
             }
         }
+    }
+    for (const [glyph, value] of game.sym_custom_overrides?.[which_set]?.get(gs_symset[which_set].name) || []) {
+        at_least_one = true;
+        const map = glyphmap()[glyph];
+        if (do_symbols && game.iflags?.customsymbols !== false
+            && gs_symset[which_set].handling === H_UTF8 && value.codePoint)
+            set_map_u(map, value.codePoint, unicodeval_to_utf8str(value.codePoint));
+        if (do_colors && game.iflags?.customcolors !== false && value.color !== undefined)
+            set_map_customcolor(map, value.color);
     }
     (game.iflags ||= {}).pending_customizations = at_least_one;
 }

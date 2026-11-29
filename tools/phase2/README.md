@@ -14,6 +14,7 @@ node tools/phase2-gameplay-state-test.mjs
 node tools/phase2-hero-state-test.mjs
 node tools/phase2-tutorial-state-test.mjs
 node tools/phase2-livesnap-worn-test.mjs
+node tools/phase2-presentation-test.mjs
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
@@ -42,6 +43,19 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The presentation suite checks detached symbol staging, both external records,
+native option parsers, retained named customizations, warning aliases, message
+visibility versus logical history, saved status time, swallow glyph identity,
+and monochrome/inverse/pet attributes. Two fixed inputs retain their complete
+pre-change observation hashes. The 23 reinstalls preserve all 52 observations,
+including eight hallucinated boundaries, without advancing any RNG context.
+Inputs are pinned in `presentation-inputs.json`. All ten groups, twelve selected
+component suites, all 3,658 C boundaries and the seven-fixture timeout gate pass
+on Node 25.6.0. Receipts: `p2ref/js-checks/presentation-current-result.json` and
+`presentation-hang-current-result.json`. Missing drawn lists request a parent
+rebuild; zero-valued symbol overrides are explicitly unsupported. This does
+not yet establish fresh-session import or complete undo.
 
 The worn-authority suite checks every hero slot, independent artifact effects,
 embedded skin, carried/free/floor punishment, suspended inventory and monster

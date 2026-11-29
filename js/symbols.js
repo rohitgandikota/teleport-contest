@@ -14,7 +14,7 @@ import { defsyms, def_oc_syms, def_monsyms, cmap_names } from './drawing_data.js
 import { mungspaces, fuzzymatch } from './hacklib.js';
 import { symbols as symbols_file } from './dat_files.js';
 import { match_glyph, glyphrep_to_custom_map_entries, purge_custom_entries,
-         apply_customizations, clear_all_glyphmap_colors } from './glyphs.js';
+         apply_customizations, clear_all_glyphmap_colors, gs_sym_customizations } from './glyphs.js';
 import { free_all_glyphmap_u } from './utf8map.js';
 import { def_warnsyms, do_custom_symbols, do_custom_colors, gm_symchange } from './const.js';
 import { game } from './gstate.js';
@@ -113,6 +113,8 @@ export const SYM_CONTROL = 1, SYM_PCHAR = 2, SYM_OC = 3, SYM_MON = 4, SYM_OTH = 
    is being parsed for; gc.chosen_symset_start/end — inside the wanted set */
 export const gs_symset_which_set = { v: PRIMARYSET };
 const gc_chosen_symset = { start: false, end: false };
+export let reading_symbol_definition = false;
+let projecting_symbol_definition = false;
 /* src/decl.c gp.primary_syms[] / gr.rogue_syms[], loaded character codes.
    assign_graphics() selects one of these tables and applies its overrides. */
 export const gp_primary_syms = new Array(SYM_MAX).fill(0);
@@ -125,6 +127,8 @@ export const go_ov_rogue_syms = new Array(SYM_MAX).fill(0);
 
 // src/symbols.c:85 init_symbols()
 export function init_symbols() {
+    game.sym_custom_overrides = [new Map(), new Map()];
+    game.warnsyms = def_warnsyms.map(s => s.ch.charCodeAt(0));
     init_ov_primary_symbols();
     init_ov_rogue_symbols();
     init_primary_symbols();
@@ -709,10 +713,10 @@ export function clear_symsetentry(which_set, name_too) {
     /* initialize restriction bits */
     ss.primary = 0;
     ss.rogue = 0;
-    if (old_handling === H_UTF8 && gs_symset[other_set].handling !== H_UTF8)
+    if (!projecting_symbol_definition && old_handling === H_UTF8 && gs_symset[other_set].handling !== H_UTF8)
         free_all_glyphmap_u();
     purge_custom_entries(which_set);
-    clear_all_glyphmap_colors();
+    if (!projecting_symbol_definition) clear_all_glyphmap_colors();
 }
 
 // src/symbols.c:376 known_restrictions[]
@@ -881,7 +885,7 @@ export function parse_sym_line(line, which_set) {
 // src/files.c:2631 read_sym_file() — read the chosen symset's entries out
 // of dat/symbols (embedded as js/dat_files.js `symbols`); returns 1 on
 // success (the default set counts), 0 when the named set isn't there
-export function read_sym_file(which_set) {
+export function read_sym_file(which_set, resetSections = true) {
     const ss = (gs_symset[which_set] ||= { name: null, handling: H_UNK });
 
     ss.explicitly = false;
@@ -889,7 +893,10 @@ export function read_sym_file(which_set) {
     gc_chosen_symset.start = gc_chosen_symset.end = false;
     gs_symset_which_set.v = which_set;
     /* parse_conf_file(fp, proc_symset_line): comment and blank lines skipped */
-    free_config_sections();
+    if (resetSections) free_config_sections();
+    const wasReading = reading_symbol_definition;
+    reading_symbol_definition = true;
+    try {
     for (const raw of symbols_file.split('\n')) {
         const line = raw.replace(/\r$/, '');
         if (!line.trim() || line.trimStart()[0] === '#')
@@ -897,7 +904,8 @@ export function read_sym_file(which_set) {
         if (!parse_sym_line(line, which_set))
             break;
     }
-    free_config_sections();
+    } finally { reading_symbol_definition = wasReading; }
+    if (resetSections) free_config_sections();
     if (!gc_chosen_symset.start && !gc_chosen_symset.end) {
         /* name caller put in symset[which_set].name was not found;
            if it looks like "Default symbols", null it out and return
@@ -917,6 +925,68 @@ export function read_sym_file(which_set) {
         config_error_add(`Missing finish for symset "${
             ss.name ? ss.name : 'unknown'}"`);
     return 1;
+}
+
+// Compile a named definition through parse_sym_line without changing the
+// live tables, glyph cache, buffered map, config sections or overrides.
+export function project_symbol_set(name, slot) {
+    if (!primary_symsets.some(s => s.name === name))
+        throw new Error(`Unknown symbol set: ${name}`);
+    const syms = slot === ROGUESET ? gr_rogue_syms : gp_primary_syms;
+    const ov = slot === ROGUESET ? go_ov_rogue_syms : go_ov_primary_syms;
+    const saved = { syms: syms.slice(), ov: ov.slice(), info: { ...gs_symset[slot] },
+        custom: gs_sym_customizations[slot].map(c => ({ ...c })),
+        chosen: { ...gc_chosen_symset }, slot: gs_symset_which_set.v,
+        projecting: projecting_symbol_definition };
+    projecting_symbol_definition = true;
+    try {
+        syms.fill(0); ov.fill(0); gs_symset[slot].name = name;
+        if (slot === ROGUESET) init_rogue_symbols(); else init_primary_symbols();
+        if (name !== null && !read_sym_file(slot, false)) throw new Error(`Cannot load symbol set: ${name}`);
+        return { syms: syms.slice(), info: { ...gs_symset[slot] }, custom: structuredClone(gs_sym_customizations[slot]) };
+    } finally {
+        syms.splice(0, syms.length, ...saved.syms); ov.splice(0, ov.length, ...saved.ov);
+        for (const key of Object.keys(gs_symset[slot])) delete gs_symset[slot][key];
+        Object.assign(gs_symset[slot], saved.info);
+        gs_sym_customizations[slot].forEach((c, i) => Object.assign(c, saved.custom[i]));
+        Object.assign(gc_chosen_symset, saved.chosen); gs_symset_which_set.v = saved.slot;
+        projecting_symbol_definition = saved.projecting;
+    }
+}
+
+export function project_symbol_tables(set, overrides, slot) {
+    const syms = slot ? gr_rogue_syms : gp_primary_syms;
+    const ov = slot ? go_ov_rogue_syms : go_ov_primary_syms;
+    const saved = { syms: syms.slice(), ov: ov.slice(), info: gs_symset[slot],
+        current: gc_currentgraphics.set, shown: { ...gs_showsyms } };
+    try {
+        syms.splice(0, syms.length, ...set.syms); ov.splice(0, ov.length, ...overrides);
+        gs_symset[slot] = set.info; gc_currentgraphics.set = slot;
+        fill_symbol_tables(slot);
+        return structuredClone(gs_showsyms);
+    } finally {
+        syms.splice(0, syms.length, ...saved.syms); ov.splice(0, ov.length, ...saved.ov);
+        gs_symset[slot] = saved.info; gc_currentgraphics.set = saved.current;
+        for (const key of Object.keys(gs_showsyms)) delete gs_showsyms[key];
+        Object.assign(gs_showsyms, saved.shown);
+    }
+}
+
+// Install already compiled native arrays; assign_graphics rebuilds the active
+// glyph map after the parent has installed the world's object/monster tables.
+export function install_symbol_sets(sets, overrides, custom, which) {
+    for (const slot of [PRIMARYSET, ROGUESET]) {
+        const syms = slot ? gr_rogue_syms : gp_primary_syms;
+        const ov = slot ? go_ov_rogue_syms : go_ov_primary_syms;
+        syms.splice(0, syms.length, ...sets[slot].syms);
+        ov.splice(0, ov.length, ...overrides[slot]);
+        for (const key of Object.keys(gs_symset[slot])) delete gs_symset[slot][key];
+        Object.assign(gs_symset[slot], sets[slot].info);
+        gs_sym_customizations[slot] = structuredClone(sets[slot].custom);
+    }
+    game.sym_custom_overrides = structuredClone(custom);
+    assign_graphics(which);
+    apply_customizations(which, do_custom_symbols | do_custom_colors);
 }
 
 // src/symbols.c:673 load_symset()
@@ -963,5 +1033,7 @@ export function showsyms_at(symidx) {
 
 /* src/display.c reset_glyphmap() is late-bound: display.js imports this
    module, so it registers the function here instead of being imported */
-let display_fns = null;
+// The registration can run while this module is in an import cycle.
+// A hoisted binding without an initializer preserves that registration.
+var display_fns;
 export function symbols_wire_display(fns) { display_fns = fns; }

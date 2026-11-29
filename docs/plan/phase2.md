@@ -80,3 +80,10 @@ Check the committed delta with `phase2/score-diff.mjs` against the official
 anchor. Readability and a small, direct implementation are scoring criteria.
 Do not claim a leaderboard change until the official result scores that commit.
 No Phase Two score has been verified yet.
+
+The latest official-site check confirms that Phase Two is open and the release
+branch still points to the integrated kit. The judge checks new default-branch
+revisions every eight hours. The final push deadline is 7pm Eastern on
+December 31, 2026. The ordinary leaderboard page still presents Phase One
+columns; the homepage explicitly declares that phase closed. Follow the
+current kit and homepage over the original May announcement's older schedule.

@@ -4,6 +4,7 @@ Run the maintained color cases with:
 
 ```sh
 node tools/phase2-reference-check.mjs tools/phase2/terminal-colors.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/version.session.json.gz
 node tools/phase2-session-test.mjs
 node tools/phase2-calendar-test.mjs
 node tools/phase2-config-path-test.mjs
@@ -33,6 +34,21 @@ failed the six thrown-camera frames. The fix matches all 42 screens, cursors,
 RNG slices and six frames, including the two later static-map cases. Local
 and Node 25.6.0 checks pass. These cases establish the covered color behavior,
 not complete Phase Two gameplay, save, undo or extension correctness.
+
+The version fixture covers six C cases and 62 boundaries: name entry, short
+version wrapping, first and repeated extended-version windows, both complete
+pages, status version and an inventory control. All cells, cursors and 14,220
+RNG calls match on Node 25.6.0. The prior code matched one of the six complete
+cases; its first extended-version query still initialized Lua and consumed two
+obsolete alignment-shuffle draws.
+
+The startup, short and status versions now come from the new reference's
+development macros, pinned date and port name. `gen-version.mjs` reads the
+actual compiled `dat/options` and Lua/regex definitions. Both generators
+reproduce the checked-in output from the patched NFS build. Verification
+caught and fixed a parser that mistook a comment mentioning `#ifndef PORT_ID`
+for the directive. The 54,151-byte compressed fixture retains its original
+recording hashes; raw recordings remain on NFS.
 
 ## Extension components
 

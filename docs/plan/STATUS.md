@@ -103,6 +103,17 @@ comparison of the complete Quendor selector page with the supplied example.
 Eleven successive name-prompt visits preserve the original prompt and RNG.
 Driver 285/nine frames, path 31 and native colors 42/six frames also pass.
 The selector does not yet install enabled-module gameplay or saved modules.
+The selector checkpoint is pushed as `d54178a5`.
+
+Version migration now matches all six new-C cases across 62 boundaries and
+14,220 calls, including the first and repeated complete version windows.
+Startup, short and status versions use the pinned 5.0.1-0 development data;
+the version window reads regenerated compiled options and no longer initializes
+Lua. Actual-build generator verification caught the PORT_ID comment/directive
+ambiguity and now reproduces both generated files exactly. Node 25.6.0 also
+passes the 42 color boundaries, 285 driver observations and 109 startup checks.
+The maintained version fixture is 54,151 bytes compressed. Current evidence is
+under p2ref/js-checks/version-current-corrected-result.json on NFS.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

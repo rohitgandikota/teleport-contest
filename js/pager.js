@@ -83,7 +83,6 @@ import { tty_yn_function } from './tty/topl.js';
 import { getlin, key2extcmddesc, key2txt } from './cmd.js';
 import { show_menu_controls } from './options.js';
 import { display_inventory } from './invent.js';
-import { nhl_init } from './nhlua.js';
 import { tty_create_nhwindow, tty_putstr, tty_display_nhwindow,
          tty_destroy_nhwindow, tty_start_menu, tty_add_menu,
          tty_add_menu_str, tty_end_menu, tty_select_menu, tty_dismiss_nhwindow,
@@ -1746,14 +1745,6 @@ async function do_supplemental_info(name, pm, without_asking) {
 
 // src/version.c:169 doextversion()
 export async function doextversion() {
-    /* do_runtime_info() -> get_lua_version() creates a Lua state the FIRST
-       time (cached in gl.lua_ver afterwards); the nhlib.lua align shuffle
-       is its observable cost */
-    if (!game._lua_ver_known) {
-        game._lua_ver_known = true;
-        nhl_init();
-    }
-
     /* the version banner, then dat/options (js/version_data.js) */
     const win = tty_create_nhwindow(NHW_TEXT);
     tty_putstr(win, 0, VERSION_BANNER_LINE);

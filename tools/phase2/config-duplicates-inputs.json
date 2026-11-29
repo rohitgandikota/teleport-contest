@@ -1,0 +1,86 @@
+{
+  "version": 5,
+  "segments": [
+    {
+      "name": "boolean-canonical",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=time\nOPTIONS=!time\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "boolean-alias",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=color\nOPTIONS=!colour\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "compound-canonical",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=msghistory:30\nOPTIONS=msghistory:40\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "compound-alias",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=pettype:cat\nOPTIONS=pet:dog\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "mode-normal-debug",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=playmode:normal\nOPTIONS=playmode:debug\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "mode-debug-normal",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=playmode:debug\nOPTIONS=playmode:normal\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "mode-comma-order",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=playmode:normal,playmode:debug\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "mode-invalid-first",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=playmode:unknown\nOPTIONS=playmode:debug\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    },
+    {
+      "name": "role-repeat-control",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=role:Wizard\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b."
+    }
+  ]
+}

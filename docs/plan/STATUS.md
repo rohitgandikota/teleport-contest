@@ -35,6 +35,17 @@ study and its 25 strict failures remain unchanged. Raw evidence and the two
 input hashes are in p2ref/config-help-reference/; composed verification is
 p2ref/dat-update-checks/config-help-composed-result.json.
 
+Configuration errors now show their native source line and diagnostics and
+wait for Return before character creation. Duplicate detection precedes value
+validation, aliases receive their native wording, and the first playmode
+occurrence wins. Fourteen C cases add 308 exact boundaries and 33,756 RNG
+calls, including comma order, continuation lines and long original lines.
+The maintained corpus now has 6,417 boundaries. All 21 selected suites pass;
+five final checks qualify the native four-BUFSZ diagnostic-line correction.
+The 44 public recipes retain every previous matching observation, with no
+crash or timeout. Receipts are p2ref/cdup-checks/config-duplicates-result.json,
+config-final-result.json and config-duplicates-public-result.json.
+
 Undo and redo now retain complete command-boundary state, including inactive
 levels, timers, extension state, pending private transfers and exact display.
 History keeps the configured move window, preserves canceled extended prompts
@@ -67,6 +78,14 @@ samples do not establish the 10 ms allowance or full performance credit.
 Source pins, paired timings and logs are in p2ref/map-projection-checks/
 result.json and timing-summary.json. Portable import without drawnGlyphs
 and the public pending-transfer representation remain explicit gaps.
+
+An independent raw C capture now explains all 17 styled-blank failures in the
+swimmer, death-score and barbarian Air cases. The raw output recompresses to
+the original recordings byte for byte. The published port matches all 2,150
+raw screens, 140,637 RNG calls and 37 frames; compression alone loses the
+blank-cell styling. No runtime patch or fixture normalization was made.
+Evidence: p2ref/styled-space-raw-reference-study and the follow-up qualified
+study linked in the local phase2-styled-space-raw-qualified-study packet.
 
 Medusa variant one's first jellyfish now uses the C script's water coordinate
 (3,2). The previous land coordinate forced an extra random relocation later.

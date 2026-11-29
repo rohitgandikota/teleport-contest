@@ -1,0 +1,50 @@
+{
+  "version": 5,
+  "segments": [
+    {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=pet:dog,pettype:cat\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b.",
+      "name": "alias-comma-last",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-context-reference/home/.nethackrc"
+    },
+    {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=pettype:cat,pet:dog\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b.",
+      "name": "canonical-comma-last",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-context-reference/home/.nethackrc"
+    },
+    {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=msghistory:10,msghistory:20,time,time\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b.",
+      "name": "two-errors-one-line",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-context-reference/home/.nethackrc"
+    },
+    {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=time\nOPTIONS=\\\n    !time\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b.",
+      "name": "continued-duplicate",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-context-reference/home/.nethackrc"
+    },
+    {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=time\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tOPTIONS=!time\n",
+      "moves": "    i\u001b\u0018 \u001b#version\n \u001b.",
+      "name": "long-original-line",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/cdup-context-reference/home/.nethackrc"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "rawSha256": "e824d7926bd1d2cfd0b6495de176e681ae4c6d953be2eb38aa6042537b56f2e2",
+  "gzipSha256": "37635285771d0217d1c4ecad55ad58ad1debe984ed51882d062f7f81a803d52a",
+  "boundaries": 110,
+  "rngCalls": 11900,
+  "nativeArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/cdup-context-reference",
+  "verificationArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/cdup-checks/config-final-result.json"
+}

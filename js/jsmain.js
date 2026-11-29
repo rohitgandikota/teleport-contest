@@ -24,14 +24,14 @@ import { assign_graphics, init_symbols, clear_symsetentry, PRIMARYSET, ROGUESET,
          SYM_OFF_X } from './symbols.js';
 import { apply_customizations } from './glyphs.js';
 import { do_custom_symbols, do_custom_colors } from './const.js';
-import { flush_screen, reglyph_darkroom, newsym } from './display.js';
+import { flush_screen, reglyph_darkroom, newsym, pline } from './display.js';
 import { GameDisplay } from './game_display.js';
-import { reset_windows } from './tty/wintty.js';
+import { reset_windows, tty_wait_synch } from './tty/wintty.js';
 import { init_rect_globals } from './rect.js';
 import { reset_role_globals, reset_mons } from './role.js';
 import { reset_objects } from './o_init.js';
 import { reset_mkmaze } from './mkmaze.js';
-import { set_configfile_name } from './cfgfiles.js';
+import { set_configfile_name, get_configfile } from './cfgfiles.js';
 import { prepareModules } from './extensions.js';
 import { installGameExtensions } from './extension-host.js';
 import { status_initialize } from './botl.js';
@@ -207,6 +207,16 @@ export class NethackGame {
 
         const rc = parseNethackrc(this._nethackrc);
         g.rc = rc;
+        // cfgfiles.c config_error_done(): acknowledge raw diagnostics before
+        // character creation, which must not consume any gameplay RNG yet.
+        if (rc.errors.length) {
+            this._display ||= new GameDisplay(null);
+            g.nhDisplay = this._display;
+            this._installCaptureHook();
+            for (const line of rc.diagnostics) await pline(line);
+            await pline(`\n${rc.errors.length} error${rc.errors.length === 1 ? '' : 's'} in ${get_configfile()}.\n`);
+            await tty_wait_synch();
+        }
         /* src/options.c optfn_boulder() and initoptions_finish(). The active
            optional override is also used by object detection and farlook. */
         g.boulder_symbol = (optValue(rc, 'boulder') || '`').charAt(0) || '`';

@@ -1,0 +1,22 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "kitCommit": "65d54696c5998f9355fcf9c9fe319d6fb3d17c97",
+  "baselineCommit": "654b2f823dfc3cc1fae9d0a3b2d14afbec1f87e0",
+  "binarySha256": "7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919",
+  "recorderSha256": "446ee6cd92a2f4ec3b9f218d259a9be61b2c8d242dfdade205a37f34d605322d",
+  "inputSha256": "826198b08860b39bbd6cebfa114e7bfd17b0c649cc092ead7b84dcb1cb4addbf",
+  "rawSha256": "bce40f07c1c43d62b97acd9565b58871ce935427a6dec5d09d9dc6a1c42c31eb",
+  "gzipSha256": "095c231b1d3e5af68becaa3a4394f66a634cd9280dbecc328f14d1478ba7733f",
+  "cases": 9,
+  "boundaries": 198,
+  "rngCalls": 21856,
+  "changes": [
+    "duplicate detection precedes value validation",
+    "canonical and alias diagnostic wording",
+    "first playmode occurrence wins, including invalid first occurrence",
+    "raw configuration errors wait for Return before character creation"
+  ],
+  "nativeArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/cdup-reference",
+  "verificationArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/cdup-checks",
+  "setupCorrection": "The initial recipe lacked version:5 and was rejected before C execution. Its input and log remain preserved. Only the version envelope changed."
+}

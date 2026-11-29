@@ -74,7 +74,12 @@ are in `phase2/`.
    A separate explicit-path wizard help recording passes all 230 boundaries;
    it changes only configfile_path and does not replace the original failing
    recording. The maintained C corpus now contains 6,109 exact boundaries.
-   Duplicate compound configuration diagnostics remain a known gap.
+   Configuration diagnostics now retain native line context and wait for
+   Return before gameplay. Duplicate options use native alias wording, and
+   duplicate playmode values preserve the first occurrence. Fourteen C cases
+   add 308 exact boundaries, including continued and long lines. The maintained
+   corpus now has 6,417 boundaries; startup, import, undo and all 44 public
+   recipes preserve their previous passing observations.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

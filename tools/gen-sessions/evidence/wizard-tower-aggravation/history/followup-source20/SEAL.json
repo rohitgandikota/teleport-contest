@@ -1,0 +1,11 @@
+{
+  "manifestSHA256": "459c59e0ffadb0d81ff28917db26aa1de0e94ec028a0601df1692ab1a5c17ac1",
+  "members": 20,
+  "checks": "33/35",
+  "producers": 3,
+  "neutrality": 6,
+  "limits": [
+    "Both tower sleep checks now fail after waiting. The uncursed Wizard wakes while its wait strategy remains set; do not claim lasting sleep is a valid C predicate. All checks retained."
+  ],
+  "nativeExecutions": 0
+}

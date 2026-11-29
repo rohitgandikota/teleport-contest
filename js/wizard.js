@@ -20,7 +20,7 @@ import { ONAMES } from './objects_data.js';
 import { any_quest_artifact } from './questpgr.js';
 import { attacktype, is_covetous } from './mondata.js';
 import { inhishop, inhistemple } from './monmove.js';
-import { builds_up } from './dungeon.js';
+import { builds_up, In_W_tower } from './dungeon.js';
 import { DEADMONSTER, helpless } from './monst.js';
 import { rn1 } from './rng.js';
 import { mon_aligntyp } from './priest.js';
@@ -338,7 +338,7 @@ export async function tactics(mtmp) {
         choose_stairs(sxy, ((mtmp.m_id | 0) % 2) !== 0);
         sx = sxy.sx; sy = sxy.sy;
         mtmp.mavenge = 1; /* covetous monsters attack while fleeing */
-        if (In_W_tower_w(mx, my)
+        if (In_W_tower(mx, my, game.u.uz)
             || (mtmp.iswiz && !sx && !mon_has_amulet(mtmp))) {
             if (!noteleport_level(mtmp) && !rn2(3 + Math.trunc(mtmp.mhp / 10)))
                 await rloc(mtmp, RLOC_MSG);
@@ -428,20 +428,13 @@ export async function tactics(mtmp) {
     } /* switch */
 }
 
-/* include/dungeon.h In_W_tower() — the Wizard's tower footprint; absent
-   until dungeon.js publishes the tower region, and no covetous monster on
-   the planes is inside it. */
-function In_W_tower_w(/* x, y */) {
-    return false;
-}
-
 // src/wizard.c:494 aggravate()
 export function aggravate() {
-    const hero_in_tower = In_W_tower_w(game.u.ux, game.u.uy);
+    const hero_in_tower = In_W_tower(game.u.ux, game.u.uy, game.u.uz);
 
     for (const mtmp of game.level?.monsters || []) {
         if (DEADMONSTER(mtmp)
-            || hero_in_tower !== In_W_tower_w(mtmp.mx, mtmp.my))
+            || hero_in_tower !== In_W_tower(mtmp.mx, mtmp.my, game.u.uz))
             continue;
         mtmp.mstrategy = (mtmp.mstrategy | 0)
             & ~(STRAT_WAITFORU | STRAT_APPEARMSG);

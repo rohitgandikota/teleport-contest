@@ -34,7 +34,11 @@ creations per case. Original C confirms that JS makes an extra retry draw.
 Its isolated fix passes127 checks and all three C recordings, versus two
 before. Composition passes, along with four retained gates and45 strict
 workers. All964 maintained recordings pass. The installed portable gate
-reproduces127 checks and all three native comparisons. Publication is next.
+reproduces127 checks and all three native comparisons. Commit `552b0b1d`
+is pushed, with all1,255 tested files verified. The tower boundary fix passes
+both native families, five retained gates,46 strict workers and all966 maintained
+recordings. Its installed portable gate reproduces the complete verified report.
+The checkpoint is ready for publication.
 See STATUS for exact evidence and limits.
 
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the

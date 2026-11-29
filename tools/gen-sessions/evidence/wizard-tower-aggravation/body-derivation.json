@@ -1,0 +1,98 @@
+{
+  "ordinary": {
+    "source": "original-probe.mjs",
+    "start": "const inside = ",
+    "end": "if (checks.some(c=>!c.pass)) process.exitCode=1;",
+    "changes": [
+      [
+        "    console.log(JSON.stringify({index,producer:result.producer,failures:checks.filter(c=>!c.pass)}));",
+        "    nativeResults.push(compareSegment(index,native.segments[index],plain));"
+      ],
+      [
+        "for (const [n,h] of Object.entries(runtime)) assert.equal(sha(n),h,n);\n",
+        ""
+      ],
+      [
+        "if (checks.some(c=>!c.pass)) process.exitCode=1;",
+        "// Follow-up behavior failures remain visible diagnostics, not expected truths."
+      ]
+    ],
+    "originalSHA256": "2fe06dad55f676e7ef91ed3046996939faabd100c76e4a6d426aa6f11a001948",
+    "portableSHA256": "ef14eea2f274a0b3254551a8a3a05cf34231d01ab6f2776b4af83533bcf05cf8"
+  },
+  "assertions": {
+    "start": "    check('producer','all input boundaries'",
+    "end": "    const result = ",
+    "sha256": "2e26bb68b25f375efc67e653793ba2fc0c7683339845392e4bf7552a2a424fae",
+    "checksPerFamily": 35
+  },
+  "observer": {
+    "start": "        globalThis.__step_snapshot = {step:'*'",
+    "end": "        run = await runSegment",
+    "sha256": "10b269e56b8bbd428ff271c645f42564073e3cb0f8b775569c9925cce24c2857"
+  },
+  "native": [
+    {
+      "label": "original",
+      "source": "original/native-preflight-original.mjs",
+      "start": "const reverse={...recipe};",
+      "end": "console.log(JSON.stringify(",
+      "changes": [
+        [
+          "const plans=read(source+'predictions.json'), input=read(source+'input-lock.json');\n",
+          ""
+        ],
+        [
+          "assert.equal(recipe.segments.reduce((n,s)=>n+s.moves.length,0),308);",
+          "assert.equal(recipe.segments.reduce((n,s)=>n+s.moves.length,0),family.keys);"
+        ],
+        [
+          "assert.equal(process.argv.length,4,'raw path and independently pinned raw SHA required');\n",
+          ""
+        ],
+        [
+          "const rawBytes=readFileSync(process.argv[2]);",
+          "const rawBytes=readFileSync(new URL(family.raw.path,root));"
+        ],
+        [
+          "assert.equal(sha(rawBytes),process.argv[3]);",
+          "assert.equal(sha(rawBytes),family.raw.sha256);"
+        ]
+      ],
+      "originalSHA256": "97d62a8517e40c621a9d08646c558b122b25fe723bb837127f45e4d481e22cfb",
+      "portableSHA256": "3935c2665901a36a5ece2f3b312eb662adb88c80494b1bdaa3f56dcf7cdf7aec"
+    },
+    {
+      "label": "followup",
+      "source": "followup/native-preflight-original.mjs",
+      "start": "const reverse={...recipe};",
+      "end": "console.log(JSON.stringify(",
+      "changes": [
+        [
+          "const plans=read(source+'predictions.json'), input=read(source+'input-lock.json');\n",
+          ""
+        ],
+        [
+          "assert.equal(recipe.segments.reduce((n,s)=>n+s.moves.length,0),323);",
+          "assert.equal(recipe.segments.reduce((n,s)=>n+s.moves.length,0),family.keys);"
+        ],
+        [
+          "assert.equal(process.argv.length,4,'raw path and independently pinned raw SHA required');\n",
+          ""
+        ],
+        [
+          "const rawBytes=readFileSync(process.argv[2]);",
+          "const rawBytes=readFileSync(new URL(family.raw.path,root));"
+        ],
+        [
+          "assert.equal(sha(rawBytes),process.argv[3]);",
+          "assert.equal(sha(rawBytes),family.raw.sha256);"
+        ]
+      ],
+      "originalSHA256": "fe6121f6645ce33bffb1f134ec181049c3a031d5265fcf3632539139155259f0",
+      "portableSHA256": "3935c2665901a36a5ece2f3b312eb662adb88c80494b1bdaa3f56dcf7cdf7aec"
+    }
+  ],
+  "nativeComparison": "Reuse each fresh plain output after unchanged observed/plain/deferred checks. No extra runSegment or output normalization.",
+  "reporting": "The original JSON save roundtrip occurs in memory. Original summary fields remain unchanged."
+}

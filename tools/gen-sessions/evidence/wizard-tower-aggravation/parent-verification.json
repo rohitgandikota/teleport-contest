@@ -1,0 +1,228 @@
+{
+  "runtimeSHA256": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b",
+  "compositionSealSHA256": "7031f1583c0164034f565f95f38a4a058690d7aa608bb65b3f13a0c1b8655eaa",
+  "candidateSealSHA256": "e99023d9538779850d2580abf4b09aa06d904228e6b6c7f1556d752761abde48",
+  "promotionSealSHA256": "cae6182726a04cccc64258ed0f192da9259514503bf8fa781101089bf124cc55",
+  "nativeSHA256": {
+    "original": "4c0994df615b76b981279555395febe6699d6439f81d4488d167210c86903226",
+    "followup": "5f7d3dbf33e052eb68f29f1d4baa96745779dd69c6b1a186c19f10d8da287afb"
+  },
+  "installedGateReportSHA256": "38dd1df182afee4229518819d6883c3453d59aa3eec081399c567b267a8962e6",
+  "installedWholeReportEqualsPromotion": true,
+  "focused": {
+    "required": "23/23",
+    "originalAssertions": "35/35",
+    "nativeCases": "6/6",
+    "neutrality": 12,
+    "completeNegativeCasesPerFamily": [
+      1,
+      2
+    ],
+    "negativeStreamHashes": 20,
+    "allTwelveReportDigestsExact": true
+  },
+  "originalDiagnostics": {
+    "originalSource": "34/35",
+    "originalNativeBaseline": "3/3",
+    "followupSourceAndCandidate": "33/35",
+    "followupNativeBaseline": "2/3",
+    "followupBehaviorDiagnosticOnly": true,
+    "firstImportFailureGameplayRuns": 0
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T06:28:04.115776+00:00",
+    "sessions": 966,
+    "passed": 966,
+    "failures": [],
+    "totals": {
+      "screens": 986844,
+      "cursors": 986844,
+      "rngCalls": 21267262,
+      "animFrames": 34141
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 966,
+    "allFilesFixed": 1257,
+    "allFilesSHA256": "58e739f5922809bb62f755cb4cea181b485d55049ad5436a8eb0d7ecc5ad3b96",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T06:17:15.137751+00:00",
+      "workers": 2,
+      "pid": 4079009,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.2158203125,
+        1.1474609375,
+        1.6650390625
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "58e739f5922809bb62f755cb4cea181b485d55049ad5436a8eb0d7ecc5ad3b96"
+    },
+    "logs": {
+      "shard-0.log": "721ec28f2dc77ddff6270f0ab50907cb5828d315954449a5ebbfa24a1dc40d81",
+      "shard-1.log": "4bb5c0f2e5afa9b4706d2de81a0191302e3481d56e0e95c282b113be786387d6"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "b1e4376e7b9f7321e0b51749af81f31bfc6211d70473e99314d0fb15dfe98d27",
+  "retained": [
+    {
+      "name": "pick-nasty-rogue-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/pick-nasty-rogue-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.872,
+      "log": ".cache/restart-20261122/wizard-tower-aggravation-retained-pick-nasty-rogue-gate.log",
+      "sha256": "18f7895764997d0d90680ce820447197398806e62c2f5d8f4863fef6d553e553"
+    },
+    {
+      "name": "wizard-intervention-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-intervention-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 12.718,
+      "log": ".cache/restart-20261122/wizard-tower-aggravation-retained-wizard-intervention-gate.log",
+      "sha256": "41d99c54429c1be17671afcb2fb74059a3d013d7c5aee6a0cdcdd0357081b901"
+    },
+    {
+      "name": "tower-arrival-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/tower-arrival-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.255,
+      "log": ".cache/restart-20261122/wizard-tower-aggravation-retained-tower-arrival-input-gate.log",
+      "sha256": "4007f0e385dd2094a4ccad8d1a5f15137007c170fe7a9c14cf8dc599bf7aa76b"
+    },
+    {
+      "name": "covetous-goal-attack-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/covetous-goal-attack-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.2,
+      "log": ".cache/restart-20261122/wizard-tower-aggravation-retained-covetous-goal-attack-input-gate.log",
+      "sha256": "2b6a930da246a260bfd8f7cd2769b812afee81d26e5721c724d51f96d13427f4"
+    },
+    {
+      "name": "wizard-amulet-wake-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-amulet-wake-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.437,
+      "log": ".cache/restart-20261122/wizard-tower-aggravation-retained-wizard-amulet-wake-gate.log",
+      "sha256": "15964582d3a6b1e850e984955b42c0c64dd5a32cfb0834c10ef6046cf9f179bc"
+    }
+  ],
+  "strictPublic": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/wizard-tower-aggravation.session.json",
+      "tools/gen-sessions/generated/wizard-tower-aggravation-followup.session.json"
+    ],
+    "exit": 0,
+    "seconds": 32.825,
+    "targets": 46,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/wizard-tower-aggravation-public46-strict.log",
+    "sha256": "be758e0e909692b09655b61c22e730e58a7a4b59c54e413e3f1f5f1203842a6a"
+  },
+  "sourceAudit": [],
+  "installation": {
+    "manifestSHA256": "fc66bb982e49087e2751755152e79aa6c5d0ef1d3b4d0cb471bb33c9836882e4",
+    "payloads": 75,
+    "registryBefore": "73b5ab658464254f0a8333ded205c0651e42633a13d076a29dd3dc2dddad1e38",
+    "registryAfter": "8b4750225c3138191fa98bb626278797d1d367e153b76af59c82aaf3bc2706dc",
+    "rowsBefore": 4847,
+    "rowsAfter": 4853,
+    "coverageSHA256": "97a15d6cb89c81a5c5d8ebf38d9efabe6b5adb3ddccf1221640a86ffc23f2197"
+  },
+  "setupFailure": {
+    "path": ".cache/restart-20261122/wizard-tower-aggravation-full966-bootstrap-failure/failure.json",
+    "sha256": "b0ef18529e3ba7a27957a1444751f37dddd575db6af28cc29c1f1fe4afcdacd7",
+    "stage": "prior checkpoint metadata validation",
+    "gameplayRuns": 0
+  },
+  "limits": [
+    "Immediate native outputs matched before the fix; ordinary sleeping-state evidence covers that boundary.",
+    "The separately fixed wait extension exposes a native RNG difference before the fix.",
+    "One wait action consumes two world turns as xorn; lasting sleep is not a required C predicate.",
+    "Tactics-healing, inside-hero and frozen-monster paths have no new ordinary coverage in these two families.",
+    "mcastu has_aggravatables remains a separate source difference.",
+    "Maintained-corpus parity does not establish held-out results or rank."
+  ]
+}

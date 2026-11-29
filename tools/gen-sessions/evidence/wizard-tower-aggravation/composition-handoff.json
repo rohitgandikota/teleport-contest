@@ -1,0 +1,101 @@
+{
+  "packet": "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-parent-composed",
+  "verifyCommand": "python3 /Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-parent-composed/verify-composition.py",
+  "baseRuntimeSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "composedRuntimeSHA256": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b",
+  "source350SealSHA256": "e99023d9538779850d2580abf4b09aa06d904228e6b6c7f1556d752761abde48",
+  "baseRogueSealSHA256": "dc1a5c4fac8b59c27325bbcd5b53e783af2805f9c26395960878c69b013f7305",
+  "preEditLockSHA256": "5cf211a671fcf0d327b637550143792c62243a5d9d2065bc0e81e620adf1b410",
+  "patchSHA256": "5f0d5ba34d19c61ef319e9442eba89ad2af76d6ec49c6be795f8154a69252967",
+  "patch": "scoped-runtime.patch",
+  "runtimeOwner": {
+    "path": "js/wizard.js",
+    "beforeSHA256": "3329d9bbf2f2a8bcb2ebf277b786cdfdf0bf560cfc22eaea9b0a04dd67e3e79c",
+    "afterSHA256": "08fecc61e15a0d0627a835b3ff96cd3a51b44d53e94892e629321c68b88eaac5"
+  },
+  "ownerCopies": 1,
+  "resolvedLinks": 279,
+  "reverseToRogue084Exact": true,
+  "RogueCodePreserved": true,
+  "patchOrdersCommuteExactly": true,
+  "families": [
+    {
+      "family": "original",
+      "ordinary": "35/35",
+      "ordinaryRequired": true,
+      "native": "3/3",
+      "nativeReportSHA256": "fef26030600cd45c57d1ddf5dcdee7971a3ea9b1a765c4d651f8605731aab655",
+      "negativeHashes": 10,
+      "wholeOrdinaryAndNativeNegativeCases": [
+        1,
+        2
+      ],
+      "neutrality": "6/6",
+      "probeBytesUnchanged": true,
+      "inputsUnchanged": true
+    },
+    {
+      "family": "followup",
+      "ordinary": "33/35",
+      "ordinaryRequired": false,
+      "native": "3/3",
+      "nativeReportSHA256": "4ec859e52c7108c68be5c86be67fb39e0da5b25af32d3ccf84505b0836c8f5e2",
+      "negativeHashes": 10,
+      "wholeOrdinaryAndNativeNegativeCases": [
+        1,
+        2
+      ],
+      "neutrality": "6/6",
+      "probeBytesUnchanged": true,
+      "inputsUnchanged": true
+    }
+  ],
+  "raws": {
+    "original": {
+      "path": ".cache/restart-20261122/wizard-tower-aggravation-parent-native.session.json",
+      "sha256": "4c0994df615b76b981279555395febe6699d6439f81d4488d167210c86903226",
+      "bytes": 1549033
+    },
+    "followup": {
+      "path": ".cache/restart-20261122/wizard-tower-aggravation-followup-parent-native.session.json",
+      "sha256": "5f7d3dbf33e052eb68f29f1d4baa96745779dd69c6b1a186c19f10d8da287afb",
+      "bytes": 1653814
+    }
+  },
+  "nativeTotals": {
+    "boundaries": 637,
+    "calls": 41304,
+    "frames": 0
+  },
+  "soleCombinedSeconds": 3.81,
+  "heapMiB": 512,
+  "totalWallSeconds": 55,
+  "reportComparison": {
+    "passed": 12,
+    "byteIdentical": 10,
+    "nativeGraphMetadataOnly": 2,
+    "sourceSiteDifferences": 0,
+    "receiptSHA256": "50e5576e8a7d8e76445e3eff52cf10a58faf73aa2a7005edd47542c49faba88b"
+  },
+  "preservedFailures": [
+    "first source wrong import: zero gameplay",
+    "follow-up33/35 sleep diagnostic",
+    "composition directory-link metadata failure: before runtime copies and gameplay"
+  ],
+  "remainingParentPrerequisites": [
+    "Install exact composed wizard.js and the two unchanged recorded C fixtures",
+    "Run retained pick-nasty-rogue gate and parent regressions/full966",
+    "Authorize portable promotion separately after review"
+  ],
+  "registry": {
+    "currentParentRows": 4847,
+    "workerEdits": 0
+  },
+  "prohibitedActionsTaken": {
+    "mainEdits": 0,
+    "GitWrites": 0,
+    "NFSAccess": 0,
+    "CExecutions": 0,
+    "publicFullRuns": 0
+  }
+}

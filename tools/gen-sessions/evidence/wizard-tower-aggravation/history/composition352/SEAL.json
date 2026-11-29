@@ -1,0 +1,16 @@
+{
+  "sealedUTC": "2026-11-29T06:13:40.316620+00:00",
+  "members": 352,
+  "manifestSHA256": "faa4f67869020b93279660598f128989b5bbf08afc5ba3bb402926e4cbcc0e86",
+  "runtimeSHA256": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b",
+  "baseRuntimeSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "ownedRuntimeFiles": [
+    "js/wizard.js"
+  ],
+  "resolvedLinks": 279,
+  "reverseExact": true,
+  "RoguePreserved": true,
+  "original": "35/35 and C3/3",
+  "followup": "diagnostic33/35 and C3/3",
+  "oneCombinedBatch": true
+}

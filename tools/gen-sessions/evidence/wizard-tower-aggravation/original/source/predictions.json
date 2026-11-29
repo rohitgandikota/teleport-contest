@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "tower": true,
+    "cursed": true,
+    "invlet": "b",
+    "before": 111,
+    "actionEnd": 113,
+    "final": 117,
+    "negative": false
+  },
+  {
+    "index": 1,
+    "tower": true,
+    "cursed": false,
+    "invlet": "b",
+    "before": 113,
+    "actionEnd": 115,
+    "final": 119,
+    "negative": true
+  },
+  {
+    "index": 2,
+    "tower": false,
+    "cursed": true,
+    "invlet": "a",
+    "before": 66,
+    "actionEnd": 68,
+    "final": 72,
+    "negative": true
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "nethack-c/upstream/src/wizard.c": "65f20a287adad40f033be2b93bad8fa98abd56fb6330225547864988db993845",
+  "nethack-c/upstream/src/dungeon.c": "4b3e7b2a8afa70fc442a99fd79551982836def70864f738085926f3f326906e9",
+  "nethack-c/upstream/src/potion.c": "05176768623072e3e1337fc23b91e1f3991980dbefb4ca2fc44c0fe6d1115aa9",
+  "nethack-c/upstream/dat/wizard1.lua": "6b069c03311f8d637d45a501b9ea0c362829c811dba845c771b8cd588aff2371",
+  "nethack-c/upstream/include/extern.h": "f7e0008bf1d5d5d7a3b7b14ea04a6e14f78ce054444a2d53f06da31802ce6cbe"
+}

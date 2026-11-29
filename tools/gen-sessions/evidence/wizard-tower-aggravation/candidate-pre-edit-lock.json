@@ -1,0 +1,235 @@
+{
+  "createdUTC": "2026-11-29T05:50:42.437931+00:00",
+  "beforeRuntimeEdits": true,
+  "baselineRuntimeSHA256": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad",
+  "baselineOwnerSHA256": "be0b524726e53c6fefc0243d2a78526c5e1d77af8780bebe3707d2fca02c764c",
+  "plannedOwnerSHA256": "beea64404ce7a1478e3fc4f3e731f71497a3054a27cd8c390286ad129a177b21",
+  "history": {
+    "first-failed-source": {
+      "path": ".cache/restart-20261122/wizard-tower-aggravation-source",
+      "seal": {
+        "sha256": "b73ff94499aa5650cd0ec0b3f0cb0f765426c41312dc682703a43f5cc3cf3a67",
+        "bytes": 200
+      },
+      "manifest": {
+        "sha256": "65b7ecc60cd1ab8901b7cae08a54c9f108e086ed9e0779bcf856d41542fd7069",
+        "bytes": 1254
+      }
+    },
+    "original": {
+      "path": ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe",
+      "seal": {
+        "sha256": "d97c467e4c79c7d4a8d62b1d07f63f2404fa1dfbc016f4f3f6dbabfa655d759b",
+        "bytes": 250
+      },
+      "manifest": {
+        "sha256": "5fb5ab6d1476b8d4cd019f7cad681f99109fb2677e65aecb13786beb63d438ed",
+        "bytes": 1781
+      }
+    },
+    "followup": {
+      "path": ".cache/restart-20261122/wizard-tower-aggravation-followup-source",
+      "seal": {
+        "sha256": "b92923af12ac6dcab6ee3f6c0f34db29957df4afc88cefb6c1a295a0e94022e5",
+        "bytes": 399
+      },
+      "manifest": {
+        "sha256": "459c59e0ffadb0d81ff28917db26aa1de0e94ec028a0601df1692ab1a5c17ac1",
+        "bytes": 1782
+      }
+    },
+    "composition324": {
+      "path": ".cache/restart-20261122/wizard-intervention-parent-composed",
+      "seal": {
+        "sha256": "9005675577b2f542cb9a268b2cf01a48e3215489d0512ace6a07a385a717e6be",
+        "bytes": 632
+      },
+      "manifest": {
+        "sha256": "d69dc42f9160ebc3679260a603095c0f7fa5638b648155112ba0f399d9214332",
+        "bytes": 68962
+      }
+    }
+  },
+  "families": {
+    "original": {
+      "source": ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe",
+      "prefix": "wizard-tower-aggravation",
+      "files": {
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/recipe.json": {
+          "sha256": "4c743f795718e699231469e73e9a31e0a80564f6741d7f0537520322b80c90f4",
+          "bytes": 1967
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/predictions.json": {
+          "sha256": "02109a7e0c6579d0b58278843c548cf9b751e146d59d8a7417e2a80ceef72472",
+          "bytes": 492
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/input-lock.json": {
+          "sha256": "fb0b393e63689c9e92e2334c5a40dffd6cf7411ee328f0b5d8a9e133f197ecf8",
+          "bytes": 6183
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/probe.mjs": {
+          "sha256": "295ede275cd2850101b7faa273b6a7fa743a5642aced1962972ef9ffb104d7c2",
+          "bytes": 6715
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/negative-hashes.json": {
+          "sha256": "e2442e42a94989c36df24d4cc8902ece486243f2f2865210f7cc98bc9fb3fd76",
+          "bytes": 937
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/summary.json": {
+          "sha256": "01778aa4998389f25e774f8cf46ad62798c94312a2c7563f4b4279207392a70f",
+          "bytes": 364
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/case-1.json": {
+          "sha256": "f5d0d25fbb8334c47839d6f3de4fc6aa7c32f1a6c9145bccf26391a4773ad650",
+          "bytes": 62179
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/case-2.json": {
+          "sha256": "46c88ed783ad6c13c05a5c65d80b02f66db05cdf9802025676c79d9fae27c49c",
+          "bytes": 11251
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-native-preflight.mjs": {
+          "sha256": "bfca02e5ecc124450ce7c2a1dff20df1a34e73ba4d56bae37b8a8f9f0541da84",
+          "bytes": 3073
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-native-batch.mjs": {
+          "sha256": "b1b12a3612bde943c4f8fcce469a04d567d9ed6651ac1899f5a35b5d02826edc",
+          "bytes": 2519
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-native-baseline.json": {
+          "sha256": "6dbc2e3d64f0a692a39c50711b7dc78039a2cb5841fa23e707a1be967afa5088",
+          "bytes": 7954
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-parent-preflight.json": {
+          "sha256": "88e9bf21a6938ee69eecfe584a3a0f156159ef25e6781d9384496c06759b7c6b",
+          "bytes": 758
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-parent-native-recording.json": {
+          "sha256": "7390f7d90576a3cca7f1d9923848fbc363bf4786974710289befb05b848b575d",
+          "bytes": 1712
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-native-input/SEAL.json": {
+          "sha256": "9816eb2c18cf7b4178b15e2755758050dd9ce80eb330ab292316a436f6f10d72",
+          "bytes": 230
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-native-input/input-lock.json": {
+          "sha256": "f3757967727c0d24f8a06c91efe34ac25f03cbee8f073224c79477d840a74901",
+          "bytes": 1349
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-native-input/primary-recipe.json": {
+          "sha256": "44c798b7a6d12b646c6bd383e62e0f7b7fc3b14bea02a3fa72ad7053d5d32774",
+          "bytes": 2980
+        }
+      },
+      "raw": {
+        "path": ".cache/restart-20261122/wizard-tower-aggravation-parent-native.session.json",
+        "sha256": "4c0994df615b76b981279555395febe6699d6439f81d4488d167210c86903226",
+        "bytes": 1549033
+      },
+      "rawSHA256": "4c0994df615b76b981279555395febe6699d6439f81d4488d167210c86903226",
+      "negativeIndexes": [
+        1,
+        2
+      ],
+      "negativeHashCount": 10,
+      "originalProbeBytesUnchanged": true,
+      "ordinaryAcceptance": "35/35 required",
+      "nativeAcceptance": "3/3 required, complete negative1/2 unchanged"
+    },
+    "followup": {
+      "source": ".cache/restart-20261122/wizard-tower-aggravation-followup-source",
+      "prefix": "wizard-tower-aggravation-followup",
+      "files": {
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/recipe.json": {
+          "sha256": "e006a24b698b367d743ed5ecf5482c9bc23c8e82b826341ab88da823a3044858",
+          "bytes": 2081
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/predictions.json": {
+          "sha256": "8655b48ce256f4a0a0d76851a73c456460b47b681b8fc41157a46a8f4bd142f1",
+          "bytes": 492
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/input-lock.json": {
+          "sha256": "b62e1720fe405762f0a0d2d605065248643a624021690386b87ffabb429fc87b",
+          "bytes": 6306
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/probe.mjs": {
+          "sha256": "295ede275cd2850101b7faa273b6a7fa743a5642aced1962972ef9ffb104d7c2",
+          "bytes": 6715
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/negative-hashes.json": {
+          "sha256": "c96028a8b8f619f72bc84d9a27c2c9198cece44ae65b5ebca6b175d2664990e3",
+          "bytes": 937
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/summary.json": {
+          "sha256": "29ec7cf84b9fe1b72b527d4a96fc7b7011d1b91da9a0f2f6fa6992ca99d5951d",
+          "bytes": 594
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/case-1.json": {
+          "sha256": "a6380a901d5ad84f526afc6df59988f7ae1c5fcf2963230eecebc6c23e2700c1",
+          "bytes": 96449
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-source/case-2.json": {
+          "sha256": "4a0018e3213ac8f6ebdb16b711b49387591621bd61a6a2926ecb088aff9905a8",
+          "bytes": 16450
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-native-preflight.mjs": {
+          "sha256": "9b08acf47ebc4a2c1a490cd91774953cc483c7beece8323330777448dc56ee81",
+          "bytes": 3082
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-native-batch.mjs": {
+          "sha256": "f17f585af8cdf7caec4a89610dd16a0d34bb5babbb040bf87e4ca7952e7b588b",
+          "bytes": 2555
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-native-baseline.json": {
+          "sha256": "75c6794de62cc0a1aa26c88bbc8511a4dd00c14d55b15418d17980a37974fc0f",
+          "bytes": 9252
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-parent-preflight.json": {
+          "sha256": "50eae0d5ff38be116300f2aa23e2a1ece459e4849c8af1c0d598517f59c7d1f4",
+          "bytes": 758
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-parent-native-recording.json": {
+          "sha256": "5cfcd8f1dee50e1709097007025300776825ee21b41231f45156ad8214c37879",
+          "bytes": 1757
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-native-input/SEAL.json": {
+          "sha256": "407574b13829a6bc357ea8c77a5fb80c9b02bdb22cd2f570653305ae32cd2260",
+          "bytes": 230
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-native-input/input-lock.json": {
+          "sha256": "4e20c201d1b73e27375a6a57fbd4e885d2705d77c0545fffce504f8f8d97bca7",
+          "bytes": 1367
+        },
+        ".cache/restart-20261122/wizard-tower-aggravation-followup-native-input/primary-recipe.json": {
+          "sha256": "9ca94d1c3d3f90096312a0d4df46d818afcf6132b013b68118e3edb2888fd146",
+          "bytes": 3148
+        }
+      },
+      "raw": {
+        "path": ".cache/restart-20261122/wizard-tower-aggravation-followup-parent-native.session.json",
+        "sha256": "5f7d3dbf33e052eb68f29f1d4baa96745779dd69c6b1a186c19f10d8da287afb",
+        "bytes": 1653814
+      },
+      "rawSHA256": "5f7d3dbf33e052eb68f29f1d4baa96745779dd69c6b1a186c19f10d8da287afb",
+      "negativeIndexes": [
+        1,
+        2
+      ],
+      "negativeHashCount": 10,
+      "originalProbeBytesUnchanged": true,
+      "ordinaryAcceptance": "unchanged35-body diagnostic, producers3 and neutrality6 required",
+      "nativeAcceptance": "3/3 required, complete negative1/2 unchanged"
+    }
+  },
+  "planSHA256": "126fb8e929c41345ace2e09b206e924592d22b6815edd1e4af281cba29288e1d",
+  "sourceReviewSHA256": "b8ae2f4d6840594e8a54cab729310444d8a3a0dfddce1c37926c6975571ea94a",
+  "sourcePinsSHA256": "9ce920a501b8505833ba380b55c547627901a224bdbdd5ac5602acbb725534cd",
+  "runtimeScope": [
+    "js/wizard.js"
+  ],
+  "limits": {
+    "batches": 1,
+    "heapMiB": 512,
+    "totalWallSeconds": 55,
+    "nativeExecutions": 0
+  }
+}

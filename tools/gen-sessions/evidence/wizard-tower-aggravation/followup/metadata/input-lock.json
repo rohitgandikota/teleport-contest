@@ -1,0 +1,22 @@
+{
+  "beforeC": true,
+  "rootAdditions": [
+    "version",
+    "source",
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "files": {
+    "wizard-tower-aggravation-followup-source/SEAL.json": "b92923af12ac6dcab6ee3f6c0f34db29957df4afc88cefb6c1a295a0e94022e5",
+    "wizard-tower-aggravation-followup-source/MANIFEST.json": "459c59e0ffadb0d81ff28917db26aa1de0e94ec028a0601df1692ab1a5c17ac1",
+    "wizard-tower-aggravation-followup-source/recipe.json": "e006a24b698b367d743ed5ecf5482c9bc23c8e82b826341ab88da823a3044858",
+    "wizard-tower-aggravation-followup-source/input-lock.json": "b62e1720fe405762f0a0d2d605065248643a624021690386b87ffabb429fc87b",
+    "wizard-tower-aggravation-followup-source/predictions.json": "8655b48ce256f4a0a0d76851a73c456460b47b681b8fc41157a46a8f4bd142f1",
+    "wizard-tower-aggravation-followup-source/summary.json": "29ec7cf84b9fe1b72b527d4a96fc7b7011d1b91da9a0f2f6fa6992ca99d5951d",
+    "wizard-tower-aggravation-followup-source/negative-hashes.json": "c96028a8b8f619f72bc84d9a27c2c9198cece44ae65b5ebca6b175d2664990e3",
+    "wizard-tower-aggravation-followup-native-input/primary-recipe.json": "9ca94d1c3d3f90096312a0d4df46d818afcf6132b013b68118e3edb2888fd146",
+    "wizard-tower-aggravation-followup-native-preflight.mjs": "9b08acf47ebc4a2c1a490cd91774953cc483c7beece8323330777448dc56ee81"
+  }
+}

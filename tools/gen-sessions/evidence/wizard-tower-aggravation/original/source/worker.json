@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    "--max-old-space-size=512",
+    ".cache/restart-20261122/wizard-tower-aggravation-corrected-probe/probe.mjs"
+  ],
+  "exit": 1,
+  "seconds": 1.11,
+  "logSHA256": "5dcf837b2a472b26572916fd529e236690974c80c68ec23138d6f3bf772f0ee1"
+}

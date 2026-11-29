@@ -1,0 +1,236 @@
+{
+  "mode": "candidate",
+  "runtimeSHA256": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b",
+  "exact": [
+    true,
+    true,
+    true
+  ],
+  "results": [
+    {
+      "segment": 0,
+      "name": "outside-tower-cursed-one-wait",
+      "boundaries": {
+        "expected": 123,
+        "actual": 123
+      },
+      "frozenScreens": 123,
+      "fullStyleScreens": 123,
+      "matchingStyleCells": 236160,
+      "totalCells": 236160,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 123,
+        "actual": 123,
+        "matched": 123,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 9304,
+        "rawActual": 9304,
+        "discardedEntries": 0,
+        "expected": 9304,
+        "actual": 9304,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 123,
+        "actual": 123,
+        "matched": 123,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 123,
+        "actualSlices": 123,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "713c4a752e1f2a3d660a19f40a2b2d0ff69e8e5f9c36f86b04d427fefabe316e",
+          "cursors": "3c1fb26748f7db0748a2eb3c32bbd05ded4ba397a4effbe35d388f736065f0f4",
+          "calls": "e9659fad8fccbf3ca598cf4ec30459b036face64a2beffb0f2005aa43f261a31",
+          "slices": "307af04fc040710e49b3ecad6cec9ab329c0ec0634d6ea3be050559c45de1fc4",
+          "frames": "04c04035e374462e423531fdd190a19fb23754ecdc50c91aadaf220b5657f40b"
+        },
+        "js": {
+          "screens": "7c2f988d85aeb85a16f3650c6a715c6f7b3f2d616abb1b214a3ec9a6e4fe496a",
+          "cursors": "3c1fb26748f7db0748a2eb3c32bbd05ded4ba397a4effbe35d388f736065f0f4",
+          "calls": "fbcd6dc9c2c06550fe2121a605a78877707ede7b6622525b21ba2224a120286a",
+          "slices": "f47f0cc44e3f6049725e2e9ba79b1398729cbced90393a6bbb27d95c7ef6dd7d",
+          "frames": "04c04035e374462e423531fdd190a19fb23754ecdc50c91aadaf220b5657f40b"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "fbcd6dc9c2c06550fe2121a605a78877707ede7b6622525b21ba2224a120286a",
+          "slices": "f47f0cc44e3f6049725e2e9ba79b1398729cbced90393a6bbb27d95c7ef6dd7d"
+        },
+        "js": {
+          "calls": "fbcd6dc9c2c06550fe2121a605a78877707ede7b6622525b21ba2224a120286a",
+          "slices": "f47f0cc44e3f6049725e2e9ba79b1398729cbced90393a6bbb27d95c7ef6dd7d"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    },
+    {
+      "segment": 1,
+      "name": "outside-tower-uncursed-one-wait",
+      "boundaries": {
+        "expected": 125,
+        "actual": 125
+      },
+      "frozenScreens": 125,
+      "fullStyleScreens": 125,
+      "matchingStyleCells": 240000,
+      "totalCells": 240000,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 125,
+        "actual": 125,
+        "matched": 125,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 9071,
+        "rawActual": 9071,
+        "discardedEntries": 0,
+        "expected": 9071,
+        "actual": 9071,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 125,
+        "actual": 125,
+        "matched": 125,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 125,
+        "actualSlices": 125,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "78f4cec4385965910f2c153eb825cb8e4e61c0c4b6e7c8a67695c44873712c28",
+          "cursors": "54625dd1d63a977524be937db38d0a138391ab49fa0033062487fbec4d1826a8",
+          "calls": "df26fade191dec03ca643c11b1c7fe86735ff0fd8272e2ce2da507b6256ae9d6",
+          "slices": "9738fe31583da88536a4ddc643ec265dad890025f871767850c143a230e3545b",
+          "frames": "cc9d468891b6a599b18a5cc1c2e19f4d08a5c772d4de4b7c06a2734e6772d2df"
+        },
+        "js": {
+          "screens": "6b98cbd5fe4f2177b8c43a9a082b2ba9355be53bb632cd7f42c535d6fca965da",
+          "cursors": "54625dd1d63a977524be937db38d0a138391ab49fa0033062487fbec4d1826a8",
+          "calls": "b9981d4e96611f50eb0fd17b55e84e3f5d4ae666bf04dfecba0a0aeaf29d1f52",
+          "slices": "7f47790aabdc71a0385b693b98aec6e0bc2fda4efcc880f8f538f890d0f40793",
+          "frames": "cc9d468891b6a599b18a5cc1c2e19f4d08a5c772d4de4b7c06a2734e6772d2df"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "b9981d4e96611f50eb0fd17b55e84e3f5d4ae666bf04dfecba0a0aeaf29d1f52",
+          "slices": "7f47790aabdc71a0385b693b98aec6e0bc2fda4efcc880f8f538f890d0f40793"
+        },
+        "js": {
+          "calls": "b9981d4e96611f50eb0fd17b55e84e3f5d4ae666bf04dfecba0a0aeaf29d1f52",
+          "slices": "7f47790aabdc71a0385b693b98aec6e0bc2fda4efcc880f8f538f890d0f40793"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    },
+    {
+      "segment": 2,
+      "name": "ordinary-cursed-one-wait",
+      "boundaries": {
+        "expected": 78,
+        "actual": 78
+      },
+      "frozenScreens": 78,
+      "fullStyleScreens": 78,
+      "matchingStyleCells": 149760,
+      "totalCells": 149760,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 78,
+        "actual": 78,
+        "matched": 78,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 2667,
+        "rawActual": 2667,
+        "discardedEntries": 0,
+        "expected": 2667,
+        "actual": 2667,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 78,
+        "actual": 78,
+        "matched": 78,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 78,
+        "actualSlices": 78,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "f0fbfd1dd6c77ef5679f6fb3ab6eb0bfb172236997dab3323d949daeb84329da",
+          "cursors": "737388080a005c73a82c8cdeeb23d3b9c135af167c32bc033bc059da606d1aaf",
+          "calls": "9018c94795e28ab3c79fefb5d5acc1acdcbeddbe64c04113fde78d230a2269ad",
+          "slices": "57b75289c02f02382822d3e8fae4f7b402e4a7331fcdb3c7ddde312ae69d939d",
+          "frames": "e44c62244f3f39a3184ac105b42202b30af1040c458b6a2236da2d4f1dceaec3"
+        },
+        "js": {
+          "screens": "34c48a6989b0bfd2493d7e43beb9b9c4607a2955b44640fed640ec8804c623a9",
+          "cursors": "737388080a005c73a82c8cdeeb23d3b9c135af167c32bc033bc059da606d1aaf",
+          "calls": "8ae96bdabcabf13c9e6ffbb1dc1baf62717dd1b112fdb28f645b0672a8947cc1",
+          "slices": "a41b044627c413d8bbd6d604ba1a12a3bc5e58f8682ac6226e6763bad7f93b89",
+          "frames": "e44c62244f3f39a3184ac105b42202b30af1040c458b6a2236da2d4f1dceaec3"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "8ae96bdabcabf13c9e6ffbb1dc1baf62717dd1b112fdb28f645b0672a8947cc1",
+          "slices": "a41b044627c413d8bbd6d604ba1a12a3bc5e58f8682ac6226e6763bad7f93b89"
+        },
+        "js": {
+          "calls": "8ae96bdabcabf13c9e6ffbb1dc1baf62717dd1b112fdb28f645b0672a8947cc1",
+          "slices": "a41b044627c413d8bbd6d604ba1a12a3bc5e58f8682ac6226e6763bad7f93b89"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    }
+  ]
+}

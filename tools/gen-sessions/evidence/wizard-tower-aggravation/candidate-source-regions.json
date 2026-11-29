@@ -1,0 +1,108 @@
+[
+  {
+    "path": "nethack-c/upstream/src/wizard.c",
+    "ranges": [
+      [
+        369,
+        470
+      ],
+      [
+        473,
+        513
+      ]
+    ],
+    "scope": "complete tactics, has_aggravatables, aggravate"
+  },
+  {
+    "path": "nethack-c/upstream/src/dungeon.c",
+    "ranges": [
+      [
+        1914,
+        1938
+      ]
+    ],
+    "scope": "complete tower-level and footprint helpers"
+  },
+  {
+    "path": "nethack-c/upstream/src/potion.c",
+    "ranges": [
+      [
+        812,
+        839
+      ]
+    ],
+    "scope": "complete invisibility effect"
+  },
+  {
+    "path": "nethack-c/upstream/dat/wizard1.lua",
+    "ranges": [
+      [
+        35,
+        59
+      ]
+    ],
+    "scope": "rectangle and sleeping Wizard producer"
+  },
+  {
+    "path": "nethack-c/upstream/src/monmove.c",
+    "ranges": [
+      [
+        326,
+        359
+      ],
+      [
+        693,
+        790
+      ]
+    ],
+    "scope": "complete disturb and immediate wait/sleep/tactics caller path"
+  },
+  {
+    "path": "js/wizard.js",
+    "base": "d2a94",
+    "ranges": [
+      [
+        319,
+        454
+      ]
+    ],
+    "scope": "complete changed owners and orphan stub"
+  },
+  {
+    "path": "js/dungeon.js",
+    "base": "d2a94",
+    "ranges": [
+      [
+        1973,
+        1996
+      ]
+    ],
+    "scope": "complete canonical helper"
+  },
+  {
+    "path": "js/potion.js",
+    "base": "d2a94",
+    "ranges": [
+      [
+        1566,
+        1595
+      ]
+    ],
+    "scope": "complete effect caller"
+  },
+  {
+    "path": "js/monmove.js",
+    "base": "d2a94",
+    "ranges": [
+      [
+        1335,
+        1435
+      ],
+      [
+        2519,
+        2551
+      ]
+    ],
+    "scope": "immediate caller path and complete disturb"
+  }
+]

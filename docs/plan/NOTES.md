@@ -11,6 +11,16 @@ Newest first within each section.
 
 ---
 
+## Tower aggravation needs both immediate and later observations
+
+wizard.js still used an always-false tower helper after dungeon.js had gained
+the real boundary function. C keeps aggravation on the hero's side of the
+tower rectangle. A cursed-invisibility quaff changed the Wizard's sleeping
+state without changing terminal output at the endpoint. One fixed wait exposed
+the later RNG difference. An uncursed Wizard can also wake naturally later
+while retaining its wait strategy. Keep immediate state checks and full native
+follow-ups separate; do not assert that the Wizard must remain asleep forever.
+
 ## Rogue summon retries use the initial default symbol
 
 C retries pick_nasty once on Rogue levels only when the initial monster's

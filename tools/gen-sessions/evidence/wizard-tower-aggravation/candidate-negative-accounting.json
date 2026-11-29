@@ -1,0 +1,69 @@
+[
+  {
+    "family": "original",
+    "summary": {
+      "cases": 3,
+      "producers": 3,
+      "passed": 35,
+      "total": 35,
+      "failures": [],
+      "nativeExecutions": 0,
+      "runtimeChanges": 0
+    },
+    "native": [
+      true,
+      true,
+      true
+    ],
+    "ordinaryNegativesExact": [
+      true,
+      true
+    ],
+    "nativeNegativesExact": [
+      true,
+      true
+    ],
+    "negative10HashesExact": true
+  },
+  {
+    "family": "followup",
+    "summary": {
+      "cases": 3,
+      "producers": 3,
+      "passed": 33,
+      "total": 35,
+      "failures": [
+        {
+          "index": 0,
+          "kind": "behavior",
+          "name": "cross-boundary Wizard stays asleep",
+          "pass": false,
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(finalTarget?.sleeping)\n"
+        },
+        {
+          "index": 1,
+          "kind": "behavior",
+          "name": "cross-boundary Wizard stays asleep",
+          "pass": false,
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(finalTarget?.sleeping)\n"
+        }
+      ],
+      "nativeExecutions": 0,
+      "runtimeChanges": 0
+    },
+    "native": [
+      true,
+      true,
+      true
+    ],
+    "ordinaryNegativesExact": [
+      true,
+      true
+    ],
+    "nativeNegativesExact": [
+      true,
+      true
+    ],
+    "negative10HashesExact": true
+  }
+]

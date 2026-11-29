@@ -1,0 +1,60 @@
+{
+  "baseRuntimeSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "composedRuntimeSHA256": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b",
+  "sourceRuntimeSHA256": "69a15b403fcfaf438c225695fa7e6c3999ad96fe98dafb4f62b38d636d80688e",
+  "towerPatchSHA256": "5f0d5ba34d19c61ef319e9442eba89ad2af76d6ec49c6be795f8154a69252967",
+  "forwardHunks": [
+    {
+      "path": "js/wizard.js",
+      "actualLine": 20,
+      "patchLine": 20,
+      "reverse": false,
+      "exactContext": true
+    },
+    {
+      "path": "js/wizard.js",
+      "actualLine": 338,
+      "patchLine": 338,
+      "reverse": false,
+      "exactContext": true
+    },
+    {
+      "path": "js/wizard.js",
+      "actualLine": 428,
+      "patchLine": 428,
+      "reverse": false,
+      "exactContext": true
+    }
+  ],
+  "reverseHunks": [
+    {
+      "path": "js/wizard.js",
+      "actualLine": 428,
+      "patchLine": 428,
+      "reverse": true,
+      "exactContext": true
+    },
+    {
+      "path": "js/wizard.js",
+      "actualLine": 338,
+      "patchLine": 338,
+      "reverse": true,
+      "exactContext": true
+    },
+    {
+      "path": "js/wizard.js",
+      "actualLine": 20,
+      "patchLine": 20,
+      "reverse": true,
+      "exactContext": true
+    }
+  ],
+  "reverseExact": true,
+  "bothPatchOrdersExact": true,
+  "independentRogueCodePreserved": true,
+  "onlyOwnerCopy": "js/wizard.js",
+  "resolvedLinks": 279,
+  "allOther279EqualBaseAnd350": true,
+  "originalFollowupProbeBytesUnchanged": true,
+  "launcherBytesUnchanged": true
+}

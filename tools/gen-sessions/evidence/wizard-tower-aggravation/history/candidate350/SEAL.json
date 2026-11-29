@@ -1,0 +1,14 @@
+{
+  "sealedUTC": "2026-11-29T05:55:19.759227+00:00",
+  "members": 350,
+  "manifestSHA256": "7a19090d31b2fe84b85d1cffdb3ccd6cb5b0852f1f2be26ea7b55db430287d2a",
+  "baselineRuntimeSHA256": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad",
+  "candidateRuntimeSHA256": "69a15b403fcfaf438c225695fa7e6c3999ad96fe98dafb4f62b38d636d80688e",
+  "changedRuntimePaths": [
+    "js/wizard.js"
+  ],
+  "original": "35/35 and native3/3",
+  "followup": "diagnostic33/35 and native3/3",
+  "oneCombinedBatch": true,
+  "negativeHashes": 20
+}

@@ -1,0 +1,10 @@
+{
+  "priorSealSHA256": "b73ff94499aa5650cd0ec0b3f0cb0f765426c41312dc682703a43f5cc3cf3a67",
+  "priorProbeSHA256": "333d9e03ec8bf9b5dd868d0e93aefa0787bab0f013db292f69f8f586fd835fce",
+  "correctedProbeSHA256": "295ede275cd2850101b7faa273b6a7fa743a5642aced1962972ef9ffb104d7c2",
+  "before": "'./js/monsters_data.js'",
+  "after": "'./js/monst_data.js'",
+  "onlyChange": true,
+  "identicalInputAndAssertions": true,
+  "previousGameplayExecutions": 0
+}

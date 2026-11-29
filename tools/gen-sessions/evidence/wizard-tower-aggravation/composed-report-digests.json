@@ -1,0 +1,50 @@
+{
+  "original/summary.json": {
+    "sha256": "9e927d5c73c9d1cf57f180c4298be6c54ce0c62bb990fe9641f6d566dbb97af6",
+    "bytes": 132
+  },
+  "original/negative-hashes.json": {
+    "sha256": "e2442e42a94989c36df24d4cc8902ece486243f2f2865210f7cc98bc9fb3fd76",
+    "bytes": 937
+  },
+  "original/case-0.json": {
+    "sha256": "1a8378acfd35889d558ce433e324bf7472c1bcc30667d8039bd0b8c524f61786",
+    "bytes": 62289
+  },
+  "original/case-1.json": {
+    "sha256": "f5d0d25fbb8334c47839d6f3de4fc6aa7c32f1a6c9145bccf26391a4773ad650",
+    "bytes": 62179
+  },
+  "original/case-2.json": {
+    "sha256": "46c88ed783ad6c13c05a5c65d80b02f66db05cdf9802025676c79d9fae27c49c",
+    "bytes": 11251
+  },
+  "original/native.json": {
+    "sha256": "fef26030600cd45c57d1ddf5dcdee7971a3ea9b1a765c4d651f8605731aab655",
+    "bytes": 7955
+  },
+  "followup/summary.json": {
+    "sha256": "29ec7cf84b9fe1b72b527d4a96fc7b7011d1b91da9a0f2f6fa6992ca99d5951d",
+    "bytes": 594
+  },
+  "followup/negative-hashes.json": {
+    "sha256": "c96028a8b8f619f72bc84d9a27c2c9198cece44ae65b5ebca6b175d2664990e3",
+    "bytes": 937
+  },
+  "followup/case-0.json": {
+    "sha256": "1622392ed7534d2f89ed0cdfe896d74e55c4961c731ecba7e05204929f716a03",
+    "bytes": 97981
+  },
+  "followup/case-1.json": {
+    "sha256": "a6380a901d5ad84f526afc6df59988f7ae1c5fcf2963230eecebc6c23e2700c1",
+    "bytes": 96449
+  },
+  "followup/case-2.json": {
+    "sha256": "4a0018e3213ac8f6ebdb16b711b49387591621bd61a6a2926ecb088aff9905a8",
+    "bytes": 16450
+  },
+  "followup/native.json": {
+    "sha256": "4ec859e52c7108c68be5c86be67fb39e0da5b25af32d3ccf84505b0836c8f5e2",
+    "bytes": 7982
+  }
+}

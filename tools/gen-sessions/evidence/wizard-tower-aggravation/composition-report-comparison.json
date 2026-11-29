@@ -1,0 +1,131 @@
+{
+  "reports": [
+    {
+      "path": "original/summary.json",
+      "sourceSHA256": "9e927d5c73c9d1cf57f180c4298be6c54ce0c62bb990fe9641f6d566dbb97af6",
+      "composedSHA256": "9e927d5c73c9d1cf57f180c4298be6c54ce0c62bb990fe9641f6d566dbb97af6",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "original/negative-hashes.json",
+      "sourceSHA256": "e2442e42a94989c36df24d4cc8902ece486243f2f2865210f7cc98bc9fb3fd76",
+      "composedSHA256": "e2442e42a94989c36df24d4cc8902ece486243f2f2865210f7cc98bc9fb3fd76",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "original/case-0.json",
+      "sourceSHA256": "1a8378acfd35889d558ce433e324bf7472c1bcc30667d8039bd0b8c524f61786",
+      "composedSHA256": "1a8378acfd35889d558ce433e324bf7472c1bcc30667d8039bd0b8c524f61786",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "original/case-1.json",
+      "sourceSHA256": "f5d0d25fbb8334c47839d6f3de4fc6aa7c32f1a6c9145bccf26391a4773ad650",
+      "composedSHA256": "f5d0d25fbb8334c47839d6f3de4fc6aa7c32f1a6c9145bccf26391a4773ad650",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "original/case-2.json",
+      "sourceSHA256": "46c88ed783ad6c13c05a5c65d80b02f66db05cdf9802025676c79d9fae27c49c",
+      "composedSHA256": "46c88ed783ad6c13c05a5c65d80b02f66db05cdf9802025676c79d9fae27c49c",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "original-native.json",
+      "sourceSHA256": "9549b6115b9f2aa1c8f7a6591cdd760f028709c84e1e09958a174f52ba126909",
+      "composedSHA256": "fef26030600cd45c57d1ddf5dcdee7971a3ea9b1a765c4d651f8605731aab655",
+      "bytesEqual": false,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [
+        {
+          "path": "/runtimeSHA256",
+          "before": "69a15b403fcfaf438c225695fa7e6c3999ad96fe98dafb4f62b38d636d80688e",
+          "after": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b"
+        }
+      ],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "followup/summary.json",
+      "sourceSHA256": "29ec7cf84b9fe1b72b527d4a96fc7b7011d1b91da9a0f2f6fa6992ca99d5951d",
+      "composedSHA256": "29ec7cf84b9fe1b72b527d4a96fc7b7011d1b91da9a0f2f6fa6992ca99d5951d",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "followup/negative-hashes.json",
+      "sourceSHA256": "c96028a8b8f619f72bc84d9a27c2c9198cece44ae65b5ebca6b175d2664990e3",
+      "composedSHA256": "c96028a8b8f619f72bc84d9a27c2c9198cece44ae65b5ebca6b175d2664990e3",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "followup/case-0.json",
+      "sourceSHA256": "1622392ed7534d2f89ed0cdfe896d74e55c4961c731ecba7e05204929f716a03",
+      "composedSHA256": "1622392ed7534d2f89ed0cdfe896d74e55c4961c731ecba7e05204929f716a03",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "followup/case-1.json",
+      "sourceSHA256": "a6380a901d5ad84f526afc6df59988f7ae1c5fcf2963230eecebc6c23e2700c1",
+      "composedSHA256": "a6380a901d5ad84f526afc6df59988f7ae1c5fcf2963230eecebc6c23e2700c1",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "followup/case-2.json",
+      "sourceSHA256": "4a0018e3213ac8f6ebdb16b711b49387591621bd61a6a2926ecb088aff9905a8",
+      "composedSHA256": "4a0018e3213ac8f6ebdb16b711b49387591621bd61a6a2926ecb088aff9905a8",
+      "bytesEqual": true,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [],
+      "sourceSiteDifferences": 0
+    },
+    {
+      "path": "followup-native.json",
+      "sourceSHA256": "58ed17c9131c62b6bf09a4b39f3b01ba9071ad7aa04e6bb76282ae9f5747adec",
+      "composedSHA256": "4ec859e52c7108c68be5c86be67fb39e0da5b25af32d3ccf84505b0836c8f5e2",
+      "bytesEqual": false,
+      "matchesPrelockedExpectation": true,
+      "actualDifferences": [
+        {
+          "path": "/runtimeSHA256",
+          "before": "69a15b403fcfaf438c225695fa7e6c3999ad96fe98dafb4f62b38d636d80688e",
+          "after": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b"
+        }
+      ],
+      "sourceSiteDifferences": 0
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "wholeByteIdentical": 10,
+  "nativeFullResultRowsIdentical": true,
+  "sourceSiteNormalizations": 0,
+  "actualReportsRewritten": false,
+  "gameplayRuns": 0
+}

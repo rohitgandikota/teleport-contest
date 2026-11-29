@@ -1,11 +1,34 @@
 # STATUS — live handoff board
 
-## Rogue selection verified for publication
+## Tower boundary checkpoint ready for publication
 
-Published main is3bc44fddfb9d1bbaa1a05fbee66215346716efc4. All1254 tested
+Published main is552b0b1dafd29a451e7047fe8b8b1dfb0eb553d1. All1255 tested
 files match its Git tree; publication receipt SHA
-2df8e1f64c5bd4aded8880f53a4d6100e93084554cd38921acba292e73eeaa98.
-Main now has the unpublished one-file Rogue retry fix, runtime
+d06977f2377b9c510c4f606786c64857ccf69c3761a4da19c08264b3aee67a6a.
+Main now has the unpublished one-file tower boundary fix, runtime
+ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b.
+Composition352 is sealed7031f1583c0164034f565f95f38a4a058690d7aa608bb65b3f13a0c1b8655eaa.
+Immediate35/35 and both native families3/3 pass; followup33/35 remains a
+diagnostic. All20 negative hashes and both complete controls in each family
+are fixed. Only two native-report runtime hash fields differ after composition;
+ten other reports are byte-identical. Five retained gates and46 strict workers
+pass, including the current-source Rogue gate. Source audit is empty.
+Full966 passed966/966 on NFS at artifacts/2026-11-22/wizard-tower-aggravation-full966-js-checkpoint01,
+PID4079009, twoCPU, default45s/no retries,1257 files, all-files SHA
+58e739f5922809bb62f755cb4cea181b485d55049ad5436a8eb0d7ecc5ad3b96.
+Totals:986844 screens/cursors,21267262 calls,34141 frames. Verification SHA
+b1e4376e7b9f7321e0b51749af81f31bfc6211d70473e99314d0fb15dfe98d27.
+An initial launcher metadata failure stopped before upload/gameplay and is
+preserved separately. Promotion99 is sealed
+cae6182726a04cccc64258ed0f192da9259514503bf8fa781101089bf124cc55.
+All75 payloads installed, registry4847 to4853, coverage111 unchanged. The fresh
+installed23/23 gate,35/35 immediate assertions andnative6/6 reproduce the
+promotion report byte for byte, SHA
+38dd1df182afee4229518819d6883c3453d59aa3eec081399c567b267a8962e6.
+All12 report digests and20 negative hashes remain exact. Commit and push83
+reviewed paths, then verify all1257 tested Git blobs against origin/main.
+
+The published Rogue fix uses runtime
 0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf.
 Composition337 sealdc1a5c4fac8b59c27325bbcd5b53e783af2805f9c26395960878c69b013f7305
 passes127/127 andnative3/3. Exact ordinary row differences from candidate322
@@ -23,7 +46,7 @@ eb3ce6080bd3e02751539e593baa257523945a27354df68f5c1306569d376470.
 Actual source sites derive from current owner text; every trace-line metadata
 difference is explicit. Source audit is empty. Parent proof SHA
 0b96e6efe17c8b1f7ac20393bca45cb3cb495934277b828a605cefda03c2ec72.
-Commit and push the46 staged paths after reviewing their hashes.
+All46 paths were committed and pushed in552b0b1d.
 
 The published four-file Wizard composition uses runtime
 d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad.
@@ -115,6 +138,18 @@ has1592 keys1597 boundaries13283 calls50 frames. Native baseline is3/5:
 case1 differs at screen249; case2 retains a separate animation discrepancy.
 All five original JS hashes are reproduced. Leibniz owns the minimal nearby
 and closeup candidate, preserving all inputs and the separate negative failure.
+
+The separate flash-visibility candidate297 is sealed
+221ea6fc3c85f7ab69c88447171a43a8a7a78f5549dffae043905cb400672075.
+It changes only zap.js: DISP_BEAM drawing/restoration/flush require cansee,
+while animation delay remains unconditional. Native exact cases improve3/5
+to4/5, with all16 case2 frames exact. Case1 still differs at XP boundary249;
+all nine earlier frames and all18 frame cursors match. Every ordinary screen,
+cursor and RNG stream is unchanged, and whole native controls0/3/4 are exact.
+Case2 remains a zero-XP control but is an animation positive for this defect.
+Do not claim its old frame hash is unchanged. A preparation directory error
+and a later read-only cursor-count accounting correction are preserved with
+zero gameplay reruns. Parent must combine this with the closeup candidate.
 
 ## Hat tipping regression; burden confirmed; Wizard prerequisites
 

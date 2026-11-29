@@ -1,0 +1,6 @@
+{
+  "manifestSHA256": "65b7ecc60cd1ab8901b7cae08a54c9f108e086ed9e0779bcf856d41542fd7069",
+  "members": 14,
+  "failure": "wrong constant-table import path before gameplay",
+  "gameplayExecutions": 0
+}

@@ -1,0 +1,272 @@
+{
+  "snapshots": [
+    {
+      "family": "original",
+      "case": 0,
+      "hero": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "before": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "baselineAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ],
+      "candidateAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "nativeExact": true,
+      "CInternalFieldsDirectlyRecorded": false
+    },
+    {
+      "family": "original",
+      "case": 1,
+      "hero": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "before": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "baselineAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "candidateAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "nativeExact": true,
+      "CInternalFieldsDirectlyRecorded": false
+    },
+    {
+      "family": "followup",
+      "case": 0,
+      "hero": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "before": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "baselineAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            11
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ],
+      "candidateAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "nativeExact": true,
+      "CInternalFieldsDirectlyRecorded": false
+    },
+    {
+      "family": "followup",
+      "case": 1,
+      "hero": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "before": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "baselineAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "candidateAfter": [
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        }
+      ],
+      "nativeExact": true,
+      "CInternalFieldsDirectlyRecorded": false
+    }
+  ],
+  "sourceConclusion": "Canonical opposite-side guard preserves the Wizard wait/sleep fields at the original boundary. The later wait can end with sleeping false while wait strategy stays set. Native outputs of both families are exact.",
+  "noNewObservationsOrReplay": true,
+  "followupSleepAssertionsRetainedAsDiagnostic": true,
+  "noCStateIdentityClaim": true
+}

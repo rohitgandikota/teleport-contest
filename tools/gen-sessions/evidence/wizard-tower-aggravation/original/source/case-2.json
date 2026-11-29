@@ -1,0 +1,621 @@
+{
+  "index": 2,
+  "name": "ordinary-cursed",
+  "producer": true,
+  "hashes": {
+    "screens": "482e7b612f0b84dc357c80b745b345967e02c34add04b0c2d9e5dc2d10c467d4",
+    "cursors": "67ce0e5137c2aa00e62087a3f2550b82c380bd1829c704eb8f26f6e72a39f089",
+    "calls": "c881754442257c46790ac83365c788dd7ecd08f409d70472b3e50868aaccd028",
+    "slices": "d517dabd8576a6311eaddd23331bab137e2cd5881b33b7e2bf6bc92d53da0715",
+    "frames": "6ebaa05e83879cdab661dfc02e802b1708c8aaa63ce8aa180024b67c7c225e3b"
+  },
+  "checks": [
+    {
+      "kind": "producer",
+      "name": "all input boundaries",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "ordered random calls",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "actual selected potion and curse",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "potion consumed and invisibility gained",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "actual cursed aggravation message",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "healthy action and elapsed turn",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "live sleeping target before quaff",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "ordinary dungeon and peaceful kitten",
+      "pass": true
+    },
+    {
+      "kind": "behavior",
+      "name": "same-side kitten wakes",
+      "pass": true
+    },
+    {
+      "kind": "neutrality",
+      "name": "passive observer",
+      "pass": true
+    },
+    {
+      "kind": "neutrality",
+      "name": "pending input",
+      "pass": true
+    }
+  ],
+  "before": {
+    "step": 66,
+    "turn": 1,
+    "xy": [
+      6,
+      6
+    ],
+    "level": [
+      0,
+      1
+    ],
+    "wizardLevel": {
+      "dnum": 1,
+      "dlevel": 16
+    },
+    "rectangle": {},
+    "mortality": 0,
+    "hinvis": 0,
+    "inventory": [
+      {
+        "id": 40,
+        "type": 305,
+        "letter": "a",
+        "cursed": true
+      }
+    ],
+    "monsters": [
+      {
+        "id": 38,
+        "species": 32,
+        "xy": [
+          6,
+          5
+        ],
+        "sleeping": true,
+        "peaceful": true,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 21,
+        "species": 158,
+        "xy": [
+          59,
+          6
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 18,
+        "species": 116,
+        "xy": [
+          43,
+          8
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      }
+    ]
+  },
+  "after": {
+    "step": 72,
+    "turn": 2,
+    "xy": [
+      6,
+      6
+    ],
+    "level": [
+      0,
+      1
+    ],
+    "wizardLevel": {
+      "dnum": 1,
+      "dlevel": 16
+    },
+    "rectangle": {},
+    "mortality": 0,
+    "hinvis": 610,
+    "inventory": [],
+    "monsters": [
+      {
+        "id": 38,
+        "species": 32,
+        "xy": [
+          6,
+          5
+        ],
+        "sleeping": false,
+        "peaceful": true,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 21,
+        "species": 158,
+        "xy": [
+          59,
+          6
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 18,
+        "species": 116,
+        "xy": [
+          43,
+          8
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      }
+    ]
+  },
+  "states": [
+    {
+      "step": 66,
+      "turn": 1,
+      "xy": [
+        6,
+        6
+      ],
+      "level": [
+        0,
+        1
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {},
+      "mortality": 0,
+      "hinvis": 0,
+      "inventory": [
+        {
+          "id": 40,
+          "type": 305,
+          "letter": "a",
+          "cursed": true
+        }
+      ],
+      "monsters": [
+        {
+          "id": 38,
+          "species": 32,
+          "xy": [
+            6,
+            5
+          ],
+          "sleeping": true,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 21,
+          "species": 158,
+          "xy": [
+            59,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 18,
+          "species": 116,
+          "xy": [
+            43,
+            8
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 67,
+      "turn": 1,
+      "xy": [
+        6,
+        6
+      ],
+      "level": [
+        0,
+        1
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {},
+      "mortality": 0,
+      "hinvis": 0,
+      "inventory": [
+        {
+          "id": 40,
+          "type": 305,
+          "letter": "a",
+          "cursed": true
+        }
+      ],
+      "monsters": [
+        {
+          "id": 38,
+          "species": 32,
+          "xy": [
+            6,
+            5
+          ],
+          "sleeping": true,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 21,
+          "species": 158,
+          "xy": [
+            59,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 18,
+          "species": 116,
+          "xy": [
+            43,
+            8
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 68,
+      "turn": 1,
+      "xy": [
+        6,
+        6
+      ],
+      "level": [
+        0,
+        1
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {},
+      "mortality": 0,
+      "hinvis": 611,
+      "inventory": [
+        {
+          "id": 40,
+          "type": 305,
+          "letter": "a",
+          "cursed": true
+        }
+      ],
+      "monsters": [
+        {
+          "id": 38,
+          "species": 32,
+          "xy": [
+            6,
+            5
+          ],
+          "sleeping": true,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 21,
+          "species": 158,
+          "xy": [
+            59,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 18,
+          "species": 116,
+          "xy": [
+            43,
+            8
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 69,
+      "turn": 2,
+      "xy": [
+        6,
+        6
+      ],
+      "level": [
+        0,
+        1
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {},
+      "mortality": 0,
+      "hinvis": 610,
+      "inventory": [],
+      "monsters": [
+        {
+          "id": 38,
+          "species": 32,
+          "xy": [
+            6,
+            5
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 21,
+          "species": 158,
+          "xy": [
+            59,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 18,
+          "species": 116,
+          "xy": [
+            43,
+            8
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 70,
+      "turn": 2,
+      "xy": [
+        6,
+        6
+      ],
+      "level": [
+        0,
+        1
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {},
+      "mortality": 0,
+      "hinvis": 610,
+      "inventory": [],
+      "monsters": [
+        {
+          "id": 38,
+          "species": 32,
+          "xy": [
+            6,
+            5
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 21,
+          "species": 158,
+          "xy": [
+            59,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 18,
+          "species": 116,
+          "xy": [
+            43,
+            8
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 71,
+      "turn": 2,
+      "xy": [
+        6,
+        6
+      ],
+      "level": [
+        0,
+        1
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {},
+      "mortality": 0,
+      "hinvis": 610,
+      "inventory": [],
+      "monsters": [
+        {
+          "id": 38,
+          "species": 32,
+          "xy": [
+            6,
+            5
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 21,
+          "species": 158,
+          "xy": [
+            59,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 18,
+          "species": 116,
+          "xy": [
+            43,
+            8
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 72,
+      "turn": 2,
+      "xy": [
+        6,
+        6
+      ],
+      "level": [
+        0,
+        1
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {},
+      "mortality": 0,
+      "hinvis": 610,
+      "inventory": [],
+      "monsters": [
+        {
+          "id": 38,
+          "species": 32,
+          "xy": [
+            6,
+            5
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 21,
+          "species": 158,
+          "xy": [
+            59,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 18,
+          "species": 116,
+          "xy": [
+            43,
+            8
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    }
+  ]
+}

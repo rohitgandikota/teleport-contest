@@ -1,0 +1,10 @@
+{
+  "phase": "before pre-edit lock and any runtime copies",
+  "gameplayRuns": 0,
+  "runtimeFilesCreated": 0,
+  "failedScriptSHA256": "5d2854536cdd40551430369c407fcbcdd53a53a0689bd2b195d2009991eac8ae",
+  "exception": "IsADirectoryError",
+  "path": "pick-nasty-rogue-parent-composed/baseline",
+  "cause": "Rogue manifest stores directory-link entries alongside file entries. The initial metadata validator attempted to read one as a file.",
+  "correction": "Validate directory-link target and directory type explicitly; preserve byte/hash checks for every file."
+}

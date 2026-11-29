@@ -1,0 +1,86 @@
+{
+  "children": [
+    {
+      "name": "original-probe",
+      "command": [
+        "node",
+        "--preserve-symlinks",
+        "--preserve-symlinks-main",
+        "--max-old-space-size=512",
+        "--import",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/preflight.mjs",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/original/probe.mjs"
+      ],
+      "seconds": 1.013,
+      "exit": 0,
+      "timedOut": false,
+      "logSHA256": "a4a0cf0e5b4886cc1bcb73e48e3d3c207218da1d3aaeaa0f32a5b2c9b0cbd31d",
+      "stderrBytes": 0
+    },
+    {
+      "name": "followup-probe",
+      "command": [
+        "node",
+        "--preserve-symlinks",
+        "--preserve-symlinks-main",
+        "--max-old-space-size=512",
+        "--import",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/preflight.mjs",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/followup/probe.mjs"
+      ],
+      "seconds": 1.02,
+      "exit": 1,
+      "timedOut": false,
+      "logSHA256": "406387fb5fdf95ea9c6615535a7a57ea703e33ece052edfe21a22ca02a769985",
+      "stderrBytes": 0
+    },
+    {
+      "name": "original-native",
+      "command": [
+        "node",
+        "--preserve-symlinks",
+        "--preserve-symlinks-main",
+        "--max-old-space-size=512",
+        "--import",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/preflight.mjs",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-native-batch.mjs",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/original-native.json",
+        "candidate"
+      ],
+      "seconds": 0.791,
+      "exit": 0,
+      "timedOut": false,
+      "logSHA256": "af0ecec964b2815c5c217dcd41c7e2cf571e1f39ee419989b79df0a70dedea7c",
+      "stderrBytes": 0
+    },
+    {
+      "name": "followup-native",
+      "command": [
+        "node",
+        "--preserve-symlinks",
+        "--preserve-symlinks-main",
+        "--max-old-space-size=512",
+        "--import",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/preflight.mjs",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-followup-native-batch.mjs",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-tower-aggravation-candidate/followup-native.json",
+        "candidate"
+      ],
+      "seconds": 0.818,
+      "exit": 0,
+      "timedOut": false,
+      "logSHA256": "19191498d263f7b92f9b9b58b3332867efb26f26cf2da1bf5ab49e2d8952f28f",
+      "stderrBytes": 0
+    }
+  ],
+  "seconds": 3.642,
+  "totalWallSeconds": 55,
+  "heapMiB": 512,
+  "nativeExecutions": 0,
+  "sequential": true,
+  "probeReplays": 18,
+  "nativeComparisonReplays": 6,
+  "allFourCommandsCompleted": true
+}

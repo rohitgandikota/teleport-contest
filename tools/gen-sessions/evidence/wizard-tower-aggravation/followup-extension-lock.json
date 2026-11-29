@@ -1,0 +1,14 @@
+{
+  "beforeGameplay": true,
+  "originalSourceSealSHA256": "d97c467e4c79c7d4a8d62b1d07f63f2404fa1dfbc016f4f3f6dbabfa655d759b",
+  "originalCNativeSHA256": "4c0994df615b76b981279555395febe6699d6439f81d4488d167210c86903226",
+  "originalNativeBaselineSHA256": "6dbc2e3d64f0a692a39c50711b7dc78039a2cb5841fa23e707a1be967afa5088",
+  "originalNativeExact": [
+    true,
+    true,
+    true
+  ],
+  "reason": "Original output ends before sleeping-state difference affects native streams; fixed next turn exercises the next monster phase.",
+  "suffix": ".  \u001b\u001b",
+  "unchangedAssertionBodyAndObserver": true
+}

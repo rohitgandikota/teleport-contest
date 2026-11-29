@@ -1,0 +1,27 @@
+{
+  "singleAddedAction": ".",
+  "padding": "  \u001b\u001b",
+  "observations": [
+    {
+      "case": 0,
+      "immediateTurn": 4,
+      "followupTurn": 6,
+      "additionalWorldTurns": 2
+    },
+    {
+      "case": 1,
+      "immediateTurn": 4,
+      "followupTurn": 6,
+      "additionalWorldTurns": 2
+    },
+    {
+      "case": 2,
+      "immediateTurn": 2,
+      "followupTurn": 3,
+      "additionalWorldTurns": 1
+    }
+  ],
+  "towerCasesAreXorn": true,
+  "noOneWorldTurnClaim": true,
+  "statement": "The added wait is one action. The two xorn tower cases consume two world turns; the ordinary dungeon control consumes one."
+}

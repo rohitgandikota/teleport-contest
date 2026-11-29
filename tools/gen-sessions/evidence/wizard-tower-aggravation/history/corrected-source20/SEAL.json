@@ -1,0 +1,9 @@
+{
+  "manifestSHA256": "5fb5ab6d1476b8d4cd019f7cad681f99109fb2677e65aecb13786beb63d438ed",
+  "members": 20,
+  "checks": "34/35",
+  "producers": 3,
+  "neutrality": 6,
+  "expectedFailure": "cross-boundary Wizard stays asleep",
+  "nativeExecutions": 0
+}

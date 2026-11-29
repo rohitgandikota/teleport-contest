@@ -1,0 +1,236 @@
+{
+  "mode": "baseline",
+  "runtimeSHA256": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad",
+  "exact": [
+    true,
+    true,
+    true
+  ],
+  "results": [
+    {
+      "segment": 0,
+      "name": "outside-tower-cursed",
+      "boundaries": {
+        "expected": 118,
+        "actual": 118
+      },
+      "frozenScreens": 118,
+      "fullStyleScreens": 118,
+      "matchingStyleCells": 226560,
+      "totalCells": 226560,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 118,
+        "actual": 118,
+        "matched": 118,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 8810,
+        "rawActual": 8810,
+        "discardedEntries": 0,
+        "expected": 8810,
+        "actual": 8810,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 118,
+        "actual": 118,
+        "matched": 118,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 118,
+        "actualSlices": 118,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "4a757562f8adbe7214925f9328cfc6d1a5f674fe9f1ef4222d0fe828021d5149",
+          "cursors": "bfa83b8ba5c945b7be513561dc049a6ef529b7aad1acb9406a9619c5dd9c751b",
+          "calls": "4b83815562fb2b3cdb7de0b0cc62b1cd63c37bacda97d662d53f37c6c78c40f5",
+          "slices": "e94550c7843f0dc38cacd37a90b9f92dc723e9c7a4d885b218c22661bf153c9d",
+          "frames": "f5d71f4bea36a1c582fdbeb84bba7f0acc04e03fc1eedaae56817f8a7e389807"
+        },
+        "js": {
+          "screens": "e4748cc68111d6178af3b0c350b240303b9abee0c60d78aa759d3a20b393f411",
+          "cursors": "bfa83b8ba5c945b7be513561dc049a6ef529b7aad1acb9406a9619c5dd9c751b",
+          "calls": "e073ef0538a2e0a454aec890401da7cf059fbfe501f000bc01360508b9bf403d",
+          "slices": "d62e85689e5ec0cdc330aec7c4e09a2accbd063fa0ad6c4168af25071855622c",
+          "frames": "f5d71f4bea36a1c582fdbeb84bba7f0acc04e03fc1eedaae56817f8a7e389807"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "e073ef0538a2e0a454aec890401da7cf059fbfe501f000bc01360508b9bf403d",
+          "slices": "d62e85689e5ec0cdc330aec7c4e09a2accbd063fa0ad6c4168af25071855622c"
+        },
+        "js": {
+          "calls": "e073ef0538a2e0a454aec890401da7cf059fbfe501f000bc01360508b9bf403d",
+          "slices": "d62e85689e5ec0cdc330aec7c4e09a2accbd063fa0ad6c4168af25071855622c"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    },
+    {
+      "segment": 1,
+      "name": "outside-tower-uncursed",
+      "boundaries": {
+        "expected": 120,
+        "actual": 120
+      },
+      "frozenScreens": 120,
+      "fullStyleScreens": 120,
+      "matchingStyleCells": 230400,
+      "totalCells": 230400,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 120,
+        "actual": 120,
+        "matched": 120,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 8810,
+        "rawActual": 8810,
+        "discardedEntries": 0,
+        "expected": 8810,
+        "actual": 8810,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 120,
+        "actual": 120,
+        "matched": 120,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 120,
+        "actualSlices": 120,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "e2e5daf7d01b3c4768105ae6bb762d9f045f65ec03a3cf673e9fe596bcaf1d1e",
+          "cursors": "59550c2f1c16ce7af0b2c216d0e0b615c360602977012e825e62196f7fe0d0bd",
+          "calls": "aba0b335771c6c1ba6a0ce03bb7aff22279aee25325c8da0bb250f454cad7c60",
+          "slices": "c0cffc76c465f06bcd88c051ebc4eff9973cc0cfc8e8221a129686171f8729ab",
+          "frames": "850e3e8c25e8114ac032a847360152f4cc81c853b257844e745f76ab251f61cc"
+        },
+        "js": {
+          "screens": "0698cda5cf370abd3b1c979a120efaa2cae5247847da4fe635b583ca837118b5",
+          "cursors": "59550c2f1c16ce7af0b2c216d0e0b615c360602977012e825e62196f7fe0d0bd",
+          "calls": "882a123b82246b7b6d6e2a1190b985fa9143a0eb6a81882f723e373d76cff9e5",
+          "slices": "8dc372b754155d42e1f4dc237d59ca00164a58cf449a5db6ed83d0a4c75c8222",
+          "frames": "850e3e8c25e8114ac032a847360152f4cc81c853b257844e745f76ab251f61cc"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "882a123b82246b7b6d6e2a1190b985fa9143a0eb6a81882f723e373d76cff9e5",
+          "slices": "8dc372b754155d42e1f4dc237d59ca00164a58cf449a5db6ed83d0a4c75c8222"
+        },
+        "js": {
+          "calls": "882a123b82246b7b6d6e2a1190b985fa9143a0eb6a81882f723e373d76cff9e5",
+          "slices": "8dc372b754155d42e1f4dc237d59ca00164a58cf449a5db6ed83d0a4c75c8222"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    },
+    {
+      "segment": 2,
+      "name": "ordinary-cursed",
+      "boundaries": {
+        "expected": 73,
+        "actual": 73
+      },
+      "frozenScreens": 73,
+      "fullStyleScreens": 73,
+      "matchingStyleCells": 140160,
+      "totalCells": 140160,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 73,
+        "actual": 73,
+        "matched": 73,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 2642,
+        "rawActual": 2642,
+        "discardedEntries": 0,
+        "expected": 2642,
+        "actual": 2642,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 73,
+        "actual": 73,
+        "matched": 73,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 73,
+        "actualSlices": 73,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "a82ee3d568c6b2ce1696836262522c802aaa699cab74c0fae6eab5924645af4c",
+          "cursors": "67ce0e5137c2aa00e62087a3f2550b82c380bd1829c704eb8f26f6e72a39f089",
+          "calls": "31d72d16f39f622152eff9e9ede7e5d2db67339ff1574a69f1430e53b5f643fe",
+          "slices": "0d80bfaa7c124d1655652d918f308f1e6378a483bcbb261227b30eb20bfd5cd8",
+          "frames": "6ebaa05e83879cdab661dfc02e802b1708c8aaa63ce8aa180024b67c7c225e3b"
+        },
+        "js": {
+          "screens": "482e7b612f0b84dc357c80b745b345967e02c34add04b0c2d9e5dc2d10c467d4",
+          "cursors": "67ce0e5137c2aa00e62087a3f2550b82c380bd1829c704eb8f26f6e72a39f089",
+          "calls": "c881754442257c46790ac83365c788dd7ecd08f409d70472b3e50868aaccd028",
+          "slices": "d517dabd8576a6311eaddd23331bab137e2cd5881b33b7e2bf6bc92d53da0715",
+          "frames": "6ebaa05e83879cdab661dfc02e802b1708c8aaa63ce8aa180024b67c7c225e3b"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "c881754442257c46790ac83365c788dd7ecd08f409d70472b3e50868aaccd028",
+          "slices": "d517dabd8576a6311eaddd23331bab137e2cd5881b33b7e2bf6bc92d53da0715"
+        },
+        "js": {
+          "calls": "c881754442257c46790ac83365c788dd7ecd08f409d70472b3e50868aaccd028",
+          "slices": "d517dabd8576a6311eaddd23331bab137e2cd5881b33b7e2bf6bc92d53da0715"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    }
+  ]
+}

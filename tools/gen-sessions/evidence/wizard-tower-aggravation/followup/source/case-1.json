@@ -1,0 +1,4995 @@
+{
+  "index": 1,
+  "name": "outside-tower-uncursed-one-wait",
+  "producer": true,
+  "hashes": {
+    "screens": "6b98cbd5fe4f2177b8c43a9a082b2ba9355be53bb632cd7f42c535d6fca965da",
+    "cursors": "54625dd1d63a977524be937db38d0a138391ab49fa0033062487fbec4d1826a8",
+    "calls": "b9981d4e96611f50eb0fd17b55e84e3f5d4ae666bf04dfecba0a0aeaf29d1f52",
+    "slices": "7f47790aabdc71a0385b693b98aec6e0bc2fda4efcc880f8f538f890d0f40793",
+    "frames": "cc9d468891b6a599b18a5cc1c2e19f4d08a5c772d4de4b7c06a2734e6772d2df"
+  },
+  "checks": [
+    {
+      "kind": "producer",
+      "name": "all input boundaries",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "ordered random calls",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "actual selected potion and curse",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "potion consumed and invisibility gained",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "actual cursed aggravation message",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "healthy action and elapsed turn",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "live sleeping target before quaff",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "actual top tower level",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "hero outside and Wizard inside rectangle",
+      "pass": true
+    },
+    {
+      "kind": "behavior",
+      "name": "cross-boundary Wizard stays asleep",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(finalTarget?.sleeping)\n"
+    },
+    {
+      "kind": "neutrality",
+      "name": "passive observer",
+      "pass": true
+    },
+    {
+      "kind": "neutrality",
+      "name": "pending input",
+      "pass": true
+    }
+  ],
+  "before": {
+    "step": 113,
+    "turn": 3,
+    "xy": [
+      9,
+      15
+    ],
+    "level": [
+      1,
+      16
+    ],
+    "wizardLevel": {
+      "dnum": 1,
+      "dlevel": 16
+    },
+    "rectangle": {
+      "lx": 1,
+      "ly": 0,
+      "hx": 79,
+      "hy": 20,
+      "nlx": 25,
+      "nly": 5,
+      "nhx": 52,
+      "nhy": 17
+    },
+    "mortality": 0,
+    "hinvis": 0,
+    "inventory": [
+      {
+        "id": 38,
+        "type": 211,
+        "letter": "a",
+        "cursed": false
+      },
+      {
+        "id": 314,
+        "type": 305,
+        "letter": "b",
+        "cursed": false
+      }
+    ],
+    "monsters": [
+      {
+        "id": 299,
+        "species": 298,
+        "xy": [
+          35,
+          16
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 294,
+        "species": 300,
+        "xy": [
+          27,
+          10
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 292,
+        "species": 294,
+        "xy": [
+          51,
+          6
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 289,
+        "species": 297,
+        "xy": [
+          47,
+          16
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 283,
+        "species": 170,
+        "xy": [
+          43,
+          16
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 281,
+        "species": 151,
+        "xy": [
+          49,
+          6
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 280,
+        "species": 317,
+        "xy": [
+          44,
+          13
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 278,
+        "species": 317,
+        "xy": [
+          40,
+          7
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 277,
+        "species": 319,
+        "xy": [
+          42,
+          13
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 276,
+        "species": 321,
+        "xy": [
+          40,
+          13
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 274,
+        "species": 319,
+        "xy": [
+          44,
+          11
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 272,
+        "species": 321,
+        "xy": [
+          44,
+          9
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 271,
+        "species": 319,
+        "xy": [
+          38,
+          11
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 269,
+        "species": 321,
+        "xy": [
+          38,
+          9
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 267,
+        "species": 319,
+        "xy": [
+          42,
+          7
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 265,
+        "species": 321,
+        "xy": [
+          39,
+          7
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 261,
+        "species": 129,
+        "xy": [
+          42,
+          10
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 260,
+        "species": 26,
+        "xy": [
+          40,
+          10
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 258,
+        "species": 285,
+        "xy": [
+          41,
+          10
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": -1610612736,
+        "mcanmove": true
+      },
+      {
+        "id": 247,
+        "species": 255,
+        "xy": [
+          59,
+          19
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 245,
+        "species": 25,
+        "xy": [
+          65,
+          15
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 243,
+        "species": 10,
+        "xy": [
+          71,
+          19
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 241,
+        "species": 20,
+        "xy": [
+          25,
+          19
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 239,
+        "species": 4,
+        "xy": [
+          23,
+          3
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 238,
+        "species": 225,
+        "xy": [
+          69,
+          19
+        ],
+        "sleeping": false,
+        "peaceful": true,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 236,
+        "species": 177,
+        "xy": [
+          5,
+          13
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      }
+    ]
+  },
+  "after": {
+    "step": 124,
+    "turn": 6,
+    "xy": [
+      9,
+      15
+    ],
+    "level": [
+      1,
+      16
+    ],
+    "wizardLevel": {
+      "dnum": 1,
+      "dlevel": 16
+    },
+    "rectangle": {
+      "lx": 1,
+      "ly": 0,
+      "hx": 79,
+      "hy": 20,
+      "nlx": 25,
+      "nly": 5,
+      "nhx": 52,
+      "nhy": 17
+    },
+    "mortality": 0,
+    "hinvis": 481,
+    "inventory": [
+      {
+        "id": 38,
+        "type": 211,
+        "letter": "a",
+        "cursed": false
+      }
+    ],
+    "monsters": [
+      {
+        "id": 299,
+        "species": 298,
+        "xy": [
+          35,
+          16
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 294,
+        "species": 300,
+        "xy": [
+          27,
+          10
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 292,
+        "species": 294,
+        "xy": [
+          51,
+          6
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 289,
+        "species": 297,
+        "xy": [
+          47,
+          16
+        ],
+        "sleeping": true,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 283,
+        "species": 170,
+        "xy": [
+          42,
+          16
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 281,
+        "species": 151,
+        "xy": [
+          48,
+          7
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 280,
+        "species": 317,
+        "xy": [
+          43,
+          13
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 278,
+        "species": 317,
+        "xy": [
+          38,
+          7
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 277,
+        "species": 319,
+        "xy": [
+          41,
+          13
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 276,
+        "species": 321,
+        "xy": [
+          40,
+          13
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 274,
+        "species": 319,
+        "xy": [
+          43,
+          12
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 272,
+        "species": 321,
+        "xy": [
+          44,
+          9
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 271,
+        "species": 319,
+        "xy": [
+          38,
+          12
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 269,
+        "species": 321,
+        "xy": [
+          38,
+          9
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 267,
+        "species": 319,
+        "xy": [
+          41,
+          7
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 265,
+        "species": 321,
+        "xy": [
+          39,
+          7
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 261,
+        "species": 129,
+        "xy": [
+          42,
+          10
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 260,
+        "species": 26,
+        "xy": [
+          41,
+          9
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 258,
+        "species": 285,
+        "xy": [
+          41,
+          10
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": -1610612736,
+        "mcanmove": true
+      },
+      {
+        "id": 247,
+        "species": 255,
+        "xy": [
+          58,
+          17
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 245,
+        "species": 25,
+        "xy": [
+          65,
+          17
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 243,
+        "species": 10,
+        "xy": [
+          70,
+          19
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 241,
+        "species": 20,
+        "xy": [
+          23,
+          18
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 239,
+        "species": 4,
+        "xy": [
+          22,
+          3
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 238,
+        "species": 225,
+        "xy": [
+          69,
+          19
+        ],
+        "sleeping": false,
+        "peaceful": true,
+        "strategy": 0,
+        "mcanmove": true
+      },
+      {
+        "id": 236,
+        "species": 177,
+        "xy": [
+          7,
+          13
+        ],
+        "sleeping": false,
+        "peaceful": false,
+        "strategy": 0,
+        "mcanmove": true
+      }
+    ]
+  },
+  "states": [
+    {
+      "step": 113,
+      "turn": 3,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 0,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        },
+        {
+          "id": 314,
+          "type": 305,
+          "letter": "b",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            43,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            49,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            44,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            40,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            42,
+            13
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            44,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            42,
+            7
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            40,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            59,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            15
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            71,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            25,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            23,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            5,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 114,
+      "turn": 3,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 0,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        },
+        {
+          "id": 314,
+          "type": 305,
+          "letter": "b",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            43,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            49,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            44,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            40,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            42,
+            13
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            44,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            42,
+            7
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            40,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            59,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            15
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            71,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            25,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            23,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            5,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 115,
+      "turn": 4,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 483,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            43,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            49,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            44,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            40,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            42,
+            13
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            44,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            42,
+            7
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            40,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            59,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            15
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            71,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            25,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            23,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            5,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 116,
+      "turn": 4,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 483,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            43,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            49,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            44,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            40,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            42,
+            13
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            44,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            42,
+            7
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            40,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            59,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            15
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            71,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            25,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            23,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            5,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 117,
+      "turn": 4,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 483,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            43,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            49,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            44,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            40,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            42,
+            13
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            44,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            42,
+            7
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            40,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            59,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            15
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            71,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            25,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            23,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            5,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 118,
+      "turn": 4,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 483,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            43,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            49,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            44,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            40,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            42,
+            13
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            44,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            42,
+            7
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            40,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            59,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            15
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            71,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            25,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            23,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            5,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 119,
+      "turn": 4,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 483,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            43,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            49,
+            6
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            44,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            40,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            42,
+            13
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            44,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            11
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            42,
+            7
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            40,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            59,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            15
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            71,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            25,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            23,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            5,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 120,
+      "turn": 6,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 481,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            42,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            48,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            43,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            38,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            41,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            43,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            41,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            41,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            58,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            70,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            23,
+            18
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            22,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            7,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 121,
+      "turn": 6,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 481,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            42,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            48,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            43,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            38,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            41,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            43,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            41,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            41,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            58,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            70,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            23,
+            18
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            22,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            7,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 122,
+      "turn": 6,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 481,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            42,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            48,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            43,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            38,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            41,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            43,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            41,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            41,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            58,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            70,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            23,
+            18
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            22,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            7,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 123,
+      "turn": 6,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 481,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            42,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            48,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            43,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            38,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            41,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            43,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            41,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            41,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            58,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            70,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            23,
+            18
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            22,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            7,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    },
+    {
+      "step": 124,
+      "turn": 6,
+      "xy": [
+        9,
+        15
+      ],
+      "level": [
+        1,
+        16
+      ],
+      "wizardLevel": {
+        "dnum": 1,
+        "dlevel": 16
+      },
+      "rectangle": {
+        "lx": 1,
+        "ly": 0,
+        "hx": 79,
+        "hy": 20,
+        "nlx": 25,
+        "nly": 5,
+        "nhx": 52,
+        "nhy": 17
+      },
+      "mortality": 0,
+      "hinvis": 481,
+      "inventory": [
+        {
+          "id": 38,
+          "type": 211,
+          "letter": "a",
+          "cursed": false
+        }
+      ],
+      "monsters": [
+        {
+          "id": 299,
+          "species": 298,
+          "xy": [
+            35,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 294,
+          "species": 300,
+          "xy": [
+            27,
+            10
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 292,
+          "species": 294,
+          "xy": [
+            51,
+            6
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 289,
+          "species": 297,
+          "xy": [
+            47,
+            16
+          ],
+          "sleeping": true,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 283,
+          "species": 170,
+          "xy": [
+            42,
+            16
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 281,
+          "species": 151,
+          "xy": [
+            48,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 280,
+          "species": 317,
+          "xy": [
+            43,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 278,
+          "species": 317,
+          "xy": [
+            38,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 277,
+          "species": 319,
+          "xy": [
+            41,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 276,
+          "species": 321,
+          "xy": [
+            40,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 274,
+          "species": 319,
+          "xy": [
+            43,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 272,
+          "species": 321,
+          "xy": [
+            44,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 271,
+          "species": 319,
+          "xy": [
+            38,
+            12
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 269,
+          "species": 321,
+          "xy": [
+            38,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 267,
+          "species": 319,
+          "xy": [
+            41,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 265,
+          "species": 321,
+          "xy": [
+            39,
+            7
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 261,
+          "species": 129,
+          "xy": [
+            42,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 260,
+          "species": 26,
+          "xy": [
+            41,
+            9
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 258,
+          "species": 285,
+          "xy": [
+            41,
+            10
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": -1610612736,
+          "mcanmove": true
+        },
+        {
+          "id": 247,
+          "species": 255,
+          "xy": [
+            58,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 245,
+          "species": 25,
+          "xy": [
+            65,
+            17
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 243,
+          "species": 10,
+          "xy": [
+            70,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 241,
+          "species": 20,
+          "xy": [
+            23,
+            18
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 239,
+          "species": 4,
+          "xy": [
+            22,
+            3
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 238,
+          "species": 225,
+          "xy": [
+            69,
+            19
+          ],
+          "sleeping": false,
+          "peaceful": true,
+          "strategy": 0,
+          "mcanmove": true
+        },
+        {
+          "id": 236,
+          "species": 177,
+          "xy": [
+            7,
+            13
+          ],
+          "sleeping": false,
+          "peaceful": false,
+          "strategy": 0,
+          "mcanmove": true
+        }
+      ]
+    }
+  ]
+}

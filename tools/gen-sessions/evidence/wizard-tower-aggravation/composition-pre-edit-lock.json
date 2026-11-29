@@ -1,0 +1,59 @@
+{
+  "createdUTC": "2026-11-29T06:08:37.978574+00:00",
+  "beforeRuntimeEdits": true,
+  "history": {
+    "Rogue084": {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-parent-composed",
+      "seal": {
+        "sha256": "dc1a5c4fac8b59c27325bbcd5b53e783af2805f9c26395960878c69b013f7305",
+        "bytes": 587
+      },
+      "manifest": {
+        "sha256": "f4c66ac6ec041ae23801a1261c08d2303fec981afd4ed9bb3e42636cf2765c02",
+        "bytes": 73932
+      }
+    },
+    "tower350": {
+      "path": ".cache/restart-20261122/wizard-tower-aggravation-candidate",
+      "seal": {
+        "sha256": "e99023d9538779850d2580abf4b09aa06d904228e6b6c7f1556d752761abde48",
+        "bytes": 538
+      },
+      "manifest": {
+        "sha256": "7a19090d31b2fe84b85d1cffdb3ccd6cb5b0852f1f2be26ea7b55db430287d2a",
+        "bytes": 48219
+      }
+    }
+  },
+  "baseRuntimeSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "sourceRuntimeSHA256": "69a15b403fcfaf438c225695fa7e6c3999ad96fe98dafb4f62b38d636d80688e",
+  "baseOwnerSHA256": "3329d9bbf2f2a8bcb2ebf277b786cdfdf0bf560cfc22eaea9b0a04dd67e3e79c",
+  "sourceOwnerSHA256": "beea64404ce7a1478e3fc4f3e731f71497a3054a27cd8c390286ad129a177b21",
+  "plannedOwnerSHA256": "08fecc61e15a0d0627a835b3ff96cd3a51b44d53e94892e629321c68b88eaac5",
+  "towerPatch": {
+    "path": ".cache/restart-20261122/wizard-tower-aggravation-candidate/scoped-runtime.patch",
+    "sha256": "5f0d5ba34d19c61ef319e9442eba89ad2af76d6ec49c6be795f8154a69252967",
+    "bytes": 1743
+  },
+  "roguePatchHistorical": {
+    "path": ".cache/restart-20261122/pick-nasty-rogue-parent-composed/composed-pick-nasty.patch",
+    "sha256": "c2355546ca27b71f07b4133d19bae8c846db54bc034914f00ba276d2bebde2dc",
+    "bytes": 1091
+  },
+  "patchHelper": {
+    "path": ".cache/restart-20261122/wizard-intervention-parent-composed/patches.py",
+    "sha256": "5155cdca0ad5f217b6f148a7b3b16511fe4bdc8eeafe54430f65f06259f29cc3",
+    "bytes": 1971
+  },
+  "runtimeScope": [
+    "js/wizard.js"
+  ],
+  "reverseToRogue084Exact": true,
+  "patchOrdersCommuteExactly": true,
+  "limits": {
+    "batches": 1,
+    "heapMiB": 512,
+    "totalWallSeconds": 55,
+    "nativeExecutions": 0
+  }
+}

@@ -2,6 +2,26 @@
 
 ## Phase Two is now the ranking target
 
+The public session now exports complete validated records from native owners,
+including retained levels, history, tutorial suspension, presentation, module
+declarations and live module state. Six groups pass on restricted Node 25.
+Ordinary continuation is unchanged by export; actual tutorial exit and Quendor
+captures exercise the assembled record. The base example matches every
+compared gameplay field except its two documented unused punishment glyphs.
+No fixture or exported glyph is normalized to hide that disagreement.
+
+The complete export found missing C-zero arrival rectangles before the first
+level departure and a native type lookup which missed the live extension host.
+Both are fixed. The option generator now reads recorder patch 007's undo row
+and the current f08 option metadata; the saved preference comes from iflags.
+All 14 selected suites, all 3,658 maintained C boundaries and the seven-fixture
+timeout gate pass on Node 25. The unchanged official extension prefix still
+matches its 2,557 RNG calls and five frames with its existing banner exclusions.
+Receipts: p2ref/js-checks/export-options-current-result.json and
+export-hang-current-result.json. Fresh import, undo and redo remain unfinished.
+Pending extension transfers still reject because the released wire contract
+does not register their landing/message state. No new official score is claimed.
+
 Presentation now stages detached symbol tables, options, status rules and exact
 saved glyph identities. Installation paints the saved buffer without vision,
 callbacks or RNG. Both external records match; 23 ordinary reinstalls preserve

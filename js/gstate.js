@@ -17,6 +17,10 @@ export function resetGame() {
         elemental_clog_msgmv: 0,
         // src/decl.c:411: each process starts with an empty inventory chain.
         invent: [],
+        // src/decl.c:896,996: arrival rectangles are zeroed before the first
+        // level is saved, including a departure into the tutorial.
+        updest: { lx: 0, ly: 0, hx: 0, hy: 0, nlx: 0, nly: 0, nhx: 0, nhy: 0 },
+        dndest: { lx: 0, ly: 0, hx: 0, hy: 0, nlx: 0, nly: 0, nhx: 0, nhy: 0 },
         // src/decl.c:534-535,560: ordered menu aliases, fresh per process.
         mapped_menu_cmds: '', mapped_menu_op: '', n_menu_mapped: 0,
         // src/decl.c:903,1117: each game starts with a zeroed kinfo owner.

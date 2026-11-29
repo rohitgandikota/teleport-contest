@@ -50,7 +50,8 @@ export function projectGameplayState(state, registry, launch, symbols, mode = 'c
 }
 
 export function captureGameplayState(root, registry, bubbles, freeObjects = []) {
-    const tables = nativeTables(registry, { ...root, dungeonKeys: root.dungeon_keys });
+    const tables = nativeTables(registry, { ...root, dungeonKeys: root.dungeon_keys,
+        extensionTypes: root.extensionHost?.types ?? root.extensionTypes });
     const collected = collectRetainedLevels(root, tables, bubbles.waterLevel);
     const { current, levels, levelRoots, lastActiveMoves } = collected;
     const wallSets = new Map([...levels.keys()].map(id => [id, levelWallSet(root, nativeLevel(id, tables))]));

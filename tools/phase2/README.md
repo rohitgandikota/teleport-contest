@@ -15,6 +15,7 @@ node tools/phase2-hero-state-test.mjs
 node tools/phase2-tutorial-state-test.mjs
 node tools/phase2-livesnap-worn-test.mjs
 node tools/phase2-presentation-test.mjs
+node tools/phase2-export-test.mjs
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
@@ -43,6 +44,22 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The public export suite validates complete records through `exportLivesnap()`.
+It checks the ordinary base reference, neutral continuation, detached returned
+data, omitted disabled modules and host limits, actual tutorial suspension and
+exit, live Quendor declarations/state, retained levels, family/sequence metadata
+and the configured undo preference. The base semantic comparison retains the
+two explicitly asserted unused-glyph discrepancies documented below. All other
+compared gameplay fields equal the supplied reference.
+Six groups and all 14 selected suites pass on restricted Node 25, including
+all 3,658 maintained C boundaries and the unchanged official extension prefix.
+The seven-fixture timeout gate and actual ability worker pass. Receipts:
+`p2ref/js-checks/export-options-current-result.json` and
+`export-hang-current-result.json`. The generated option table reproduces the
+current C header plus recorder patch 007 exactly. Fresh import and undo remain
+separate. Pending extension transfers remain explicitly unsupported until their
+wire representation is specified; no held-out state score is inferred here.
 
 The presentation suite checks detached symbol staging, both external records,
 native option parsers, retained named customizations, warning aliases, message

@@ -1,6 +1,5 @@
 // Phase Two entry point. Base gameplay uses the incremental native driver.
-// Portable document and owner components are still being integrated into a
-// complete native import. Unsupported checkpoints fail explicitly meanwhile.
+// Export captures installed native state. Fresh import is still being integrated.
 export { createEngineSession as createSession } from './js/phase2_session.js';
 
 export async function importLivesnap() {

@@ -1654,6 +1654,7 @@ function longest_option_name(startpass, endpass) {
    fireassist, the menu layout switches) reads game.iflags, so the option
    menu and the rc must write the same place. */
 export const iflag_boolean_options = new Set([
+    'undo', // recorder patch 007: the saved history preference is independent of gameplay flags
     'autodescribe', 'cmdassist', 'fireassist', 'menu_overlay', 'menu_tab_sep',
     'customcolors', 'customsymbols', 'bgcolors', 'eight_bit_tty',
     'debug_hunger', 'debug_mongen', 'debug_overwrite_stairs',

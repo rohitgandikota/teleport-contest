@@ -24,7 +24,8 @@ are in `phase2/`.
    explicit in the input reader. The root adapter also preserves all 1,296
    maintained new-C boundaries, including six animation frames, and supports
    traditional save-and-exit followed by restore in the same module graph.
-   Portable checkpoints reject explicitly until native import/export is complete.
+   Public export now assembles validated native records. Fresh import remains
+   explicitly unsupported until its host and derivation transaction is complete.
 3. Port updated C behavior in its existing owners, including generated data.
    Record new C cases on NFS and compare complete observations. Preserve old
    recordings as historical evidence; intentional upstream changes are not
@@ -98,6 +99,12 @@ are in `phase2/`.
    observations. All 3,658 C boundaries remain exact. The component rebuilds
    saved drawn glyphs without RNG; absent drawn lists still require the full
    importer's derivation path, along with fresh host and vision initialization.
+   Public export now passes six end-to-end groups on Node 25, including actual
+   tutorial suspension/exit and live Quendor closure maps and retained levels.
+   All 14 selected suites, all 3,658 C boundaries and the seven-fixture timeout
+   gate pass. The base reference differs only in the two documented unused
+   punishment glyphs. Export does not mutate gameplay, display or RNG. Pending
+   extension transfers still lack a registered landing/message wire owner.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

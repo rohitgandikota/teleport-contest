@@ -13,7 +13,10 @@ assert.equal(observation.phase, 'command');
 assert.equal(typeof session.exportLivesnap, 'function');
 const before = structuredClone([game.coreCtx, game.dispCtx]);
 const calls = getRngLog().length;
-await assert.rejects(session.exportLivesnap(), /Native Livesnap export is not implemented/);
+const record = await session.exportLivesnap();
+assert.equal(record.format, 'mazes-phase2-session-3');
+assert.equal(record.game.parts.global.identity.gameId, game.gameId);
+assert.equal(record.game.manifest.checkpoint.moves, String(game.moves));
 await assert.rejects(importLivesnap({}, config, { storage }), /Native Livesnap import is not implemented/);
 assert.deepEqual([game.coreCtx, game.dispCtx], before);
 assert.equal(getRngLog().length, calls);
@@ -39,5 +42,5 @@ const fresh = await createSession(config, { storage: new InMemoryStorage() });
 assert.deepEqual(fresh.observation, observation, 'close clears the active public session');
 await fresh.session.close();
 console.log(JSON.stringify({ passed: true, traditionalSaveRestore: true,
-    sequentialLaunch: true, unsupportedCheckpointIsExplicitAndNeutral: true,
-    scope: 'Public base adapter only; native Livesnap, undo and module gameplay remain incomplete.' }, null, 2));
+    sequentialLaunch: true, exportDoesNotAdvanceRng: true,
+    scope: 'Public export and base adapter; fresh import and undo remain incomplete.' }, null, 2));

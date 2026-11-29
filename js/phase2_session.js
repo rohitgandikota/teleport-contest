@@ -6,8 +6,10 @@ import { GameDisplay } from './game_display.js';
 import { NO_COLOR, CLR_GRAY, CLR_BLACK } from './terminal.js';
 import { getRngLog } from './rng.js';
 import { resetInputState } from './input.js';
+import { captureSessionRecord } from './livesnap_session.js';
 
 let activeSession = null;
+let nextGameId = 1;
 const closed = new Error('Session closed');
 
 function deferred() {
@@ -39,6 +41,9 @@ export class PhaseTwoSession extends NethackGame {
     constructor(config, context) {
         super({ ...config, tzOffset: config.tzOffset ?? 0, storage: context.storage });
         this.config = config;
+        this._gameId = `game:js-${nextGameId++}`;
+        this._inputSequence = 0;
+        this._generation = 0;
         this._result = deferred();
         this._input = null;
         this._inputKind = 'prompt';
@@ -55,6 +60,7 @@ export class PhaseTwoSession extends NethackGame {
     }
 
     _installCaptureHook() {
+        game.gameId ??= this._gameId;
         game._preNhgetchHook = (kind = 'prompt') => { this._inputKind = kind; };
     }
 
@@ -111,6 +117,7 @@ export class PhaseTwoSession extends NethackGame {
         this._result = deferred();
         const input = this._input;
         this._input = null;
+        this._inputSequence++;
         input.resolve(key.codePointAt(0));
         return this._result.promise;
     }
@@ -119,7 +126,9 @@ export class PhaseTwoSession extends NethackGame {
         if (this._closed || this._terminal || this._error
             || !this._input || this._inputKind !== 'command')
             throw new Error('Livesnap export requires a waiting command boundary');
-        throw new Error('Native Livesnap export is not implemented');
+        const record = captureSessionRecord(this.config, this._inputSequence, this._generation + 1);
+        this._generation++;
+        return record;
     }
 
     // The installer owns saved gameplay and private module state. It runs

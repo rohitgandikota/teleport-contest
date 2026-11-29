@@ -19,7 +19,7 @@ recorder patches. The normative contracts are in `phase2/`.
    The public adapter and its driver in `js/phase2_session.js` pass 285 observations
    and nine complete animation frames against the existing bulk driver, both
    locally and under Node 25.6.0 on NFS, published as `c8494c9f`. Its command/count/prefix markers are
-   explicit in the input reader. The root adapter also preserves all 233
+   explicit in the input reader. The root adapter also preserves all 453
    maintained new-C boundaries, including six animation frames, and supports
    traditional save-and-exit followed by restore in the same module graph.
    Portable checkpoints reject explicitly until native import/export is complete.
@@ -34,8 +34,11 @@ recorder patches. The normative contracts are in `phase2/`.
    reference imports as well as round trips. Input replay is not a save format.
    `js/livesnap.js` now provides the detached document, entity-identity and
    exact ISAAC codec. Eighteen focused groups pass on Node 25.6.0, including
-   the two official external records. Native owner projection and the full
-   authority cross-checks remain unfinished, so adapter import is not wired.
+   the two official external records. Native projection now covers hero
+   scalars/links, history, bubbles, entity bodies, ownership, terrain and map
+   memory. The world component passes 16 groups, including four exact map
+   restarts. Property triples, remaining level owners, global/context state,
+   authority checks and complete installation remain unfinished.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no
@@ -52,7 +55,10 @@ recorder patches. The normative contracts are in `phase2/`.
    117 component checks pass on Node 25.6.0 in the restricted runtime. The
    selector now uses native menus at both startup prompts, with 44 menu and
    109 startup/RC checks passing, including the complete official Quendor
-   selector page. Native gameplay integration remains unfinished; static import
+   selector page. Selected modules now install into actual startup, and all
+   five Quendor level builders run through native generation. Public branch
+   entry matches the supplied 2,490-call RNG prefix. Gameplay hook callsites,
+   further runtime operations and module saves remain unfinished; static import
    cycles are an explicit loader limitation.
 
 Run the worked example and additional source-derived cases under the declared

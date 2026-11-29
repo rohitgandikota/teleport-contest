@@ -7,6 +7,8 @@ node tools/phase2-reference-check.mjs tools/phase2/terminal-colors.session.json.
 node tools/phase2-reference-check.mjs tools/phase2/version.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/quest-cache.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/history-witnesses.session.json.gz
+node tools/phase2-world-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
 node tools/phase2-adapter-test.mjs
@@ -21,7 +23,7 @@ default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
 
 The checker and driver suite load the public `phase2-adapter.mjs` entry point.
-Under Node 25.6.0 it preserves all 349 maintained C boundaries and six animation
+Under Node 25.6.0 it preserves all 453 maintained C boundaries and six animation
 frames, plus 285 bulk-driver observations and nine frames. The adapter check
 also exercises traditional save-and-exit, restoration from the supplied store,
 closed-session rejection and a fresh launch in the same module graph. The 362
@@ -56,8 +58,29 @@ including unsigned negative input and tty clamping to 20 through 128 entries.
 It checks overflow and the real level-change insurance copy with `checkpoint`
 enabled and disabled. All 13 groups and the existing C, driver, resume,
 disk-save and extension startup/menu checks pass under restricted Node 25.6.0.
-Receipt: `p2ref/js-checks/history-capacity-current-result.json`. The insurance
-producer is source-checked; its new C recording is still pending.
+Receipt: `p2ref/js-checks/history-capacity-current-result.json`. The later
+history-witnesses fixture verifies the insurance producer against actual C.
+
+The new history fixture contains seven unchanged C cases, 104 boundaries and
+22,583 calls. Checkpoint-enabled recall shows two copies of the arrival message;
+disabled recall shows one. Capacity cases retain 24 or 20 stored lines plus the
+pending message. A debug wish produces the actual recall menu. Two autodescribe
+controls do not reach the proposed empty-NOHISTORY append guard and are retained
+only as regressions. All seven cases match exactly. Compressed size is 81,212
+bytes, SHA-256 `a1870c6ad4e64d8c12086b415c81070f4ea0a9f4b0478972292fde3e08c1f197`.
+Raw data remains under `p2ref/recordings/history-witnesses-20261129-sartre/`.
+
+The native-world suite stages both external examples into shared native entity
+and map fragments. It covers all 23 object-state kinds, monster extras and
+migration, 1,038 representable terrain words and 66 remembered-glyph forms.
+Four map reinstalls preserve the next four complete observations and all RNG
+contexts. The 16 groups pass under restricted Node 25.6.0, as do the codec,
+structure, hero, history, bubble and public extension-entry controls. Remaining
+level owners, global/context state, property triples and final installation
+are required before complete import. Cross-type terrain alias transitions and
+extended-type glyph identities remain explicit limitations.
+Receipt: `p2ref/js-checks/world-current-result.json`.
+
 The unchanged official worked example loads the adapter in its declared source
 sandbox, then stops at the first export with `Native Livesnap export is not
 implemented`. It does not pass. The NFS receipt is

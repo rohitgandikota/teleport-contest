@@ -2,6 +2,25 @@
 
 ## Phase Two is now the ranking target
 
+Native portable-state projection now covers object and monster bodies, terrain
+flags and remembered glyphs, composed with shared identity/ownership staging.
+All 16 groups pass under restricted Node 25: both external examples, all 23
+object-state kinds, 1,038 terrain words, 66 remembered-glyph forms and four
+command-boundary map reinstalls with exact subsequent observations and RNG.
+The native monster reader now uses f08's off-map mask, preserving on-map
+monsters with arrival or terrain-effect flags. The remaining level owners,
+global/context state, property triples and final installation are still needed.
+Terrain alias changes across type replacement remain an explicit limitation;
+these fragments are not a full external restart.
+
+Seven new C history cases match all 104 boundaries and 22,583 calls, including
+actual checkpoint on/off, capacity overflow and wizard wish recall. Two
+autodescribe controls are regressions, not proof of reaching the new empty
+NOHISTORY append guard. The 81,212-byte fixture retains raw hash
+576b72ffb1091a8c0090d92d2d9e541256190b042c6065f686c95504ca44351c;
+the raw recording remains on NFS. All 453 maintained C boundaries and eight
+selected state/entry suites pass. Receipt: p2ref/js-checks/world-current-result.json.
+
 Selected extensions now install through normal startup before native object,
 monster, artifact and dungeon setup. The host runs the supplied level builders,
 native object creation and read-only queries; map landmarks and version/dungeon

@@ -140,6 +140,26 @@ remain unfinished.
 ## Portable save documents
 
 ```sh
+node tools/phase2-bubbles-test.mjs
+```
+
+`capture_bubble_state` and `install_bubble_state` preserve the live Water/Air
+list, bitmap, velocity, steering identity, bounds and global traversal bit.
+Installation stages links before changing the owner and never moves a bubble,
+paints, changes terrain or draws RNG. The document decoder supplies validated
+scalar fields; this owner checks list and steering relationships.
+
+On Node 25.6.0, reinstalling at 54 command boundaries preserves all 122
+observations of an ordinary plane tour. Eleven Water and twelve Air boundaries
+qualify the actual producers; all eleven Water boundaries retain steering.
+Constructed overlapping bubbles check both steering outcomes and input
+independence. Five malformed relationships reject without changing old state.
+Owner installation plus command re-entry takes 0.093 ms median and 0.294 ms
+maximum in this run. These are partial-owner timings, not full import or undo.
+`bubble-case.json` contains only launch fields and input from the earlier
+plane-tour recipe; it carries no old C outputs or native parity claim.
+
+```sh
 node tools/phase2-cooldown-test.mjs
 ```
 

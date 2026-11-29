@@ -141,6 +141,17 @@ observations and 31 save/path checks also pass. NFS receipts are in
 p2ref/js-checks/cooldown-current-result.json. Native hero review additionally
 requires capture from actual live JS owners, beyond round-tripping projected
 records; that integration review is still in progress.
+The cooldown checkpoint is pushed as `117de4b3`.
+
+Pure plane-state capture/install now preserves bubble order, bitmap, velocity,
+bounds, steering identity and the global traversal bit. It bypasses the
+traditional load path's movement and RNG. On Node 25.6.0, 54 reinstalls retain
+all 122 subsequent observations, including 11 Water and 12 Air boundaries.
+The owner and resume seam consume no RNG, and five bad link/order cases leave
+the previous state intact. NFS receipt: p2ref/js-checks/bubbles-current-result.json.
+This is one native owner, not a complete game import. The corrected hero
+component now has actual engine capture evidence; extension registration,
+native type construction and core operations are also ready for parent review.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

@@ -63,6 +63,10 @@ are in `phase2/`.
    boundaries; all 21 selected suites and 5,513 maintained boundaries pass
    on restricted Node 25. The unchanged 44 public recipes recover 158 screens
    without losing matching screens, cursors, RNG slices or animation batches.
+   Medusa variant one's first jellyfish now uses C's (3,2) coordinate. Its
+   unchanged 366-boundary tour becomes exact, including 69,270 RNG calls.
+   All 5,879 maintained C boundaries pass. The 44-recipe study reaches 40
+   exact cases and matches every RNG slice, cursor and animation frame.
    Duplicate compound configuration diagnostics remain a known gap.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external

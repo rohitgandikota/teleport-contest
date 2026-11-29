@@ -1,0 +1,14 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "source": "c",
+  "version": 5,
+  "gzipSha256": "9469e94e98bdb2f81d8c63b2dbb5210b6f53ff24b3f51723fdb182477ed2528a",
+  "rawSha256": "725cb318cb39b157f2e0b3489df5996738e8bdd3e6243ad5f7f257e5df7e1479",
+  "input": "Complete original seed0361-archeologist-tour recipe, explicit UTC0; no rerecording or input changes for this fix.",
+  "boundaries": 366,
+  "rngCalls": 69270,
+  "frames": 3,
+  "sourceOwner": "dat/medusa-1.lua:107",
+  "sourceRule": "The first scripted jellyfish is at local (3,2).",
+  "nfsReference": "/share/NFS/u/rohit/research/contest/p2ref/leaderboard-new-reference-all/seed0361-archeologist-tour.session.json.gz"
+}

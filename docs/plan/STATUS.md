@@ -2,6 +2,15 @@
 
 ## Phase Two is now the ranking target
 
+Medusa variant one's first jellyfish now uses the C script's water coordinate
+(3,2). The previous land coordinate forced an extra random relocation later.
+The unchanged archeologist tour now matches all 366 boundaries and 69,270 RNG
+calls. All 5,879 maintained C boundaries pass on restricted Node 25. The full
+44-recipe comparison reaches 11,374/11,405 screens and 40 exact cases, with
+every cursor, RNG slice and animation frame exact. The 31 remaining strict
+screen differences are retained. Receipts: p2ref/medusa-checks/
+medusa-current-result.json and medusa-public-result.json.
+
 Bones restoration now resets each monster's movement before the next turn,
 as C getlev does. Vault guard cleanup skips repainting the off-map sentinel.
 The data-file generator also incorporates the current C help text. Together

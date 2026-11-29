@@ -29,6 +29,7 @@ node tools/phase2-menu-count-test.mjs
 node tools/phase2-query-menu-test.mjs
 node tools/phase2-reference-check.mjs tools/phase2/native-menus.session.json.gz tools/phase2/native-tipping.session.json.gz tools/phase2/query-menu.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/bones-movement.session.json.gz tools/phase2/vault-guard.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/medusa-placement.session.json.gz
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
@@ -56,6 +57,11 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The Medusa fixture retains the full original archeologist tour: 366 boundaries,
+69,270 RNG calls and three animation frames. Its complete comparison catches
+the scripted jellyfish occupying the wrong square before random placement.
+`medusa-placement-provenance.json` pins the unchanged reference and C source.
 
 The bones and vault fixtures cover five C cases, 532 boundaries and 35,111
 RNG calls. Bones controls use shared storage to create, load and decline a

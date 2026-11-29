@@ -6,7 +6,7 @@ Kit integration is pushed as `725f500f`. The official delta calculator reports
 8,042 added normalized bytes and full 50/50 size credit against the Phase One
 anchor. This is not an overall correctness or leaderboard score.
 
-The internal incremental driver is implemented in `js/phase2_session.js`.
+The internal incremental driver is pushed as `c8494c9f` in `js/phase2_session.js`.
 `tools/phase2-session-test.mjs` passes 285 observations and nine complete
 animation frames locally and on NFS with Node 25.6.0. It checks prompt and
 command phases, counts, prefixes, terminal exit, close at suspended readers,
@@ -14,7 +14,15 @@ sequential games and exact bulk-driver screens, RNG, cursor and animation
 pixels/order. The root adapter, updated-C parity, portable state, undo and
 extensions are still incomplete. Parent owns the driver and command boundaries;
 the other three source audits now also own isolated implementations of their
-parts. No new C gameplay has been recorded yet.
+parts. The first new-C reference recording contains three short cases and
+20 boundaries, raw SHA 01a8027f2f273b3adf8aed0de10398786dd4583aae1a3779116fd008c7a43c50.
+ASCII command/count cases match 12/12 screens, cursors and RNG slices. Name
+entry matches 8/8 cursors and RNG slices, but only 1/8 screens because the old
+version banner remains. These small checks do not establish upstream parity.
+Phase Two clocks now use the supplied offset in minutes, defaulting to zero;
+legacy recordings retain their UTC-4 convention when no offset is given.
+The focused calendar test covers positive, negative and fractional-hour
+offsets, saved birthday values and unchanged local calendar behavior.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,
@@ -46,7 +54,8 @@ It uses only two CPUs and extracts compiler packages under that task directory;
 no shared system package is installed. Launch/script hashes are in
 phase2-reference-nfs-launch.json. Build success is verified, binary SHA
 7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919.
-Compact receipts are in phase2-reference-nfs/. No new C gameplay has run yet.
+Compact receipts are in phase2-reference-nfs/. The first native smoke inputs,
+recording and comparison are in phase2-adapter-smoke* under the restart cache.
 Kit checks verify all 43 supplied files, 26 JavaScript syntax checks, 10 JSON
 files, shell syntax and preserved ancestry. package.json selects js, and the
 adapter remains unimplemented. See phase2.md for the implementation sequence.

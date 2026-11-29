@@ -18,7 +18,7 @@ recorder patches. The normative contracts are in `phase2/`.
    prompts, terminal transitions and sequential sessions in one module graph.
    The internal driver in `js/phase2_session.js` now passes 285 observations
    and nine complete animation frames against the existing bulk driver, both
-   locally and under Node 25.6.0 on NFS. Its command/count/prefix markers are
+   locally and under Node 25.6.0 on NFS, published as `c8494c9f`. Its command/count/prefix markers are
    explicit in the input reader. The root adapter and Livesnap wiring remain
    unfinished; these checks establish driving consistency, not updated-C parity.
 3. Port updated C behavior in its existing owners, including generated data.
@@ -48,7 +48,9 @@ The new C recorder is built on tokyo under
 `kit/nethack-c/recorder/install/games/lib/nethackdir/nethack`, SHA-256
 `7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919`.
 The private toolchain uses extracted packages, no system installation, and
-the build uses two CPUs. Build success is verified; gameplay is not yet checked.
+the build uses two CPUs. The first three native smoke cases cover 20 input
+boundaries. Command/count cases match all 12 screens, cursors and RNG slices;
+name entry has seven old-banner differences, with its cursor and RNG exact.
 Compact receipts are in `.cache/restart-20261122/phase2-reference-nfs/`.
 The pinned Node runtime is `p2ref/node-v25.6.0-linux-x64/bin/node`, verified
 against the official archive checksum. Focused source checks use the reusable

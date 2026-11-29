@@ -31,7 +31,7 @@ export function captureScreen(display) {
 
 export class PhaseTwoSession extends NethackGame {
     constructor(config, context) {
-        super({ ...config, storage: context.storage });
+        super({ ...config, tzOffset: config.tzOffset ?? 0, storage: context.storage });
         this.config = config;
         this._result = deferred();
         this._input = null;

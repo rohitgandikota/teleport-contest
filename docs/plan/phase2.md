@@ -28,6 +28,10 @@ recorder patches. The normative contracts are in `phase2/`.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.
+   `js/livesnap.js` now provides the detached document, entity-identity and
+   exact ISAAC codec. Eighteen focused groups pass on Node 25.6.0, including
+   the two official external records. Native owner projection and the full
+   authority cross-checks remain unfinished, so adapter import is not wired.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no

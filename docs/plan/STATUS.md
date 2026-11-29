@@ -79,6 +79,18 @@ Node 25.6.0 also passes the 285-observation driver check and all 42 new-C color
 boundaries. Re-entry alone measures 0.089 ms median and 0.341 ms maximum;
 these timings exclude state capture and installation. Full state import and
 undo are not yet implemented.
+The command resume checkpoint is pushed as `bbcf8590`.
+
+The Livesnap document/identity/RNG codec now passes 18 groups on Node 25.6.0
+with a 512 MiB heap, restricted reads and string code generation disabled.
+Both official examples decode and re-export from current mutable records;
+the codec preserves shared identities, ordered ownership, exact ISAAC words,
+wire int64 precision, defaults and original launch/module data. Review caught
+an incorrect acceptance of forbidden module-state keys. The corrected codec
+uses the existing module host validator for keys, depth, strings and versions,
+with positive and negative boundary controls. Native owner projection, complete
+authority checks and gameplay import remain unfinished. The document codec is
+not presented as a working adapter save/import implementation.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

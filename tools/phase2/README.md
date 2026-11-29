@@ -81,3 +81,28 @@ Node 25.6.0 passes these checks and the existing driver and new-C color checks.
 Command re-entry alone took a median 0.089 ms and maximum 0.341 ms in that run.
 These timings exclude state capture and installation; full import and undo
 remain unfinished.
+
+## Portable save documents
+
+```sh
+node --max-old-space-size=512 tools/phase2-livesnap-test.mjs
+```
+
+`js/livesnap.js` decodes the portable record into detached owner records and
+shared entity identities. It preserves inventory, containment and pile order,
+all three ISAAC states with exact 64-bit words, declared defaults, original
+module sources and launch settings. Export reads the current records, so
+changes through an entity reference or RNG cursor appear in the output.
+The caller supplies the pinned schema and ruleset registry; the codec does no
+filesystem access and does not start or install a game.
+
+All 18 test groups pass on Node 25.6.0 with a 512 MiB heap, restricted reads
+and string code generation disabled. They include both unchanged official
+example records, values beyond Number precision, shared identities, malformed
+ownership, config agreement and module-state validation boundaries. The latter
+reuse the module host's validator rather than accepting forbidden JSON keys.
+
+This checkpoint does not provide the native state projector or all authority
+cross-checks. It is not wired as a functioning adapter import/export. Native
+owner installation, pure presentation restoration and imported gameplay
+continuations remain required.

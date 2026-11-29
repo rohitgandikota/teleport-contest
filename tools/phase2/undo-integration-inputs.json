@@ -1,0 +1,149 @@
+{
+  "base": {
+    "seed": 1,
+    "datetime": "20000110090000",
+    "tzOffset": 0,
+    "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+  },
+  "provenance": {
+    "hallucination": {
+      "path": "tools/phase2/presentation-inputs.json",
+      "sha256": "420612cf72d25988ec0eced90e0dea4a6d24ea957fff3cfa255ab56303895e62",
+      "unchangedConfig": true,
+      "prefix": " #wizintrinsic\r5h\r  \u001b\u001b",
+      "firstFourWaits": true
+    }
+  },
+  "roundtrips": [
+    {
+      "name": "hallucinated native display RNG",
+      "config": {
+        "seed": 31,
+        "datetime": "20000112093000",
+        "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=!safe_wait\n"
+      },
+      "prefix": " #wizintrinsic\r5h\r  \u001b\u001b",
+      "moves": [
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      "hallucinating": true
+    },
+    {
+      "name": "counted native multi-turn search",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+      },
+      "prefix": "",
+      "moves": [
+        "5s",
+        "3s"
+      ],
+      "counted": true
+    },
+    {
+      "name": "invalid extended commands are moves",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+      },
+      "prefix": "",
+      "moves": [
+        "#undo 0\r",
+        "#notarealcommand\r",
+        "\u0001"
+      ]
+    }
+  ],
+  "optionToggle": "#optionsfull\r:undo\r\r",
+  "cancellations": [
+    {
+      "name": "empty",
+      "keys": "#\u001b",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+      },
+      "redo": "#redo\r"
+    },
+    {
+      "name": "help-reprompt",
+      "keys": "#?\r:undo\r\u001b\u001b",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+      },
+      "redo": "#redo\r"
+    },
+    {
+      "name": "extmenu-backout",
+      "keys": "#r\u001b\u001b",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=extmenu\nBINDINGS=~:redo\n"
+      },
+      "redo": "~"
+    }
+  ],
+  "hooks": [
+    {
+      "name": "admit",
+      "veto": false,
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=mods:history-hook\n",
+        "jsModules": [
+          {
+            "id": "history-hook",
+            "entry": "index.mjs",
+            "files": {
+              "module.json": "{\"id\": \"history-hook\", \"version\": 1, \"entry\": \"index.mjs\", \"name\": \"History hook\", \"description\": \"Root command callback witness\", \"defaultEnabled\": true}",
+              "index.mjs": "export function install(api) { api.on('cmd_before', ({commandName}) => { api.state.set('seen', [...(api.state.get('seen') || []), commandName]); if (commandName === '#' && false) return false; }); }\n"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "veto",
+      "veto": true,
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=mods:history-hook\n",
+        "jsModules": [
+          {
+            "id": "history-hook",
+            "entry": "index.mjs",
+            "files": {
+              "module.json": "{\"id\": \"history-hook\", \"version\": 1, \"entry\": \"index.mjs\", \"name\": \"History hook\", \"description\": \"Root command callback witness\", \"defaultEnabled\": true}",
+              "index.mjs": "export function install(api) { api.on('cmd_before', ({commandName}) => { api.state.set('seen', [...(api.state.get('seen') || []), commandName]); if (commandName === '#' && true) return false; }); }\n"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "conduct": {
+    "seed": 1,
+    "datetime": "20000110090000",
+    "tzOffset": 0,
+    "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:-i -a -v -g +c -o\n"
+  }
+}

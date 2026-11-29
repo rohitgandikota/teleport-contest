@@ -2,6 +2,32 @@
 
 ## Phase Two is now the ranking target
 
+Undo and redo now retain complete command-boundary state, including inactive
+levels, timers, extension state, pending private transfers and exact display.
+History keeps the configured move window, preserves canceled extended prompts
+and redo tails, and records branch conduct before replacement input. The
+generated native command table includes undo and redo without autocompletion;
+ordinary counts and extmenu use their C parser behavior.
+
+Nine undo groups, 218 integration checks, 25 pending-transfer checks and an
+85-check seven-level route pass. The original world tour retains all 833 C
+boundaries, and fresh import at key 693 preserves all 139 later observations.
+The save codec now distinguishes undefined map memory from null. Presentation
+keeps resolved pending-message text; imported attacks read canonical blindness.
+The composed checkpoint passes all 5,879 maintained C boundaries and all 44
+public recipes finish without a crash or timeout. It matches 11,380/11,405
+screens, all cursors, RNG slices and 1,423 frames, with 40 exact whole cases.
+The 25 strict screen mismatches remain counted. All 325 runtime source hashes
+match the final restricted Node 25 verification. Receipts:
+p2ref/js-checks/undo-release-result.json and undo-release-public-result.json;
+the preceding broad qualification is undo-composed-final-result.json.
+
+Full undo performance credit remains unproved. A separate Node 26 diagnostic
+measures actual counted restores at 15.9 ms for one level and 86.2 ms for 24
+levels, with complete observations and RNG preserved. Pure map projection is
+the next measured cost to reduce. Portable import without drawnGlyphs and the
+public pending-transfer representation remain explicit gaps.
+
 Medusa variant one's first jellyfish now uses the C script's water coordinate
 (3,2). The previous land coordinate forced an extra random relocation later.
 The unchanged archeologist tour now matches all 366 boundaries and 69,270 RNG

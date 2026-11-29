@@ -293,7 +293,8 @@ export function capturePresentation(root, tables, wallSet = 'main') {
     return { format: 'nethack-livesnap-presentation-1', schemaVersion: 1, partId: 'presentation',
         terminal: { columns: display.cols, rows: display.rows }, mapWindow: m, displayOptions: d,
         messageWindow: { currentMessages, requiresAcknowledgement: root._toplin === TOPLINE_NEED_MORE,
-            stagedMessages: root._toplines ? [wireText(root._toplines, 'presentation.stagedMessages')] : [] }, drawnGlyphs,
+            // FIELDS: repeat pendingMessage.text, including decoded mixed glyphs.
+            stagedMessages: root._toplines ? [root._toplines] : [] }, drawnGlyphs,
         statusTimeShown: root.flags?.time && shown !== undefined && shown !== root.moves ? wireInteger(shown, 'statusTimeShown') : null,
         extensions: {} };
 }

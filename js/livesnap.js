@@ -454,7 +454,7 @@ function entityGraph(state, refKinds, registry) {
         }
         for (const child of Object.values(value)) visit(child, partId);
     }
-    for (const part of parts) visit(part, part.partId);
+    if (refKinds) for (const part of parts) visit(part, part.partId);
     const claim = (node, owner) => {
         requireValue(node.owner === null, node.id, 'multiple ownership chains');
         node.owner = owner;
@@ -668,6 +668,12 @@ function rngStates(value, decode) {
     const result = {};
     for (const [key, child] of Object.entries(value)) put(result, key, rngStates(child, decode));
     return result;
+}
+
+// Captured native records already have semantic scalar values. Internal
+// history needs their identity graph without serializing and decoding JSON.
+export function linkCapturedEntities(state, registry) {
+    return entityGraph(state, null, registry);
 }
 
 /** Decode all normative owner records, exact ISAAC states, and shared identity

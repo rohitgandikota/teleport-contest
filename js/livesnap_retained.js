@@ -41,7 +41,11 @@ function destinations(level, stairs, address, shift) {
 }
 
 function savedLevelOwners(record, address) {
-    const level = clone(record), last = nativeInteger(level._saved_omoves, 'level.lastActiveMove');
+    // Capture only reads terrain, including remembered glyph identities.
+    // Clone the other owners together to retain their entity/target aliases.
+    const { locations, ...owners } = record;
+    const level = Object.assign(Object.create(Object.getPrototypeOf(record)), clone(owners), { locations });
+    const last = nativeInteger(level._saved_omoves, 'level.lastActiveMove');
     if (level._saved_format) {
         level.flags.stasis_until += last;
         petTimes(level, last);
@@ -90,8 +94,8 @@ function captureInactiveWaterLevel(saved, address, root) {
         bubbles, order, heroSteeringBubble: null };
 }
 
-// Active native roots are borrowed read-only. Serialized inactive records are
-// decoded on detached copies; native envelopes already have absolute values.
+// Active roots, inactive terrain and native envelopes are borrowed read-only.
+// Inactive relative owners are decoded on detached copies for this capture.
 export function collectRetainedLevels(root, tables, activeWaterLevel) {
     const current = wireLevel(root.u.uz, tables), levels = new Map([[current, root.level]]),
         levelRoots = new Map([[current, root]]), lastActiveMoves = new Map([[current, root.moves]]),

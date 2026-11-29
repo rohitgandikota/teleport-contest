@@ -17,6 +17,16 @@ node tools/phase2-livesnap-worn-test.mjs
 node tools/phase2-presentation-test.mjs
 node tools/phase2-export-test.mjs
 node tools/phase2-import-test.mjs
+node tools/phase2-undo-test.mjs
+node tools/phase2-undo-parser-test.mjs
+node tools/phase2-command-count-contract-test.mjs
+node tools/phase2-undo-integration-test.mjs
+node tools/phase2-undo-pending-transfer-test.mjs
+node tools/phase2-undo-worldtour-test.mjs
+node tools/phase2-import-worldtour-test.mjs
+node tools/phase2-retained-capture-test.mjs
+node tools/phase2-save-codec-test.mjs
+node tools/phase2-symbol-definition-test.mjs
 node tools/phase2-vision-derivation-test.mjs
 node tools/phase2-host-bootstrap-test.mjs
 node tools/phase2-extension-attacks-test.mjs
@@ -57,6 +67,21 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+Undo checks use actual command readers and native games. They cover counted
+and disabled history, free commands, canceled extended prompts, number-pad
+layouts, branch conduct, redo and exact retention. The integration and pending
+transfer inputs are fixed beside these tests. The world-tour test uses the
+original 200-key prefix across seven levels and compares complete public parts,
+object/timer ownership and both 18-key continuations after undo and redo. It
+permits only the specified branch-conduct change from uninterrupted play.
+
+The import world tour plays the original 832 keys, exports at key 693, and
+compares every remaining observation after fresh import. This exercises the
+resolved DEC message glyph and later blinding attack. The full test has two
+sessions; allow 120 seconds for the test process. Each export, import and close
+is still checked against its own 10-second contract. These tests do not claim
+the separate undo-performance benchmark's full credit.
 
 The Medusa fixture retains the full original archeologist tour: 366 boundaries,
 69,270 RNG calls and three animation frames. Its complete comparison catches

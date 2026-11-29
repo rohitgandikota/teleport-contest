@@ -169,7 +169,9 @@ test('physical message window and acknowledgement preserve logical history and n
         const stage=projectPresentation(record,tables);
         installPresentationOptions(stage); installPresentationWindow(stage,tables);
         const actual=capturePresentation(game,tables);
-        assert.deepEqual(actual.messageWindow,{...record.messageWindow,stagedMessages:['logical café']});
+        // FIELDS: staged text repeats the authoritative pending message.
+        // Presentation must not reinterpret the bytes installed into history.
+        assert.deepEqual(actual.messageWindow,{...record.messageWindow,stagedMessages:[history.pendingMessage.text]});
         assert.equal(actual.statusTimeShown,record.statusTimeShown);
         assert.equal(game.blstats[game.now_or_before_idx||0][BL_TIME].a,moves-1);
         assert.equal(game.moves,moves); assert.equal(contexts(),rng);

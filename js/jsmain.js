@@ -163,7 +163,7 @@ export class NethackGame {
 
     // Phase2 FIELDS/derivations and API.md:444-452. The parent installs the
     // saved world and RNG state afterward; no reader or gameplay starts here.
-    async bootstrapHost(enabledModules) {
+    async bootstrapHost(enabledModules, extensionHost = null) {
         const g = this._resetHost();
         const selected = g.extensionChoices.filter(c => enabledModules.includes(c.id));
         if (selected.length !== enabledModules.length
@@ -184,7 +184,8 @@ export class NethackGame {
         g._newsym_ref = newsym;
         enableRngLog();
         this._installCaptureHook();
-        await installGameExtensions();
+        if (extensionHost) g.extensionHost = extensionHost;
+        else await installGameExtensions();
         reset_mons();
         reset_objects();
         return g;

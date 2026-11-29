@@ -1,0 +1,32 @@
+{
+  "source": "sessions/seed0360-wizard-world-tour.session.json",
+  "sourceSHA256": "0afc5bc9b290b5f099d7929556568147ee9329c569e0fcafab6fa058872fb776",
+  "parentInputLockSHA256": "44ab8adf3fe29e357b868c7e96b988f8b56af27a659bcc2420c11e74a5111f83",
+  "originalKeyCount": 832,
+  "originalKeysSHA256": "5b38caa25c5f80e3f4a38b0981ffbd77e678111e456246b7fc95134818211ed8",
+  "tuple": {
+    "seed": 360,
+    "datetime": "20000110090000",
+    "nethackrc": "OPTIONS=name:Magellan,role:Wizard,race:human,gender:male,align:neutral,playmode:debug,suppress_alert:3.4.3,symset:DECgraphics\nOPTIONS=!autopickup\n",
+    "moves": "   n#levelchange\n20\n                   \u0017blessed +3 gray dragon scale mail\n\u0017blessed +3 speed boots\n\u0017blessed amulet of life saving\nTaW oPp Pq  \u0016?\ncyyyhhhbbs.\u0016?\nj.\u0016?\nk   .\u0016?\n v .\u0016?\n wyyybb:.\u0016?\n xukkuulul"
+  },
+  "presence": {
+    "name": false,
+    "seed": true,
+    "datetime": true,
+    "nethackrc": true,
+    "moves": true
+  },
+  "onlyInputDerivation": "Take exactly moves[0:200]; all other tuple fields and presence unchanged. Default historyLimit remains 100.",
+  "checkpoints": {
+    "policy": "First command boundary after actual level travel with retained-level counts 3, 5 and 7; require all three by key 200. No new gameplay producer keys.",
+    "levelCounts": [
+      3,
+      5,
+      7
+    ]
+  },
+  "continuation": "Replay original keys between the second and third held points, first after redo and then after undo. Compare both replay parts exactly; compare each ordinary observation to held forward output.",
+  "historyCommands": "Raw decimal count plus Ctrl-Z; #redo decimal count Enter.",
+  "publicSnapshotLimitBytes": 33554432
+}

@@ -2251,6 +2251,10 @@ export async function show_conduct(final) {
         cmsg(presentverb + ' ', pastverb + ' ', buf);
     }
 
+    // phase2/UNDO.md: the branch marker is the last voluntary conduct.
+    if (c.reserved1)
+        have_X(`used undo ${N_times(c.reserved1)}`);
+
     show_achievements_into(put, cmsg, have_X, fin);
 
     await tty_display_nhwindow(win);

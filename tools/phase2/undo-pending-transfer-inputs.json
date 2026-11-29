@@ -1,0 +1,22 @@
+{
+  "config": {
+    "seed": 1,
+    "datetime": "20000110090000",
+    "tzOffset": 0,
+    "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none,mods:undo-probe\n",
+    "jsModules": [
+      {
+        "id": "undo-probe",
+        "entry": "index.mjs",
+        "files": {
+          "module.json": "{\"id\": \"undo-probe\", \"version\": 1, \"name\": \"Undo probe\", \"description\": \"Pending native travel witness\", \"entry\": \"index.mjs\", \"defaultEnabled\": true}",
+          "index.mjs": "export function install(api) {\n    api.on('cmd_before', event => {\n        if (event.commandName === 'redraw' && !api.state.get('scheduled')) api.state.set('queue', true);\n    });\n    api.on('end_turn', async () => {\n        if (api.state.get('queue')) {\n            api.state.set('queue', false);\n            api.state.set('scheduled', await api.transfer('dungeon:0:2', 'Queued arrival.'));\n        }\n    });\n}\n"
+        }
+      }
+    ]
+  },
+  "prefix": "\u0012",
+  "redo": "#redo\n",
+  "continuation": "\u0012 \u001b\u001b",
+  "message": "Queued arrival."
+}

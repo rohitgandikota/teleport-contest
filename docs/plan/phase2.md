@@ -27,7 +27,8 @@ are in `phase2/`.
    Public export assembles validated native records. Public fresh import now
    installs the complete native state, module closures, vision and saved glyph
    buffer without replay or RNG. Missing glyph buffers still reject pending
-   their separate presentation reconstruction; undo/redo remain unfinished.
+   their separate presentation reconstruction. Undo/redo now use the same
+   detached state owners, as described in step 5.
    A separate host bootstrap now creates windows and module definitions without
    gameplay, input reads, storage access or RNG. Eleven groups pass on Node 25;
    four ordinary startup controls preserve their complete observations.
@@ -138,10 +139,23 @@ are in `phase2/`.
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no
    gameplay or RNG. Measure capture cost, restore cost and retained memory.
-   The session now has a command-boundary restore entry point that unwinds its
-   old reader before calling a state installer. Re-entry skips the already-run
-   turn preamble. Its 159 restart checks preserve 362 subsequent observations,
-   including hallucination and animation cases. State capture remains separate.
+   History now captures detached semantic owners and shares unchanged values
+   across adjacent points. Restore unwinds the active reader, installs those
+   owners and restores the exact settled display without replay or RNG. It
+   retains exactly the configured move window, including free commands and
+   moves made with undo disabled. Raw controls and extended commands preserve
+   canceled prompts, redo tails and the specified branch conduct.
+   Nine undo groups, 218 integration checks and 25 deferred-transfer checks
+   pass on restricted Node 25. A real seven-level route passes 85 checks for
+   ownership, timers, retained memory and exact continuation after undo/redo.
+   The original 832-key world tour preserves all 833 C boundaries. Export and
+   fresh import at key 693 preserve the remaining 139 complete observations.
+   Native save encoding now keeps undefined map memory distinct from null;
+   imported blindness reads canonical properties. Pending transfer state has
+   an internal history owner, but its public wire representation is unresolved.
+   Public export still validates the full document; internal capture avoids
+   JSON conversion. All 5,879 maintained C boundaries pass. This establishes
+   tested correctness and session completion, not full performance credit.
 6. Load configured extension sources dynamically in memory. Implement the
    generic API and lifecycle, then validate Quendor through that API. Test
    module identity, saved state and undo; do not hardcode its puzzles.

@@ -12,6 +12,17 @@ The unchanged official worked example loads in its declared source sandbox,
 then fails at the first portable export with an explicit unsupported error.
 Full native Livesnap import/export, undo and enabled-module gameplay remain
 unfinished. NFS receipt: p2ref/js-checks/adapter-current-result.json.
+The adapter is pushed as `7fb648f7`; its official size report is 134,001 added
+normalized bytes and full 50/50 size credit. No Phase Two rank is verified.
+
+The updated water-vault rule now passes `locked:false` for a glass escape item,
+matching f08's corrected Lua option. Chest creation retains all its random
+draws and other fields. The reviewed helper controls pass 31/31; current main
+matches all 234 C boundaries across the maintained suite and one ordinary
+water-vault control. That control selects a paper escape item, so it proves
+regression neutrality, not ordinary glass-chest reach or opening behavior.
+Candidate source SHA is 3de49e1f2a97106879dfc2c552b81a2323afb373ea37048f5ac47582c9488ff3.
+NFS receipt: p2ref/js-checks/water-vault-current-result.json.
 
 Kit integration is pushed as `725f500f`. The official delta calculator reports
 8,042 added normalized bytes and full 50/50 size credit against the Phase One

@@ -25,34 +25,38 @@ const jsModules = await Promise.all(segment.config.jsModules.map(async mod => ({
 })));
 const config = { ...segment.config, jsModules };
 // The supplied example flattens its streams. Segment 3 starts at screen 11
-// and RNG call 2907. This prefix reaches the first lever approach after level
-// adjustment, wizard teleport and movement outside the Mirror Box.
-const keys = segment.keys.slice(0, 57);
+// and RNG call 2907. This prefix pulls the first lever after level adjustment,
+// wizard teleport and movement outside the Mirror Box. Undo is the next key.
+const keys = segment.keys.slice(0, 59);
 // The worked example uses its own Reference banner. The pinned C build's
 // banner has separate exact recordings. Do not replace it with example text.
 const bannerRows = new Map([[0, 6], [2, 6], [3, 6], [4, 6], [15, 0]]);
 const withoutBanner = (screen, i) => screen.cells.filter((row, y) => y !== bannerRows.get(i));
-let referenceScreens = 0, cursors = 0;
+let referenceScreens = 0, cursors = 0, frames = 0;
 
 async function enterBranch() {
     const { session, observation } = await createSession(config);
     const observations = [observation];
     try {
         for (const key of keys) observations.push(await session.step(key));
-        for (const [i, actual] of observations.entries()) {
+        const displayed = observations.flatMap(o => [...o.animationFrames, o.screen]);
+        for (const [i, actual] of displayed.entries()) {
             const expected = example.reference.screens[11 + i];
-            assert.deepEqual(actual.animationFrames, [], `frames at ${i}`);
-            assert.deepEqual(actual.screen.cursor, expected.cursor, `cursor at ${i}`);
-            assert.deepEqual(withoutBanner(actual.screen, i), withoutBanner(expected, i), `cells at ${i}`);
+            assert.deepEqual(actual.cursor, expected.cursor, `cursor at ${i}`);
+            assert.deepEqual(withoutBanner(actual, i), withoutBanner(expected, i), `cells at ${i}`);
             if (!bannerRows.has(i)) referenceScreens++;
             cursors++;
         }
         const rng = observations.flatMap(observation => observation.rng);
-        assert.equal(rng.length, 2523);
-        assert.deepEqual(rng, example.reference.rng.slice(2907, 5430));
+        assert.equal(rng.length, 2557);
+        assert.deepEqual(rng, example.reference.rng.slice(2907, 5464));
+        const animation = observations.flatMap(o => o.animationFrames);
+        assert.equal(animation.length, 5);
+        frames += animation.length;
         assert.equal(observations.at(-1).phase, 'command');
         assert.deepEqual(game.u.uz, { dnum: game.sokoban_dnum, dlevel: 5 });
         assert.equal(game.extensionHost.apis.get('quendor').hero().level, 'colossal-cave');
+        assert.equal(game.extensionHost.apis.get('quendor').state.get('box_slot'), 2);
         assert.equal(game.dungeons[game.sokoban_dnum].dname, 'Sokoban');
         assert.equal(game.objects.length, NUM_OBJECTS + 7); // Six types and the terminator.
         assert.equal(game.mons.length, NUMMONS + 6); // Five types and the terminator.
@@ -76,6 +80,6 @@ const first = await enterBranch();
     } finally { await session.close(); }
 }
 assert.deepEqual(await enterBranch(), first, 'fresh enabled game after disabled game');
-console.log(JSON.stringify({ passed: true, boundaries: 116, exactScreens: referenceScreens,
-    exactCursors: cursors, rngCallsPerEnabledGame: 2523, sequentialGames: 3,
-    bannerRowsExcluded: 10, scope: 'Public startup through first lever approach; box movement, saves and undo pending.' }, null, 2));
+console.log(JSON.stringify({ passed: true, boundaries: 120, exactScreens: referenceScreens,
+    exactCursors: cursors, animationFrames: frames, rngCallsPerEnabledGame: 2557, sequentialGames: 3,
+    bannerRowsExcluded: 10, scope: 'Public startup through first lever and its animation; later puzzles, saves and undo pending.' }, null, 2));

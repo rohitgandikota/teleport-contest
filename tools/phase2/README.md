@@ -88,14 +88,16 @@ node tools/phase2-extension-builders-test.mjs
 node tools/phase2-extension-entry-test.mjs
 node tools/phase2-extension-actions-test.mjs
 node tools/phase2-extension-reflections-test.mjs
+node tools/phase2-extension-permutation-test.mjs
 ```
 
-The public entry test follows the first 57 keys of the official Quendor game,
+The public entry test follows the first 59 keys of the official Quendor game,
 including the selector, version pages, wizard dungeon menu, branch arrival,
-level adjustment, teleport and first lever approach.
-All 2,523 RNG calls match the supplied stream. Two enabled games separated by a
+level adjustment, teleport and the first lever's complete animation.
+All 2,557 RNG calls match the supplied stream. Two enabled games separated by a
 disabled game verify fresh type tables and module state. Across the enabled
-games, all 116 cursors and 106 complete screens match. Ten observations exclude
+games, all 130 cursors and 120 complete screens match, including ten complete
+animation frames. Ten observations exclude
 only their one custom Reference-banner row; every other cell is compared.
 The separate pinned-C version recordings compare their full banners exactly.
 This test does not claim later puzzle hooks, module save/restore or undo.
@@ -106,6 +108,16 @@ The expanded public prefix is verified separately in
 `p2ref/js-checks/actions-entry-expanded-result.json`. The five-fixture timeout
 gate passes with a successful native worker probe; temporary expanded fixtures
 are removed after the run. Receipt: `p2ref/js-checks/actions-hang-current-result.json`.
+
+Rectangle permutation adds 26 controls for atomic refusals, whole native owner
+movement, pile and monster identity, worm/room/arrival bounds, traps, stairs,
+descriptions, exclusions, timers, message handling and weighted animation.
+The 59-key animated prefix and all nine selected suites pass under restricted
+Node 25, including all 1,296 C boundaries. The six-fixture timeout gate and
+actual 843-boundary worker probe also pass. Receipts:
+`p2ref/js-checks/permutation-current-result.json` and
+`permutation-hang-current-result.json`. Rare-owner controls are constructed;
+the official first lever is the independent gameplay witness.
 
 The level-owner suite passes eight groups under restricted Node 25. It stages
 both external records, all 23 trap variants, engraving text/time, regions,
@@ -121,7 +133,7 @@ The action and reflection suites now cover native command admission, movement,
 completed turns, map queries/structures, monster stepping, overlays and level
 travel. All 31 and 18 groups pass under restricted Node 25. Quendor's unchanged
 callbacks operate a real lever and reflect an outside hero. The public entry
-witness and all 453 C boundaries remain exact. Rectangle permutation, throws,
+witness and all 453 C boundaries remain exact. Throws,
 other APIs and full save/undo remain unfinished. Eel goodpos still draws RNG,
 contrary to the step API's zero-RNG wording; this is an explicit failing contract,
 retained as a diagnostic. Receipt: `p2ref/js-checks/actions-current-result.json`.

@@ -1284,6 +1284,47 @@ export function glyph_at(x, y) {
     return loc.seenv ? { kind: 'nothing' } : { kind: 'unexplored' };
 }
 
+// API.md:2026-2061. A permutation carries painted glyph information, not
+// live actors. Reading or repainting an image never calls newsym/reflection.
+export function displayed_glyph_image(x, y) {
+    return { ...(gbuf_at(x, y) ?? nul_gbuf) };
+}
+
+function stored_glyph_image(cell) {
+    const glyph = cell.glyph;
+    const number = glyph.glyphnum ?? (glyph.cmap !== undefined ? cmap_to_glyph(glyph.cmap)
+        : glyph.kind === 'invis' ? GLYPH_INVIS_OFF : glyph.kind === 'nothing'
+            ? GLYPH_NOTHING_OFF : GLYPH_UNEXPLORED_OFF);
+    const gm = glyphmap()[number];
+    const sym = glyph.cmap === undefined ? null : showsym(glyph.cmap);
+    return { disp_ch: sym?.ch ?? cell.ch, disp_color: use_color() ? cell.color : NO_COLOR,
+        disp_decgfx: sym ? !!sym.dec : !!cell.decgfx, disp_attr: pile_attr(glyph),
+        disp_glyph: glyph, disp_glyphnum: number, disp_customcolor: gm?.customcolor ?? 0,
+        disp_glyphflags: gm?.glyphflags ?? 0, disp_tileidx: gm?.tileidx ?? 0,
+        disp_color256idx: gm?.color256idx ?? 0, disp_u: gm?.u ?? null };
+}
+
+export function stone_glyph_image() {
+    return stored_glyph_image({ ch: ' ', color: NO_COLOR,
+        glyph: { kind: 'cmap', cmap: CM.S_stone } });
+}
+
+export function remembered_glyph_image(x, y) {
+    const memory = game.level.at(x, y).remembered_glyph;
+    return memory ? stored_glyph_image(memory) : stone_glyph_image();
+}
+
+export function show_glyph_image(x, y, image) {
+    if (!image || !isok(x, y)) return;
+    (game.gbuf[y] ||= [])[x] = { ...image, gnew: 1 };
+    game.gbuf_start[y] = Math.min(game.gbuf_start[y], x);
+    game.gbuf_stop[y] = Math.max(game.gbuf_stop[y], x);
+    const loc = game.level.at(x, y);
+    for (const key of ['disp_ch', 'disp_color', 'disp_decgfx', 'disp_attr', 'disp_glyph'])
+        loc[key] = image[key];
+    loc.gnew = 1;
+}
+
 // ── newsym ──
 /* include/display.h:894 obj_to_glyph() — a CORPSE does NOT become an object
    glyph. It becomes `corpsenm + GLYPH_BODY_OFF`, a BODY glyph, and a body
@@ -2541,8 +2582,9 @@ export async function flush_screen(cursor_on_u) {
 
     // API.md reflect: a moving source changes the overlay even when nothing
     // redrew its target. A restore builds coordinates first; docrt seeds bases.
-    for (const entry of game.extensionHost?.reflections?.values() ?? [])
-        if (entry.base) show_glyph_cell(entry.x, entry.y, ...entry.base);
+    if (!game.extensionHost?.drawingPermutation)
+        for (const entry of game.extensionHost?.reflections?.values() ?? [])
+            if (entry.base) show_glyph_cell(entry.x, entry.y, ...entry.base);
 
     /* src/display.c:2236: a message does not refresh unchanged status.
        Object removal and polymorph can change live values before C marks

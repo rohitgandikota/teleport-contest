@@ -10,6 +10,7 @@ import { hero, monsters, monsterAt, currentExtensionLevel } from './extension-qu
 import { createBuilders } from './extension-builders.js';
 import { getmap, canSee, isLit, setStructure, reflect, unreflect } from './extension-map.js';
 import { createMonsterAPI, step } from './extension-actors.js';
+import { permuteRectangles } from './extension-permutation.js';
 
 // Parent startup calls after chargen and before the native table resets.
 // Restore calls before installing saved native state, then restores state maps.
@@ -27,7 +28,7 @@ export async function installGameExtensions() {
         const api = { ...core, state: state.api,
             on: (event, callback) => hooks.on(choice.id, event, callback),
             hero, monsters, monsterAt, createObject, objects_at, ...createBuilders(),
-            map: { getmap, canSee, isLit, setStructure, reflect, unreflect },
+            map: { getmap, canSee, isLit, setStructure, reflect, unreflect, permuteRectangles },
             monster: createMonsterAPI(choice.id), step };
         host.states.set(choice.id, state);
         host.apis.set(choice.id, api);

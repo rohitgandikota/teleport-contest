@@ -2,6 +2,18 @@
 
 ## Phase Two is now the ranking target
 
+Quendor's first lever now moves the Mirror Box through the generic rectangle
+API. Terrain, entities, room/arrival bounds, native coordinate owners and
+ice timers move together after validation; captured glyphs supply animation.
+All 26 constructed controls pass under restricted Node 25. The unchanged
+59-key official prefix passes in two enabled games around a disabled game:
+130 cursors, 120 whole screens, ten complete animation frames and 2,557 RNG
+calls per enabled game. Ten startup banner rows retain their stated exclusion.
+All nine selected suites and the six-fixture timeout gate pass, including all
+1,296 C boundaries. Receipts: p2ref/js-checks/permutation-current-result.json
+and permutation-hang-current-result.json. The next official key is undo;
+full import/undo and later extension operations still block the complete run.
+
 New fixed C ability cases exposed two source errors: polymorphed level gain
 omitted the increase to maximum HP, and menu search discarded selection counts.
 Both are fixed in their native owners. All 843 new boundaries now match every
@@ -79,8 +91,7 @@ actions-entry-expanded-result.json and actions-hang-current-result.json.
 Integration caught and fixed forgotten-stone map queries and the f08 native
 placement mask, which must preserve arrival/terrain flags. Actions alone broke
 public Quendor arrival because reflect was absent; both components pass together.
-Rectangle permutation, throws,
-further hooks/APIs, full float support and module save/undo remain incomplete.
+Throws, further hooks/APIs, full float support and module save/undo remain incomplete.
 The step API's zero-RNG wording conflicts with its prescribed eel goodpos
 helper; the eight-draw diagnostic is retained and that case is not compliant.
 

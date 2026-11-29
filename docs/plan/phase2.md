@@ -19,7 +19,7 @@ recorder patches. The normative contracts are in `phase2/`.
    The public adapter and its driver in `js/phase2_session.js` pass 285 observations
    and nine complete animation frames against the existing bulk driver, both
    locally and under Node 25.6.0 on NFS, published as `c8494c9f`. Its command/count/prefix markers are
-   explicit in the input reader. The root adapter also preserves all 453
+   explicit in the input reader. The root adapter also preserves all 1,296
    maintained new-C boundaries, including six animation frames, and supports
    traditional save-and-exit followed by restore in the same module graph.
    Portable checkpoints reject explicitly until native import/export is complete.
@@ -29,6 +29,9 @@ recorder patches. The normative contracts are in `phase2/`.
    regressions against Phase Two. Version data and the new Meat room now
    match 62 and 129 native boundaries respectively. The banner, version and
    theme-table generators reproduce the actual patched reference build.
+   Six fixed ability cases add 843 exact boundaries after correcting menu
+   search counts and polymorphed maximum HP on level gain. The combined
+   1,296-boundary set passes under restricted Node 25 and the timeout gate.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

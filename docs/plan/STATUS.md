@@ -2,6 +2,18 @@
 
 ## Phase Two is now the ranking target
 
+New fixed C ability cases exposed two source errors: polymorphed level gain
+omitted the increase to maximum HP, and menu search discarded selection counts.
+Both are fixed in their native owners. All 843 new boundaries now match every
+cell, cursor and RNG slice, raising the maintained new-C total to 1,296.
+All seven selected suites pass under restricted Node 25, including nine menu
+count controls. Six fixtures pass the timeout gate, with an actual worker probe
+matching 843 screens and 15,175 calls. Receipts:
+p2ref/js-checks/ability-current-result.json and ability-hang-current-result.json.
+Five ability setups qualify for their intended source conditions; the external
+food case missed its setup and remains only a regression. Generic wizard
+timeouts still use shadow fields for some properties; that owner audit is queued.
+
 Engravings now retain exact hidden text bytes and independent actual/remembered
 offsets. Native disk reload keeps the written chain order, matching f08 C.
 All eight maintained groups pass under restricted Node 25, including actual

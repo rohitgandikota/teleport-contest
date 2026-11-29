@@ -319,7 +319,7 @@ export async function pluslvl(incr) {
         const { monhp_per_lvl } = await import('./makemon.js');
         const hpinc = monhp_per_lvl(game.youmonst);
         game.u.mh += hpinc;
-        setuhpmax(game.u.mhmax, false);
+        setuhpmax(game.u.mhmax + hpinc, false);
     }
     const hpinc = newhp();
     game.u.uhp += hpinc;

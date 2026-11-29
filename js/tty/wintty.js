@@ -593,6 +593,19 @@ export function set_item_state(window, lineno, item) {
                     term_attr(item.attr));
 }
 
+// win/tty/wintty.c:1117: letters and search matches share count semantics.
+function toggle_menu_curr(window, curr, lineno, in_view, counting, count) {
+    if (curr.selected) {
+        if (counting && count > 0) curr.count = count;
+        else { curr.selected = false; curr.count = -1; }
+    } else if (!counting || count > 0) {
+        curr.selected = true;
+        if (counting) curr.count = count;
+    } else return false;
+    if (in_view) set_item_state(window, lineno, curr);
+    return true;
+}
+
 // The item at a given 0-based line of the current page, for set_item_state().
 export function menu_page_items(window, page) {
     const cw = windows[window];
@@ -980,19 +993,7 @@ export async function tty_select_menu(window, how) {
                 finished = true;
         } else if (explicitIndex >= 0) {
             const curr = explicitItems[explicitIndex];
-            if (curr.selected) {
-                if (counting && count > 0)
-                    curr.count = count;
-                else {
-                    curr.selected = false;
-                    curr.count = -1;
-                }
-            } else if (!counting || count > 0) {
-                curr.selected = true;
-                if (counting)
-                    curr.count = count;
-            }
-            set_item_state(window, explicitIndex, curr);
+            toggle_menu_curr(window, curr, explicitIndex, true, counting, count);
             if (how === PICK_ONE)
                 finished = true;
         } else if (morc === '\x1b') {           /* cancel */
@@ -1068,14 +1069,8 @@ export async function tty_select_menu(window, how) {
                             || !pmatchi(pattern, curr.str))
                             continue;
                         const lineno = onpage.get(curr);
-                        if (curr.selected) {
-                            curr.selected = false;
-                            curr.count = -1;
-                        } else {
-                            curr.selected = true;
-                        }
-                        if (lineno !== undefined)
-                            set_item_state(window, lineno, curr);
+                        toggle_menu_curr(window, curr, lineno, lineno !== undefined,
+                                         counting, count);
                         if (how === PICK_ONE) {
                             finished = true;
                             break;
@@ -1096,13 +1091,7 @@ export async function tty_select_menu(window, how) {
                                             && it.selector === morc);
             if (n >= 0) {
                 const curr = items[n];
-                if (curr.selected) {
-                    curr.selected = false;
-                    curr.count = -1;
-                } else {
-                    curr.selected = true;
-                }
-                set_item_state(window, n, curr);
+                toggle_menu_curr(window, curr, n, true, counting, count);
                 if (how === PICK_ONE)
                     finished = true;
             }

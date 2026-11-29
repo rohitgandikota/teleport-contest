@@ -8,6 +8,8 @@ node tools/phase2-reference-check.mjs tools/phase2/version.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/quest-cache.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/history-witnesses.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/adjabil-source-feedback.session.json.gz
+node tools/phase2-menu-count-test.mjs
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
 node tools/phase2-properties-test.mjs
@@ -49,13 +51,31 @@ selected regression suites pass under restricted Node 25, including all 453 C
 boundaries. Receipt: `p2ref/js-checks/engraving-current-result.json`.
 
 The checker and driver suite load the public `phase2-adapter.mjs` entry point.
-Under Node 25.6.0 it preserves all 453 maintained C boundaries and six animation
+Under Node 25.6.0 it preserves all 1,296 maintained C boundaries and six animation
 frames, plus 285 bulk-driver observations and nine frames. The adapter check
 also exercises traditional save-and-exit, restoration from the supplied store,
 closed-session rejection and a fresh launch in the same module graph. The 362
 resume observations and 31 disk-save path checks remain unchanged.
 Portable checkpoint methods still reject explicitly; native Livesnap, undo and
 enabled-module gameplay remain incomplete.
+
+The six fixed ability cases add 843 boundaries and 15,175 RNG calls. They
+exposed a missing polymorphed maximum-HP increment and discarded menu-search
+counts. Both source fixes preserve every unchanged C observation. Nine native
+menu controls cover current/later pages, multiple matches, existing selections,
+single picks, direct letters and cancellation. All seven selected suites and
+the six-fixture timeout gate pass on Node 25. Receipts:
+`p2ref/js-checks/ability-current-result.json` and `ability-hang-current-result.json`.
+The external-food setup failed to eat its intended corpse; it is retained as
+a regression, not evidence of external-source suppression. The other five
+cases qualify for their intended ability conditions.
+
+The 64,719-byte ability fixture has SHA-256
+`80dcadb972a8f6892a6b8b549153f7fa3f716e177c6bbeb34e3c6d55dd26c137`.
+Its unchanged raw SHA-256 is
+`661eba28d01af2b1123c480bf9ae93b06d38bcb7073d27015d827468dac2e3bb`.
+The raw recording remains at
+`p2ref/recordings/adjabil-source-feedback-20261129-sartre/adjabil-source-feedback.session.json`.
 
 The extension host now installs selected code before native tables and dungeon
 setup. Its native table, object API and builder tests pass 18, 23 and 19 groups.

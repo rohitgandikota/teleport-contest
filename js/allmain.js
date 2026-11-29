@@ -113,7 +113,8 @@ function init_sound_disp_gamewindows() {
 
 // include/you.h:441-442
 const RIGHT_HANDED = 0x00, LEFT_HANDED = 0x01;
-import { mcalcmove, mcalcdistress, movemon, NORMAL_SPEED, is_pool, m_at, mnexto } from './mon.js';
+import { mcalcmove, mcalcdistress, movemon, NORMAL_SPEED, is_pool, m_at, mnexto,
+         see_nearby_monsters } from './mon.js';
 import { MONSYMS } from './monst_data.js';
 import { m_everyturn_effect } from './monmove.js';
 import { u_wipe_engr } from './engrave.js';
@@ -1053,6 +1054,9 @@ async function moveloop_core_turn() {
             const { under_water } = await import('./display.js');
             await under_water(0);
         }
+
+        // src/allmain.c:436, after post-move vision and before per-input work.
+        await see_nearby_monsters();
 
         /* the move flag is CONSUMED by the turn block above. C's blocking
            input reads a whole command before control returns here, so the

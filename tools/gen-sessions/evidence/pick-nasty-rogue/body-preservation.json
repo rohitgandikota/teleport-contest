@@ -15,5 +15,12 @@
   ],
   "originalAssertions": 127,
   "observerLiveBinding": true,
-  "onlyRuntimeSiteMetadataDerived": true
+  "onlyRuntimeSiteMetadataDerived": true,
+  "relocations": [
+    {
+      "from": "assert.equal(t.line, 4220);",
+      "to": "assert.equal(t.line, lock.callerLine);",
+      "reason": "Match the actual unchanged select_newcham_form draw after insertion of an earlier owner."
+    }
+  ]
 }

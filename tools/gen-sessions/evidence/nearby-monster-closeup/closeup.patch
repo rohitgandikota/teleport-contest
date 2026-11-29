@@ -1,0 +1,69 @@
+--- a/js/mon.js
++++ b/js/mon.js
+@@ -2719,7 +2719,7 @@
+ // photographs. Tourists receive ordinary monster experience for a first
+ // photograph, except for their unchanged starting pet.
+ export async function see_monster_closeup(mtmp, photo) {
+-    if (Hallucination() || (Blind() && !sensemon(mtmp)))
++    if (Hallucination() || (Blind() && !Blind_telepat()))
+         return;
+ 
+     let mndx = mtmp.mnum;
+@@ -2758,6 +2758,35 @@
+         more_experienced(experience(mtmp, 0), 0);
+         await newexplevel();
+     }
++}
++
++
++// src/mon.c:6025 see_nearby_monsters(), record adjacent close sightings.
++export async function see_nearby_monsters() {
++    if (Hallucination() || (Blind() && !Blind_telepat()))
++        return;
++
++    for (let x = game.u.ux - 1; x <= game.u.ux + 1; x++)
++        for (let y = game.u.uy - 1; y <= game.u.uy + 1; y++) {
++            if (!isok(x, y))
++                continue;
++            const mtmp = m_at(x, y);
++            if (!mtmp)
++                continue;
++            let mndx = mtmp.mnum;
++            if (M_AP_TYPE(mtmp) === M_AP_MONSTER)
++                mndx = mtmp.mappearance;
++            // C prechecks the head/appearance species before closeup handling.
++            if (game.mvitals?.[mndx]?.seen_close)
++                continue;
++            if (canseemon(mtmp) || (mtmp.mundetected && sensemon(mtmp))) {
++                game.bhitpos ||= {};
++                game.bhitpos.x = x;
++                game.bhitpos.y = y;
++                game.notonhead = (x !== mtmp.mx || y !== mtmp.my);
++                await see_monster_closeup(mtmp, false);
++            }
++        }
+ }
+ 
+ 
+--- a/js/allmain.js
++++ b/js/allmain.js
+@@ -113,7 +113,8 @@
+ 
+ // include/you.h:441-442
+ const RIGHT_HANDED = 0x00, LEFT_HANDED = 0x01;
+-import { mcalcmove, mcalcdistress, movemon, NORMAL_SPEED, is_pool, m_at, mnexto } from './mon.js';
++import { mcalcmove, mcalcdistress, movemon, NORMAL_SPEED, is_pool, m_at, mnexto,
++         see_nearby_monsters } from './mon.js';
+ import { MONSYMS } from './monst_data.js';
+ import { m_everyturn_effect } from './monmove.js';
+ import { u_wipe_engr } from './engrave.js';
+@@ -1043,6 +1044,9 @@
+             await under_water(0);
+         }
+ 
++        // src/allmain.c:436, after post-move vision and before per-input work.
++        await see_nearby_monsters();
++
+         /* the move flag is CONSUMED by the turn block above. C's blocking
+            input reads a whole command before control returns here, so the
+            flag's lifetime is one command -> one turn. Our prompts suspend

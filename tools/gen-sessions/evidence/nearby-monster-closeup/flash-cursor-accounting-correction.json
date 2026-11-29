@@ -1,0 +1,11 @@
+{
+  "stage": "read-only post-batch accounting",
+  "initialAssertion": "case1 cursorMatches == 9",
+  "actualCursorMatches": 18,
+  "cause": "Missing XP changes frame glyphs, not frame cursor placement",
+  "prelockedRequirement": "Nine pre-XP frames match, all ordinary streams unchanged; four of five native cases exact",
+  "correction": "Require all18 cursors and retain nine exact pre-XP frame styles",
+  "gameplayReruns": 0,
+  "runtimeChanges": 0,
+  "inputChanges": 0
+}

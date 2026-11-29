@@ -1,0 +1,273 @@
+{
+  "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+  "compositionSealSHA256": "8dba1ba8960941d2bd3bdbcadd01aaf34de6f83bc49271531dc3ad3de3f784db",
+  "closeupSealSHA256": "22f4c760090c7be44d0684c5c8e67f535495c1647a3938dfdf22d9004a2407c1",
+  "flashSealSHA256": "221ea6fc3c85f7ab69c88447171a43a8a7a78f5549dffae043905cb400672075",
+  "promotionSealSHA256": "80cd82c952dbbebfdd7489292de9c687b8aaa1f5a3498354fb94880297e6039f",
+  "nativeSHA256": "57d2481627a06a3432aa46615a289dcc26bfba918aaa87911172cf5b58a25bcd",
+  "installedGate": {
+    "exit": 0,
+    "seconds": 3.174,
+    "reportSHA256": "75ad1026cfd1d6c0512b3f7660cbaea0b3446dd9b69c299580b244f5b28775bf",
+    "logSHA256": "538579202293291f213b1460cdd6611572b15960bb688d67294dbb7144d107c8",
+    "wholeReportEqualsPromotion": true
+  },
+  "focused": {
+    "sourceChecks": {
+      "passed": 186,
+      "total": 186
+    },
+    "producer": {
+      "passed": 131,
+      "total": 131
+    },
+    "sourceAssertions": {
+      "passed": 45,
+      "total": 45
+    },
+    "neutrality": {
+      "passed": 10,
+      "total": 10
+    },
+    "nativeExact": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "native": {
+      "boundaries": 1597,
+      "calls": 13283,
+      "frames": 50,
+      "allStylesCursorsSlicesAndFrameCursors": true
+    },
+    "wholePhysicalStateHistoriesEqualCloseup": true,
+    "wholeOrdinaryAndNativeControls": [
+      0,
+      3,
+      4
+    ],
+    "originalNegativeHashesUnchanged": 9,
+    "originalNegativeHashIntentionallyChanged": {
+      "index": 2,
+      "stream": "frames",
+      "sourceSHA256": "9f6e95d5ad48ee588eb65c235e71176030d8b90115038365ca1a3d7809922727",
+      "composedSHA256": "6ebcda93412ec66445606b217616cce4cefca5f5498cfa3019a7c09b6fa8c517",
+      "meaning": "Photo XP negative, C-confirmed animation positive."
+    },
+    "wholeOriginalNegativeCases": [
+      4
+    ]
+  },
+  "originalDiagnostics": {
+    "originalChecks": "177/186",
+    "baselineNative": "3/5",
+    "closeupOnlyChecks": "186/186",
+    "closeupOnlyNative": "3/5",
+    "flashOnlyNative": "4/5",
+    "composedNative": "5/5"
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T06:48:05.436490+00:00",
+    "sessions": 967,
+    "passed": 967,
+    "failures": [],
+    "totals": {
+      "screens": 988441,
+      "cursors": 988441,
+      "rngCalls": 21280545,
+      "animFrames": 34191
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 967,
+    "allFilesFixed": 1258,
+    "allFilesSHA256": "07072ae401806eac3b30d6e389174a7624f4be37736c40e84e366aed7f7e560c",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T06:37:05.600026+00:00",
+      "workers": 2,
+      "pid": 4088158,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.533203125,
+        1.54345703125,
+        2.0078125
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "07072ae401806eac3b30d6e389174a7624f4be37736c40e84e366aed7f7e560c"
+    },
+    "logs": {
+      "shard-0.log": "c88f08fd5a661db1fff9ec992f1e23e91ed224bb7002df0cec7960e6716fe2df",
+      "shard-1.log": "ed6c420f52c4eb8f8ae9216c4c6e384cd05b232c16348a11a4497a800cdb53f3"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "6755f699f4c58b01e835e30b0ed2af218b8eb6bd7a4e659f0cc3e79e251fb5dc",
+  "retained": [
+    {
+      "name": "wizard-intervention-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-intervention-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 12.279,
+      "log": ".cache/restart-20261122/nearby-monster-closeup-retained-wizard-intervention-gate.log",
+      "sha256": "7be9900f75d4e4bde15bb264a4acc7ff71b1561e5699def460a26e559abba338"
+    },
+    {
+      "name": "turn-burden-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/turn-burden-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.424,
+      "log": ".cache/restart-20261122/nearby-monster-closeup-retained-turn-burden-gate.log",
+      "sha256": "e45f83fc04a929c5f135e5542e6bbf5901979f157291a56d04e02a71b77543cc"
+    },
+    {
+      "name": "gremlin-light-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/gremlin-light-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.699,
+      "log": ".cache/restart-20261122/nearby-monster-closeup-retained-gremlin-light-gate.log",
+      "sha256": "aa60e7aba744a3dc97fc187001c7248dd31a92b0406e5ca36d739ab54516505c"
+    },
+    {
+      "name": "saved-monster-traits-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/saved-monster-traits-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.099,
+      "log": ".cache/restart-20261122/nearby-monster-closeup-retained-saved-monster-traits-input-gate.log",
+      "sha256": "6acd633f2e82ade3ecca35bcba769b64057b35558e7041f743b9302302a4a010"
+    },
+    {
+      "name": "wizard-tower-aggravation-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-tower-aggravation-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.576,
+      "log": ".cache/restart-20261122/nearby-monster-closeup-retained-wizard-tower-aggravation-gate.log",
+      "sha256": "469100071d5823a84e9049bdd4d5a6c4a267a997d8beb37a9122914180040222"
+    }
+  ],
+  "rogueGateMaintenance": {
+    "path": "tools/gen-sessions/evidence/pick-nasty-rogue/caller-site-maintenance.json",
+    "sha256": "f502b6eeb1e627eb92a37bdfd9ff2cf576eba280047d4fd9a53a856c7c1bd18c",
+    "checks": "127/127",
+    "nativeCases": "3/3",
+    "originalNegativeHashesUnchanged": 10,
+    "actualTraceDifferences": "source line metadata only; no normalization",
+    "worker": {
+      "exit": 0,
+      "seconds": 1.83,
+      "logSHA256": "e0784ef5f9d41ee9ee60481f1ce3c4fd065343817d30ce571e884accad4ca197"
+    }
+  },
+  "strictPublic": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/nearby-monster-closeup.session.json"
+    ],
+    "exit": 0,
+    "seconds": 33.219,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/nearby-monster-closeup-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAudit": [],
+  "registry": {
+    "payloads": 46,
+    "promotionSealSHA256": "80cd82c952dbbebfdd7489292de9c687b8aaa1f5a3498354fb94880297e6039f",
+    "installManifestSHA256": "2144c052cf9bc2702ce32835c27639b7c8398ddb1a2c867cde5ac8d5ef92cbfe",
+    "registryBefore": 4853,
+    "registryAfter": 4858,
+    "registrySHA256": "855f2544a41717d340366aa185820c58b163874ea57c6469e050ada2c1f5058c",
+    "coverageCount": 111,
+    "coverageSHA256": "97a15d6cb89c81a5c5d8ebf38d9efabe6b5adb3ddccf1221640a86ffc23f2197"
+  },
+  "limits": [
+    "The five camera cases do not cover all monster sighting, disguise, worm, hallucination or persistence paths.",
+    "Private seen_close and lifelist counters are JS source controls; C preflight observes status XP and blindness.",
+    "The original photo-negative case2 is an animation positive; its old frame hash intentionally changes.",
+    "Scored corpus parity does not prove literal serialization or full-port completeness.",
+    "No new held-out score or rank is inferred."
+  ]
+}

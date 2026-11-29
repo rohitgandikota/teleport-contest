@@ -1,0 +1,115 @@
+{
+  "createdAt": "2026-11-29T06:23:13.709238+00:00",
+  "beforeAnyRuntimeEdit": true,
+  "priorPackets": {
+    "tower": {
+      "path": "../wizard-tower-aggravation-parent-composed",
+      "sealSHA256": "7031f1583c0164034f565f95f38a4a058690d7aa608bb65b3f13a0c1b8655eaa",
+      "manifestSHA256": "faa4f67869020b93279660598f128989b5bbf08afc5ba3bb402926e4cbcc0e86",
+      "runtimeSHA256": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b"
+    },
+    "closeup": {
+      "path": "../nearby-monster-closeup-candidate",
+      "sealSHA256": "22f4c760090c7be44d0684c5c8e67f535495c1647a3938dfdf22d9004a2407c1",
+      "manifestSHA256": "5f508eb340af4e038d7f3cbd7fb6abd28fbc40c6b2d61a78815d0f671a133ec8",
+      "runtimeSHA256": "26b9625d90092628280508777c7c676e9ce2eb05b716ef9e5377b2e9ce39bd23",
+      "patch": "scoped.patch",
+      "patchSHA256": "5a0ea912d1b80d27402162a0925b56260a9d12b6a61e1fd067e9ec55f552582f"
+    },
+    "flash": {
+      "path": "../camera-flash-visibility-candidate",
+      "sealSHA256": "221ea6fc3c85f7ab69c88447171a43a8a7a78f5549dffae043905cb400672075",
+      "manifestSHA256": "ffa0cae4c2fecd0a86e1f505ccb7e31deb64662dcdf207af410ea080420779b4",
+      "runtimeSHA256": "8c6ced22bb14db403bc81ecf66b5b025bbfeb5abf212b0035dfdecea3d61ef9b",
+      "patch": "scoped-runtime.patch",
+      "patchSHA256": "72a05be3e339163fffc09faefe9d2c20303e8b4643a5aa7d444ca5fe9030d184"
+    }
+  },
+  "priorOrdinaryRowsSHA256": {
+    "0": "a12340b21dfb8e1ae2da951389d0a630904fc79aef71557ca019eedf6b362d42",
+    "1": "38cec70f8d3b35e4b310761050c571976cd4a67ed1ddd882f813594b5754954f",
+    "2": "2e4ff1fbd39348df1996370b1714073dc3ed0baf4b7aaa09fad5454edf833fb5",
+    "3": "2a5770578eb2403d21740c07ffbee1d4e85ffd981711442c947a64c495948dc3",
+    "4": "47138061f364ae675a5299818cdf050afc8997c6dc65bd5d922d24b94d05bd03"
+  },
+  "nativeRawSHA256": "57d2481627a06a3432aa46615a289dcc26bfba918aaa87911172cf5b58a25bcd",
+  "relativeToCloseupCandidate": {
+    "wholeOrdinaryRowsUnchanged": [
+      0,
+      3,
+      4
+    ],
+    "onlyAllowedFullRowDifferences": {
+      "1": [
+        "/hashes/frames",
+        "/plainHashes/frames",
+        "/deferredHashes/frames"
+      ],
+      "2": [
+        "/hashes/frames",
+        "/plainHashes/frames",
+        "/deferredHashes/frames"
+      ]
+    },
+    "allPhysicalStateHistoryHashesUnchanged": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "allNonFrameStreamHashesUnchanged": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "completeNativeRowsUnchanged": [
+      0,
+      3,
+      4
+    ]
+  },
+  "case2NativeReportMustEqualFlashCandidate": true,
+  "case2FramesSHA256": "6ebcda93412ec66445606b217616cce4cefca5f5498cfa3019a7c09b6fa8c517",
+  "originalPhotoNegativeIndexes": [
+    2,
+    4
+  ],
+  "oldNegativeAccounting": "nine unchanged hashes; case2 frames intentionally change and must match original C through full frame/cursor comparison; case4 whole exact",
+  "expectedChecks": 186,
+  "expectedNeutrality": 10,
+  "expectedNativeExact": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "limits": {
+    "oldSpaceMiB": 512,
+    "wallSeconds": 55,
+    "workers": 1
+  },
+  "preserveOriginalBaselineExact": [
+    true,
+    false,
+    false,
+    true,
+    true
+  ],
+  "preserveFlashOnlyExact": [
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "allowedGraphMetadata": [
+    "runtimeSHA256 in checks.json",
+    "runtimeSHA256 in native.json",
+    "fresh preflight and batch receipt pins"
+  ],
+  "noInputOrPredicateChange": true
+}

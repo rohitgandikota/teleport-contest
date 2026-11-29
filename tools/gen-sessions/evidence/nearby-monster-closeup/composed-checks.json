@@ -1,0 +1,260 @@
+{
+  "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+  "sourceChecks": "186/186",
+  "neutrality": {
+    "passed": 10,
+    "total": 10
+  },
+  "nativeExact": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "physicalStatesUnchanged": true,
+  "wholeOrdinaryAndNativeControls": [
+    0,
+    3,
+    4
+  ],
+  "originalNegativeHashesUnchanged": 9,
+  "originalNegativeFrameHashChangedCase": 2,
+  "validation": [
+    {
+      "name": "case0: only prelocked ordinary differences",
+      "passed": true
+    },
+    {
+      "name": "case0: physical states and history hash unchanged",
+      "passed": true
+    },
+    {
+      "name": "case0: native replay equals fresh observed five hashes",
+      "passed": true
+    },
+    {
+      "name": "case0: native fully exact",
+      "passed": true
+    },
+    {
+      "name": "case0: screens unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case0: cursors unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case0: calls unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case0: slices unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case0: whole ordinary bytes exact",
+      "passed": true
+    },
+    {
+      "name": "case0: whole native report exact",
+      "passed": true
+    },
+    {
+      "name": "case1: only prelocked ordinary differences",
+      "passed": true
+    },
+    {
+      "name": "case1: physical states and history hash unchanged",
+      "passed": true
+    },
+    {
+      "name": "case1: native replay equals fresh observed five hashes",
+      "passed": true
+    },
+    {
+      "name": "case1: native fully exact",
+      "passed": true
+    },
+    {
+      "name": "case1: screens unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case1: cursors unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case1: calls unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case1: slices unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case1: native differences limited to frame comparison",
+      "passed": true
+    },
+    {
+      "name": "case2: only prelocked ordinary differences",
+      "passed": true
+    },
+    {
+      "name": "case2: physical states and history hash unchanged",
+      "passed": true
+    },
+    {
+      "name": "case2: native replay equals fresh observed five hashes",
+      "passed": true
+    },
+    {
+      "name": "case2: native fully exact",
+      "passed": true
+    },
+    {
+      "name": "case2: screens unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case2: cursors unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case2: calls unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case2: slices unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case2: native differences limited to frame comparison",
+      "passed": true
+    },
+    {
+      "name": "case3: only prelocked ordinary differences",
+      "passed": true
+    },
+    {
+      "name": "case3: physical states and history hash unchanged",
+      "passed": true
+    },
+    {
+      "name": "case3: native replay equals fresh observed five hashes",
+      "passed": true
+    },
+    {
+      "name": "case3: native fully exact",
+      "passed": true
+    },
+    {
+      "name": "case3: screens unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case3: cursors unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case3: calls unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case3: slices unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case3: whole ordinary bytes exact",
+      "passed": true
+    },
+    {
+      "name": "case3: whole native report exact",
+      "passed": true
+    },
+    {
+      "name": "case4: only prelocked ordinary differences",
+      "passed": true
+    },
+    {
+      "name": "case4: physical states and history hash unchanged",
+      "passed": true
+    },
+    {
+      "name": "case4: native replay equals fresh observed five hashes",
+      "passed": true
+    },
+    {
+      "name": "case4: native fully exact",
+      "passed": true
+    },
+    {
+      "name": "case4: screens unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case4: cursors unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case4: calls unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case4: slices unchanged from closeup",
+      "passed": true
+    },
+    {
+      "name": "case4: whole ordinary bytes exact",
+      "passed": true
+    },
+    {
+      "name": "case4: whole native report exact",
+      "passed": true
+    },
+    {
+      "name": "case2 complete native row equals parent flash candidate",
+      "passed": true
+    },
+    {
+      "name": "case2 frame hash equals parent C-confirmed flash hash",
+      "passed": true
+    },
+    {
+      "name": "exactly the case2 frame hash changes among ten original negatives",
+      "passed": true
+    },
+    {
+      "name": "original case4 whole negative row stays exact",
+      "passed": true
+    },
+    {
+      "name": "only runtime graph hash changes in ordinary summary",
+      "passed": true
+    },
+    {
+      "name": "original186 checks pass",
+      "passed": true
+    },
+    {
+      "name": "all10 neutrality checks pass",
+      "passed": true
+    },
+    {
+      "name": "all1597 native boundaries retained",
+      "passed": true
+    },
+    {
+      "name": "all13283 native calls retained",
+      "passed": true
+    },
+    {
+      "name": "all50 native frames and cursors exact",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "gameWorkerCount": 1,
+  "newCExecutions": 0
+}

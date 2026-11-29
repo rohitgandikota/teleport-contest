@@ -1,0 +1,39 @@
+{
+  "createdAt": "2026-11-29T05:54:17.418016+00:00",
+  "onlyRootAdditions": [
+    "version",
+    "source",
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "sourceAuditSealSHA256": "29a4d2388386e3b29d7af120bd3ff2860d6fa59dc08db329019ad8f030b4c831",
+  "sourceBatchSealSHA256": "719bc9a51708c13bfe46a229c6459e04d4b406298999db0b97f4ed9f7e29e639",
+  "originalRecipeSHA256": "bd51d23fd06d7c02eeff2bee3ab56b2851cf09b6b76eb22e1089759c468afd81",
+  "primaryRecipeSHA256": "3bca2722a929b5fecf4ee04f7a7fe16a37baa3cd20dafb30d628ef95405c41f6",
+  "windowPredicatesSHA256": "4bb3b05d91ed9e94176c8e1f3f377406ede2a40c4c99e635b78fb838da2c8e9b",
+  "originalInputLockSHA256": "f6eca369a1e669b2c5e6a6f5dd94467cf007b111272355ca30e27946c8039780",
+  "negativeHashesSHA256": "d24e5245b2a767d69a6bcc71614ebe2c7427c9fb4ee2a134e14dc7e7c56e56d0",
+  "negativeRowsSHA256": "c096703405f7af21332c685b22999d4b620b35bc40ce47a17f7231389ce3541c",
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "keyCounts": [
+    296,
+    336,
+    328,
+    328,
+    304
+  ],
+  "rawSHA256": null,
+  "nativeStatus": "not recorded; parent only",
+  "supportPins": {
+    "tools/gen-sessions/assertions.mjs": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc",
+    "tools/gen-sessions/screen-decode.mjs": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "beforeOriginalC": true,
+  "nativeObserved": false,
+  "statusRows": [
+    22,
+    23
+  ],
+  "cases": [
+    {
+      "segment": 0,
+      "name": "nearby-visible-no-photo",
+      "branch": "monster.closeup.nearby-visible-no-photo",
+      "negative": false,
+      "setupStep": 148,
+      "firstSweepEnd": 240,
+      "finalStep": 296,
+      "setupXP": 0,
+      "expectedXP": 0,
+      "expectedLevel": 1,
+      "blind": false,
+      "allStatusStepsFrom": 240,
+      "allStatusStepsThrough": 296,
+      "seenCloseAndCountersNativeObservable": false,
+      "CStatePrediction": {
+        "seen_close": 1,
+        "photographed": 0,
+        "targetCloseupIncrement": 1,
+        "photoIncrement": 0,
+        "uexpFinal": 0,
+        "ulevelFinal": 1,
+        "secondSweepAdditionalXP": 0
+      }
+    },
+    {
+      "segment": 1,
+      "name": "blind-ESP-photo-mindless",
+      "branch": "monster.closeup.blind-esp-mindless-camera",
+      "negative": false,
+      "setupStep": 156,
+      "firstSweepEnd": 264,
+      "finalStep": 336,
+      "setupXP": 0,
+      "expectedXP": 16,
+      "expectedLevel": 1,
+      "blind": true,
+      "allStatusStepsFrom": 264,
+      "allStatusStepsThrough": 336,
+      "seenCloseAndCountersNativeObservable": false,
+      "CStatePrediction": {
+        "seen_close": 1,
+        "photographed": 1,
+        "targetCloseupIncrement": 1,
+        "photoIncrement": 1,
+        "uexpFinal": 16,
+        "ulevelFinal": 1,
+        "secondSweepAdditionalXP": 0
+      }
+    },
+    {
+      "segment": 2,
+      "name": "blind-carried-ESP-photo",
+      "branch": "monster.closeup.blind-carried-esp-camera",
+      "negative": true,
+      "setupStep": 148,
+      "firstSweepEnd": 256,
+      "finalStep": 328,
+      "setupXP": 0,
+      "expectedXP": 0,
+      "expectedLevel": 1,
+      "blind": true,
+      "allStatusStepsFrom": 256,
+      "allStatusStepsThrough": 328,
+      "seenCloseAndCountersNativeObservable": false,
+      "CStatePrediction": {
+        "seen_close": 0,
+        "photographed": 0,
+        "targetCloseupIncrement": 0,
+        "photoIncrement": 0,
+        "uexpFinal": 0,
+        "ulevelFinal": 1,
+        "secondSweepAdditionalXP": 0
+      }
+    },
+    {
+      "segment": 3,
+      "name": "sighted-ESP-photo",
+      "branch": "monster.closeup.sighted-esp-camera",
+      "negative": false,
+      "setupStep": 148,
+      "firstSweepEnd": 256,
+      "finalStep": 328,
+      "setupXP": 0,
+      "expectedXP": 16,
+      "expectedLevel": 1,
+      "blind": false,
+      "allStatusStepsFrom": 256,
+      "allStatusStepsThrough": 328,
+      "seenCloseAndCountersNativeObservable": false,
+      "CStatePrediction": {
+        "seen_close": 1,
+        "photographed": 1,
+        "targetCloseupIncrement": 1,
+        "photoIncrement": 1,
+        "uexpFinal": 16,
+        "ulevelFinal": 1,
+        "secondSweepAdditionalXP": 0
+      }
+    },
+    {
+      "segment": 4,
+      "name": "blind-ESP-no-photo",
+      "branch": "monster.closeup.blind-esp-no-photo",
+      "negative": true,
+      "setupStep": 156,
+      "firstSweepEnd": 248,
+      "finalStep": 304,
+      "setupXP": 0,
+      "expectedXP": 0,
+      "expectedLevel": 1,
+      "blind": true,
+      "allStatusStepsFrom": 248,
+      "allStatusStepsThrough": 304,
+      "seenCloseAndCountersNativeObservable": false,
+      "CStatePrediction": {
+        "seen_close": 0,
+        "photographed": 0,
+        "targetCloseupIncrement": 0,
+        "photoIncrement": 0,
+        "uexpFinal": 0,
+        "ulevelFinal": 1,
+        "secondSweepAdditionalXP": 0
+      }
+    }
+  ],
+  "meaning": "C status windows validate photo XP and regression controls, not private seen_close fields or counters. Original C and full stream comparison remain parent-owned."
+}

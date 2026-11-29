@@ -1,0 +1,212 @@
+{
+  "preEdit": {
+    "reason": "Nearby helper insertion shifts unchanged selector source from4220 to4249",
+    "gateBeforeSHA256": "971adc59234168a79d871efe75031af2da947a1e887b6d1bff9a41ddbd066f44",
+    "callerOwnerUnchanged": true,
+    "callerOwnerSHA256": "a93d175e0371fe946dae31b61a71631153a2fb7bb3a8d4fcb1a02b3926dadac3",
+    "oldLine": 4220,
+    "newLine": 4249,
+    "onlyAssertionSubstitution": [
+      "assert.equal(t.line, 4220);",
+      "assert.equal(t.line, lock.callerLine);"
+    ],
+    "runtimeEdits": 0,
+    "inputsChanged": false,
+    "actualTraceNormalization": false,
+    "beforeNewGameplay": true
+  },
+  "dataOnly": {
+    "pass": true,
+    "oldLine": 4220,
+    "currentLine": 4249,
+    "shiftedLine": 4262,
+    "duplicateOwnerRejected": true,
+    "changedDrawRejected": true,
+    "ownerSHA256": "a93d175e0371fe946dae31b61a71631153a2fb7bb3a8d4fcb1a02b3926dadac3",
+    "gameplayRuns": 0
+  },
+  "worker": {
+    "exit": 0,
+    "seconds": 1.83,
+    "logSHA256": "e0784ef5f9d41ee9ee60481f1ce3c4fd065343817d30ce571e884accad4ca197"
+  },
+  "gateSHA256": "5d6dce8bf0e3667d5122348e5f847ec303558eecd1c405e62d46a69de0b9f165",
+  "reportSHA256": "d92c8d29f0c27ed532b69906393791d593c08a4e4dd53c480376a0da1b289f7b",
+  "nativeReportSHA256": "ce70977a6957828b1a8037a6f724297c50fd955ee59cfd3febb98c4b79f35138",
+  "sourceSites": {
+    "firstPickLine": 672,
+    "retryLine": 680,
+    "ownerSHA256": "f33ac028cafd4c7daca78e2f2842e2f83b494aa10c094f5b77cde9111f78428f",
+    "firstText": "    let res = nasties[rn2(nasties.length)];       /* ROLL_FROM */",
+    "retryText": "            res = nasties[rn2(nasties.length)];"
+  },
+  "callerSite": {
+    "line": 4249,
+    "ownerSHA256": "a93d175e0371fe946dae31b61a71631153a2fb7bb3a8d4fcb1a02b3926dadac3"
+  },
+  "caseComparisons": [
+    {
+      "index": 0,
+      "expectedSHA256": "c2fbda13f41d29eb53b9efa1b593f7c3f6b8b86ad14547dd012af68189f0c5f2",
+      "actualSHA256": "bff88c5ee544d3735e39d7a89741654bda677c4fd7efcc1ff87119b0c71f6ec4",
+      "originalBytesEqual": false,
+      "everyActualDifference": [
+        {
+          "path": "/traces/0/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/1/line",
+          "before": 653,
+          "after": 672
+        },
+        {
+          "path": "/traces/2/line",
+          "before": 661,
+          "after": 680
+        },
+        {
+          "path": "/traces/3/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/4/line",
+          "before": 653,
+          "after": 672
+        },
+        {
+          "path": "/traces/5/line",
+          "before": 661,
+          "after": 680
+        },
+        {
+          "path": "/traces/6/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/7/line",
+          "before": 653,
+          "after": 672
+        },
+        {
+          "path": "/traces/8/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/9/line",
+          "before": 653,
+          "after": 672
+        },
+        {
+          "path": "/traces/10/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/11/line",
+          "before": 653,
+          "after": 672
+        }
+      ],
+      "allOtherFieldsExact": true,
+      "stateTraceSHA256": "e59acaa467982f7797b5fb4957a9e2e40f89b8b4bd1c687aa132452852b1c8a5",
+      "fiveStreamHashes": {
+        "screens": "a4fe49968c34da8d7e60edbdcefcb91e7cfd28558f39781f6c3c2f47a01eca63",
+        "cursors": "c21ff3edb80e6b15ea706c5f60ab99eb00799604650e7f9d6396e0b5b75cacf9",
+        "calls": "d026fe2c941f1425fd1f573e5b7ae83af51efc1c18e3317004ae1fb5300684e0",
+        "slices": "da04d66d42a2d55cbfea0d69766f6cd7d9f6337a0f3e37f5c2130d7b2bc3c714",
+        "frames": "d741aba3aa90c31dcc41a0cc3474d6a9dd05a4102006c9c05ce48db22a4ec723"
+      },
+      "observedPlainDeferredEqual": true,
+      "producerQualified": true,
+      "checks": 43,
+      "passed": 43
+    },
+    {
+      "index": 1,
+      "expectedSHA256": "4658d91b623ccd0423896d0a538c27a9003cdbd7617f5faa47125062c92a82c1",
+      "actualSHA256": "497a025efd4bddb156c10b329a178e7eb3fd0d191e8b8130fe67295f5eaa2ce6",
+      "originalBytesEqual": false,
+      "everyActualDifference": [
+        {
+          "path": "/traces/0/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/1/line",
+          "before": 653,
+          "after": 672
+        },
+        {
+          "path": "/traces/2/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/3/line",
+          "before": 653,
+          "after": 672
+        },
+        {
+          "path": "/traces/4/line",
+          "before": 4220,
+          "after": 4249
+        },
+        {
+          "path": "/traces/5/line",
+          "before": 653,
+          "after": 672
+        },
+        {
+          "path": "/traces/6/line",
+          "before": 4220,
+          "after": 4249
+        }
+      ],
+      "allOtherFieldsExact": true,
+      "stateTraceSHA256": "95a524406fa9bad68b3b0f00c2f09f4f52e2eb132a71cf66db08c2c5f8a97461",
+      "fiveStreamHashes": {
+        "screens": "747d9ba88dd25bb612dd9a2253b219077eae443e01caa7a09fede9140f06c9c5",
+        "cursors": "3199e7910b1426e8adbb47e52c23c407067b2c7979e62b8bd3bda96ba73a9cb2",
+        "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+        "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4",
+        "frames": "f8a821a10327f2b502a6088480d1630852c962510038beec253f5b5e6452113c"
+      },
+      "observedPlainDeferredEqual": true,
+      "producerQualified": true,
+      "checks": 42,
+      "passed": 42
+    },
+    {
+      "index": 2,
+      "expectedSHA256": "0838c6025db6bbe59bf6282d6b10058e026c04d3255f358e9d094946c462fa1b",
+      "actualSHA256": "0838c6025db6bbe59bf6282d6b10058e026c04d3255f358e9d094946c462fa1b",
+      "originalBytesEqual": true,
+      "everyActualDifference": [],
+      "allOtherFieldsExact": true,
+      "stateTraceSHA256": "5acad54029c5ce1cce36b2f319420286b2c486a084c483246a507fe06c26dfc9",
+      "fiveStreamHashes": {
+        "screens": "aca5a85c106b788df4cbbaf5eff36ff46aa069a041a03d0dea2abeab31cf03de",
+        "cursors": "c04da289c6c14ab0b1772f0a4edd0b3a9b531d09b17ecd2af493d065967c3537",
+        "calls": "8bd37b1ca12024e529a556fd69f2abfa95902b3bcc6100b110f4eaea38bc7978",
+        "slices": "57dd845033daa4258aa155bd8cc793f5b732670b2f906f64506a3a62c281cf59",
+        "frames": "92fe7f0daa3bc01c46a890290dad684b29157534753b9623d16edf56e94575a2"
+      },
+      "observedPlainDeferredEqual": true,
+      "producerQualified": true,
+      "checks": 42,
+      "passed": 42
+    }
+  ],
+  "checks": "127/127",
+  "nativeCases": "3/3",
+  "oldNegativeStreamHashesUnchanged": 10,
+  "actualNormalization": false,
+  "runtimeEdits": 0,
+  "inputChanges": 0
+}

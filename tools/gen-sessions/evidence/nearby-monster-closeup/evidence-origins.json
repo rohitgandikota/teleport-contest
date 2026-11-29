@@ -1,0 +1,192 @@
+{
+  "source-review.md": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit/SOURCE-REVIEW.md",
+    "sha256": "47400a74f04f08dbe1df1df0b55d0d94c4cdff14f35e04478e6f882707f171fb",
+    "bytes": 4515
+  },
+  "source-contracts.md": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit/CONTRACTS.md",
+    "sha256": "54130cbabc2d81b833ad36beebe80025c832fcd71004488d84930412394de511",
+    "bytes": 4547
+  },
+  "source-proposal.md": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit/PROPOSAL.md",
+    "sha256": "451da97ec056271fe4355735437413a1ede98f4aa1dd0c1db545cb4324180333",
+    "bytes": 4597
+  },
+  "source-ranges.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit/source-ranges.json",
+    "sha256": "df75286428ea8e550696209c01f7fc988a5ec7576bb13feefe5e6488d5842a19",
+    "bytes": 24287
+  },
+  "original-recipe.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit/proposal-recipe.json",
+    "sha256": "bd51d23fd06d7c02eeff2bee3ab56b2851cf09b6b76eb22e1089759c468afd81",
+    "bytes": 7581
+  },
+  "predictions.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit/proposal-predictions.json",
+    "sha256": "22e1cab77252cd4db3bf6e9a859255856ca95ae33979b8c22730eac9c37e4da5",
+    "bytes": 21399
+  },
+  "input-lock.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit/input-proposal-lock.json",
+    "sha256": "f6eca369a1e669b2c5e6a6f5dd94467cf007b111272355ca30e27946c8039780",
+    "bytes": 26082
+  },
+  "ordinary-original.mjs": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-ordinary-source/probe.mjs",
+    "sha256": "622ef47032bb42a3498e41164bf751109dc2d8f4c7f55da5cb3a76eae280b802",
+    "bytes": 15983
+  },
+  "source-summary.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-ordinary-source/checks.json",
+    "sha256": "484dfc3ddb34f5e7e1fdb0889cb43815b22a2888e653b58a29f65d4fc96509cf",
+    "bytes": 2147
+  },
+  "source-batch-receipt.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-ordinary-source/run-receipt.json",
+    "sha256": "769ca2c8ba2e09f93cdd6ace9a84015f04157d2678c3103c1a01e1607e0dc83a",
+    "bytes": 406
+  },
+  "original-negative-hashes.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-ordinary-source/negative-hashes.json",
+    "sha256": "d24e5245b2a767d69a6bcc71614ebe2c7427c9fb4ee2a134e14dc7e7c56e56d0",
+    "bytes": 1010
+  },
+  "metadata-derivation.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-native-input-lock/derivation-lock.json",
+    "sha256": "272732169379f6d5cfd14b01e56b1294a14e7588b2ecaba3cdc5e98be4a52cbc",
+    "bytes": 1421
+  },
+  "window-predicates.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-native-input-lock/window-predicates.json",
+    "sha256": "4bb3b05d91ed9e94176c8e1f3f377406ede2a40c4c99e635b78fb838da2c8e9b",
+    "bytes": 3712
+  },
+  "metadata-verifier-original.mjs": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-native-input-lock/verify.mjs",
+    "sha256": "5be80379ad41f26ce0c887e2cf19af59f80f002964d6cd437571b9b0ca805f56",
+    "bytes": 9154
+  },
+  "parent-input-lock.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-input-lock.json",
+    "sha256": "e81fc64e01be08adfb266290049e119e47a3eb686dc29d5d52e6c05cec02028d",
+    "bytes": 452
+  },
+  "parent-recording.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-native-recording.json",
+    "sha256": "c4d20df315f866edf9f018f0e3a93f45afd14a951f028bdfab0775ac73b1df1e",
+    "bytes": 1705
+  },
+  "parent-recording.log": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-native-recording.log",
+    "sha256": "94827352c2a0b8a30ed7150f1bce5ad191b0e68d77859b1d8dbf54fafcc0d3bf",
+    "bytes": 280
+  },
+  "parent-preflight.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-preflight.json",
+    "sha256": "2c6822de47393be26d07cc6bf104f296986e9b2c04d7f9d41a4eda017e0959c4",
+    "bytes": 1281
+  },
+  "baseline-native.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-native-baseline.json",
+    "sha256": "c7e8c23f1188309829066e61f34905c44a51d6854a60451ff35625b736c7d7b8",
+    "bytes": 131079
+  },
+  "closeup-native.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-candidate/native.json",
+    "sha256": "e2bd19f69b3160b0bb1303c3b7a04cf84c40a31205ca18ea5543099780840996",
+    "bytes": 48697
+  },
+  "closeup-summary.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-candidate/checks.json",
+    "sha256": "b7f159e029efde84fd6ab5779b7303af2827890be5e8c33d07a6460e3f248a65",
+    "bytes": 471
+  },
+  "closeup.patch": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-candidate/scoped.patch",
+    "sha256": "5a0ea912d1b80d27402162a0925b56260a9d12b6a61e1fd067e9ec55f552582f",
+    "bytes": 2552
+  },
+  "closeup-relocation.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-candidate/probe-relocation.json",
+    "sha256": "6648397b1b7e651296bc8cbd03bf13e8f1593febf6cc2f628f613ef465039da4",
+    "bytes": 634
+  },
+  "flash-native.json": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-candidate/native.json",
+    "sha256": "d007efa4312c1e0e2366d09b03d952137a8f9b968c4ce331f054650d1fa91e8b",
+    "bytes": 104962
+  },
+  "flash-source-pins.json": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-candidate/source-pins.json",
+    "sha256": "dcb0546fec312757006a00e11551501ea54db027d6bcf2ab2585e8ae4c3cb5a9",
+    "bytes": 2066
+  },
+  "flash-pre-edit-lock.json": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-candidate/pre-edit-lock.json",
+    "sha256": "5af576561f8b24d158ea2374c185e83de210467e741d15abd894a7fa68a5d2e3",
+    "bytes": 1423
+  },
+  "flash-review.md": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-candidate/README.md",
+    "sha256": "2081eef75d6e84c2f42d966c7137d5b6b6d85cd9c9c4bb433365790576cb179e",
+    "bytes": 1477
+  },
+  "flash.patch": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-candidate/scoped-runtime.patch",
+    "sha256": "72a05be3e339163fffc09faefe9d2c20303e8b4643a5aa7d444ca5fe9030d184",
+    "bytes": 1001
+  },
+  "flash-setup-failure.json": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-preparation-failure/failure.json",
+    "sha256": "a6571597e921ede3b10526310959dbda279c6fb0bf01872ad880bc4bccb997a4",
+    "bytes": 262
+  },
+  "flash-cursor-accounting-correction.json": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-candidate/verification-extraction-correction.json",
+    "sha256": "e8e242baaead7c9494a89db9f3e75f354d751df0ae32291e1482b583ace4f1cb",
+    "bytes": 471
+  },
+  "composed-native.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/native.json",
+    "sha256": "e1d359b6923b3909c39b2c346fbf8754b9319d624dc66d1f4ff95181f39aa24f",
+    "bytes": 13201
+  },
+  "composed-summary.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/checks.json",
+    "sha256": "ef2da600268566a07359794ad1c29aef501eb2a2e3b56fb4a61cedda2d93d657",
+    "bytes": 471
+  },
+  "composed-comparison-lock.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/comparison-lock.json",
+    "sha256": "2748c412d77f147ba8c91dc57d07cd6c60a2a3c28d853645d660b1614db40a50",
+    "bytes": 3498
+  },
+  "composed-report-comparison.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/report-comparison.json",
+    "sha256": "b8b49539959e2176daaf501e591ee7645e18aa2373184b749c0bca3c57967ef1",
+    "bytes": 45965
+  },
+  "composed-checks.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/combined-checks.json",
+    "sha256": "804d6ccb33e9e17125c7724c2b1da13d3cfddbf38ac4e2423ae2a0a4c444948d",
+    "bytes": 5832
+  },
+  "composed-receipt.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/composition-receipt.json",
+    "sha256": "21f2603ad16e46dbf17322dba909cf167b9783c2f9a91985bb41455045038ff0",
+    "bytes": 8207
+  },
+  "composed-batch-receipt.json": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed/run-receipt.json",
+    "sha256": "8c19ca32e123446cce95ab2b2ddfa1d4e61e72ac1c24f03897804a1435852cd0",
+    "bytes": 498
+  },
+  "compare-native-original.mjs": {
+    "path": ".cache/restart-20261122/wizard-intervention-native-baseline/compare-native.mjs",
+    "sha256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+    "bytes": 5559
+  }
+}

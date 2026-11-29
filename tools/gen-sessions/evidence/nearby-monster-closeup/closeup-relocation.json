@@ -1,0 +1,12 @@
+{
+  "originalSHA256": "622ef47032bb42a3498e41164bf751109dc2d8f4c7f55da5cb3a76eae280b802",
+  "adapterSHA256": "0cccd5f3d2ef3cf7f4be585279a1d260dc0d03585da21d9eaeff18c784f7dec0",
+  "onlyReplacement": {
+    "before": "assert.equal(sha('runtime.json'),'306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019');",
+    "after": "assert.equal(sha('runtime.json'),read('pre-edit-lock.json').candidateRuntimeSHA256);"
+  },
+  "observerAndAssertionBodySHA256": "7db684f550fc8a53d05654d1842fc6cb64f9d954abfd61bfea5f8594d1b03e04",
+  "bodyUnchanged": true,
+  "originalProbeFileUnchanged": true,
+  "inputsAndExpectationsUnchanged": true
+}

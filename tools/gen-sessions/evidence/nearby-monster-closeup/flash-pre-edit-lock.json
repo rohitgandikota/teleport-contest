@@ -1,0 +1,42 @@
+{
+  "baselineRuntimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+  "originalSourceSealSHA256": "719bc9a51708c13bfe46a229c6459e04d4b406298999db0b97f4ed9f7e29e639",
+  "originalNativeSHA256": "57d2481627a06a3432aa46615a289dcc26bfba918aaa87911172cf5b58a25bcd",
+  "originalNativeBaselineSHA256": "c7e8c23f1188309829066e61f34905c44a51d6854a60451ff35625b736c7d7b8",
+  "originalMetadataSealSHA256": "a7e727ddabb10711d3da6ad47dbde0aa8f006283776a43c267d82dea140e426e",
+  "sourcePinsSHA256": "dcb0546fec312757006a00e11551501ea54db027d6bcf2ab2585e8ae4c3cb5a9",
+  "changes": [
+    "js/zap.js FLASHED_LIGHT drawing and flush require cansee; delay stays unconditional"
+  ],
+  "positiveCases": [
+    1,
+    2
+  ],
+  "completeNativeControls": [
+    0,
+    3,
+    4
+  ],
+  "expectedNativeExact": [
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "retainedCase1Failure": "Photo XP is still missing; all ordinary screens/cursors/RNG must stay unchanged.",
+  "firstCase1XPBoundary": 249,
+  "originalCase1PreXPFrames": 9,
+  "originalCase2PhotoNegative": "Still zero XP. Its animation is positive for this separate source defect.",
+  "unchangedStreams": [
+    "screens",
+    "cursors",
+    "calls",
+    "slices"
+  ],
+  "limits": [
+    "No transient-light cleanup change.",
+    "No photo credit or nearby state change.",
+    "No new input, seed, native execution, or observation of private C state."
+  ]
+}

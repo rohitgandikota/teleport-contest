@@ -1,11 +1,56 @@
 # STATUS — live handoff board
 
-## Tower boundary checkpoint ready for publication
+## Camera checkpoint ready for publication
 
-Published main is552b0b1dafd29a451e7047fe8b8b1dfb0eb553d1. All1255 tested
+Published main is242fb4d225e28281fc25fabd13390972604e28a1. All1257 tested
 files match its Git tree; publication receipt SHA
+01b1b6fef6133677dbede4380f9c3e001e6892a1956a06cb40f523a75e3f3b56.
+Main now has the unpublished three-file camera composition in allmain.js,
+mon.js and zap.js. Runtime map SHA
+5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270;
+composition331 seal8dba1ba8960941d2bd3bdbcadd01aaf34de6f83bc49271531dc3ad3de3f784db.
+Nearby sightings and the blind telepathy guard pass186/186 source checks and
+10/10 neutrality checks. The separate flash drawing fix makes all five native
+cases exact, including1597 boundaries,13283 random calls and50 frames. Keep
+the original177/186 source result,3/5 native baseline,3/5 closeup-only result
+and4/5 flash-only result. Case2 is a photo negative but an animation positive:
+nine original negative hashes remain unchanged, its frame hash now matches C,
+and the whole case4 negative remains exact. Whole controls0/3/4 are unchanged.
+
+Full967 passed967/967 on NFS at
+artifacts/2026-11-22/nearby-monster-closeup-full967-js-checkpoint01,
+PID4088158, twoCPU, default45s/no retries,1258 files, all-files SHA
+07072ae401806eac3b30d6e389174a7624f4be37736c40e84e366aed7f7e560c.
+Totals:988441 screens/cursors,21280545 random calls and34191 frames.
+Verification SHA6755f699f4c58b01e835e30b0ed2af218b8eb6bd7a4e659f0cc3e79e251fb5dc.
+Five retained gates and45 strict workers pass; strict log SHA
+8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9.
+Source audit is empty. The Rogue gate also passes127/127 andnative3/3 after
+replacing its literal selector source line with the unique unchanged owner's
+actual line. The pre-edit proof, original assertion body and all actual trace
+differences are preserved. No trace values are normalized; all output, state,
+native controls and10 negative hashes remain unchanged. Four gate/evidence
+paths belong with this camera checkpoint. Promotion120 is sealed
+80cd82c952dbbebfdd7489292de9c687b8aaa1f5a3498354fb94880297e6039f.
+All46 payloads andfive rows are installed, registry4858, coverage111 unchanged.
+The fresh installed gate passes186/186 andnative5/5 in3.174s. Its full report
+equals the promotion report, SHA
+75ad1026cfd1d6c0512b3f7660cbaea0b3446dd9b69c299580b244f5b28775bf.
+Parent proof SHA019920f4a74cb9810b7fd927f82f5039bab3a060692ae93b929ad25855a66ea0.
+Commit and push the58 reviewed paths, then verify all1258 tested Git blobs.
+
+Sartre owns the fixed96-cycle cleric blindness source batch. It distinguishes
+timed blindness from blindfold-only blindness using an actual acolyte's
+AD_CLRC selector. Euclid owns the Sunsword photo source audit and one fixed
+ordinary batch. Leibniz now owns camera transient-light cleanup source review
+and one fixed dark-room batch. These investigations have no runtime changes.
+
+## Tower boundary checkpoint published
+
+The preceding checkpoint552b0b1dafd29a451e7047fe8b8b1dfb0eb553d1 had all1255
+tested files verified against its Git tree; publication receipt SHA
 d06977f2377b9c510c4f606786c64857ccf69c3761a4da19c08264b3aee67a6a.
-Main now has the unpublished one-file tower boundary fix, runtime
+The published one-file tower boundary fix used runtime
 ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b.
 Composition352 is sealed7031f1583c0164034f565f95f38a4a058690d7aa608bb65b3f13a0c1b8655eaa.
 Immediate35/35 and both native families3/3 pass; followup33/35 remains a
@@ -25,8 +70,9 @@ All75 payloads installed, registry4847 to4853, coverage111 unchanged. The fresh
 installed23/23 gate,35/35 immediate assertions andnative6/6 reproduce the
 promotion report byte for byte, SHA
 38dd1df182afee4229518819d6883c3453d59aa3eec081399c567b267a8962e6.
-All12 report digests and20 negative hashes remain exact. Commit and push83
-reviewed paths, then verify all1257 tested Git blobs against origin/main.
+All12 report digests and20 negative hashes remain exact. All83 reviewed paths
+were committed and pushed in242fb4d2; all1257 tested Git blobs were verified
+against origin/main.
 
 The published Rogue fix uses runtime
 0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf.

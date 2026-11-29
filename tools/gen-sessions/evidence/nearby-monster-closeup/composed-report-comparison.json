@@ -1,0 +1,1603 @@
+{
+  "comparisonLockSHA256": "2748c412d77f147ba8c91dc57d07cd6c60a2a3c28d853645d660b1614db40a50",
+  "rows": [
+    {
+      "index": 0,
+      "originalRowSHA256": "a12340b21dfb8e1ae2da951389d0a630904fc79aef71557ca019eedf6b362d42",
+      "composedRowSHA256": "a12340b21dfb8e1ae2da951389d0a630904fc79aef71557ca019eedf6b362d42",
+      "originalStatesSHA256": "553ea4acfe87eb00bd77d7bc290a8a6203ad10a4a452319e0b96a2b41f728004",
+      "composedStatesSHA256": "553ea4acfe87eb00bd77d7bc290a8a6203ad10a4a452319e0b96a2b41f728004",
+      "allowedDifferencePaths": [],
+      "actualDifferences": []
+    },
+    {
+      "index": 1,
+      "originalRowSHA256": "38cec70f8d3b35e4b310761050c571976cd4a67ed1ddd882f813594b5754954f",
+      "composedRowSHA256": "e2df6676dd99416e4d71f37187fbb02027d0c9c307c961d3108f14ffb5563637",
+      "originalStatesSHA256": "7190f3ac135e18edac4e3d5372f30788f620bf664511c19faba0fb964e6ed265",
+      "composedStatesSHA256": "7190f3ac135e18edac4e3d5372f30788f620bf664511c19faba0fb964e6ed265",
+      "allowedDifferencePaths": [
+        "/hashes/frames",
+        "/plainHashes/frames",
+        "/deferredHashes/frames"
+      ],
+      "actualDifferences": [
+        {
+          "path": "/hashes/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "3b23fef864666dffa30d4bae52761acb116c78fa44623f8ccaa84f5c792080e2",
+          "after": "04cee3945ac884fb0ddce9ada420ab5eb58f0daaf1adbe5ea9907435ee8fd14c"
+        },
+        {
+          "path": "/plainHashes/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "3b23fef864666dffa30d4bae52761acb116c78fa44623f8ccaa84f5c792080e2",
+          "after": "04cee3945ac884fb0ddce9ada420ab5eb58f0daaf1adbe5ea9907435ee8fd14c"
+        },
+        {
+          "path": "/deferredHashes/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "3b23fef864666dffa30d4bae52761acb116c78fa44623f8ccaa84f5c792080e2",
+          "after": "04cee3945ac884fb0ddce9ada420ab5eb58f0daaf1adbe5ea9907435ee8fd14c"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "originalRowSHA256": "2e4ff1fbd39348df1996370b1714073dc3ed0baf4b7aaa09fad5454edf833fb5",
+      "composedRowSHA256": "19022db07dd0b7d31a52759312d379765de6419a09255b937641c79df3d766dd",
+      "originalStatesSHA256": "4003766653e1f1821398a41cdee4a08cff876c9c9f40a3f5bd321226a09f8ce3",
+      "composedStatesSHA256": "4003766653e1f1821398a41cdee4a08cff876c9c9f40a3f5bd321226a09f8ce3",
+      "allowedDifferencePaths": [
+        "/hashes/frames",
+        "/plainHashes/frames",
+        "/deferredHashes/frames"
+      ],
+      "actualDifferences": [
+        {
+          "path": "/hashes/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "9f6e95d5ad48ee588eb65c235e71176030d8b90115038365ca1a3d7809922727",
+          "after": "6ebcda93412ec66445606b217616cce4cefca5f5498cfa3019a7c09b6fa8c517"
+        },
+        {
+          "path": "/plainHashes/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "9f6e95d5ad48ee588eb65c235e71176030d8b90115038365ca1a3d7809922727",
+          "after": "6ebcda93412ec66445606b217616cce4cefca5f5498cfa3019a7c09b6fa8c517"
+        },
+        {
+          "path": "/deferredHashes/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "9f6e95d5ad48ee588eb65c235e71176030d8b90115038365ca1a3d7809922727",
+          "after": "6ebcda93412ec66445606b217616cce4cefca5f5498cfa3019a7c09b6fa8c517"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "originalRowSHA256": "2a5770578eb2403d21740c07ffbee1d4e85ffd981711442c947a64c495948dc3",
+      "composedRowSHA256": "2a5770578eb2403d21740c07ffbee1d4e85ffd981711442c947a64c495948dc3",
+      "originalStatesSHA256": "ac6b1c766ba68b796a45c1456795afa6ca91385e10b498d1bfa60aeb3fd9ce05",
+      "composedStatesSHA256": "ac6b1c766ba68b796a45c1456795afa6ca91385e10b498d1bfa60aeb3fd9ce05",
+      "allowedDifferencePaths": [],
+      "actualDifferences": []
+    },
+    {
+      "index": 4,
+      "originalRowSHA256": "47138061f364ae675a5299818cdf050afc8997c6dc65bd5d922d24b94d05bd03",
+      "composedRowSHA256": "47138061f364ae675a5299818cdf050afc8997c6dc65bd5d922d24b94d05bd03",
+      "originalStatesSHA256": "effad6e297025bf8480153d0f42462f6722123b7d1db06ac2ce31d0b94ea439f",
+      "composedStatesSHA256": "effad6e297025bf8480153d0f42462f6722123b7d1db06ac2ce31d0b94ea439f",
+      "allowedDifferencePaths": [],
+      "actualDifferences": []
+    }
+  ],
+  "nativeDifferences": [
+    {
+      "index": 0,
+      "actualDifferences": []
+    },
+    {
+      "index": 1,
+      "actualDifferences": [
+        {
+          "path": "/frames/fullStyleMatches",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": 0,
+          "after": 18
+        },
+        {
+          "path": "/frames/cursorMatches",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": 0,
+          "after": 18
+        },
+        {
+          "path": "/frames/styleDifferences",
+          "beforePresent": true,
+          "afterPresent": false,
+          "before": [
+            {
+              "step": 213,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 13,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 13,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 213,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 12,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 12,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 213,
+              "frame": 2,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1917,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 3,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 11,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 11,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 213,
+              "frame": 3,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1916,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 4,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 10,
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 10,
+                "kind": "ch",
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 222,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 13,
+                "c": {
+                  "ch": "(",
+                  "color": 3,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 13,
+                "kind": "ch",
+                "c": {
+                  "ch": "(",
+                  "color": 3,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 222,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 53,
+                "y": 12,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 53,
+                "y": 12,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 231,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 231,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 240,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 15,
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 15,
+                "kind": "ch",
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 285,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 13,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 13,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 285,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 12,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 12,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 285,
+              "frame": 2,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1917,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 3,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 11,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 11,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 285,
+              "frame": 3,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1916,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 4,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 10,
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 10,
+                "kind": "ch",
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 294,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 13,
+                "c": {
+                  "ch": "(",
+                  "color": 3,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 13,
+                "kind": "ch",
+                "c": {
+                  "ch": "(",
+                  "color": 3,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 294,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 53,
+                "y": 12,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 53,
+                "y": 12,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 303,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 303,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 312,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 15,
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 15,
+                "kind": "ch",
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "path": "/rawHashes/js/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "3b23fef864666dffa30d4bae52761acb116c78fa44623f8ccaa84f5c792080e2",
+          "after": "04cee3945ac884fb0ddce9ada420ab5eb58f0daaf1adbe5ea9907435ee8fd14c"
+        },
+        {
+          "path": "/animationExact",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "actualDifferences": [
+        {
+          "path": "/frames/fullStyleMatches",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": 0,
+          "after": 16
+        },
+        {
+          "path": "/frames/cursorMatches",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": 0,
+          "after": 16
+        },
+        {
+          "path": "/frames/styleDifferences",
+          "beforePresent": true,
+          "afterPresent": false,
+          "before": [
+            {
+              "step": 205,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 13,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 13,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 205,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 12,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 12,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 205,
+              "frame": 2,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1917,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 3,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 11,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 11,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 205,
+              "frame": 3,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1916,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 4,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 10,
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 10,
+                "kind": "ch",
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 223,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 223,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 232,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 15,
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 15,
+                "kind": "ch",
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 241,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 15,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 15,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 277,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 13,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 13,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 277,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 12,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 12,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 277,
+              "frame": 2,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1917,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 3,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 11,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 11,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 277,
+              "frame": 3,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1916,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 4,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 10,
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 10,
+                "kind": "ch",
+                "c": {
+                  "ch": " ",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 295,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 295,
+              "frame": 1,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1918,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 2,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 14,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 14,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 304,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 52,
+                "y": 15,
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 52,
+                "y": 15,
+                "kind": "ch",
+                "c": {
+                  "ch": "$",
+                  "color": 11,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            },
+            {
+              "step": 313,
+              "frame": 0,
+              "frozenEqual": false,
+              "fullStyleEqual": false,
+              "totalCells": 1920,
+              "matchingStyleCells": 1919,
+              "blankStyleMismatches": 0,
+              "nonblankStyleMismatches": 0,
+              "glyphMismatches": 1,
+              "firstFullStyleDifference": {
+                "x": 51,
+                "y": 15,
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              },
+              "firstFrozenDifference": {
+                "x": 51,
+                "y": 15,
+                "kind": "ch",
+                "c": {
+                  "ch": "·",
+                  "color": 8,
+                  "attr": 0
+                },
+                "js": {
+                  "ch": "!",
+                  "color": 15,
+                  "attr": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "path": "/rawHashes/js/frames",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": "9f6e95d5ad48ee588eb65c235e71176030d8b90115038365ca1a3d7809922727",
+          "after": "6ebcda93412ec66445606b217616cce4cefca5f5498cfa3019a7c09b6fa8c517"
+        },
+        {
+          "path": "/animationExact",
+          "beforePresent": true,
+          "afterPresent": true,
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "actualDifferences": []
+    },
+    {
+      "index": 4,
+      "actualDifferences": []
+    }
+  ],
+  "ordinarySummaryDifferences": [
+    {
+      "path": "/runtimeSHA256",
+      "beforePresent": true,
+      "afterPresent": true,
+      "before": "26b9625d90092628280508777c7c676e9ce2eb05b716ef9e5377b2e9ce39bd23",
+      "after": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270"
+    }
+  ],
+  "negativeHashDifferences": [
+    {
+      "path": "/0/hashes/frames",
+      "beforePresent": true,
+      "afterPresent": true,
+      "before": "9f6e95d5ad48ee588eb65c235e71176030d8b90115038365ca1a3d7809922727",
+      "after": "6ebcda93412ec66445606b217616cce4cefca5f5498cfa3019a7c09b6fa8c517"
+    }
+  ],
+  "normalizationApplied": false,
+  "originalBaselineExact": [
+    true,
+    false,
+    false,
+    true,
+    true
+  ],
+  "closeupOnlyExact": [
+    true,
+    false,
+    false,
+    true,
+    true
+  ],
+  "flashOnlyExact": [
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "composedExact": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

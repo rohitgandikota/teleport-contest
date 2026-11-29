@@ -1,0 +1,19 @@
+{
+  "exitCode": 1,
+  "timedOut": false,
+  "seconds": 2.625,
+  "logSHA256": "a87eb0b33f6b1d5308c6b7ee8622ba4eb43b2af84fdaa5a57dc53a04335843d3",
+  "completedCases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checksWritten": true,
+  "batchLockSHA256": "154f5fba2af1f78ec2178054418acbf3914633e3d4a22a6901cb655a028cd140",
+  "gameplayBatchCount": 1,
+  "nativeRuns": 0,
+  "candidateEdits": 0,
+  "mainEdits": 0
+}

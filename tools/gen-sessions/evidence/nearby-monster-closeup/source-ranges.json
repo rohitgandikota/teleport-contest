@@ -1,0 +1,682 @@
+[
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/mon.c",
+    "first": 5970,
+    "last": 6055,
+    "fileSHA256": "0ab56f908ac2147a5e57970250b99f90d47f2ec32fbdfb1a6fab04c33167bd01",
+    "rangeSHA256": "8b5acbc4a97514e449fb7042f2a98b310c8d8af061f7a4cd58e03a5105b3c05f"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/mon.c",
+    "first": 4430,
+    "last": 4465,
+    "fileSHA256": "0ab56f908ac2147a5e57970250b99f90d47f2ec32fbdfb1a6fab04c33167bd01",
+    "rangeSHA256": "5ed6ab7a9ce9e84961a7c1d3e40b3bdcbafcedfa2676dacfd3d3bb67e8316f60"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/mon.c",
+    "first": 4615,
+    "last": 4660,
+    "fileSHA256": "0ab56f908ac2147a5e57970250b99f90d47f2ec32fbdfb1a6fab04c33167bd01",
+    "rangeSHA256": "e7ea6772efa7112a786f7cd8242f8dc8b7f78fbecc46d6ba443a45ea5e3f6c29"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/extern.h",
+    "first": 1848,
+    "last": 1856,
+    "fileSHA256": "f7e0008bf1d5d5d7a3b7b14ea04a6e14f78ce054444a2d53f06da31802ce6cbe",
+    "rangeSHA256": "8a4b607f2e765506645ed572f2f61fbb2d37ee714f5764667460413ed536efdc"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/allmain.c",
+    "first": 400,
+    "last": 442,
+    "fileSHA256": "6ce44a662ad3d180b9dcbf7660a1899b8d1356c8ef83e7787b21b39c6b2a35e4",
+    "rangeSHA256": "2c521366eb8ff648b9cb606572123480d362405333a290883281882b7caff71c"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/allmain.c",
+    "first": 768,
+    "last": 797,
+    "fileSHA256": "6ce44a662ad3d180b9dcbf7660a1899b8d1356c8ef83e7787b21b39c6b2a35e4",
+    "rangeSHA256": "f69ed21795ca594448c5a98c393a29c34516ca9e91fd7e3beebdd9a4edf99563"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/hack.h",
+    "first": 680,
+    "last": 687,
+    "fileSHA256": "2840a9bd41fb0c09384839fafdbd427a5d8705ad8d3eb5e2a0308cccea36813b",
+    "rangeSHA256": "f1dadf6dd07a00eafb722efbe18e9690219e1e915d9053e5cd1ea4fac4e18856"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/context.h",
+    "first": 138,
+    "last": 141,
+    "fileSHA256": "e1303b7309e556c65e41ec120b704079da6a0c9ef73a08745663f7b923ad7eef",
+    "rangeSHA256": "5a1f0f1623625b822db50eeb09b00ad93274a3e94358f90834d02d74f16d2728"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/context.h",
+    "first": 184,
+    "last": 184,
+    "fileSHA256": "e1303b7309e556c65e41ec120b704079da6a0c9ef73a08745663f7b923ad7eef",
+    "rangeSHA256": "60390463d81b4f42a5b45d310e385d6ded774c86752c9a65165f17d2149eeff1"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/youprop.h",
+    "first": 88,
+    "last": 104,
+    "fileSHA256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+    "rangeSHA256": "471b968351488e10c0bac6276fc1d78dec5e98c827f3e64eb1feea4b6e87613a"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/youprop.h",
+    "first": 150,
+    "last": 157,
+    "fileSHA256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+    "rangeSHA256": "cbde64f868d0c05871aff5683d6b1306b4562949ba3de04322de84f0a8c13217"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/youprop.h",
+    "first": 355,
+    "last": 360,
+    "fileSHA256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+    "rangeSHA256": "a2e50c06a6fe97fcfa14ffac67fd359c0d984cd2477759b9e895519ef49d0407"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/display.h",
+    "first": 25,
+    "last": 129,
+    "fileSHA256": "36e9f838d3298d047e0605abcf2deb627eb79c18aa72f770d5289c34f3692b4c",
+    "rangeSHA256": "1be56b1dc9a42f9e7a6d895b3307f2ae9b75a0debac0fca48e968d2af24fd3a6"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/display.c",
+    "first": 155,
+    "last": 205,
+    "fileSHA256": "c40bea2174713159eb7aa7b3b443f176a48282866c31d658449a1b2092145423",
+    "rangeSHA256": "8bbcb5f3ae5e435f8d34719083bcb9221f6a5f0cd0e5ddb78d6802a757017f62"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/monst.h",
+    "first": 50,
+    "last": 74,
+    "fileSHA256": "08e9e2251ac5c3beedb8700dd56287f9f397b506851ceb44a37e41b6d80067a6",
+    "rangeSHA256": "2bf970c968147da1f5abadcf457a3081b7a252ac5f1b236802d49797c67e3eed"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/rm.h",
+    "first": 500,
+    "last": 518,
+    "fileSHA256": "da2ae88d704a358474c6986a3f4763e62053b96a6e60a475879029e658996af7",
+    "rangeSHA256": "a666f883f66ac3fe0f9906e53adfe9ddcb158165b0f502abe37613895f1d5dc3"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/vision.h",
+    "first": 8,
+    "last": 30,
+    "fileSHA256": "415b7e5751194cb7de57c192103d396a2971400e603fd62bf56330304014ac13",
+    "rangeSHA256": "46739a4bfa1885762630d907c56346925bb33efb013065dc4771d471557b1829"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/cmd.c",
+    "first": 4325,
+    "last": 4331,
+    "fileSHA256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce",
+    "rangeSHA256": "fd486ae01879746b4bc5002166cb4e394deee415c89c86ae7df6b9c05149ed5d"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/worm.c",
+    "first": 877,
+    "last": 894,
+    "fileSHA256": "eddba29f0ee121680cfbfda102b371fec2ef5bf8c27dff45a741e5b634335bcd",
+    "rangeSHA256": "b83dddee790bf295b9f70ca8431fe454b06cd616aaee9431ed7d666776fceb5c"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/apply.c",
+    "first": 60,
+    "last": 114,
+    "fileSHA256": "3599e3ce2ea7ce4dac10730dc1a5496114a363dc951d5c1f0289a8575b40e24b",
+    "rangeSHA256": "e41810de1031495de37fe81f8cf4f934f2c167f05720e3bdd756f95564be6139"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/dog.c",
+    "first": 220,
+    "last": 287,
+    "fileSHA256": "52608b20fad3e144f5580e144adf3f592cbdbdfa432116794e16bec4c5583abc",
+    "rangeSHA256": "2ba2465b89cb3af51ba996922d2c2fe836b918538188ea7e83093e49d37c1188"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/zap.c",
+    "first": 3827,
+    "last": 4141,
+    "fileSHA256": "8ee02bd7aa29b026d6b5a2e0017ddf402fcfc6fc81037e35ceda2d86467547cb",
+    "rangeSHA256": "9238bbaace23318df03fd2fb7a965f95688651541f6b79a3d780155ccfe78750"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/uhitm.c",
+    "first": 6341,
+    "last": 6426,
+    "fileSHA256": "4cc2f8a0ffe0121801a777978a9a555a063db720e0fe972308fb6ab0e96feb12",
+    "rangeSHA256": "2e42eef451199177c41ebf506e06df5c137e391b9d7840d82291432194573947"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/mondata.c",
+    "first": 247,
+    "last": 273,
+    "fileSHA256": "c7a19d003c169fed7dde555ecad9069627f059309142b7d8104314572f90a685",
+    "rangeSHA256": "34d85384cccd9fcccfc363d17869dfc9d2b452558f302a2709e79aefebe16532"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/exper.c",
+    "first": 14,
+    "last": 24,
+    "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+    "rangeSHA256": "67586ec6dda18c95b2e7a6ee0ff2504274235bf18704944a6898c8a81d56a83f"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/exper.c",
+    "first": 85,
+    "last": 202,
+    "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+    "rangeSHA256": "a53d24c7d96f29b2a24b975e82d36a40fdfd5e6f242af8778b29d8ee9e689ea1"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/exper.c",
+    "first": 300,
+    "last": 304,
+    "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+    "rangeSHA256": "4a68a6dd3225c9f1a1e32525400551c628c7d4abbcdaee5255142b2c23f99b23"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/makemon.c",
+    "first": 2016,
+    "last": 2046,
+    "fileSHA256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3",
+    "rangeSHA256": "819c721a967b555797f7b7aabe37ddb897fb377e17c49c9df63553c6b0251b6c"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/botl.c",
+    "first": 148,
+    "last": 155,
+    "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+    "rangeSHA256": "e3c1bf9b682d87a9e90aafdcb319573300a9e2d37a1cc8205e30f6cf51defcfa"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/optlist.h",
+    "first": 657,
+    "last": 658,
+    "fileSHA256": "23dafb109132dd63bbfe704b39fac8cccaaeee31a0dbd895c7ba928bd92af9b8",
+    "rangeSHA256": "a5e0bfed20c431ec2ad72d1a8bf5eaa74515106d86fcaccfa783a4065abbc903"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/monsters.h",
+    "first": 591,
+    "last": 601,
+    "fileSHA256": "c63db922770c96a9956d221f364ba4368a9f81f81c8d64ed28251a0506d4a906",
+    "rangeSHA256": "242677e06273802c338c0589d020d15833b63f6fce13d79289f40cc38e75834e"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/monflag.h",
+    "first": 94,
+    "last": 103,
+    "fileSHA256": "89e4ef1dc1cd46fa8d81ff833351934c666420abdf902286bdacdca0bb171d88",
+    "rangeSHA256": "a30395bb903babe74ac234f3dadfb1000a650f7046fc4ff3351a0ea5f8563ea5"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/obj.h",
+    "first": 49,
+    "last": 50,
+    "fileSHA256": "a4d1b994c5acd6fe04d411485d84491553d6df02dfbd7480181a15a7a05456e2",
+    "rangeSHA256": "f67a48dc1d7e455cfe2cae1bb075894273251592fddaaa98b16124eec72dc7b3"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/save.c",
+    "first": 265,
+    "last": 315,
+    "fileSHA256": "fb55bb137c931bbb2a91fb4daff28bd6944113d158c05e51cbfb64e3579a62f5",
+    "rangeSHA256": "b42f2e912af06ab1fdb816dcc90e01ea2f034ae1dbffb3b3c1c47ac0d1805192"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/restore.c",
+    "first": 525,
+    "last": 565,
+    "fileSHA256": "42a1251840cc5a964d6f6b93f6425e72c34149659a850e23ac7b44cdde88712f",
+    "rangeSHA256": "d69c47436b176a1f80decf72d9492a690a06d98d2795bc6412eee638bb731e1d"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/restore.c",
+    "first": 669,
+    "last": 677,
+    "fileSHA256": "42a1251840cc5a964d6f6b93f6425e72c34149659a850e23ac7b44cdde88712f",
+    "rangeSHA256": "dc254214014faadf5efe2bcc22d6e8ec8cff6a7ca5ae7ad3796ebd9ef6399c81"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/sfstruct.c",
+    "first": 28,
+    "last": 90,
+    "fileSHA256": "7286b7a250a1427e88dfa548a098fdca58258159afc128089ab74a2cb329fe80",
+    "rangeSHA256": "061c7328c168a094916fc8593919444573c98d00b978d6ca07008325f666818f"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/sfmacros.h",
+    "first": 8,
+    "last": 42,
+    "fileSHA256": "4ea0c088308a08b002b553d7633b3b729aee66d4c71b2974751d6b3eccfbb209",
+    "rangeSHA256": "c7bc52e27145be9dbeeee3015593f706fe88bf7c351003d75db3c6ba48447860"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/sfbase.c",
+    "first": 787,
+    "last": 790,
+    "fileSHA256": "984ef87792e37213205a9cf9bf477fc863ac2629370d827962563df8d117cae2",
+    "rangeSHA256": "b1a4135cba05466dbb36cff7a060a84cf2ba1c1b7581dddd303ad7b829c55984"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/sfbase.c",
+    "first": 992,
+    "last": 995,
+    "fileSHA256": "984ef87792e37213205a9cf9bf477fc863ac2629370d827962563df8d117cae2",
+    "rangeSHA256": "11a15e87d17d204a25f4ba74f7c7b9528660528eb57b1fcf0455e06780ad4be4"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/do_wear.c",
+    "first": 963,
+    "last": 1090,
+    "fileSHA256": "cf33ad9f5b18bcdfffd09d4e99867590802735a9ae2d34b9eb2b64880fa459c7",
+    "rangeSHA256": "232f739c763f64268e37123de600d3167023157011231ea9e952573abe7f688c"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/do_wear.c",
+    "first": 1460,
+    "last": 1495,
+    "fileSHA256": "cf33ad9f5b18bcdfffd09d4e99867590802735a9ae2d34b9eb2b64880fa459c7",
+    "rangeSHA256": "ac62408c17178eb9ed3e0b2366b180a19e14d51a374af48a00009f611d3f2d2c"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/worn.c",
+    "first": 73,
+    "last": 148,
+    "fileSHA256": "0414baea25644ea52cc7b628dff4ab1a533eada1523405eaabe7d7555bc3d4cf",
+    "rangeSHA256": "844d8fa9fdb9fb663fb0d087b88981af3a53996056498132e579ec51047b8a98"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/u_init.c",
+    "first": 1300,
+    "last": 1310,
+    "fileSHA256": "64a85cf484189ef817da3f3e913e2f9a4c4a6e2f31588632387c43d45ab2ec71",
+    "rangeSHA256": "66d146b1dd8110ff7669d48ac5271c1122db2fc015483a3ce6b9b2914e73761d"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/invent.c",
+    "first": 694,
+    "last": 733,
+    "fileSHA256": "0b93d6ce1abb5b63ed7ea07c26a57e1016c6cef0fc2ef0e4016e6622054524b5",
+    "rangeSHA256": "eff546fb5b0574b5a0e45f8c9eaef71e7039c627b750d38470a16f1c61a44377"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/objnam.c",
+    "first": 5093,
+    "last": 5123,
+    "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+    "rangeSHA256": "92f6346f4fdab0bc9ba7fb72500f428fb1ffe6b075d9e5273b4e6ba811a069e8"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/objnam.c",
+    "first": 5180,
+    "last": 5191,
+    "fileSHA256": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+    "rangeSHA256": "ba209eba8f82ad17d74a507bd3f69f505af244d128bf4514cb9069eef4765193"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/read.c",
+    "first": 2638,
+    "last": 2721,
+    "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+    "rangeSHA256": "44a1dc071228f74702129577f951f1c5e909e6d12bc743409da9622e56f49273"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/read.c",
+    "first": 3137,
+    "last": 3410,
+    "fileSHA256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+    "rangeSHA256": "acc9f5f87bf5b566b119e713fe1f93cfa33a9a839ee53cd141ee9455cd312713"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/mon.js",
+    "first": 2718,
+    "last": 2765,
+    "fileSHA256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+    "rangeSHA256": "341ad934d4e0e515025220aafea76dbe60b96f54626fd8f1beabb3aae968e260"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/mon.js",
+    "first": 175,
+    "last": 183,
+    "fileSHA256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+    "rangeSHA256": "79696b90fda85331e1023953be1464a53a81471d825870c5d194d09e17d1451e"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/mon.js",
+    "first": 1056,
+    "last": 1064,
+    "fileSHA256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+    "rangeSHA256": "faf47dae792ca2419632340e5046a49656d7809693bd9cff3746d88eb1268214"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/mon.js",
+    "first": 3118,
+    "last": 3167,
+    "fileSHA256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+    "rangeSHA256": "216e4649d6f20eee4d31ffbaaa8de8289d1f18689e7c6c4014a7371075c57a20"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/mon.js",
+    "first": 4778,
+    "last": 4793,
+    "fileSHA256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+    "rangeSHA256": "49fa5d1a2fbb8ddeb356e7b2690a56fad7bbf02543174a02ef94e7b1c53ae778"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/allmain.js",
+    "first": 950,
+    "last": 1060,
+    "fileSHA256": "7d9973803d215e1c0afb04fac051c3607cfda426a49c569b3586d05eae8f555c",
+    "rangeSHA256": "c8c3bb3326921d5f006f996862754ff1b4bf02ff997f0607c9aedbc124ad37ce"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/allmain.js",
+    "first": 250,
+    "last": 285,
+    "fileSHA256": "7d9973803d215e1c0afb04fac051c3607cfda426a49c569b3586d05eae8f555c",
+    "rangeSHA256": "21a4dba6c369b057dbe5cf16dd3a876f9c47fbe60d65fea87048bf9834691bb8"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/makemon.js",
+    "first": 505,
+    "last": 516,
+    "fileSHA256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379",
+    "rangeSHA256": "b7f051df784b04bc4829b77d02f700b8b8c19f6c9b5292e22cedc0f5d2148d5a"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/makemon.js",
+    "first": 552,
+    "last": 582,
+    "fileSHA256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379",
+    "rangeSHA256": "00cf0847a35e14be5ab510cc59a2aec24f512da41bc36e3c817f8270ebc6941a"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/gstate.js",
+    "first": 1,
+    "last": 25,
+    "fileSHA256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d",
+    "rangeSHA256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/display.js",
+    "first": 2853,
+    "last": 2921,
+    "fileSHA256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+    "rangeSHA256": "0121188f053c3365c386f321c9395653222c03cddc47037a9b5e7ff588bbff66"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/vision.js",
+    "first": 977,
+    "last": 989,
+    "fileSHA256": "a59fe58aea3d944d62128891b0b63f60f5abfc753e88f33fabb8ce46e400ccbd",
+    "rangeSHA256": "356bcd21843ab76324cec18ed285de210bb123bb0d1889c16d42267b41c41640"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/worm.js",
+    "first": 569,
+    "last": 580,
+    "fileSHA256": "904b272eb4b3b48461a843a9537854dcd69efe005685c1c960d378b57b23ee2d",
+    "rangeSHA256": "3abdb1950d9ef4420a946703573c046e2e1f2a7576d2725e2e89113efc1dd5ff"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/const.js",
+    "first": 3093,
+    "last": 3102,
+    "fileSHA256": "5dace7ce5a0a917226ff8b762c7de8fb953dc50867e0cfce9ad2f9bf84b52061",
+    "rangeSHA256": "63f2edf85bf0ca1eb3301081ebd6183ec1e052ba29ed764d1c2dc34927249263"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/hacklib.js",
+    "first": 1,
+    "last": 15,
+    "fileSHA256": "73fa2108dde072fe3a87c382f5aa9e22b2ab4934c1fc5252821e292472d10f38",
+    "rangeSHA256": "460c4fe4577dbfaba478060a99cba2f10f6247c131faa0d8d19a3c96ad468a9f"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/youprop.js",
+    "first": 50,
+    "last": 66,
+    "fileSHA256": "2aebddf3e996e3af726fee291eb6aa0aaac907dcfd4fa549e9c60e3299c9a454",
+    "rangeSHA256": "3430ab8c4c296d78d27a53914575f59ea5bee375b4b022fdafc794ed058d67ef"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/apply.js",
+    "first": 2255,
+    "last": 2308,
+    "fileSHA256": "800ddff0c6168390e4c0c566e06f1c8de33962e7ac2e898f012c36f5d17bf6e4",
+    "rangeSHA256": "f9a5a28d2b2a0ab95437bd4b95b26bf543ca7b6412fc21cc5a5a792da6261979"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/dog.js",
+    "first": 134,
+    "last": 187,
+    "fileSHA256": "fce5cecebd9c263b1b4bfa7e4fe3a27bd2e442632b0783847bedbd73e8ebdcf9",
+    "rangeSHA256": "85e611d6b7faf6b0525ea92a69529b1d1bb6978acf8313341511264837913d0c"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/zap.js",
+    "first": 5714,
+    "last": 6108,
+    "fileSHA256": "45ef0a3d639924ae698a4b2860accc082d1e9669dcd0080a9f8fb662d1280f24",
+    "rangeSHA256": "a8cdd94f8da7ec07241651a4a7721e113e54d2b479c957dd66756e9cdc17d7b0"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/uhitm.js",
+    "first": 446,
+    "last": 542,
+    "fileSHA256": "a693c563901767e1160958e0651bf3b0ccb6766aecfcd6054e4c5a9618c94f7d",
+    "rangeSHA256": "dba2a744d1ae36709a7aea34511c74602da6459b5d8d4748e245f29aedb4e5af"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/mondata.js",
+    "first": 484,
+    "last": 509,
+    "fileSHA256": "d057b4d8fbccd625638ebf9f3f3035dab138a1c61c6e558057b8d085c649cdb5",
+    "rangeSHA256": "8af5300c17f5481f39daa9510ab93f572f0ad11695673a880e82d7673a96370b"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/exper.js",
+    "first": 384,
+    "last": 473,
+    "fileSHA256": "e67d7be66c4584ca0a587d23f7f357da4056082a509627fffd47e501c85f1db6",
+    "rangeSHA256": "a3fb51a517ba9479de0a369d566ac77b7d508d22d33238ae5eace54bc5c2b63f"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/botl.js",
+    "first": 1829,
+    "last": 1842,
+    "fileSHA256": "a487fd8138595e55b8e2be64ca4fb945fbb1b08eb1bb1e3eb93081feaa846343",
+    "rangeSHA256": "19d19c13ad53cbe727f979ef6a84dbb37bddf87550d49fe59ca4714b1eb5b735"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/botl.js",
+    "first": 2180,
+    "last": 2188,
+    "fileSHA256": "a487fd8138595e55b8e2be64ca4fb945fbb1b08eb1bb1e3eb93081feaa846343",
+    "rangeSHA256": "965c3b27e92a68fb536f38cfc2b9bb13f8914cf7c1cd4593f52a6dd1f777136c"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/botl.js",
+    "first": 2226,
+    "last": 2233,
+    "fileSHA256": "a487fd8138595e55b8e2be64ca4fb945fbb1b08eb1bb1e3eb93081feaa846343",
+    "rangeSHA256": "853db41296d5891300c16c8d468e9e564fa6d288576b6e6364eecec83540c593"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/options.js",
+    "first": 2630,
+    "last": 2641,
+    "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+    "rangeSHA256": "a090bce59a48882ff114855e39812dd8faca0eafcaa0103d7bbe9d14ed8efcf1"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/monst_data.js",
+    "first": 3600,
+    "last": 3663,
+    "fileSHA256": "2a18e823fd86a01ac176380ef657be535d555ec6ee7bde6f52f81c5895a9d7cd",
+    "rangeSHA256": "a7fdf58d41021dd13e288c7fa17284ee78569a2da1eef45da6dfb4fb355c00ff"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/save.js",
+    "first": 46,
+    "last": 175,
+    "fileSHA256": "4b1cd98839bff33c50f7e70a49c59d7392d16626b829cd1f5a588250b5394336",
+    "rangeSHA256": "9197219c4a4117163592045e389a9000a6f1dad4365ca7f3c81f46b50868c86f"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/save.js",
+    "first": 291,
+    "last": 371,
+    "fileSHA256": "4b1cd98839bff33c50f7e70a49c59d7392d16626b829cd1f5a588250b5394336",
+    "rangeSHA256": "c8d3ec8602537ebc2ce583be0faa99fa8ce467e78c633da625a63147f05d9bca"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/restore.js",
+    "first": 145,
+    "last": 250,
+    "fileSHA256": "fbe62b5bc08b5415560887a53f72b9abd6252f1ed97dace699de25562a6a3eec",
+    "rangeSHA256": "42fc4ae75659e9f39b59bbf08e2a19deb3383df3fee6aed82d7fc5144b8cf332"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/restore.js",
+    "first": 298,
+    "last": 375,
+    "fileSHA256": "fbe62b5bc08b5415560887a53f72b9abd6252f1ed97dace699de25562a6a3eec",
+    "rangeSHA256": "d991fd96e1611f45b1dcbb86500879711036ea56435b096f508921b1ab13ad49"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/do_wear.js",
+    "first": 1046,
+    "last": 1171,
+    "fileSHA256": "8dac16ef66901568c041b75b1daa23242ee8d32004f860f1f8a37aa5d2f1ef63",
+    "rangeSHA256": "10802989e83581a303777e6539f909292a46d908bb0a10b9cc7f9658b64d7d47"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/do_wear.js",
+    "first": 2022,
+    "last": 2053,
+    "fileSHA256": "8dac16ef66901568c041b75b1daa23242ee8d32004f860f1f8a37aa5d2f1ef63",
+    "rangeSHA256": "fcd67a90ccf657da577e2aacf457e1f3d40d4ee5a6f4c3f8732fbceecd9af06e"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/worn.js",
+    "first": 107,
+    "last": 221,
+    "fileSHA256": "7a3a33f1e0ee834a6688055a8665168aeff05c783791b84d84f0a1e45516caef",
+    "rangeSHA256": "3c0bcd4974a5c73b5b9417370d99e54bcf49639d8d026c75686d98397236ca4c"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/objnam.js",
+    "first": 3498,
+    "last": 3513,
+    "fileSHA256": "8cff9960898b3a9f6d4d407158b98bc63ad1f8ee36a478440be06008f1918cc4",
+    "rangeSHA256": "c0d3cc45ecceb30e372133dd628cbb947d8d404fa1f901df26247b746b71e61e"
+  },
+  {
+    "origin": "packet",
+    "path": "baseline/js/read.js",
+    "first": 2861,
+    "last": 3087,
+    "fileSHA256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f",
+    "rangeSHA256": "fb418b675e9e3d7472b742ce4936ab4e3590459b4974a3979b721d023c5fdaa4"
+  }
+]

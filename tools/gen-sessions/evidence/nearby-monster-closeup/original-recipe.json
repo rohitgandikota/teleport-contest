@@ -1,0 +1,41 @@
+{
+  "name": "nearby-monster-closeup-proposal-01",
+  "description": "UNEXECUTED source-only proposal. Five ordinary keyboard routes on fixed306. Setup predicates must qualify before any closeup or XP attribution. No C recording or runtime candidate exists.",
+  "segments": [
+    {
+      "name": "nearby-visible-no-photo",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " \u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed amulet of ESP\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed blindfold\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001brd  *\r\u001b\u001b\u001b\u001b\u001b\u001bPb\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "blind-ESP-photo-mindless",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " \u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed amulet of ESP\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed blindfold\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001brd  *\r\u001b\u001b\u001b\u001b\u001b\u001bPb\u001b\u001b\u001b\u001b\u001b\u001bPc\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001baah\u001b\u001b\u001b\u001b\u001b\u001baay\u001b\u001b\u001b\u001b\u001b\u001baak\u001b\u001b\u001b\u001b\u001b\u001baau\u001b\u001b\u001b\u001b\u001b\u001baal\u001b\u001b\u001b\u001b\u001b\u001baan\u001b\u001b\u001b\u001b\u001b\u001baaj\u001b\u001b\u001b\u001b\u001b\u001baab\u001b\u001b\u001b\u001b\u001b\u001baah\u001b\u001b\u001b\u001b\u001b\u001baay\u001b\u001b\u001b\u001b\u001b\u001baak\u001b\u001b\u001b\u001b\u001b\u001baau\u001b\u001b\u001b\u001b\u001b\u001baal\u001b\u001b\u001b\u001b\u001b\u001baan\u001b\u001b\u001b\u001b\u001b\u001baaj\u001b\u001b\u001b\u001b\u001b\u001baab\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "blind-carried-ESP-photo",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " \u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed amulet of ESP\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed blindfold\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001brd  *\r\u001b\u001b\u001b\u001b\u001b\u001bPc\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001baah\u001b\u001b\u001b\u001b\u001b\u001baay\u001b\u001b\u001b\u001b\u001b\u001baak\u001b\u001b\u001b\u001b\u001b\u001baau\u001b\u001b\u001b\u001b\u001b\u001baal\u001b\u001b\u001b\u001b\u001b\u001baan\u001b\u001b\u001b\u001b\u001b\u001baaj\u001b\u001b\u001b\u001b\u001b\u001baab\u001b\u001b\u001b\u001b\u001b\u001baah\u001b\u001b\u001b\u001b\u001b\u001baay\u001b\u001b\u001b\u001b\u001b\u001baak\u001b\u001b\u001b\u001b\u001b\u001baau\u001b\u001b\u001b\u001b\u001b\u001baal\u001b\u001b\u001b\u001b\u001b\u001baan\u001b\u001b\u001b\u001b\u001b\u001baaj\u001b\u001b\u001b\u001b\u001b\u001baab\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "sighted-ESP-photo",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " \u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed amulet of ESP\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed blindfold\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001brd  *\r\u001b\u001b\u001b\u001b\u001b\u001bPb\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001baah\u001b\u001b\u001b\u001b\u001b\u001baay\u001b\u001b\u001b\u001b\u001b\u001baak\u001b\u001b\u001b\u001b\u001b\u001baau\u001b\u001b\u001b\u001b\u001b\u001baal\u001b\u001b\u001b\u001b\u001b\u001baan\u001b\u001b\u001b\u001b\u001b\u001baaj\u001b\u001b\u001b\u001b\u001b\u001baab\u001b\u001b\u001b\u001b\u001b\u001baah\u001b\u001b\u001b\u001b\u001b\u001baay\u001b\u001b\u001b\u001b\u001b\u001baak\u001b\u001b\u001b\u001b\u001b\u001baau\u001b\u001b\u001b\u001b\u001b\u001baal\u001b\u001b\u001b\u001b\u001b\u001baan\u001b\u001b\u001b\u001b\u001b\u001baaj\u001b\u001b\u001b\u001b\u001b\u001baab\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "blind-ESP-no-photo",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " \u0017uncursed +20 expensive camera\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed amulet of ESP\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017uncursed blindfold\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed scroll of genocide\r\u001b\u001b\u001b\u001b\u001b\u001brd  *\r\u001b\u001b\u001b\u001b\u001b\u001bPb\u001b\u001b\u001b\u001b\u001b\u001bPc\u001b\u001b\u001b\u001b\u001b\u001b\u0007sleeping peaceful blue jelly\r\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b\u001b\u001b\u001b"
+    }
+  ]
+}

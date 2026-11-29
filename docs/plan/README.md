@@ -38,7 +38,13 @@ reproduces127 checks and all three native comparisons. Commit `552b0b1d`
 is pushed, with all1,255 tested files verified. The tower boundary fix passes
 both native families, five retained gates,46 strict workers and all966 maintained
 recordings. Its installed portable gate reproduces the complete verified report.
-The checkpoint is ready for publication.
+Commit `242fb4d2` is pushed, with all1,257 tested files verified.
+The camera changes now match all five original C recordings, including all50
+animation frames, and pass186 focused checks. Five retained gates, the updated
+Rogue gate and45 strict workers pass. All967 maintained recordings pass on NFS.
+The installed portable camera gate reproduces the complete verified report.
+The58-path checkpoint is ready to push. Separate audits cover cleric blindness
+selection, Sunsword flashes and camera transient-light cleanup.
 See STATUS for exact evidence and limits.
 
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the

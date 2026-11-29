@@ -1,0 +1,116 @@
+{
+  "cases": 5,
+  "qualifiedCases": 5,
+  "producer": {
+    "passed": 131,
+    "total": 131
+  },
+  "sourceAssertions": {
+    "passed": 36,
+    "total": 45
+  },
+  "neutrality": {
+    "passed": 10,
+    "total": 10
+  },
+  "passed": 177,
+  "total": 186,
+  "failures": [
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "C target seen_close",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 0,
+      "kind": "source",
+      "name": "C closeup counter increment",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C target seen_close",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C target photographed",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C closeup counter increment",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C photograph counter increment",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 1
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C first sweep XP",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 16
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C final XP",
+      "pass": false,
+      "detail": {
+        "actual": 0,
+        "expected": 16
+      }
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "C showexp status after action",
+      "pass": false,
+      "detail": {
+        "actual": false,
+        "expected": true
+      }
+    }
+  ],
+  "skipped": 0,
+  "runtimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+  "runtimeUnchanged": true,
+  "gameplayBatches": 1,
+  "nativeExecutions": 0,
+  "candidateEdits": 0
+}

@@ -1,0 +1,19 @@
+{
+  "regions": [
+    {
+      "start": "function stateAt(g, step) {",
+      "end": "    check('neutrality', 'observer descriptors restored'",
+      "sha256": "d9f7c48f785547e4584d3693d502568eefd2653e110a5ebc362d3b43b68a18a7",
+      "bytes": 3843
+    },
+    {
+      "start": "    check('neutrality', 'observer descriptors restored'",
+      "end": "    row.producerQualified =",
+      "sha256": "3baa5c9a1926401314ae08602e9051b3f7daa753b69ef2014e04fcdbf8f8c6ed",
+      "bytes": 7943
+    }
+  ],
+  "originalAssertions": 127,
+  "observerLiveBinding": true,
+  "onlyRuntimeSiteMetadataDerived": true
+}

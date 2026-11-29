@@ -1,0 +1,58 @@
+[
+  {
+    "path": "nethack-c/upstream/src/zap.c",
+    "fileSHA256": "8ee02bd7aa29b026d6b5a2e0017ddf402fcfc6fc81037e35ceda2d86467547cb",
+    "first": 3804,
+    "last": 4140,
+    "regionSHA256": "3fce4b8a500d802848530bad150df1364ec5c0923e33eb3463e88460e22971a3"
+  },
+  {
+    "path": "nethack-c/upstream/src/display.c",
+    "fileSHA256": "c40bea2174713159eb7aa7b3b443f176a48282866c31d658449a1b2092145423",
+    "first": 1136,
+    "last": 1296,
+    "regionSHA256": "9777f8e24a71635d0f46b7a6b0bdb5aaeec35c69077ca785bc97df778c7aa1b8"
+  },
+  {
+    "path": "nethack-c/upstream/src/apply.c",
+    "fileSHA256": "3599e3ce2ea7ce4dac10730dc1a5496114a363dc951d5c1f0289a8575b40e24b",
+    "first": 60,
+    "last": 109,
+    "regionSHA256": "5362c66b5f3880af340bcd2f4771a5de0651a8e196c9eee1051afe20857c0720"
+  },
+  {
+    "path": "nethack-c/upstream/include/vision.h",
+    "fileSHA256": "415b7e5751194cb7de57c192103d396a2971400e603fd62bf56330304014ac13",
+    "first": 18,
+    "last": 30,
+    "regionSHA256": "6fe758f590e4f546d1c602c25b3736f0a7decbd3d42f06534f9302593f9ba610"
+  },
+  {
+    "path": "nethack-c/upstream/include/youprop.h",
+    "fileSHA256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+    "first": 84,
+    "last": 104,
+    "regionSHA256": "457a582ef7eb8518c8bbfd5a70dfa627cb87a77344c74e32dbae20db304fe992"
+  },
+  {
+    "path": "js/zap.js",
+    "fileSHA256": "45ef0a3d639924ae698a4b2860accc082d1e9669dcd0080a9f8fb662d1280f24",
+    "first": 5713,
+    "last": 6107,
+    "regionSHA256": "4b238f04077b653c4fd29393b6eac906dc90ee088bbac7219126ad480716f4f1"
+  },
+  {
+    "path": "js/display.js",
+    "fileSHA256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+    "first": 3156,
+    "last": 3240,
+    "regionSHA256": "8ff5f90e17d82e573c9d5ec14cc6caa8139d3c1ec30d10af7af12547393dace3"
+  },
+  {
+    "path": "js/vision.js",
+    "fileSHA256": "a59fe58aea3d944d62128891b0b63f60f5abfc753e88f33fabb8ce46e400ccbd",
+    "first": 977,
+    "last": 982,
+    "regionSHA256": "5647ff73941c78945b731d1681ba4c2df743648275b894eb82f088d3f4f03fdb"
+  }
+]

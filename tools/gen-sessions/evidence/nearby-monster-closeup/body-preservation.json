@@ -1,0 +1,20 @@
+{
+  "originalProbeSHA256": "622ef47032bb42a3498e41164bf751109dc2d8f4c7f55da5cb3a76eae280b802",
+  "originalBodyStart": "const obj=o=>",
+  "originalBodyEnd": "\nconst rows=[];",
+  "ordinaryBodySHA256": "a227cbf525106014403099d1d5730a11803c454f3304d079f9b66681a52c8f68",
+  "ordinaryBodyChanges": [],
+  "nativePreflightSHA256": "7523e6143a43a9b7eebd63f0f8145943748cc1d321dd403b2c379804e8b5df08",
+  "nativePreflightChanges": [],
+  "nativeComparatorSHA256": "102a407991ad8356bf2ea0d4bce4529e5989cad313a1e07a8352c719beec6eea",
+  "comparatorChange": "Remove export keyword only; isolate lexical scope to preserve original hash function.",
+  "loopChanges": [
+    "Current repository imports and exact canonical data preflight replace private cache/runtime pins.",
+    "Keep all observer and assertion functions byte-identical.",
+    "Compare native to each already fresh plain output; no extra replay.",
+    "Compare whole case/state digests in memory; default writes no files, optional compact report is wx."
+  ],
+  "cachedRuntimeRequired": false,
+  "originalPredicates": 186,
+  "originalNeutrality": 10
+}

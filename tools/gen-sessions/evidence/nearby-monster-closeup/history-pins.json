@@ -1,0 +1,152 @@
+{
+  "sourceAudit": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-source-audit",
+    "sealSHA256": "29a4d2388386e3b29d7af120bd3ff2860d6fa59dc08db329019ad8f030b4c831",
+    "manifestSHA256": "ee0de2f364b8d9bc152a419e3a597bc578aee5660009936c25c4bff519a3f7c4",
+    "seal": {
+      "createdAt": "2026-11-29T05:45:33.423198+00:00",
+      "members": 20,
+      "manifestSHA256": "ee0de2f364b8d9bc152a419e3a597bc578aee5660009936c25c4bff519a3f7c4",
+      "runtimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+      "inputLockSHA256": "f6eca369a1e669b2c5e6a6f5dd94467cf007b111272355ca30e27946c8039780",
+      "sourceOnly": true,
+      "gameplayRuns": 0,
+      "nativeExecutions": 0,
+      "candidateEdits": 0,
+      "proposedCases": 5,
+      "proposedKeys": 1592
+    },
+    "runtimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019"
+  },
+  "sourceBatch": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-ordinary-source",
+    "sealSHA256": "719bc9a51708c13bfe46a229c6459e04d4b406298999db0b97f4ed9f7e29e639",
+    "manifestSHA256": "13415a1744dcd73ea71dee7cadbe7783980bb36ddcb075011bbc614c93963fce",
+    "seal": {
+      "createdAt": "2026-11-29T05:52:19.081848+00:00",
+      "members": 30,
+      "manifestSHA256": "13415a1744dcd73ea71dee7cadbe7783980bb36ddcb075011bbc614c93963fce",
+      "sourceSealSHA256": "29a4d2388386e3b29d7af120bd3ff2860d6fa59dc08db329019ad8f030b4c831",
+      "runtimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+      "batchLockSHA256": "154f5fba2af1f78ec2178054418acbf3914633e3d4a22a6901cb655a028cd140",
+      "gameplayBatches": 1,
+      "nativeExecutions": 0,
+      "candidateEdits": 0,
+      "qualifiedCases": 5,
+      "checks": "177/186",
+      "negativeRows": 2,
+      "negativeHashes": 10
+    },
+    "runtimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019"
+  },
+  "metadata": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-native-input-lock",
+    "sealSHA256": "a7e727ddabb10711d3da6ad47dbde0aa8f006283776a43c267d82dea140e426e",
+    "manifestSHA256": "4da4732441a69ee4139fdcd3057c99e695499ec71654e7395ebea3f4a0d1f1c5",
+    "seal": {
+      "createdAt": "2026-11-29T05:54:49.446384+00:00",
+      "members": 9,
+      "manifestSHA256": "4da4732441a69ee4139fdcd3057c99e695499ec71654e7395ebea3f4a0d1f1c5",
+      "primaryRecipeSHA256": "3bca2722a929b5fecf4ee04f7a7fe16a37baa3cd20dafb30d628ef95405c41f6",
+      "sourceAuditSealSHA256": "29a4d2388386e3b29d7af120bd3ff2860d6fa59dc08db329019ad8f030b4c831",
+      "sourceBatchSealSHA256": "719bc9a51708c13bfe46a229c6459e04d4b406298999db0b97f4ed9f7e29e639",
+      "metadataOnly": true,
+      "tuples": 5,
+      "keys": 1592,
+      "nativeExecutions": 0,
+      "gameplayRuns": 0
+    }
+  },
+  "closeup": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-candidate",
+    "sealSHA256": "22f4c760090c7be44d0684c5c8e67f535495c1647a3938dfdf22d9004a2407c1",
+    "manifestSHA256": "5f508eb340af4e038d7f3cbd7fb6abd28fbc40c6b2d61a78815d0f671a133ec8",
+    "seal": {
+      "createdAt": "2026-11-29T06:19:11.722827+00:00",
+      "members": 328,
+      "manifestSHA256": "5f508eb340af4e038d7f3cbd7fb6abd28fbc40c6b2d61a78815d0f671a133ec8",
+      "runtimeSHA256": "26b9625d90092628280508777c7c676e9ce2eb05b716ef9e5377b2e9ce39bd23",
+      "patchSHA256": "5a0ea912d1b80d27402162a0925b56260a9d12b6a61e1fd067e9ec55f552582f",
+      "batchLockSHA256": "d7c144afadfdb836ecee273c406081a6578045853fe5a8f7294ae4994533210a",
+      "rawSHA256": "57d2481627a06a3432aa46615a289dcc26bfba918aaa87911172cf5b58a25bcd",
+      "nativeReportSHA256": "e2bd19f69b3160b0bb1303c3b7a04cf84c40a31205ca18ea5543099780840996",
+      "sourceChecks": "186/186",
+      "neutrality": "10/10",
+      "nativeScreensCursorsRng": "5/5",
+      "strictNative": "3/5",
+      "preservedAnimationFailures": [
+        1,
+        2
+      ],
+      "negativeWholeRows": 2,
+      "negativeHashes": 10,
+      "gameplayBatches": 1,
+      "newCExecutions": 0
+    },
+    "runtimeSHA256": "26b9625d90092628280508777c7c676e9ce2eb05b716ef9e5377b2e9ce39bd23"
+  },
+  "flash": {
+    "path": ".cache/restart-20261122/camera-flash-visibility-candidate",
+    "sealSHA256": "221ea6fc3c85f7ab69c88447171a43a8a7a78f5549dffae043905cb400672075",
+    "manifestSHA256": "ffa0cae4c2fecd0a86e1f505ccb7e31deb64662dcdf207af410ea080420779b4",
+    "seal": {
+      "members": 297,
+      "manifestSHA256": "ffa0cae4c2fecd0a86e1f505ccb7e31deb64662dcdf207af410ea080420779b4",
+      "runtimeSHA256": "8c6ced22bb14db403bc81ecf66b5b025bbfeb5abf212b0035dfdecea3d61ef9b",
+      "nativeExact": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "onlyRuntimeChange": "js/zap.js",
+      "nativeExecutions": 0
+    },
+    "runtimeSHA256": "8c6ced22bb14db403bc81ecf66b5b025bbfeb5abf212b0035dfdecea3d61ef9b"
+  },
+  "composed": {
+    "path": ".cache/restart-20261122/nearby-monster-closeup-parent-composed",
+    "sealSHA256": "8dba1ba8960941d2bd3bdbcadd01aaf34de6f83bc49271531dc3ad3de3f784db",
+    "manifestSHA256": "1e19918d4f1ae21c1015521a37e1885d08739a179a442f2e0d29bbeb3841b820",
+    "seal": {
+      "sealedUTC": "2026-11-29T06:30:30.951463+00:00",
+      "members": 331,
+      "manifestSHA256": "1e19918d4f1ae21c1015521a37e1885d08739a179a442f2e0d29bbeb3841b820",
+      "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270",
+      "baseRuntimeSHA256": "ccf4a4b42174b6c07e12ce6f19ec41c0585b79b962aa53039805f1a6dacb871b",
+      "patchSHA256": "89de45c6d4b1a939d9ea306360970a147921a275587a7d7d1441335e39a55257",
+      "comparisonLockSHA256": "2748c412d77f147ba8c91dc57d07cd6c60a2a3c28d853645d660b1614db40a50",
+      "batchLockSHA256": "14ca895b99222155cc92489bf71daace4846d04e8496a0621368c5e2cfa95d09",
+      "nativeRawSHA256": "57d2481627a06a3432aa46615a289dcc26bfba918aaa87911172cf5b58a25bcd",
+      "nativeReportSHA256": "e1d359b6923b3909c39b2c346fbf8754b9319d624dc66d1f4ff95181f39aa24f",
+      "ownedRuntimeFiles": [
+        "js/allmain.js",
+        "js/mon.js",
+        "js/zap.js"
+      ],
+      "resolvedLinks": 277,
+      "sourceChecks": "186/186",
+      "neutrality": "10/10",
+      "nativeExact": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "wholeOrdinaryNativeControls": [
+        0,
+        3,
+        4
+      ],
+      "physicalStatesUnchanged": true,
+      "originalNegativeHashesUnchanged": 9,
+      "changedNegativeFrameHashCase": 2,
+      "oneCombinedBatch": true,
+      "newCExecutions": 0,
+      "reverseExact": true
+    },
+    "runtimeSHA256": "5843e938523d44e94ef7c917661b56f54ebe97ee4dcfc84c93e0a956f3002270"
+  }
+}

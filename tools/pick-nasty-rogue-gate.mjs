@@ -20,7 +20,8 @@ const evidence = 'tools/gen-sessions/evidence/pick-nasty-rogue/';
 const evidencePins = {
   "README.md": "976ca8600c189502312db391e231cd2b27efdd6a0d2fbb871afe78725a7c8786",
   "baseline-native.json": "d14fb47d089f332f2a42df9e42be30017529c331b36497b8e29ad711989368fb",
-  "body-preservation.json": "821be9087d0d0690f372108759a218e20f1e21ec8bf6589c00a67a6c50e575ca",
+  "body-preservation-initial.json": "821be9087d0d0690f372108759a218e20f1e21ec8bf6589c00a67a6c50e575ca",
+  "body-preservation.json": "9e618985d5de4d853a71833a0f1cbbcc2b8026e97550dfcee6754976d901c3c7",
   "candidate-adaptation.json": "71286955e72e94ce22747c24d3052c2ea5147d77f2972d1fa0dd3200545bb3fe",
   "candidate-case-0.json": "c2fbda13f41d29eb53b9efa1b593f7c3f6b8b86ad14547dd012af68189f0c5f2",
   "candidate-native.json": "ce70977a6957828b1a8037a6f724297c50fd955ee59cfd3febb98c4b79f35138",
@@ -232,19 +233,38 @@ function derivePickSites(source) {
 }
 const wizardSource = bytes('js/wizard.js').toString();
 const sites = derivePickSites(wizardSource);
-const lock = {firstPickLine: sites.firstPickLine, retryLine: sites.retryLine};
-assert.equal(bytes('js/mon.js').toString().split('\n')[4220 - 1].trim(), 'if (rn2(7))',
-    'unchanged original select_newcham_form source-site assertion');
+function deriveCallerSite(source) {
+    const owners = [...source.matchAll(/^export function select_newcham_form\(mon\) \{\n[\s\S]*?^\}/gm)];
+    assert.equal(owners.length, 1, 'one complete select_newcham_form owner');
+    const owner = owners[0];
+    const context = '    case PMNAMES.PM_SANDESTIN:\n'
+        + '        if (rn2(7))\n'
+        + '            mndx = pick_nasty(game.mons[PMNAMES.PM_ARCHON].difficulty - 1);\n'
+        + '        break;';
+    assert.equal(owner[0].split(context).length, 2, 'unique sandestin selector draw');
+    const offset = owner.index + owner[0].indexOf(context) + context.indexOf('        if');
+    return {line: source.slice(0, offset).split('\n').length, ownerSHA256: sha(owner[0])};
+}
+const monSource = bytes('js/mon.js').toString(), callerSite = deriveCallerSite(monSource);
+const lock = {firstPickLine: sites.firstPickLine, retryLine: sites.retryLine,
+    callerLine: callerSite.line};
 const sourceProbe = bytes(evidence + 'original-probe.mjs').toString();
 const installedGate = readFileSync(new URL(import.meta.url), 'utf8');
-for (const region of read('body-preservation.json').regions) {
+const preservation = read('body-preservation.json');
+assert.deepEqual(preservation.regions, read('body-preservation-initial.json').regions);
+for (const region of preservation.regions) {
     // Search only the executable body, after the end of the data preflight.
     const body = installedGate.slice(installedGate.indexOf('// BEGIN ' + 'ORIGINAL OBSERVER'));
     const actual = body.slice(body.indexOf(region.start), body.indexOf(region.end));
-    const expected = sourceProbe.slice(sourceProbe.indexOf(region.start), sourceProbe.indexOf(region.end));
-    assert.equal(actual, expected, 'original observer/assertion bytes');
-    assert.equal(sha(actual), region.sha256);
-    assert.equal(Buffer.byteLength(actual), region.bytes);
+    let expected = sourceProbe.slice(sourceProbe.indexOf(region.start), sourceProbe.indexOf(region.end));
+    assert.equal(sha(expected), region.sha256);
+    assert.equal(Buffer.byteLength(expected), region.bytes);
+    for (const relocation of preservation.relocations) {
+        if (!expected.includes(relocation.from)) continue;
+        assert.equal(expected.split(relocation.from).length, 2);
+        expected = expected.replace(relocation.from, relocation.to);
+    }
+    assert.equal(actual, expected, 'original bytes with only declared source-site relocation');
 }
 const expectedCases = [read('candidate-case-0.json'), read('source-case-1.json'), read('source-case-2.json')];
 const sourceCases = [0, 1, 2].map(i => read(`source-case-${i}.json`));
@@ -261,9 +281,12 @@ for (const i of [1, 2]) assert.deepEqual(expectedNative[i], baselineNative[i]);
 assert.equal(Object.values(expectedNegatives).flatMap(r => Object.keys(r.hashes)).length, 10);
 // Before execution, declare every allowed actual difference from the historical rows.
 const permittedSiteDifferences = expectedCases.map(row => row.traces.flatMap((trace, i) => {
-    if (trace.owner !== 'pick_nasty') return [];
-    const key = Object.keys(provenance.originalSites).find(k => provenance.originalSites[k] === trace.line);
+    const originalSites = {...provenance.originalSites, callerLine: 4220};
+    assert.ok(['pick_nasty', 'select_newcham_form'].includes(trace.owner));
+    const key = trace.owner === 'select_newcham_form' ? 'callerLine'
+        : Object.keys(provenance.originalSites).find(k => provenance.originalSites[k] === trace.line);
     assert.ok(key, 'historical owner trace is exactly one pinned draw site');
+    assert.equal(trace.line, originalSites[key]);
     return trace.line === lock[key] ? [] : [{path: `/traces/${i}/line`, before: trace.line, after: lock[key]}];
 }));
 pinned('tools/gen-sessions/assertions.mjs', 'aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc');
@@ -548,7 +571,7 @@ for (const [index, part] of recipe.segments.entries()) {
                 assert.equal(t.selected?.mnum, table[t.selected?.index]?.mnum);
                 assert.equal(t.selected?.symbol, table[t.selected?.index]?.symbol);
             } else {
-                assert.equal(t.line, 4220); assert.match(t.entry, /^rn2\(7\)=[0-6]$/);
+                assert.equal(t.line, lock.callerLine); assert.match(t.entry, /^rn2\(7\)=[0-6]$/);
             }
         }
         assert.equal(groups.flat().length, owner.length);
@@ -619,6 +642,7 @@ assert.equal(reports.flatMap(r => r.checks).length, 127);
 assert.ok(reports.every(r => r.producerQualified && r.neutral));
 const report = {pass: true, preflight, checks: 127, passed: 127, failures,
     currentWizardSHA256: sha(bytes('js/wizard.js')), sourceSites: sites,
+    currentMonSHA256: sha(bytes('js/mon.js')), callerSite,
     originalSites: provenance.originalSites, caseComparisons,
     negativeHashCount: 10, negativeHashesSHA256: sha(reportBytes(negativeHashes)),
     native: nativeResults, nativeReportSHA256: sha(reportBytes(nativeResults)),

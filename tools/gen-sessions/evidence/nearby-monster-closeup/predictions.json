@@ -1,0 +1,1012 @@
+[
+  {
+    "index": 0,
+    "name": "nearby-visible-no-photo",
+    "executed": false,
+    "kind": "persistent-state positive",
+    "outputNegative": false,
+    "equipment": {
+      "ESP_worn": true,
+      "blindfold_worn": false
+    },
+    "camera": {
+      "applications": 0,
+      "sweeps": 0,
+      "initialCharges": 20,
+      "finalCharges": 20
+    },
+    "steps": {
+      "cleanupEnd": 140,
+      "beforeCreation": 148,
+      "afterCreation": 184,
+      "firstSweepEnd": 240,
+      "end": 296
+    },
+    "phases": [
+      {
+        "index": 0,
+        "before": 184,
+        "after": 191,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 1,
+        "before": 191,
+        "after": 198,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 2,
+        "before": 198,
+        "after": 205,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 3,
+        "before": 205,
+        "after": 212,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 4,
+        "before": 212,
+        "after": 219,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 5,
+        "before": 219,
+        "after": 226,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 6,
+        "before": 226,
+        "after": 233,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 7,
+        "before": 233,
+        "after": 240,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 8,
+        "before": 240,
+        "after": 247,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 9,
+        "before": 247,
+        "after": 254,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 10,
+        "before": 254,
+        "after": 261,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 11,
+        "before": 261,
+        "after": 268,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 12,
+        "before": 268,
+        "after": 275,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 13,
+        "before": 275,
+        "after": 282,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 14,
+        "before": 282,
+        "after": 289,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 15,
+        "before": 289,
+        "after": 296,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      }
+    ],
+    "qualifiedTarget": {
+      "species": "blue jelly",
+      "mnum": 56,
+      "m_lev": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096,
+      "sleeping": true,
+      "peaceful": true,
+      "visibleBody": true,
+      "m_ap_type": 0,
+      "adjacent": true,
+      "noOtherMonsters": true
+    },
+    "requiredHero": {
+      "human": true,
+      "ulevel": 1,
+      "uexpBefore": 0,
+      "showexp": true,
+      "Hallucination": false,
+      "Detect_monsters": false,
+      "Warn_of_mon": false,
+      "Underwater": false,
+      "buried": false,
+      "swallowed": false
+    },
+    "CSourcePrediction": {
+      "seen_close": 1,
+      "photographed": 0,
+      "targetCloseupIncrement": 1,
+      "photoIncrement": 0,
+      "uexpFinal": 0,
+      "ulevelFinal": 1,
+      "secondSweepAdditionalXP": 0
+    },
+    "currentJSExpectedFinal": {
+      "seen_close": 0,
+      "photographed": 0,
+      "uexp": 0
+    },
+    "nativeHypothesis": {
+      "status": "UNVERIFIED",
+      "screenIncludes": [
+        "Xp:1/0"
+      ],
+      "independentNativeGainClaimed": false
+    }
+  },
+  {
+    "index": 1,
+    "name": "blind-ESP-photo-mindless",
+    "executed": false,
+    "kind": "visible-XP hypothesis",
+    "outputNegative": false,
+    "equipment": {
+      "ESP_worn": true,
+      "blindfold_worn": true
+    },
+    "camera": {
+      "applications": 16,
+      "sweeps": 2,
+      "initialCharges": 20,
+      "finalCharges": 4
+    },
+    "steps": {
+      "cleanupEnd": 140,
+      "beforeCreation": 156,
+      "afterCreation": 192,
+      "firstSweepEnd": 264,
+      "end": 336
+    },
+    "phases": [
+      {
+        "index": 0,
+        "before": 192,
+        "after": 201,
+        "command": "aah",
+        "direction": "h",
+        "expectedCameraSpe": 19
+      },
+      {
+        "index": 1,
+        "before": 201,
+        "after": 210,
+        "command": "aay",
+        "direction": "y",
+        "expectedCameraSpe": 18
+      },
+      {
+        "index": 2,
+        "before": 210,
+        "after": 219,
+        "command": "aak",
+        "direction": "k",
+        "expectedCameraSpe": 17
+      },
+      {
+        "index": 3,
+        "before": 219,
+        "after": 228,
+        "command": "aau",
+        "direction": "u",
+        "expectedCameraSpe": 16
+      },
+      {
+        "index": 4,
+        "before": 228,
+        "after": 237,
+        "command": "aal",
+        "direction": "l",
+        "expectedCameraSpe": 15
+      },
+      {
+        "index": 5,
+        "before": 237,
+        "after": 246,
+        "command": "aan",
+        "direction": "n",
+        "expectedCameraSpe": 14
+      },
+      {
+        "index": 6,
+        "before": 246,
+        "after": 255,
+        "command": "aaj",
+        "direction": "j",
+        "expectedCameraSpe": 13
+      },
+      {
+        "index": 7,
+        "before": 255,
+        "after": 264,
+        "command": "aab",
+        "direction": "b",
+        "expectedCameraSpe": 12
+      },
+      {
+        "index": 8,
+        "before": 264,
+        "after": 273,
+        "command": "aah",
+        "direction": "h",
+        "expectedCameraSpe": 11
+      },
+      {
+        "index": 9,
+        "before": 273,
+        "after": 282,
+        "command": "aay",
+        "direction": "y",
+        "expectedCameraSpe": 10
+      },
+      {
+        "index": 10,
+        "before": 282,
+        "after": 291,
+        "command": "aak",
+        "direction": "k",
+        "expectedCameraSpe": 9
+      },
+      {
+        "index": 11,
+        "before": 291,
+        "after": 300,
+        "command": "aau",
+        "direction": "u",
+        "expectedCameraSpe": 8
+      },
+      {
+        "index": 12,
+        "before": 300,
+        "after": 309,
+        "command": "aal",
+        "direction": "l",
+        "expectedCameraSpe": 7
+      },
+      {
+        "index": 13,
+        "before": 309,
+        "after": 318,
+        "command": "aan",
+        "direction": "n",
+        "expectedCameraSpe": 6
+      },
+      {
+        "index": 14,
+        "before": 318,
+        "after": 327,
+        "command": "aaj",
+        "direction": "j",
+        "expectedCameraSpe": 5
+      },
+      {
+        "index": 15,
+        "before": 327,
+        "after": 336,
+        "command": "aab",
+        "direction": "b",
+        "expectedCameraSpe": 4
+      }
+    ],
+    "qualifiedTarget": {
+      "species": "blue jelly",
+      "mnum": 56,
+      "m_lev": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096,
+      "sleeping": true,
+      "peaceful": true,
+      "visibleBody": true,
+      "m_ap_type": 0,
+      "adjacent": true,
+      "noOtherMonsters": true
+    },
+    "requiredHero": {
+      "human": true,
+      "ulevel": 1,
+      "uexpBefore": 0,
+      "showexp": true,
+      "Hallucination": false,
+      "Detect_monsters": false,
+      "Warn_of_mon": false,
+      "Underwater": false,
+      "buried": false,
+      "swallowed": false
+    },
+    "CSourcePrediction": {
+      "seen_close": 1,
+      "photographed": 1,
+      "targetCloseupIncrement": 1,
+      "photoIncrement": 1,
+      "uexpFinal": 16,
+      "ulevelFinal": 1,
+      "secondSweepAdditionalXP": 0
+    },
+    "currentJSExpectedFinal": {
+      "seen_close": 0,
+      "photographed": 0,
+      "uexp": 0
+    },
+    "nativeHypothesis": {
+      "status": "UNVERIFIED",
+      "screenIncludes": [
+        "Xp:1/16"
+      ],
+      "independentNativeGainClaimed": false
+    }
+  },
+  {
+    "index": 2,
+    "name": "blind-carried-ESP-photo",
+    "executed": false,
+    "kind": "negative",
+    "outputNegative": true,
+    "equipment": {
+      "ESP_worn": false,
+      "blindfold_worn": true
+    },
+    "camera": {
+      "applications": 16,
+      "sweeps": 2,
+      "initialCharges": 20,
+      "finalCharges": 4
+    },
+    "steps": {
+      "cleanupEnd": 140,
+      "beforeCreation": 148,
+      "afterCreation": 184,
+      "firstSweepEnd": 256,
+      "end": 328
+    },
+    "phases": [
+      {
+        "index": 0,
+        "before": 184,
+        "after": 193,
+        "command": "aah",
+        "direction": "h",
+        "expectedCameraSpe": 19
+      },
+      {
+        "index": 1,
+        "before": 193,
+        "after": 202,
+        "command": "aay",
+        "direction": "y",
+        "expectedCameraSpe": 18
+      },
+      {
+        "index": 2,
+        "before": 202,
+        "after": 211,
+        "command": "aak",
+        "direction": "k",
+        "expectedCameraSpe": 17
+      },
+      {
+        "index": 3,
+        "before": 211,
+        "after": 220,
+        "command": "aau",
+        "direction": "u",
+        "expectedCameraSpe": 16
+      },
+      {
+        "index": 4,
+        "before": 220,
+        "after": 229,
+        "command": "aal",
+        "direction": "l",
+        "expectedCameraSpe": 15
+      },
+      {
+        "index": 5,
+        "before": 229,
+        "after": 238,
+        "command": "aan",
+        "direction": "n",
+        "expectedCameraSpe": 14
+      },
+      {
+        "index": 6,
+        "before": 238,
+        "after": 247,
+        "command": "aaj",
+        "direction": "j",
+        "expectedCameraSpe": 13
+      },
+      {
+        "index": 7,
+        "before": 247,
+        "after": 256,
+        "command": "aab",
+        "direction": "b",
+        "expectedCameraSpe": 12
+      },
+      {
+        "index": 8,
+        "before": 256,
+        "after": 265,
+        "command": "aah",
+        "direction": "h",
+        "expectedCameraSpe": 11
+      },
+      {
+        "index": 9,
+        "before": 265,
+        "after": 274,
+        "command": "aay",
+        "direction": "y",
+        "expectedCameraSpe": 10
+      },
+      {
+        "index": 10,
+        "before": 274,
+        "after": 283,
+        "command": "aak",
+        "direction": "k",
+        "expectedCameraSpe": 9
+      },
+      {
+        "index": 11,
+        "before": 283,
+        "after": 292,
+        "command": "aau",
+        "direction": "u",
+        "expectedCameraSpe": 8
+      },
+      {
+        "index": 12,
+        "before": 292,
+        "after": 301,
+        "command": "aal",
+        "direction": "l",
+        "expectedCameraSpe": 7
+      },
+      {
+        "index": 13,
+        "before": 301,
+        "after": 310,
+        "command": "aan",
+        "direction": "n",
+        "expectedCameraSpe": 6
+      },
+      {
+        "index": 14,
+        "before": 310,
+        "after": 319,
+        "command": "aaj",
+        "direction": "j",
+        "expectedCameraSpe": 5
+      },
+      {
+        "index": 15,
+        "before": 319,
+        "after": 328,
+        "command": "aab",
+        "direction": "b",
+        "expectedCameraSpe": 4
+      }
+    ],
+    "qualifiedTarget": {
+      "species": "blue jelly",
+      "mnum": 56,
+      "m_lev": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096,
+      "sleeping": true,
+      "peaceful": true,
+      "visibleBody": true,
+      "m_ap_type": 0,
+      "adjacent": true,
+      "noOtherMonsters": true
+    },
+    "requiredHero": {
+      "human": true,
+      "ulevel": 1,
+      "uexpBefore": 0,
+      "showexp": true,
+      "Hallucination": false,
+      "Detect_monsters": false,
+      "Warn_of_mon": false,
+      "Underwater": false,
+      "buried": false,
+      "swallowed": false
+    },
+    "CSourcePrediction": {
+      "seen_close": 0,
+      "photographed": 0,
+      "targetCloseupIncrement": 0,
+      "photoIncrement": 0,
+      "uexpFinal": 0,
+      "ulevelFinal": 1,
+      "secondSweepAdditionalXP": 0
+    },
+    "currentJSExpectedFinal": {
+      "seen_close": 0,
+      "photographed": 0,
+      "uexp": 0
+    },
+    "nativeHypothesis": {
+      "status": "UNVERIFIED",
+      "screenIncludes": [
+        "Xp:1/0"
+      ],
+      "independentNativeGainClaimed": false
+    }
+  },
+  {
+    "index": 3,
+    "name": "sighted-ESP-photo",
+    "executed": false,
+    "kind": "camera positive control",
+    "outputNegative": false,
+    "equipment": {
+      "ESP_worn": true,
+      "blindfold_worn": false
+    },
+    "camera": {
+      "applications": 16,
+      "sweeps": 2,
+      "initialCharges": 20,
+      "finalCharges": 4
+    },
+    "steps": {
+      "cleanupEnd": 140,
+      "beforeCreation": 148,
+      "afterCreation": 184,
+      "firstSweepEnd": 256,
+      "end": 328
+    },
+    "phases": [
+      {
+        "index": 0,
+        "before": 184,
+        "after": 193,
+        "command": "aah",
+        "direction": "h",
+        "expectedCameraSpe": 19
+      },
+      {
+        "index": 1,
+        "before": 193,
+        "after": 202,
+        "command": "aay",
+        "direction": "y",
+        "expectedCameraSpe": 18
+      },
+      {
+        "index": 2,
+        "before": 202,
+        "after": 211,
+        "command": "aak",
+        "direction": "k",
+        "expectedCameraSpe": 17
+      },
+      {
+        "index": 3,
+        "before": 211,
+        "after": 220,
+        "command": "aau",
+        "direction": "u",
+        "expectedCameraSpe": 16
+      },
+      {
+        "index": 4,
+        "before": 220,
+        "after": 229,
+        "command": "aal",
+        "direction": "l",
+        "expectedCameraSpe": 15
+      },
+      {
+        "index": 5,
+        "before": 229,
+        "after": 238,
+        "command": "aan",
+        "direction": "n",
+        "expectedCameraSpe": 14
+      },
+      {
+        "index": 6,
+        "before": 238,
+        "after": 247,
+        "command": "aaj",
+        "direction": "j",
+        "expectedCameraSpe": 13
+      },
+      {
+        "index": 7,
+        "before": 247,
+        "after": 256,
+        "command": "aab",
+        "direction": "b",
+        "expectedCameraSpe": 12
+      },
+      {
+        "index": 8,
+        "before": 256,
+        "after": 265,
+        "command": "aah",
+        "direction": "h",
+        "expectedCameraSpe": 11
+      },
+      {
+        "index": 9,
+        "before": 265,
+        "after": 274,
+        "command": "aay",
+        "direction": "y",
+        "expectedCameraSpe": 10
+      },
+      {
+        "index": 10,
+        "before": 274,
+        "after": 283,
+        "command": "aak",
+        "direction": "k",
+        "expectedCameraSpe": 9
+      },
+      {
+        "index": 11,
+        "before": 283,
+        "after": 292,
+        "command": "aau",
+        "direction": "u",
+        "expectedCameraSpe": 8
+      },
+      {
+        "index": 12,
+        "before": 292,
+        "after": 301,
+        "command": "aal",
+        "direction": "l",
+        "expectedCameraSpe": 7
+      },
+      {
+        "index": 13,
+        "before": 301,
+        "after": 310,
+        "command": "aan",
+        "direction": "n",
+        "expectedCameraSpe": 6
+      },
+      {
+        "index": 14,
+        "before": 310,
+        "after": 319,
+        "command": "aaj",
+        "direction": "j",
+        "expectedCameraSpe": 5
+      },
+      {
+        "index": 15,
+        "before": 319,
+        "after": 328,
+        "command": "aab",
+        "direction": "b",
+        "expectedCameraSpe": 4
+      }
+    ],
+    "qualifiedTarget": {
+      "species": "blue jelly",
+      "mnum": 56,
+      "m_lev": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096,
+      "sleeping": true,
+      "peaceful": true,
+      "visibleBody": true,
+      "m_ap_type": 0,
+      "adjacent": true,
+      "noOtherMonsters": true
+    },
+    "requiredHero": {
+      "human": true,
+      "ulevel": 1,
+      "uexpBefore": 0,
+      "showexp": true,
+      "Hallucination": false,
+      "Detect_monsters": false,
+      "Warn_of_mon": false,
+      "Underwater": false,
+      "buried": false,
+      "swallowed": false
+    },
+    "CSourcePrediction": {
+      "seen_close": 1,
+      "photographed": 1,
+      "targetCloseupIncrement": 1,
+      "photoIncrement": 1,
+      "uexpFinal": 16,
+      "ulevelFinal": 1,
+      "secondSweepAdditionalXP": 0
+    },
+    "currentJSExpectedFinal": {
+      "seen_close": 1,
+      "photographed": 1,
+      "uexp": 16
+    },
+    "nativeHypothesis": {
+      "status": "UNVERIFIED",
+      "screenIncludes": [
+        "Xp:1/16"
+      ],
+      "independentNativeGainClaimed": false
+    }
+  },
+  {
+    "index": 4,
+    "name": "blind-ESP-no-photo",
+    "executed": false,
+    "kind": "negative",
+    "outputNegative": true,
+    "equipment": {
+      "ESP_worn": true,
+      "blindfold_worn": true
+    },
+    "camera": {
+      "applications": 0,
+      "sweeps": 0,
+      "initialCharges": 20,
+      "finalCharges": 20
+    },
+    "steps": {
+      "cleanupEnd": 140,
+      "beforeCreation": 156,
+      "afterCreation": 192,
+      "firstSweepEnd": 248,
+      "end": 304
+    },
+    "phases": [
+      {
+        "index": 0,
+        "before": 192,
+        "after": 199,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 1,
+        "before": 199,
+        "after": 206,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 2,
+        "before": 206,
+        "after": 213,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 3,
+        "before": 213,
+        "after": 220,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 4,
+        "before": 220,
+        "after": 227,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 5,
+        "before": 227,
+        "after": 234,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 6,
+        "before": 234,
+        "after": 241,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 7,
+        "before": 241,
+        "after": 248,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 8,
+        "before": 248,
+        "after": 255,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 9,
+        "before": 255,
+        "after": 262,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 10,
+        "before": 262,
+        "after": 269,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 11,
+        "before": 269,
+        "after": 276,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 12,
+        "before": 276,
+        "after": 283,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 13,
+        "before": 283,
+        "after": 290,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 14,
+        "before": 290,
+        "after": 297,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      },
+      {
+        "index": 15,
+        "before": 297,
+        "after": 304,
+        "command": ".",
+        "direction": null,
+        "expectedCameraSpe": 20
+      }
+    ],
+    "qualifiedTarget": {
+      "species": "blue jelly",
+      "mnum": 56,
+      "m_lev": 3,
+      "dataAC": 8,
+      "mmove": 0,
+      "mindlessMask": 65536,
+      "eyelessMask": 4096,
+      "sleeping": true,
+      "peaceful": true,
+      "visibleBody": true,
+      "m_ap_type": 0,
+      "adjacent": true,
+      "noOtherMonsters": true
+    },
+    "requiredHero": {
+      "human": true,
+      "ulevel": 1,
+      "uexpBefore": 0,
+      "showexp": true,
+      "Hallucination": false,
+      "Detect_monsters": false,
+      "Warn_of_mon": false,
+      "Underwater": false,
+      "buried": false,
+      "swallowed": false
+    },
+    "CSourcePrediction": {
+      "seen_close": 0,
+      "photographed": 0,
+      "targetCloseupIncrement": 0,
+      "photoIncrement": 0,
+      "uexpFinal": 0,
+      "ulevelFinal": 1,
+      "secondSweepAdditionalXP": 0
+    },
+    "currentJSExpectedFinal": {
+      "seen_close": 0,
+      "photographed": 0,
+      "uexp": 0
+    },
+    "nativeHypothesis": {
+      "status": "UNVERIFIED",
+      "screenIncludes": [
+        "Xp:1/0"
+      ],
+      "independentNativeGainClaimed": false
+    }
+  }
+]

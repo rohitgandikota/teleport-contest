@@ -2,6 +2,23 @@
 
 ## Phase Two is now the ranking target
 
+Native level projection now includes all physical trap variants, engraving
+text/time, stairs, arrival areas, exclusions, hero track, gas regions, cemetery
+and shop repair records. Timer/light batches preserve exact order and shared
+entity targets; worm segments retain their head helper and derived occupancy.
+Eight new groups pass on restricted Node 25, including both external records,
+all 23 trap types, tied timers and inactive batches. Actual lamp/room/fire-trap
+play retains 78 complete observations across five reinstalls, with no capture
+or install RNG. The six selected regression suites also pass, including all
+453 C boundaries. Receipt: p2ref/js-checks/level-owners-current-result.json.
+The native structure guard now reports a missing ordered worm record explicitly.
+
+This is still component coverage. Retained-level paging, global/context owners
+and full installation remain unfinished. Ordinary getlev/savelev must not serve
+as continuous installers because they reorder, age and randomize saved state.
+Non-space recoverable engraving prefixes and terrain alias transitions remain
+explicit limitations; the engraving owner repair is in progress.
+
 Extension commands now dispatch admission, step/bump and completed-turn hooks
 through the native owners. Native map/actor operations support Quendor's real
 rotating lever. Reflections refresh on drawing and screen flush, preserve target

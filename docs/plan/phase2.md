@@ -40,7 +40,9 @@ recorder patches. The normative contracts are in `phase2/`.
    overlapping timer slots. Seven property groups pass under Node 25, with 29
    reinstalls preserving 89 observations and all RNG contexts. The world
    component passes 16 groups, including four exact map restarts.
-   Remaining level owners, global/context state,
+   Remaining level entity/queue projection now passes eight groups, including
+   five reinstalls through actual lamp and fire-trap play. Retained-level paging,
+   global/context state,
    authority checks and complete installation remain unfinished.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled

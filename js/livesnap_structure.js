@@ -169,9 +169,27 @@ export function projectEntityOwnership(state, entities) {
     }
     for (const [id, record] of state.levels) {
         const level = levels.get(id);
-        // Worm field/segment projection is a separate owner, never silently
-        // reduced to head-only occupancy by this structure-only component.
-        check(record.ordering.worms.length === 0, id, 'worm segment projection is required before occupancy');
+        // src/worm.c rest_worm()/place_wsegs(): retain the non-rendered head
+        // helper as the tail chain's final node, without resetting its square.
+        level.worms = { wheads: {}, wtails: {}, wgrowtime: {} };
+        for (const wormId of record.ordering.worms) {
+            const w = record.entities.worms[wormId];
+            check(w, wormId, 'ordered worm record is absent');
+            const mon = resolve(w.monster, id, 'monsters');
+            const n = Number(wormId.slice(5)), segments = w.segments.map(([wx, wy]) => ({ wx, wy, nseg: null }));
+            check(mon.wormno === n, wormId, 'worm number disagrees with monster');
+            for (let i = 0; i < segments.length; i++) segments[i].nseg = segments[i + 1] || null;
+            level.worms.wtails[n] = segments[0];
+            level.worms.wheads[n] = segments.at(-1);
+            level.worms.wgrowtime[n] = Number(w.nextGrowthMove);
+            check(Number.isSafeInteger(level.worms.wgrowtime[n]), wormId, 'growth deadline loses native precision');
+            const nativeMonster = state.entities.resolve(w.monster, id, 'monsters').record;
+            if (nativeMonster.placement === 'floor') for (const segment of segments.slice(0, -1)) {
+                const square = `${segment.wx},${segment.wy}`;
+                check(!level.monAt.has(square), wormId, 'worm tail overlaps an occupied square');
+                level.monAt.set(square, mon);
+            }
+        }
         for (const pile of record.ordering.piles) {
             const list = objectList(pile.objects);
             for (let i = 0; i < list.length; i++) list[i].nexthere = list[i + 1] || null;

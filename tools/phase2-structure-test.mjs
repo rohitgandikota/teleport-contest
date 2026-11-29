@@ -136,7 +136,7 @@ test('invalid native identity, cyclic piles, unknown fill modes and missing worm
     rooms.rooms[0].needfill = 3;
     assert.throws(() => captureLevelStructure(rooms, contract.registry, entities), /filling mode/);
     state.levels.get('level:1').ordering.worms.push('worm:1');
-    assert.throws(() => projectEntityOwnership(state, entities), /worm segment projection/);
+    assert.throws(() => projectEntityOwnership(state, entities), /ordered worm record is absent/);
 });
 
 function liveIdentities() {

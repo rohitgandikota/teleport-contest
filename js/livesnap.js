@@ -413,6 +413,9 @@ function entityGraph(state, refKinds) {
     const byRef = new Map(), byKind = new Map(), parts = [state.global, ...state.levels.values()];
     const keyFor = (part, kind, id) => `${part}#/entities/${kind}/${id}`;
     for (const part of parts) for (const [kind, records] of Object.entries(part.entities)) {
+        // These two FIELDS 9.8 collections are ordered values, not named
+        // entities. Their contents were validated by the document schema.
+        if (kind === 'cemetery' || kind === 'shopDamage') continue;
         if (!byKind.has(kind)) byKind.set(kind, new Map());
         const ids = byKind.get(kind);
         for (const [id, record] of Object.entries(records)) {

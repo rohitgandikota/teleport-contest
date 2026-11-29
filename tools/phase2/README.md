@@ -9,6 +9,7 @@ node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/quest-cache.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/history-witnesses.session.json.gz
 node tools/phase2-world-test.mjs
+node tools/phase2-level-owners-test.mjs
 node tools/phase2-properties-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
@@ -61,6 +62,15 @@ The expanded public prefix is verified separately in
 `p2ref/js-checks/actions-entry-expanded-result.json`. The five-fixture timeout
 gate passes with a successful native worker probe; temporary expanded fixtures
 are removed after the run. Receipt: `p2ref/js-checks/actions-hang-current-result.json`.
+
+The level-owner suite passes eight groups under restricted Node 25. It stages
+both external records, all 23 trap variants, engraving text/time, regions,
+stairs, arrival/track data, cemetery/repair records, worm occupancy and exact
+timer/light owner batches. Five reinstalls preserve 78 observations of actual
+lamp, room and fire-trap play without capture/install RNG. The codec, structure,
+world, hero, property and 453-boundary C checks also pass. Full import still
+needs retained-level paging and global/context installation; non-space engraving
+prefixes remain unsupported. Receipt: `p2ref/js-checks/level-owners-current-result.json`.
 
 The action and reflection suites now cover native command admission, movement,
 completed turns, map queries/structures, monster stepping, overlays and level

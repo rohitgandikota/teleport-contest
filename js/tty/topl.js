@@ -188,7 +188,7 @@ function removetopl(n) {
 // update_topl() banks it immediately before installing a replacement.
 //
 // Draws nothing.
-export function remember_topl() {
+export function remember_topl(checkpoint = game.program_state?.in_checkpoint) {
     const rows = game.iflags?.msg_history || 20;
     const idx = game._msg_maxrow || 0;
     const toplines = game._toplines || '';
@@ -201,7 +201,7 @@ export function remember_topl() {
     (game._msg_history_moves ||= [])[idx] = game._topline_move ?? null;
 
     // Insurance snapshots copy the pending line without advancing the ring.
-    if (!game.program_state?.in_checkpoint) {
+    if (!checkpoint) {
         game._toplines = '';
         game._topline_move = null;
         game._msg_maxcol = game._msg_maxrow = (idx + 1) % rows;

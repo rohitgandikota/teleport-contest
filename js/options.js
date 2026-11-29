@@ -316,6 +316,7 @@ export function parseoptions(opts, tinitial, tfrom_file, result) {
         && !(opt.name === 'paranoid_confirmation' && negated)
         && !(opt.name === 'number_pad' && (opts.length <= 10 || negated || tinitial))
         && !(opt.name === 'fruit' && negated)
+        && !(opt.name === 'msghistory' && negated)
         && opt.name !== 'hilite_status' && opt.name !== 'menu_headings'
         && opt.name !== 'petattr' && opt.name !== 'msg_window') {
         config_error_add(`Missing value for '${opt.name}'`);
@@ -585,6 +586,16 @@ export function parseoptions(opts, tinitial, tfrom_file, result) {
         }
         result.opts.menu_style = style;
         result.opts.menustyle = menutype[style];
+    } else if (opt.name === 'msghistory') {
+        // src/options.c:2525: the option stores unsigned atoi(); the tty
+        // clamps its supported capacity when the message window is created.
+        const op = value ?? '';
+        if (negated && op) {
+            config_error_add('The msghistory option may not both have a value and be negated.');
+            return false;
+        }
+        (game.iflags ||= {}).msg_history = negated ? 0 : (parseInt(op, 10) || 0) >>> 0;
+        (result.optSetInConfig ||= {}).msghistory = true;
     } else if (opt.name === 'msg_window') {
         // src/options.c:2456 optfn_msg_window(), tty do_set arm.
         const op = sep < 0 ? '' : opts.slice(sep + 1);
@@ -1001,6 +1012,7 @@ export function parseNethackrc(rc) {
     (game.iflags ||= {}).wc2_petattr = ATR_INVERSE;
     // src/options.c:7181 initoptions_init(): tty message-history default.
     game.iflags.prevmsg_window = 's';
+    game.iflags.msg_history = 20;
     // src/options.c:7181 initoptions_init(), before any fruit statements.
     game.iflags.wc_eight_bit_input = false;
     (game.svp ||= {}).pl_fruit = 'slime mold';

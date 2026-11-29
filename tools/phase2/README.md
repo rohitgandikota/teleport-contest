@@ -26,6 +26,14 @@ closed-session rejection and a fresh launch in the same module graph. The 362
 resume observations and 31 disk-save path checks remain unchanged.
 Portable checkpoint methods still reject explicitly; native Livesnap, undo and
 enabled-module gameplay remain incomplete.
+
+The history suite also verifies configured capacity through ten actual starts,
+including unsigned negative input and tty clamping to 20 through 128 entries.
+It checks overflow and the real level-change insurance copy with `checkpoint`
+enabled and disabled. All 13 groups and the existing C, driver, resume,
+disk-save and extension startup/menu checks pass under restricted Node 25.6.0.
+Receipt: `p2ref/js-checks/history-capacity-current-result.json`. The insurance
+producer is source-checked; its new C recording is still pending.
 The unchanged official worked example loads the adapter in its declared source
 sandbox, then stops at the first export with `Native Livesnap export is not
 implemented`. It does not pass. The NFS receipt is

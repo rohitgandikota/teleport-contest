@@ -12,6 +12,7 @@ import { getlin } from '../js/cmd.js';
 import { update_topl, remember_topl, putmsghistory, tty_yn_function,
     show_topl_nohistory, capture_message_history, install_message_history } from '../js/tty/topl.js';
 import { SAVE_SKIP_KEYS } from '../js/save.js';
+import { parseNethackrc } from '../js/options.js';
 
 const read = name => JSON.parse(readFileSync(new URL(name, import.meta.url)));
 const example = read('../phase2/example/session.json');
@@ -169,6 +170,63 @@ test('an insurance copy stays at next-write without advancing or clearing pendin
     putmsghistory('next');
     assert.deepEqual(capture_message_history().messages.map(entry => entry.text),
         ['one', 'two', 'pending']);
+});
+
+test('startup applies unsigned msghistory values and the native tty limits', async () => {
+    for (const [option, capacity] of [
+        ['', 20], ['msghistory:24', 24], ['msghistory:128', 128],
+        ['msghistory:0', 20], ['msghistory:19', 20], ['msghistory:129', 128],
+        ['msghistory:-1', 128], ['msghistory:24suffix', 24],
+        ['msghistory:invalid', 20], ['!msghistory', 20],
+    ]) {
+        const { session, observation } = await createSession({ seed: 1,
+            datetime: '20000110090000', tzOffset: 0,
+            nethackrc: 'OPTIONS=name:Porter,role:Wizard,race:human,gender:male,'
+                + 'align:neutral,!legacy,!tutorial\nOPTIONS=' + (option || 'checkpoint') + '\n' });
+        try {
+            assert.equal(observation.phase, 'command', option);
+            assert.equal(game.iflags.msg_history, capacity, option);
+            if (capacity === 24) {
+                const before = rng(), pixels = screen();
+                for (let i = 0; i < 26; i++) putmsghistory(`entry ${i}`);
+                remember_topl();
+                assert.deepEqual(capture_message_history().messages.map(entry => entry.text),
+                    Array.from({ length: 24 }, (_, i) => `entry ${i + 2}`));
+                assert.deepEqual(rng(), before);
+                assert.deepEqual(screen(), pixels);
+            }
+        } finally { await session.close(); }
+    }
+    setup();
+    const parsed = parseNethackrc('OPTIONS=msghistory:24\nOPTIONS=!msghistory:30\n');
+    assert.equal(game.iflags.msg_history, 24);
+    assert.deepEqual(parsed.errors,
+        ['The msghistory option may not both have a value and be negated.']);
+});
+
+test('level changes preserve the insurance history copy only when enabled', async () => {
+    const histories = [];
+    for (const checkpoint of [false, true]) {
+        const { session, observation } = await createSession({ seed: 1,
+            datetime: '20000110090000', tzOffset: 0,
+            nethackrc: 'OPTIONS=name:Porter,role:Wizard,race:human,gender:male,'
+                + 'align:neutral,!legacy,!tutorial,playmode:debug,'
+                + (checkpoint ? 'checkpoint' : '!checkpoint') + '\n' });
+        try {
+            let current = observation;
+            for (const key of '\x162\n') current = await session.step(key);
+            assert.equal(current.phase, 'command');
+            assert.deepEqual(game.u.uz, { dnum: 0, dlevel: 2 });
+            const history = capture_message_history();
+            assert.equal(history.oldestAtNextWrite, checkpoint);
+            assert.deepEqual(history.pendingMessage,
+                { text: 'You materialize on a different level!', move: '1' });
+            assert.equal(history.messageRecallOffset, 0);
+            histories.push(history);
+        } finally { await session.close(); }
+    }
+    assert.deepEqual(histories[1].messages,
+        [histories[0].pendingMessage, ...histories[0].messages]);
 });
 
 test('invalid native ring relationships reject before changing the owner', () => {

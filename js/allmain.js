@@ -99,11 +99,13 @@ import { makedog } from './dog.js';
 import { init_attr, vary_init_attr, adjabil, Fast, Very_fast } from './attrib.js';
 import { com_pager } from './questpgr.js';
 import { player_selection, plnamesuffix, tty_init_nhwindows } from './plselect.js';
-import { adjust_menu_promptstyle, ATR_INVERSE } from './tty/wintty.js';
+import { adjust_menu_promptstyle, ATR_INVERSE, tty_create_nhwindow, NHW_MESSAGE } from './tty/wintty.js';
+import { remember_topl } from './tty/topl.js';
 import { NO_COLOR } from './terminal.js';
 
 // src/allmain.c:698 init_sound_disp_gamewindows(), before character selection.
 function init_sound_disp_gamewindows() {
+    tty_create_nhwindow(NHW_MESSAGE);
     /* src/options.c:7188 — the default heading style */
     adjust_menu_promptstyle(game.iflags?.menu_headings
                             ?? { color: NO_COLOR, attr: ATR_INVERSE });
@@ -511,6 +513,7 @@ export async function newgame() {
         g.visited_ledgers.add(`${g.u.uz.dnum}:${g.u.uz.dlevel}`);
         const { save_engravings } = await import('./engrave.js');
         save_engravings();
+        remember_topl(true); // save_msghistory() keeps the pending insurance copy.
     }
 
     await welcome(true);

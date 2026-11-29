@@ -2,6 +2,16 @@
 
 ## Phase Two is now the ranking target
 
+Message-window creation now applies the configured history capacity, including
+the C unsigned conversion and tty limits of 20 through 128. Startup and level
+changes also retain the insurance checkpoint's pending-message copy. Thirteen
+history groups pass under restricted Node 25.6.0, including ten actual startup
+configurations, ring overflow and enabled/disabled level-change checkpoints.
+All 233 maintained C boundaries, 285 driver and 362 resume observations,
+adapter/disk-save checks and extension menu/startup suites pass. The focused
+level-change witness exercises the JS owner; a new C history recording is
+still pending. Receipt: p2ref/js-checks/history-capacity-current-result.json.
+
 The public `phase2-adapter.mjs` now exposes the incremental base-game driver.
 Its Node 25.6.0 checks pass all 233 maintained C boundaries and six animation
 frames, 285 bulk-driver observations/nine frames, 362 resume observations and

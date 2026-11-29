@@ -36,8 +36,11 @@ recorder patches. The normative contracts are in `phase2/`.
    exact ISAAC codec. Eighteen focused groups pass on Node 25.6.0, including
    the two official external records. Native projection now covers hero
    scalars/links, history, bubbles, entity bodies, ownership, terrain and map
-   memory. The world component passes 16 groups, including four exact map
-   restarts. Property triples, remaining level owners, global/context state,
+   memory. All 68 raw property triples now round trip independently, including
+   overlapping timer slots. Seven property groups pass under Node 25, with 29
+   reinstalls preserving 89 observations and all RNG contexts. The world
+   component passes 16 groups, including four exact map restarts.
+   Remaining level owners, global/context state,
    authority checks and complete installation remain unfinished.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled

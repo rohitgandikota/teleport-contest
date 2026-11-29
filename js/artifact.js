@@ -76,6 +76,7 @@ import { livelog_printf } from './pline.js';
 import { inside_shop } from './shk.js';
 import { ART_NONARTIFACT } from './artilist_data.js';
 import { game } from './gstate.js';
+import { changePropertyExtrinsic } from './hero_properties.js';
 import { fuzzymatch } from './hacklib.js';
 import { ONAMES } from './objects_data.js';
 import { artifact_names, artifact_otyps, artifact_records,
@@ -814,13 +815,7 @@ export async function arti_speak(obj) {
 }
 
 function set_artifact_prop(key, on, mask) {
-    const uprops = (game.u.uprops ||= {});
-    const value = (uprops[key] || 0);
-    const next = on ? (value | mask) : (value & ~mask);
-    if (next)
-        uprops[key] = next;
-    else
-        delete uprops[key];
+    changePropertyExtrinsic(game.u, key, mask, on);
 }
 
 // include/artilist.h attack-struct macros — the adtyp each defn/cary string

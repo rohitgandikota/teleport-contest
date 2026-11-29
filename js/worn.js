@@ -7,6 +7,7 @@ import { pline_mon } from './pline.js';
 import { learnwand } from './zap.js';
 import { see_wsegs } from './worm.js';
 import { game } from './gstate.js';
+import { changePropertyExtrinsic } from './hero_properties.js';
 import { sgn, s_suffix } from './hacklib.js';
 import { MON_WEP, DEADMONSTER } from './monst.js';
 import { OBJ_MINVENT } from './const.js';
@@ -86,10 +87,8 @@ const worn = [
     { w_mask: W_CHAIN,   w_obj: 'uchain',   w_what: 'attached chain' },
 ];
 
-/* The flat game.u.uprops map stores, under each PROP_KEYS name, C's
-   u.uprops[p].extrinsic slot mask itself (a nonzero number, so every
-   truthiness read keeps working); the key is deleted when the mask empties.
-   game.u.blocked carries the matching blocked slot masks. */
+/* hero_properties owns extrinsic masks, including slots whose flat uprops
+   entry holds an intrinsic timer. game.u.blocked holds the blocked masks. */
 
 function update_blocked(u, prop, mask, on) {
     const key = PROP_KEYS[prop];
@@ -146,14 +145,8 @@ export function setworn(obj, mask) {
                         oobj.owornmask &= ~wp.w_mask;
                         if (wp.w_mask & ~(W_SWAPWEP | W_QUIVER)) {
                             p = game.objects[oobj.otyp].oc_oprop;
-                            if (PROP_KEYS[p]) {
-                                const left = ((u.uprops?.[PROP_KEYS[p]] || 0)
-                                              & ~wp.w_mask);
-                                if (left)
-                                    u.uprops[PROP_KEYS[p]] = left;
-                                else if (u.uprops)
-                                    delete u.uprops[PROP_KEYS[p]];
-                            }
+                            if (PROP_KEYS[p])
+                                changePropertyExtrinsic(u, PROP_KEYS[p], wp.w_mask, false);
                             /* Nearby monsters can try this attack type again. */
                             monstunseesu_prop(p);
                             if ((p = w_blocks(oobj, mask)) !== 0)
@@ -181,8 +174,7 @@ export function setworn(obj, mask) {
                                     || mask !== W_WEP) {
                                     p = game.objects[obj.otyp].oc_oprop;
                                     if (PROP_KEYS[p])
-                                        (u.uprops ||= {})[PROP_KEYS[p]] =
-                                            (u.uprops[PROP_KEYS[p]] || 0) | wp.w_mask;
+                                        changePropertyExtrinsic(u, PROP_KEYS[p], wp.w_mask, true);
                                     if ((p = w_blocks(obj, mask)) !== 0)
                                         update_blocked(u, p, wp.w_mask, true);
                                 }
@@ -235,13 +227,8 @@ export function setnotworn(obj) {
                 u[wp.w_obj] = null;
                 unworn |= wp.w_mask;
                 p = game.objects[obj.otyp].oc_oprop;
-                if (PROP_KEYS[p]) {
-                    const left = (u.uprops?.[PROP_KEYS[p]] || 0) & ~wp.w_mask;
-                    if (left)
-                        u.uprops[PROP_KEYS[p]] = left;
-                    else if (u.uprops)
-                        delete u.uprops[PROP_KEYS[p]];
-                }
+                if (PROP_KEYS[p])
+                    changePropertyExtrinsic(u, PROP_KEYS[p], wp.w_mask, false);
                 monstunseesu_prop(p);
                 obj.owornmask &= ~wp.w_mask;
                 const removed = obj.oartifact

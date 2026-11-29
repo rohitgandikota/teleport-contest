@@ -18,6 +18,7 @@ import { make_glib, make_hallucinated, toggle_blindness } from './potion.js';
 import { end_burn } from './timeout.js';
 import { setnotworn, which_armor } from './worn.js';
 import { game } from './gstate.js';
+import { propertyExtrinsic } from './hero_properties.js';
 import { shk_your } from './shk.js';
 import { mons } from './monst_data.js';
 import { objects, ONAMES, OCLASSES } from './objects_data.js';
@@ -254,7 +255,7 @@ export async function Gloves_off() {
     const gloves = u.uarmg;
     const props = (u.uprops ||= {});
     const intrinsic = (u.intrinsic ||= {});
-    const oldprop = (props[PROP_KEYS[objects[gloves.otyp].oc_oprop]] || 0)
+    const oldprop = propertyExtrinsic(u, PROP_KEYS[game.objects[gloves.otyp].oc_oprop])
         & ~WORN_GLOVES;
     const on_purpose = !game.context.mon_moving && !gloves.in_use;
     const takeoff = (game.context_takeoff ||= {});
@@ -472,9 +473,9 @@ async function Cloak_on() {
     const uarmc = worn(W_ARMC);
     if (!uarmc)
         return 0;
-    const prop = PROP_KEYS[objects[uarmc.otyp].oc_oprop];
+    const prop = PROP_KEYS[game.objects[uarmc.otyp].oc_oprop];
     const oldprop = prop
-        ? (game.u.uprops?.[prop] || 0) & ~WORN_CLOAK : 0;
+        ? propertyExtrinsic(game.u, prop) & ~WORN_CLOAK : 0;
 
     switch (uarmc.otyp) {
     case ONAMES.CLOAK_OF_PROTECTION:
@@ -515,9 +516,9 @@ async function Cloak_on() {
 // src/do_wear.c:383 Cloak_off()
 export async function Cloak_off() {
     const otmp = game.u.uarmc;
-    const prop = PROP_KEYS[objects[otmp.otyp].oc_oprop];
+    const prop = PROP_KEYS[game.objects[otmp.otyp].oc_oprop];
     const oldprop = prop
-        ? (game.u.uprops?.[prop] || 0) & ~WORN_CLOAK : 0;
+        ? propertyExtrinsic(game.u, prop) & ~WORN_CLOAK : 0;
 
     (game.context_takeoff ||= {}).mask &= ~W_ARMC;
     setworn(null, W_ARMC);
@@ -699,9 +700,8 @@ function Gloves_on() {
 function Shield_on() { return reveal_worn_armor(W_ARMS); }
 function Shirt_on()  { return reveal_worn_armor(W_ARMU); }
 
-/* include/prop.h enum prop_types, index -> uprops key. The flat uprops map
-   keys by the C constant's name; setworn's generic property arm (src/worn.c)
-   writes through this table when gear is put on. Index 0 grants no property,
+/* include/prop.h enum prop_types, index to native property key. Setworn's
+   generic property arm uses these keys through hero_properties. Index 0 grants no property,
    but C still stores its worn-slot mask for Ring_off_or_gone's sanity check. */
 export const PROP_KEYS = ['0',
     'FIRE_RES', 'COLD_RES', 'SLEEP_RES', 'DISINT_RES', 'SHOCK_RES',
@@ -925,9 +925,9 @@ async function on_msg(otmp) {
 export async function Boots_on() {
     const uarmf = worn(W_ARMF);
     if (!uarmf) return;
-    const prop = PROP_KEYS[objects[uarmf.otyp].oc_oprop];
+    const prop = PROP_KEYS[game.objects[uarmf.otyp].oc_oprop];
     const oldprop = prop
-        ? (game.u.uprops?.[prop] || 0) & ~WORN_BOOTS : 0;
+        ? propertyExtrinsic(game.u, prop) & ~WORN_BOOTS : 0;
     switch (uarmf.otyp) {
     case ONAMES.LOW_BOOTS:
     case ONAMES.IRON_SHOES:
@@ -987,9 +987,9 @@ export async function Boots_on() {
 export async function Boots_off() {
     const otmp = game.u.uarmf;
     const otyp = otmp.otyp;
-    const prop = PROP_KEYS[objects[otyp].oc_oprop];
+    const prop = PROP_KEYS[game.objects[otyp].oc_oprop];
     const oldprop = prop
-        ? (game.u.uprops?.[prop] || 0) & ~WORN_BOOTS : 0;
+        ? propertyExtrinsic(game.u, prop) & ~WORN_BOOTS : 0;
     (game.context_takeoff ||= {}).mask &= ~W_ARMF;
     setworn(null, W_ARMF);
     switch (otyp) {
@@ -1460,8 +1460,8 @@ export async function self_invis_message() {
 
 export async function Ring_on(obj) {
     const ringmask = W_RINGL | W_RINGR;
-    const prop = PROP_KEYS[objects[obj.otyp].oc_oprop];
-    let oldprop = prop ? (game.u.uprops?.[prop] || 0) : 0;
+    const prop = PROP_KEYS[game.objects[obj.otyp].oc_oprop];
+    let oldprop = prop ? propertyExtrinsic(game.u, prop) : 0;
     let observable;
 
     /* make sure ring isn't wielded; can't use remove_worn_item()
@@ -1571,11 +1571,11 @@ export async function Ring_on(obj) {
 // src/do_wear.c:1336 Ring_off_or_gone()
 async function Ring_off_or_gone(obj, gone) {
     const mask = (obj.owornmask & (W_RINGL | W_RINGR));
-    const prop = PROP_KEYS[objects[obj.otyp].oc_oprop];
+    const prop = PROP_KEYS[game.objects[obj.otyp].oc_oprop];
     let observable;
 
     (game.context_takeoff ||= {}).mask &= ~mask;
-    if (!((prop ? (game.u.uprops?.[prop] || 0) : 0) & mask))
+    if (!((prop ? propertyExtrinsic(game.u, prop) : 0) & mask))
         await impossible("Strange... I didn't know you had that ring.");
     if (gone)
         setnotworn(obj);

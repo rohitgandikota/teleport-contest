@@ -16,7 +16,7 @@ import { shieldeff } from './display.js';
 import { You, Your } from './pline.js';
 import { pline, see_monsters } from './display.js';
 import { UNENCUMBERED, OVERLOADED , LEFT_SIDE, RIGHT_SIDE,
-         FROMEXPER, FROMRACE, FROMOUTSIDE, FROMFORM,
+         FROMEXPER, FROMRACE, FROMOUTSIDE, FROMFORM, INTRINSIC,
          Is_airlevel, TIMEOUT, I_SPECIAL } from './const.js';
 import { strongmonst, throws_rocks } from './mondata.js';
 import { OCLASSES, ONAMES } from './objects_data.js';
@@ -525,32 +525,27 @@ export async function adjabil(oldlevel, newlevel) {
     const u = game.u;
     u.intrinsic ||= {};
 
-    /* src/attrib.c:1030 — gaining an ability not already held from another
-       source announces You_feel("<gainstr>!"); losing it announces losestr,
-       or "less <gainstr>!" when there is none. Level-1 grants at character
-       creation print nothing because oldlevel is 0 only during u_init, when
-       the message window isn't live yet — C's init path passes (0, 1) before
-       the game windows exist and the recordings show no such lines. */
-    /* C stores the grant as a SOURCE BIT in the same intrinsic word the
-       corpse-eaten FROMOUTSIDE grants use: role abilities set FROMEXPER,
-       race abilities FROMRACE (attrib.c:1042 `mask`). from_what() reads the
-       bits back to say "innately" vs "because of your experience". */
+    // f08 attrib.c:1038-1061. Starting abilities also carry FROMOUTSIDE:
+    // level loss cannot remove them, and an outside grant adds nothing.
+    // Messages test the retained intrinsic sources, excluding temporary and
+    // form-derived abilities, rather than the truthiness of the whole word.
     const grant = async (table, mask) => {
         for (const [ulevel, ability, gainstr, losestr] of table) {
             const prevabil = u.intrinsic[ability] | 0;
             if (ulevel > oldlevel && ulevel <= newlevel) {
-                const had = !!prevabil;
-                u.intrinsic[ability] = (u.intrinsic[ability] | 0) | mask;
-                if (!had && gainstr && oldlevel > 0)
+                u.intrinsic[ability] = prevabil | mask | (ulevel === 1 ? FROMOUTSIDE : 0);
+                if (!(u.intrinsic[ability] & INTRINSIC & ~mask) && gainstr)
                     await You_feel(`${gainstr}!`);
             } else if (ulevel > newlevel && ulevel <= oldlevel) {
                 u.intrinsic[ability] = (u.intrinsic[ability] | 0) & ~mask;
                 if (!u.intrinsic[ability])
                     delete u.intrinsic[ability];
-                if (losestr && newlevel > 0)
-                    await You_feel(`${losestr}!`);
-                else if (gainstr && newlevel > 0)
-                    await You_feel(`less ${gainstr}!`);
+                if (!(u.intrinsic[ability] & INTRINSIC)) {
+                    if (losestr)
+                        await You_feel(`${losestr}!`);
+                    else if (gainstr)
+                        await You_feel(`less ${gainstr}!`);
+                }
             }
             /* src/attrib.c:780 postadjabil(). Warning and see-invisible
                change how existing monsters are drawn immediately. */

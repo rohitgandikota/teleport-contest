@@ -9,6 +9,7 @@ node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/quest-cache.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/history-witnesses.session.json.gz
 node tools/phase2-world-test.mjs
+node tools/phase2-properties-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
 node tools/phase2-adapter-test.mjs
@@ -76,7 +77,7 @@ migration, 1,038 representable terrain words and 66 remembered-glyph forms.
 Four map reinstalls preserve the next four complete observations and all RNG
 contexts. The 16 groups pass under restricted Node 25.6.0, as do the codec,
 structure, hero, history, bubble and public extension-entry controls. Remaining
-level owners, global/context state, property triples and final installation
+level owners, global/context state and final installation
 are required before complete import. Cross-type terrain alias transitions and
 extended-type glyph identities remain explicit limitations.
 Receipt: `p2ref/js-checks/world-current-result.json`.

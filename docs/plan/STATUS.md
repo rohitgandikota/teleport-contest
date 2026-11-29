@@ -2,6 +2,18 @@
 
 ## Phase Two is now the ranking target
 
+Raw hero properties now retain all 68 intrinsic, extrinsic and blocked words.
+Independent gear masks no longer overwrite the five legacy timer slots, and
+wear/removal preserves high mask bits. Ordinary base play now matches the full
+official property table after fixing the missing FROMOUTSIDE bit on starting
+abilities and the C source-mask conditions for gain/loss messages. Both external
+tables install without retaining their input records. Seven groups pass under
+restricted Node 25.6.0, including 89 observations, 29 property reinstalls and
+eight hallucinated reinstalls with exact subsequent observations and RNG.
+The six selected regression suites also pass, including all 453 C boundaries.
+Receipt: p2ref/js-checks/properties-current-result.json. Full import is still
+unfinished; property integers outside exact native Number range reject.
+
 Native portable-state projection now covers object and monster bodies, terrain
 flags and remembered glyphs, composed with shared identity/ownership staging.
 All 16 groups pass under restricted Node 25: both external examples, all 23
@@ -9,7 +21,7 @@ object-state kinds, 1,038 terrain words, 66 remembered-glyph forms and four
 command-boundary map reinstalls with exact subsequent observations and RNG.
 The native monster reader now uses f08's off-map mask, preserving on-map
 monsters with arrival or terrain-effect flags. The remaining level owners,
-global/context state, property triples and final installation are still needed.
+global/context state and final installation are still needed.
 Terrain alias changes across type replacement remain an explicit limitation;
 these fragments are not a full external restart.
 

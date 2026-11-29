@@ -3,7 +3,7 @@ import { NethackGame } from './jsmain.js';
 import { game } from './gstate.js';
 import { moveloop_core } from './allmain.js';
 import { GameDisplay } from './game_display.js';
-import { NO_COLOR, CLR_GRAY } from './terminal.js';
+import { NO_COLOR, CLR_GRAY, CLR_BLACK } from './terminal.js';
 import { getRngLog } from './rng.js';
 import { resetInputState } from './input.js';
 
@@ -20,11 +20,17 @@ function deferred() {
 // like NO_COLOR; it is the terminal default, not an explicit ANSI white.
 export function captureScreen(display) {
     return {
-        cells: display.grid.map(row => row.map(({ ch, color, attr }) => ({
-            ch,
-            color: color === NO_COLOR || color === CLR_GRAY ? 'default' : color,
-            attr,
-        }))),
+        cells: display.grid.map(row => row.map(({ ch, color, attr }) => {
+            let foreground = color;
+            if (color === NO_COLOR || color === CLR_GRAY)
+                foreground = 'default';
+            else if (color === CLR_BLACK)
+                // Patch 006 nomux_set_fg()/nomux_capture_screen(). The
+                // use_darkgray option is fixed at startup; its off path
+                // records default rather than the terminal's blue hilite.
+                foreground = game.flags?.use_darkgray === false ? 'default' : 8;
+            return { ch, color: foreground, attr };
+        })),
         cursor: { row: display.cursorRow, col: display.cursorCol, visible: true },
     };
 }

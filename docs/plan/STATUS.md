@@ -22,7 +22,27 @@ version banner remains. These small checks do not establish upstream parity.
 Phase Two clocks now use the supplied offset in minutes, defaulting to zero;
 legacy recordings retain their UTC-4 convention when no offset is given.
 The focused calendar test covers positive, negative and fractional-hour
-offsets, saved birthday values and unchanged local calendar behavior.
+offsets, saved birthday values and unchanged local calendar behavior. The
+31 checks pass locally and on Node 25.6.0 under UTC and Pacific/Auckland.
+This clock change is pushed as `e85fd34e`.
+
+The next checkpoint fixes Phase Two black colors. termcap preserves raw
+NetHack black until the structured snapshot resolves it to ANSI8 or, with
+use_darkgray disabled, the recorder's default. Ten new C cases match all42
+screens/cursors/RNG slices and six animation frames locally. The original
+eight cases had five screen differences and allsix thrown-camera frames
+different before the fix. The original dropped camera was picked up by the
+pet; the first no-pet recipe selected the credit card because inventory
+letters changed. Both original recordings remain on NFS. The corrected
+no-pet cases show the inventory before dropping the actual camera and qualify
+the static map color. The maintained fixture is compressed to107215 bytes,
+SHA19cf6f1c61c6c329ca7e4620e289ebf2d094bc2be7298a85a2f3a269290b7db2.
+See tools/phase2/README.md. The bulk-driver consistency test now explicitly
+converts its raw NetHack black to the Phase Two palette; the independent new-C
+comparison checks actual colors without normalization. Node25 final checks
+pass all42 native boundaries/six frames, 285 driver observations/nine frames
+and31 calendar checks. Publication is next. Parent owns colors; Sartre now owns exclusive
+use of the new C recorder for base migration verification.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

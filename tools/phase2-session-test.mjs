@@ -113,7 +113,9 @@ try {
             const expected = bulkFrames[i][f];
             const cells = decodeScreen(expected.screen).map(row => row.map(cell => ({
                 ch: cell.decgfx ? (CMP_DEC_MAP[cell.ch] || cell.ch) : cell.ch,
-                color: cell.color === 8 ? 'default' : cell.color,
+                // The frozen bulk serializer writes raw NetHack black as
+                // ANSI30; the Phase Two capture resolves it to bright black.
+                color: cell.color === 8 ? 'default' : cell.color === 0 ? 8 : cell.color,
                 attr: cell.attr,
             })));
             assert.deepEqual(o.animationFrames[f], { cells,

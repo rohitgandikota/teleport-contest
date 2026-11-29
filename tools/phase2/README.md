@@ -1,0 +1,34 @@
+# Phase Two reference checks
+
+Run the maintained color cases with:
+
+```sh
+node tools/phase2-reference-check.mjs tools/phase2/terminal-colors.session.json.gz
+node tools/phase2-session-test.mjs
+node tools/phase2-calendar-test.mjs
+```
+
+The reference checker compares every cell, cursor, core RNG call and complete
+animation frame. It distinguishes ANSI bright black (8) from the terminal
+default, which the legacy screen decoder represents with the same number.
+It does not normalize version banners or skip differing cells.
+
+The compressed fixture holds ten C cases, 42 boundaries and six animation
+frames. It covers black inventory coloring, HP highlighting, a dropped camera,
+a thrown camera, redraw/clearing, and the default and disabled `use_darkgray`
+settings. The two original drop cases also retain the pet picking up the
+camera. The later no-pet cases verify its actual map glyph; their inventory
+screen confirms the changed item letter before the drop.
+
+Reference: C `f08b2abe387955a52602b0e2e9495f402bd9b703`, kit
+`8b4efc1a38d411aae39e16c29313c9e4a0f45d87`, official patches 001 through 009.
+The fixture's `reference` member pins the binary and original recording hashes.
+Raw inputs and outputs remain on NFS under
+`/share/NFS/u/rohit/research/contest/p2ref/recordings/`. Packaging concatenates
+the original segment records without changing their steps.
+
+Before the color fix, the original eight cases matched 23/28 screens and
+failed the six thrown-camera frames. The fix matches all 42 screens, cursors,
+RNG slices and six frames, including the two later static-map cases. Local
+and Node 25.6.0 checks pass. These cases establish the covered color behavior,
+not complete Phase Two gameplay, save, undo or extension correctness.

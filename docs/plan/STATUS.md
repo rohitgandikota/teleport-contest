@@ -40,6 +40,17 @@ and refused-storage-write control pass locally. NFS evidence is
 p2ref/js-checks/history-current-result.json. Full import is still incomplete;
 the ring owner rejects non-native empty entries and aliased recall cursors,
 and automatic level-change insurance history still needs its caller.
+The history checkpoint is pushed as `fac40a7d`.
+
+The detached native entity/level structure component passes seven groups on
+Node 25.6.0. It allocates stable native identities, links inventories and
+containment, keeps floor processing independent from pile order and preserves
+room/subroom/resident aliases. Both external examples and three actual
+drop/pickup captures pass; capture changes no fields, prototype, screen or RNG.
+Source SHA: 158f6a35c89c6ca340d0831e6703b51a267bc6d0b483f9caf50662d71335f325.
+Receipt: p2ref/js-checks/structure-current-result.json. Full entity bodies,
+terrain/memory, remaining level owners and installation are still required;
+the component rejects worm levels until their segment projection exists.
 
 Kit integration is pushed as `725f500f`. The official delta calculator reports
 8,042 added normalized bytes and full 50/50 size credit against the Phase One

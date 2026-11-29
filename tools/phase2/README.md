@@ -286,3 +286,25 @@ the maintained suite includes live owners as well as external records.
 This is a partial hero component. Properties, appearance, punishment glyphs,
 hero extension state, full entity/level allocation and presentation still need
 integration. Native int64 values beyond exact Number precision reject explicitly.
+
+```sh
+node tools/phase2-structure-test.mjs
+```
+
+`livesnap_structure.js` allocates one native object or monster instance per
+semantic ID, then links inventory, containment, processing chains, independent
+floor piles and occupancy. Room and door projection preserves subroom and
+resident identities, native room slots and their separately cached numbers.
+It never calls gameplay creation, placement or level-arrival functions.
+
+All seven groups pass on Node 25.6.0 with restricted reads and no string code
+generation. They cover both external examples, distinct floor/pile order,
+shared room links, a referenced steed excluded from occupancy, and malformed
+identity/pile controls. Three captures during actual weapon drop/pickup leave
+native fields, prototype identity, screens and RNG unchanged. NFS receipt:
+`p2ref/js-checks/structure-current-result.json`.
+
+These are detached allocation and structure passes. Full object/monster
+bodies, terrain and memory, remaining level entities and root installation
+are still required. Worm-bearing levels reject until their segment owner is
+projected; ID-only entities are never installed as a playable game.

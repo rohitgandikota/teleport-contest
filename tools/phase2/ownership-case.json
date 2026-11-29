@@ -1,0 +1,12 @@
+{
+  "config": {
+    "seed": 1,
+    "datetime": "20000110090000",
+    "tzOffset": 0,
+    "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+  },
+  "actions": [
+    { "label": "drop", "keys": "da" },
+    { "label": "pickup", "keys": "," }
+  ]
+}

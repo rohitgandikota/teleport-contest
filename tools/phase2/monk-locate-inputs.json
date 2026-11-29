@@ -1,0 +1,29 @@
+{
+  "version": 5,
+  "source": "c",
+  "name": "mon-loca-owner",
+  "description": "Fixed Monk locate procedural canyon, unchanged script and loader cancellation; actual keyboard loads and terrain views.",
+  "segments": [
+    {
+      "seed": 6111,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:wizard,role:Monk,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " #wizloaddes\nMon-loca\n#terrain\n\u001b#wizloaddes\nMon-loca\n#terrain\n\u001b",
+      "tzOffset": 0
+    },
+    {
+      "seed": 6111,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:wizard,role:Monk,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " #wizloaddes\nTou-filb\n#terrain\n\u001b",
+      "tzOffset": 0
+    },
+    {
+      "seed": 6111,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:wizard,role:Monk,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " #wizloaddes\n\u001b#terrain\n\u001b",
+      "tzOffset": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "inputSha256": "7e785ad702a020bee23e89e2e4674a21c83b8d6bdf915ecdc13a51c530793eaf",
+  "rawSha256": "5bd3a930497882cea242a504c28d1b86cf601f459b77a84bc884ff78220bf582",
+  "gzipSha256": "7b5ac2ac07d1168e5e2d9d2e06b4a9dd1e328c28afaeab08bee0809ff383aa07",
+  "boundaries": 240,
+  "rngCalls": 39187,
+  "animationFrames": 8,
+  "sourceFiles": {
+    "dat/Tou-fila.lua": "460185e74d4a40f49e1d44718ec04aabefd2057c6633d287724338428c5821f0",
+    "dat/Tou-loca.lua": "f1561d42fc63ce332c30d857e31f4f64a916c3b13677e1373937247f08d06571",
+    "dat/Tou-strt.lua": "09102824f13a150cb15ead29e370f5e77dfaf472e6d777827da36568bf275030",
+    "dat/quest.lua": "6de353768c8893157b5dbea2499ab33955bcd9b26ede40c761a6986b99b43a94"
+  },
+  "nativeArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference",
+  "verificationArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/tourist-checks/quest-current-0.log"
+}

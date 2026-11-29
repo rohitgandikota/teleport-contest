@@ -80,6 +80,13 @@ are in `phase2/`.
    add 308 exact boundaries, including continued and long lines. The maintained
    corpus now has 6,417 boundaries; startup, import, undo and all 44 public
    recipes preserve their previous passing observations.
+   Monk locate and three Tourist levels now follow the updated Lua scripts.
+   The real reference Lua interpreter regenerates exactly 26 changed Tourist
+   quest messages. Ten native cases add 362 matching boundaries; all 6,779
+   maintained boundaries pass in their established fixture groups. Five fresh
+   quest imports preserve the complete state and subsequent observations.
+   A broader single-process fixture order exposes an older message-reset gap
+   in the vault case, also reproduced on 89804f0b and recorded in STATUS.md.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

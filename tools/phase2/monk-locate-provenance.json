@@ -1,0 +1,14 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "inputSha256": "647325fbe4a32095853bc84997ad718e947e97c81f8f00d9a2a84834b86c9ca9",
+  "rawSha256": "5364b4ba9ac041aba255a570991ff334ba2860ba4201417d22711e7682bb2287",
+  "gzipSha256": "b14a48fcbedf0d6cb2e38c5c225350093b0ab050702cc9eb72eb874f44be0bdd",
+  "boundaries": 122,
+  "rngCalls": 14322,
+  "animationFrames": 0,
+  "sourceFiles": {
+    "dat/Mon-loca.lua": "ca4ab4817917fc92d8aef0f80788c8d45781c860e3b14cc630cb38a8522ff18f"
+  },
+  "nativeArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/mon-loca-study",
+  "verificationArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/tourist-checks/quest-current-0.log"
+}

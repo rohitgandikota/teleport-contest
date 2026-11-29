@@ -46,6 +46,25 @@ The 44 public recipes retain every previous matching observation, with no
 crash or timeout. Receipts are p2ref/cdup-checks/config-duplicates-result.json,
 config-final-result.json and config-duplicates-public-result.json.
 
+The Monk locate level now follows the procedural C layout, including both
+formations and the lava-to-pool gate. Tourist levels now include the changed
+bridges, named citizens, statues and independent spawn chances. Quest text is
+regenerated with the reference Lua 5.5.1 interpreter; exactly 26 Tourist entries
+change and all other entries remain identical. Ten C cases add 362 exact
+boundaries, 53,509 RNG calls and eight frames. The established fixture groups
+pass all 6,779 maintained boundaries. Eight selected suites pass, including
+five fresh quest imports that preserve every saved field and continuation.
+Receipts: p2ref/tourist-checks/quest-current-0.log, quest-retained-result.json
+and quest-suites-result.json. The quest readiness unit test now selects legacy
+without accidentally adding a duplicate RC option and its diagnostic prompt.
+
+Running all 18 previous fixtures in one process exposed a separate session-order
+bug: the vault case loses 13 matching screens after an earlier game. The same
+failure reproduces on published 89804f0b; grouped vault playback remains exact.
+RNG, cursors and animation frames still match. Preserve quest-current-1.log and
+quest-order-898-baseline.json while diagnosing the missing reset. This prevents
+claiming arbitrary session-order parity from the passing grouped corpus.
+
 Undo and redo now retain complete command-boundary state, including inactive
 levels, timers, extension state, pending private transfers and exact display.
 History keeps the configured move window, preserves canceled extended prompts

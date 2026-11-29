@@ -1,0 +1,68 @@
+{
+  "version": 5,
+  "segments": [
+    {
+      "seed": 6108,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,suppress_alert:3.4.3\n",
+      "name": "load-Tou-strt",
+      "moves": "    #wizloaddes\nTou-strt\n        \u0012..."
+    },
+    {
+      "seed": 6108,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,suppress_alert:3.4.3\n",
+      "name": "load-Tou-fila",
+      "moves": "    #wizloaddes\nTou-fila\n        \u0012..."
+    },
+    {
+      "seed": 6108,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,suppress_alert:3.4.3\n",
+      "name": "load-Tou-loca",
+      "moves": "    #wizloaddes\nTou-loca\n        \u0012..."
+    },
+    {
+      "seed": 6108,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,suppress_alert:3.4.3\n",
+      "name": "load-Tou-filb",
+      "moves": "    #wizloaddes\nTou-filb\n        \u0012..."
+    },
+    {
+      "seed": 6108,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,suppress_alert:3.4.3\n",
+      "name": "load-medusa-1",
+      "moves": "    #wizloaddes\nmedusa-1\n        \u0012..."
+    },
+    {
+      "seed": 6108,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,suppress_alert:3.4.3\n",
+      "name": "cancel-load",
+      "moves": "    #wizloaddes\n\u001b\u0012."
+    },
+    {
+      "seed": 6108,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "configfile_path": "/share/NFS/u/rohit/research/contest/p2ref/tourist-reference/home/.nethackrc",
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,suppress_alert:3.4.3\n",
+      "name": "quest-arrival",
+      "moves": "    \u0016?\n:Tou-strt\n        \u0012..."
+    }
+  ]
+}

@@ -34,7 +34,7 @@ for (const order of ['missing-first', 'raw-first']) {
 test('fresh games reset quest readiness and legacy initializes it before the first command', async () => {
     for (const legacy of [true, false, true, false]) {
         const { session, observation } = await createSession({ ...config,
-            nethackrc: config.nethackrc + (legacy ? 'OPTIONS=legacy\n' : '') });
+            nethackrc: config.nethackrc.replace('!legacy', legacy ? 'legacy' : '!legacy') });
         try {
             assert.equal(!!game.questlua, legacy);
             assert.equal(observation.phase, legacy ? 'prompt' : 'command');

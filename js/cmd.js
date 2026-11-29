@@ -2310,7 +2310,7 @@ async function rhack_movement_after(tlist, firsttime) {
     return false;
 }
 
-export async function rhack(key) {
+export async function rhack(key, resumeAtInput = false) {
     const firsttime = key === 0;
     /* src/cmd.c:3635 — every command begins with the menu-request and
        no-pickup markers cleared; set_move_cmd() re-raises nopick from
@@ -2318,15 +2318,16 @@ export async function rhack(key) {
        rhack() call (goto got_prefix_input) so the reset runs once per
        command; ours span two rhack() calls, so a pending prefix skips it. */
     const continuedPrefix = !!game._cmd_prefix_pending;
-    if (!continuedPrefix) {
+    if (!continuedPrefix && !resumeAtInput) {
         game.iflags.menu_requested = false;
         game.context.nopick = 0;
     }
-    game._cmd_prefix_pending = false;
+    if (!resumeAtInput)
+        game._cmd_prefix_pending = false;
     // src/cmd.c rhack(): a queued command keeps its identity and passes
     // through the same permission and prefix checks as a keyboard command.
     let queuedCommand = false, queuedEntry = null, queuedFunction = null;
-    const cmdq = cmdq_pop();
+    const cmdq = resumeAtInput ? null : cmdq_pop();
     if (cmdq) {
         queuedCommand = true;
         if (cmdq.typ === CMDQ_EXTCMD && cmdq.ec_entry) {
@@ -2341,7 +2342,8 @@ export async function rhack(key) {
     if (key === 0 && !queuedCommand) {
         // Read key from input
         live_input = true;
-        await flush_screen(1);
+        if (!resumeAtInput)
+            await flush_screen(1);
         // phase2/README.md: only parse's first read is a save boundary.
         key = await nhgetch(continuedPrefix ? 'prompt' : 'command');
         game.command_count = 0;

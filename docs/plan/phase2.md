@@ -32,6 +32,10 @@ recorder patches. The normative contracts are in `phase2/`.
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no
    gameplay or RNG. Measure capture cost, restore cost and retained memory.
+   The session now has a command-boundary restore entry point that unwinds its
+   old reader before calling a state installer. Re-entry skips the already-run
+   turn preamble. Its 160 restart checks preserve 362 subsequent observations,
+   including hallucination and animation cases. State capture remains separate.
 6. Load configured extension sources dynamically in memory. Implement the
    generic API and lifecycle, then validate Quendor through that API. Test
    module identity, saved state and undo; do not hardcode its puzzles.

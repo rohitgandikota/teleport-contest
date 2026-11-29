@@ -66,6 +66,19 @@ files match the reviewed candidate hashes; the lexer is pinned and MIT licensed.
 This is component verification, not extension gameplay parity. Static import
 cycles, the painted selector, native operations, type and level registration,
 and native hook sites remain unfinished. See tools/phase2/README.md.
+The component is pushed as `fee6241f`. Its official delta report is 54,412
+added normalized bytes and full 50/50 size credit, not a correctness score.
+
+The command resume seam now unwinds the old suspended reader before its state
+installer runs. It enters the normal command and post-command owners without
+rerunning the turn preamble, command queue or pre-read flush. All 160 restarts
+preserve both ISAAC contexts, including eight hallucinated command boundaries.
+Fifteen cases match uninterrupted play across 362 observations and 17 animation
+frames. Five prompt kinds refuse restoration without consuming their key.
+Node 25.6.0 also passes the 285-observation driver check and all 42 new-C color
+boundaries. Re-entry alone measures 0.089 ms median and 0.341 ms maximum;
+these timings exclude state capture and installation. Full state import and
+undo are not yet implemented.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

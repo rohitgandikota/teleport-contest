@@ -79,9 +79,12 @@ export class PhaseTwoSession extends NethackGame {
         this._result.resolve(observation);
     }
 
-    async _drive() {
+    async _drive(resumeAtCommand = false) {
         try {
-            await this.start();
+            if (resumeAtCommand)
+                await moveloop_core(true);
+            else
+                await this.start();
             while (!game.program_state?.gameover && !game.program_state_gameover)
                 await moveloop_core();
             this._terminal = true;
@@ -106,6 +109,36 @@ export class PhaseTwoSession extends NethackGame {
         const input = this._input;
         this._input = null;
         input.resolve(key.codePointAt(0));
+        return this._result.promise;
+    }
+
+    // The installer owns saved gameplay and private module state. It runs
+    // only after the old command stack has unwound, before a new reader exists.
+    async restoreCommandBoundary(install) {
+        if (this._closed || this._terminal || this._error
+            || !this._input || this._inputKind !== 'command')
+            throw new Error('Restore requires a waiting command boundary');
+        if (typeof install !== 'function')
+            throw new TypeError('A state installer is required');
+        const input = this._input;
+        this._input = null;
+        input.reject(closed);
+        await this._driver;
+        try {
+            await install(this._display);
+        } catch (error) {
+            this._error = error;
+            throw error;
+        }
+        resetInputState();
+        game.nhDisplay = this._display;
+        game.storage = this._storage;
+        game.animationFrame = this.animationFrame.bind(this);
+        this._installCaptureHook();
+        this._lastRngIdx = getRngLog().length;
+        this._pendingAnimFrames = [];
+        this._result = deferred();
+        this._driver = this._drive(true);
         return this._result.promise;
     }
 

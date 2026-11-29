@@ -731,11 +731,14 @@ async function maybe_generate_rnd_mon() {
 //
 // The last one is a useful self-check: seed8000 records rn2(82), and 82 is
 // 40 + 14 * 3, so it only comes out right if the hero's Dexterity does.
-export async function moveloop_core() {
+export async function moveloop_core(resumeAtCommand = false) {
     if (game.program_state?.gameover)
         return;
     try {
-        await moveloop_core_turn();
+        if (resumeAtCommand)
+            await moveloop_command(true);
+        else
+            await moveloop_core_turn();
     } catch (error) {
         if (!error?.__nh_gameover)
             throw error;
@@ -1208,12 +1211,19 @@ async function moveloop_core_turn() {
         return;
     }
 
+    await moveloop_command();
+}
+
+// A restored command boundary has already run the turn preamble. Re-enter
+// the same command and post-command owners without repeating those effects.
+async function moveloop_command(resumeAtInput = false) {
+    const g = game;
     // Read and execute one command. The frame captured inside nhgetch shows
     // the message produced by the PREVIOUS command, which is why the message
     // must not be cleared here — rhack() clears it after reading the key and
     // before dispatching, so each message survives exactly until the frame
     // that displays it has been captured.
-    await rhack(0);
+    await rhack(0, resumeAtInput);
     await notice_all_mons_flush(); /* notices queued by a window erase's docrt */
 
     /* src/allmain.c:538 — a command that scheduled a level change takes it

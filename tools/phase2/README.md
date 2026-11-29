@@ -58,3 +58,26 @@ gameplay hook call sites remain separate work.
 The loader vendors the pure JavaScript minimal build of es-module-lexer 3.0.5,
 under its MIT license. `es-module-lexer-source.json` records its upstream source,
 archive integrity and extracted file hashes. The lexer runs without WebAssembly.
+
+## Command resumption
+
+```sh
+node tools/phase2-resume-test.mjs
+```
+
+The session unwinds its old suspended command before installing state, then
+resumes at the first command key. It uses the normal command and post-command
+owners without repeating the turn preamble, command-queue pop or screen flush.
+This is the resume mechanism for state restoration, not a state serializer.
+
+The check compares uninterrupted play with a restart at every command boundary
+across 15 cases: 362 observations and 17 animation frames remain identical.
+All 160 restarts preserve both ISAAC contexts, including eight while the hero
+is hallucinating. Five prompt types refuse restoration without consuming input.
+The inputs in `resume-cases.json` add a maintained hallucination recipe without
+copying its old reference outputs.
+
+Node 25.6.0 passes these checks and the existing driver and new-C color checks.
+Command re-entry alone took a median 0.089 ms and maximum 0.341 ms in that run.
+These timings exclude state capture and installation; full import and undo
+remain unfinished.

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "node",
+    "--max-old-space-size=512",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-mongen-candidate/batch.mjs"
+  ],
+  "timeoutSeconds": 55,
+  "memoryMB": 512,
+  "timezone": "Etc/GMT+4",
+  "inputLockSHA256": "0c00341ddfb67a703f25a96851c19f7bf720a21b3d9c72672860a5db8265f51d",
+  "preEditLockSHA256": "9d4dca5102b6cfc24f10f3b71b43254f3217bf4bfa8b46f6d72477380d52e402",
+  "startedUTC": "2026-11-27T04:20:16.488840+00:00",
+  "exitCode": 1,
+  "timedOut": false,
+  "elapsedSeconds": 0.246
+}

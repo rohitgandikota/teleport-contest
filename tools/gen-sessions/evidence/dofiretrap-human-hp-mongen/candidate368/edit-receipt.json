@@ -1,0 +1,7 @@
+{
+  "preEditLockSHA256": "9d4dca5102b6cfc24f10f3b71b43254f3217bf4bfa8b46f6d72477380d52e402",
+  "candidateRuntimeSHA256": "dfb399f8e0127a8ef30afb0be93c72163044ef575baf4a31e5edd8299eb6ade0",
+  "candidateTrapSHA256": "1eef9c0ccad297d2deef2f8059581171a855a97554485d5a39b5fa928e4842b4",
+  "oneChangedRuntimeFile": true,
+  "otherRuntimeFilesLinked": 279
+}

@@ -1,0 +1,11 @@
+hang gate: 45 session(s), 8000ms each
+each offline scorer worker has a separate time limit
+
+  HANG  seed1500-rogue-explore-move
+  HANG  seed5006-tourist-stress-disaster
+
+FAIL: 2 session worker(s) exceeded the time limit:
+  seed1500-rogue-explore-move
+  seed5006-tourist-stress-disaster
+
+Inspect the timed-out workers and their scorer results.

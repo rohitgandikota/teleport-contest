@@ -5910,6 +5910,51 @@
       "cFile": "src/artifact.c",
       "cFunction": "mkot_trap_warn",
       "description": "heat ordinary key"
+    },
+    {
+      "group": "Human fire maximum-HP floor",
+      "id": "traps.fire.human-floor.experience-loss",
+      "cFile": "src/trap.c",
+      "cFunction": "dofiretrap",
+      "description": "First qualified unresisted human floor crossing reports Goodbye level30 and reaches level29.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Human fire maximum-HP floor",
+      "id": "traps.fire.human-floor.drain-resistance",
+      "cFile": "src/trap.c",
+      "cFunction": "dofiretrap",
+      "description": "Real drain-resistance shield prevents experience loss at the matched human floor crossing.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Human fire maximum-HP floor",
+      "id": "traps.fire.human-floor.high-maximum",
+      "cFile": "src/trap.c",
+      "cFunction": "dofiretrap",
+      "description": "High-maximum human fire dispatch does not cross the level floor.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Human fire maximum-HP floor",
+      "id": "traps.fire.human-floor.level-one",
+      "cFile": "src/trap.c",
+      "cFunction": "dofiretrap",
+      "description": "Level-one human fire dispatch does not lose an experience level.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Human fire maximum-HP floor",
+      "id": "traps.fire.human-floor.polymorph",
+      "cFile": "src/trap.c",
+      "cFunction": "dofiretrap",
+      "description": "Real minotaur fire dispatch keeps the human maximum and level unchanged.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
     }
   ]
 }

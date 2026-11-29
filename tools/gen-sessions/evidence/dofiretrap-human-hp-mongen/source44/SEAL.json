@@ -1,0 +1,15 @@
+{
+  "status": "sealed",
+  "kind": "source-only-failed-human-producer",
+  "members": 44,
+  "manifestSHA256": "59d416a73bfc4cb307b414ef99dda41b7235939f4f5060d37e1cd9d08b346a24",
+  "inputLockSHA256": "e2d289e3838f2e8e5d889285182a7be3dbc146f4a3afad48ffb35ffeb4419e41",
+  "originalChecks": "38/189",
+  "originalFailuresPreserved": true,
+  "originalReachFieldReinterpretedSeparately": true,
+  "verifiedHumanCrossings": 0,
+  "oneSourceBatch": true,
+  "CExecuted": false,
+  "runtimePatch": false,
+  "nextPlanUnexecuted": true
+}

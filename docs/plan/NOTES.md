@@ -11,6 +11,25 @@ Newest first within each section.
 
 ---
 
+## Fire damage can drain a human level at the HP floor
+
+In dofiretrap, C saves the old maximum before the second damage roll. If the
+new maximum falls below minuhpmax(1), it restores min(old maximum, floor)
+through setuhpmax and calls losexp(NULL) unless the hero resists drain. A plain
+clamp misses level loss and its message. Ordinary fire/potion cycles cross
+that floor eight times; the unchanged assertions and original C recording
+confirm the port. debug_mongen must be enabled through its real options menu;
+the same startup RC directive is rejected. See the human-HP-mongen evidence.
+
+## Master Key feedback precedes delayed glove removal
+
+allmain checks mkot_trap_warn before its later unmul callback finishes taking
+off gloves. The final glove-removal input therefore still leaves the warning
+counter at zero. Expecting a warning there was a test error, confirmed by the
+complete C call order and exact native playback. A later warning needs another
+world turn, which those inputs do not contain. Keep the original failure and
+the two corrected predictions separate in the Master Key evidence.
+
 ## Retained ice-melting assertion, November 26, 2026
 
 The original fire-trap-ice-melting-state-gate counted an ant with mhp=0,

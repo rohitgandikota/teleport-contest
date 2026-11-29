@@ -1,0 +1,518 @@
+{
+  "verifiedAt": "2026-11-29T04:24:50.726385+00:00",
+  "baselineCommit": "e036e6c0350a61c5ee04d01756c0f50356e9f2e9",
+  "composition": {
+    "createdAt": "2026-11-27T14:33:40.930748+00:00",
+    "candidateSealSHA256": "87d9476095b46dc6b99333b44f57473e74f061b4cec2a5562cb4fa35a1ae1e0b",
+    "candidateRuntimeSHA256": "dfb399f8e0127a8ef30afb0be93c72163044ef575baf4a31e5edd8299eb6ade0",
+    "baselineRuntimeSHA256": "cee507d3845d7dcf7fbd4567d2717df7aab6067e53ba435997c44b7ace018ad3",
+    "patchSHA256": "bc0cd0473fb0413cd2a904e4d24046f9a145e9c88b85980e8d2db96bc2e8da91",
+    "plannedChangeSHA256": "6d464997b17407824e78a7f65e290741384debed828e488744cb23e638aeb09a",
+    "beforeTrapSHA256": "2a4e853b24903e910e9aabaf8bdc3927118c33198db190fda101c9cae1591d76",
+    "afterTrapSHA256": "dd3e1318ee273d5d561121aa11eb3d02d65adbc0fc2b129f88b5eced8a97f672",
+    "identicalCandidateReplacements": true,
+    "reverseEqualsCurrentBase": true,
+    "runtimeChanged": [
+      "js/trap.js"
+    ],
+    "copies": 1,
+    "fixedLinks": 279,
+    "candidateWholeGraphEqualsParent": false,
+    "combinedReplayRequired": true,
+    "runtimeSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+    "inputLockSHA256": "c989e7b2beaaaab75f9e9cf06d40a362cee579f419502e1277f1d1d3d283193a"
+  },
+  "combinedValidation": {
+    "compositionSHA256": "a8b6a6265685346f05d2d1b87b2dc76807b9aa3e2ee6c6e41a4c781f3f0ea994",
+    "allFiveOrdinaryRowsByteExact": true,
+    "completeNativeReportByteExact": true,
+    "files": [
+      {
+        "path": "review/case-0.json",
+        "bytesExact": true,
+        "sha256": "eda3e36e26c799e40c3ce51737c0f76c8fb8158464da4f72309436eb2688a0de"
+      },
+      {
+        "path": "review/case-1.json",
+        "bytesExact": true,
+        "sha256": "2f0ad0eca76059022627020f4ce26bcaa9a4414b58de8ae2b7cded7ded3f6c90"
+      },
+      {
+        "path": "review/case-2.json",
+        "bytesExact": true,
+        "sha256": "df989a4f95ca8b3836ac75926216f1e64b79568972f28a05644110480e28142d"
+      },
+      {
+        "path": "review/case-3.json",
+        "bytesExact": true,
+        "sha256": "07303326dde7e43ccc9498dd6bd47c62aa7ed0c6f847e7bc2883d275a9dfbc70"
+      },
+      {
+        "path": "review/case-4.json",
+        "bytesExact": true,
+        "sha256": "f530467c17bb5fcaf3b61875a1eee3be497ec2b154c9599d1c6a17dd07d63d01"
+      },
+      {
+        "path": "review/candidate-native.json",
+        "bytesExact": true,
+        "sha256": "9c4d8356349d8ff895f36f248ba8c81b478bdaf198ccfc0d0efc161cda614c93"
+      },
+      {
+        "path": "negative-hashes.json",
+        "bytesExact": true,
+        "sha256": "4285ea7f7998d103a65a4490df28362e0216ae160559dd78a3ae4f97856515e7"
+      }
+    ],
+    "validation": {
+      "checks": [
+        {
+          "name": "all original observed source assertions pass",
+          "pass": true
+        },
+        {
+          "name": "all five complete producers and ten neutrality comparisons pass",
+          "pass": true
+        },
+        {
+          "name": "all original15 negative hashes remain unchanged",
+          "pass": true
+        },
+        {
+          "name": "1: complete serialized ordinary negative is byte-identical",
+          "pass": true
+        },
+        {
+          "name": "1: all five original output hashes remain exact",
+          "pass": true
+        },
+        {
+          "name": "2: complete serialized ordinary negative is byte-identical",
+          "pass": true
+        },
+        {
+          "name": "2: all five original output hashes remain exact",
+          "pass": true
+        },
+        {
+          "name": "3: complete serialized ordinary negative is byte-identical",
+          "pass": true
+        },
+        {
+          "name": "3: all five original output hashes remain exact",
+          "pass": true
+        },
+        {
+          "name": "4: complete serialized ordinary negative is byte-identical",
+          "pass": true
+        },
+        {
+          "name": "4: all five original output hashes remain exact",
+          "pass": true
+        },
+        {
+          "name": "all five native rows fully exact",
+          "pass": true
+        },
+        {
+          "name": "1: complete native negative row unchanged",
+          "pass": true
+        },
+        {
+          "name": "2: complete native negative row unchanged",
+          "pass": true
+        },
+        {
+          "name": "3: complete native negative row unchanged",
+          "pass": true
+        },
+        {
+          "name": "4: complete native negative row unchanged",
+          "pass": true
+        },
+        {
+          "name": "all observed hashes match this invocation native replay JS hashes",
+          "pass": true
+        },
+        {
+          "name": "both retained fire gates pass",
+          "pass": true
+        }
+      ],
+      "ordinary": {
+        "passed": 1193,
+        "total": 1193,
+        "producers": 5,
+        "crossings": [
+          {
+            "index": 0,
+            "cycles": [
+              82,
+              86,
+              90,
+              94
+            ]
+          },
+          {
+            "index": 1,
+            "cycles": [
+              82,
+              86,
+              90,
+              94
+            ]
+          },
+          {
+            "index": 2,
+            "cycles": []
+          },
+          {
+            "index": 3,
+            "cycles": []
+          },
+          {
+            "index": 4,
+            "cycles": []
+          }
+        ],
+        "neutrality": 10
+      },
+      "native": {
+        "baseline": 4,
+        "candidate": 5,
+        "cases": 5,
+        "boundaries": 18170,
+        "calls": 20237,
+        "frames": 0,
+        "reportSHA256": "9c4d8356349d8ff895f36f248ba8c81b478bdaf198ccfc0d0efc161cda614c93"
+      },
+      "negativeIndexes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "retained": [
+        {
+          "name": "fire-trap-floor-objects",
+          "pass": true
+        },
+        {
+          "name": "fire-trap-ice-melting",
+          "pass": true
+        }
+      ],
+      "inheritedSupplementalComparisonDiagnostics": 2,
+      "runtimeVerifiedBeforeAndAfter": true,
+      "runtimeChangedFiles": [
+        "js/trap.js"
+      ],
+      "newC": false
+    },
+    "batchReceipt": {
+      "startedAt": "2026-11-27T14:33:58.423883+00:00",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "--preserve-symlinks",
+        "--preserve-symlinks-main",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-parent-composed/batch.mjs"
+      ],
+      "maxHeapMB": 512,
+      "timeoutSeconds": 55,
+      "inputLockSHA256": "c989e7b2beaaaab75f9e9cf06d40a362cee579f419502e1277f1d1d3d283193a",
+      "exit": 0,
+      "timedOut": false,
+      "seconds": 11.312,
+      "logSHA256": "a1aad6d7860a8c92c690441c83281ff82c4e23142ccd777b7df64476c01edc15"
+    }
+  },
+  "installedOrdinary": {
+    "completeReportEqual": false,
+    "reportBytesEqual": false,
+    "gameplayReportFieldsEqual": true,
+    "onlyDifferentField": "currentTrapSHA256",
+    "reason": "Current main includes the independently verified underwater, chest-floor and entry-vision fixes; isolated candidate368 derives from the earlier fixed2b graph. Both reported hashes match their actual tested trap.js files. All other report fields are exactly equal.",
+    "mainTrapSHA256": "dd3e1318ee273d5d561121aa11eb3d02d65adbc0fc2b129f88b5eced8a97f672",
+    "isolatedTrapSHA256": "1eef9c0ccad297d2deef2f8059581171a855a97554485d5a39b5fa928e4842b4",
+    "portableReportSHA256": "b0dae37cad0cb81871b56eec63c8b09376144f4d450b59e894e2f71adbdf0aef",
+    "mainReportSHA256": "3c01b494152925ae9bc381f391e89a1c9edbf1680d317443e849c0993618e5aa",
+    "compositionComparisonSHA256": "bc24c56ebf152ed34eab6027ffaf3be73727f6ca22f67ffcff80fa68c15223b8",
+    "command": {
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-human-hp-mongen-gate.mjs",
+        "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-main.json"
+      ],
+      "seconds": 4.039,
+      "exit": 0,
+      "maxHeapMB": 512,
+      "timeoutSeconds": 55,
+      "logSHA256": "7690598551dcc3c36a86e1e21e208d217088fb1faf66933486a3db0f948b3ff6",
+      "reportSHA256": "3c01b494152925ae9bc381f391e89a1c9edbf1680d317443e849c0993618e5aa"
+    },
+    "initialWholeReportEqualityAssertionFailed": true,
+    "originalReportsUnchanged": true,
+    "newGameplayForComparison": false
+  },
+  "promotionSealSHA256": "36e632355d4209d840a904a0de70f0af47fe6f722e4022d4cda6bdb75765b77d",
+  "installManifestSHA256": "09c80f82c62de225e98155a06eb31b253b3bdc0324ad4868395728cbd73a7735",
+  "publicInstallSHA256": "9ab80c37a102ff41333a1bf497be0d6a1176c75623e8de3de022f467c4bc40d8",
+  "branchRows": 4830,
+  "aggregateCoverageRows": 111,
+  "retained": [
+    {
+      "name": "dofiretrap-chest-floor-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-chest-floor-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.592,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-dofiretrap-chest-floor-gate.log",
+      "sha256": "1182528549381b92a9c757316587ffe0a00fe63f0a975023dc2603e492e72cb3"
+    },
+    {
+      "name": "dofiretrap-underwater-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-underwater-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.57,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-dofiretrap-underwater-gate.log",
+      "sha256": "35c0f277e79f8293eedd961f02643ca2c4e5cd51efdb7d22ffbaae86435a9d4c"
+    },
+    {
+      "name": "dofiretrap-slime-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-slime-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.166,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-dofiretrap-slime-gate.log",
+      "sha256": "08ee38a70e680920cc843fd16cec3a7074e3046310e4bd60e7b3a26023e969d2"
+    },
+    {
+      "name": "dofiretrap-polymorph-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-polymorph-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 4.102,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-dofiretrap-polymorph-gate.log",
+      "sha256": "83e212dca59289203ff46c6839d9936ef0cfbcd3e2d4e91c8caeea39a3927670"
+    },
+    {
+      "name": "fire-trap-floor-objects-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/fire-trap-floor-objects-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.319,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-fire-trap-floor-objects-state-gate.log",
+      "sha256": "73c19ca17a7410394fa52c3a9a6a9187bf5252e0645e5d56fbfefb716c07d31d"
+    },
+    {
+      "name": "fire-light-source-ignition-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/fire-light-source-ignition-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.234,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-fire-light-source-ignition-state-gate.log",
+      "sha256": "d233e04a410a7a7a4ed6d91ce678695d2bcbf58c1632b94088a3a4b0abcdba11"
+    },
+    {
+      "name": "fire-trap-ice-melting-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/fire-trap-ice-melting-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.681,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-fire-trap-ice-melting-state-gate.log",
+      "sha256": "ff1b22df95d942630a9a6c28ebc292c2217859095bbc9ed74cc22f379c74f69b"
+    },
+    {
+      "name": "stun-chest-attack-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/stun-chest-attack-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.676,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-stun-chest-attack-input-gate.log",
+      "sha256": "30195b1548a47ff04dcb25bef9881cf9c1838df97c8250e3b94475c09e19fef1"
+    },
+    {
+      "name": "dofiretrap-entry-vision-floor-drop-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-entry-vision-floor-drop-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.761,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-dofiretrap-entry-vision-floor-drop-gate.log",
+      "sha256": "eac9b785a7e28610cc2bb62af28d7c0ff8f106fef7f754b724982c0cc26b65ce"
+    },
+    {
+      "name": "dofiretrap-entry-vision-healing-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-entry-vision-healing-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.445,
+      "log": ".cache/restart-20261122/dofiretrap-human-hp-retained-dofiretrap-entry-vision-healing-gate.log",
+      "sha256": "afae41f07e28f1e911739b3b696fb28adfc842179514f21d359a178981ae753f"
+    }
+  ],
+  "initialStrictRun": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/dofiretrap-human-hp-mongen.session.json"
+    ],
+    "exit": 1,
+    "seconds": 36.241,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/dofiretrap-human-hp-public45-strict.log",
+    "sha256": "bc8e7b628f46f34907d64cdf1e04d0a321ea1b82e79b51341f3924d957fc780a"
+  },
+  "strictComparativeReview": {
+    "initialTimeoutCause": "unconfirmed",
+    "originalTimeoutSeconds": 8,
+    "publishedSeconds": [
+      0.631,
+      0.732
+    ],
+    "candidateSeconds": [
+      0.467,
+      0.739
+    ],
+    "allFourExactWithinOriginalLimit": true,
+    "planSHA256": "617bf654499e356f0956a36712277483973dba6bd30a8cb6c2dabd8c6ccbfc66",
+    "resultsSHA256": "68b215e5a7588838b57cf5bad1fbe6bc36692c28571c24b96d9d32cd2e1cc9e0",
+    "originalFailureLogSHA256": "bc8e7b628f46f34907d64cdf1e04d0a321ea1b82e79b51341f3924d957fc780a",
+    "originalFailurePreserved": true,
+    "fullStrictSweepRerun": false
+  },
+  "sourceAudit": [],
+  "fullRegression": {
+    "verifiedAt": "2026-11-27T14:47:18.875345+00:00",
+    "sessions": 960,
+    "passed": 960,
+    "failures": [],
+    "totals": {
+      "screens": 975331,
+      "cursors": 975331,
+      "rngCalls": 20927409,
+      "animFrames": 33380
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 960,
+    "allFilesFixed": 1251,
+    "allFilesSHA256": "fc91523053b8601ec53a2c01dbfd38206b718822ff437cbe78319ef8d0fa18b2",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-27T14:36:32.199425+00:00",
+      "workers": 2,
+      "pid": 3787788,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.22998046875,
+        1.07763671875,
+        1.01611328125
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "fc91523053b8601ec53a2c01dbfd38206b718822ff437cbe78319ef8d0fa18b2"
+    },
+    "logs": {
+      "shard-0.log": "1ed601be3df62e2b08c8bac42a16ecb8c7bcf5939e1ded9ca63a101d46cb04b2",
+      "shard-1.log": "411c2a0c274911ce5c8ef80d6d9d9fb63ff3e858f1dbb6480f0e7043e76e0cfd"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullRegressionSHA256": "345156603fbebfcdeb824323d088db22d9122256269ddc47502e1e6ebf67411a",
+  "limits": [
+    "Whole-owner and whole-game parity are not established.",
+    "Already-below-floor ordinary entry and isolated status refresh remain untested.",
+    "The first strict run failed two local deadlines; later bounded comparisons passed without code or deadline changes."
+  ]
+}

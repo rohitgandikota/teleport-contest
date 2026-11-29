@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "name": "all original observed source assertions pass",
+      "pass": true
+    },
+    {
+      "name": "all five complete producers and ten neutrality comparisons pass",
+      "pass": true
+    },
+    {
+      "name": "all original15 negative hashes remain unchanged",
+      "pass": true
+    },
+    {
+      "name": "1: complete serialized ordinary negative is byte-identical",
+      "pass": true
+    },
+    {
+      "name": "1: all five original output hashes remain exact",
+      "pass": true
+    },
+    {
+      "name": "2: complete serialized ordinary negative is byte-identical",
+      "pass": true
+    },
+    {
+      "name": "2: all five original output hashes remain exact",
+      "pass": true
+    },
+    {
+      "name": "3: complete serialized ordinary negative is byte-identical",
+      "pass": true
+    },
+    {
+      "name": "3: all five original output hashes remain exact",
+      "pass": true
+    },
+    {
+      "name": "4: complete serialized ordinary negative is byte-identical",
+      "pass": true
+    },
+    {
+      "name": "4: all five original output hashes remain exact",
+      "pass": true
+    },
+    {
+      "name": "all five native rows fully exact",
+      "pass": true
+    },
+    {
+      "name": "1: complete native negative row unchanged",
+      "pass": true
+    },
+    {
+      "name": "2: complete native negative row unchanged",
+      "pass": true
+    },
+    {
+      "name": "3: complete native negative row unchanged",
+      "pass": true
+    },
+    {
+      "name": "4: complete native negative row unchanged",
+      "pass": true
+    },
+    {
+      "name": "all observed hashes match this invocation native replay JS hashes",
+      "pass": true
+    },
+    {
+      "name": "both retained fire gates pass",
+      "pass": true
+    }
+  ],
+  "ordinary": {
+    "passed": 1193,
+    "total": 1193,
+    "producers": 5,
+    "crossings": [
+      {
+        "index": 0,
+        "cycles": [
+          82,
+          86,
+          90,
+          94
+        ]
+      },
+      {
+        "index": 1,
+        "cycles": [
+          82,
+          86,
+          90,
+          94
+        ]
+      },
+      {
+        "index": 2,
+        "cycles": []
+      },
+      {
+        "index": 3,
+        "cycles": []
+      },
+      {
+        "index": 4,
+        "cycles": []
+      }
+    ],
+    "neutrality": 10
+  },
+  "native": {
+    "baseline": 4,
+    "candidate": 5,
+    "cases": 5,
+    "boundaries": 18170,
+    "calls": 20237,
+    "frames": 0,
+    "reportSHA256": "9c4d8356349d8ff895f36f248ba8c81b478bdaf198ccfc0d0efc161cda614c93"
+  },
+  "negativeIndexes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "retained": [
+    {
+      "name": "fire-trap-floor-objects",
+      "pass": true
+    },
+    {
+      "name": "fire-trap-ice-melting",
+      "pass": true
+    }
+  ],
+  "inheritedSupplementalComparisonDiagnostics": 2,
+  "runtimeVerifiedBeforeAndAfter": true,
+  "runtimeChangedFiles": [
+    "js/trap.js"
+  ],
+  "newC": false
+}

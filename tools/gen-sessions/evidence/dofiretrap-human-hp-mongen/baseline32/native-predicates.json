@@ -1,0 +1,65 @@
+{
+  "beforeC": true,
+  "createdAt": "2026-11-27T04:10:37.779781+00:00",
+  "sourceSealSHA256": "596100885b74ac727295dbd4eb0b3f4ad0cd6a39dfa32ebf3489cfb048a42cb5",
+  "metadataDerivationSHA256": "3f9f11aa642926842baacfd8c0fc9a026b299622f17eb426bcc504f15914d618",
+  "primaryRecipeSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "sourceContract": "C trap.c4282-4293 restores the old/minimum bound and invokes losexp(NULL) when not resistant; exper.c207-298 prints Goodbye level30 and decreases to29 in the first verified crossing. Only the first crossing window is asserted; later C trajectory is not assumed.",
+  "checks": [
+    {
+      "segment": 0,
+      "start": 7554,
+      "end": 7569,
+      "screenIncludes": [
+        "A tower of flame",
+        "Goodbye level 30.",
+        "Xp:29"
+      ],
+      "screenExcludes": []
+    },
+    {
+      "segment": 1,
+      "start": 7568,
+      "end": 7583,
+      "screenIncludes": [
+        "A tower of flame"
+      ],
+      "screenExcludes": [
+        "Goodbye level"
+      ]
+    },
+    {
+      "segment": 2,
+      "start": 231,
+      "end": 246,
+      "screenIncludes": [
+        "A tower of flame"
+      ],
+      "screenExcludes": [
+        "Goodbye level"
+      ]
+    },
+    {
+      "segment": 3,
+      "start": 283,
+      "end": 298,
+      "screenIncludes": [
+        "A tower of flame"
+      ],
+      "screenExcludes": [
+        "Goodbye level"
+      ]
+    },
+    {
+      "segment": 4,
+      "start": 133,
+      "end": 143,
+      "screenIncludes": [
+        "A tower of flame"
+      ],
+      "screenExcludes": [
+        "Goodbye level"
+      ]
+    }
+  ]
+}

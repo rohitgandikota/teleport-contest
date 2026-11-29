@@ -1,0 +1,1193 @@
+{
+  "index": 2,
+  "name": "human-highmax-corrected",
+  "negative": true,
+  "error": null,
+  "checks": [
+    {
+      "kind": "producer",
+      "name": "all fixed keys and boundaries complete",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "C-confirmed prefix reaches a human level30 clear room and empty inventory",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "real level adjustment and shield wish/wear finish through actual prompts",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "cycle0: actual wish, selection, consumption and heal",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "cycle0: unseen floor trap and unimpeded human dispatch",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "cycle0: attributable human damage/reduction RNG",
+      "pass": true
+    },
+    {
+      "kind": "source",
+      "name": "cycle0: C conditional experience loss",
+      "pass": true
+    },
+    {
+      "kind": "source",
+      "name": "cycle0: C maximum restoration and loss",
+      "pass": true
+    },
+    {
+      "kind": "reach",
+      "name": "no-cross control after valid dispatch",
+      "pass": true
+    },
+    {
+      "kind": "neutrality",
+      "name": "observed equals plain, all five streams",
+      "pass": true
+    },
+    {
+      "kind": "neutrality",
+      "name": "deferred pending EOF consumes all keys and matches",
+      "pass": true
+    }
+  ],
+  "producer": true,
+  "verifiedHumanCrossings": [],
+  "validHumanDispatches": 1,
+  "noCrossControl": true,
+  "sourceChecksSkipped": 0,
+  "events": [
+    {
+      "cycle": 0,
+      "acquisition": true,
+      "dispatch": true,
+      "parsed": true,
+      "reduction": {
+        "H": 148,
+        "L": 30,
+        "damage": 5,
+        "bound": 6,
+        "loss": 4,
+        "reducedMaximum": 144,
+        "crossing": false,
+        "sliceStart": 232,
+        "localCallIndex": 0,
+        "calls": [
+          "d(2,4)=5",
+          "d(2,4)=5",
+          "rn2(6)=4"
+        ]
+      },
+      "sourceStatus": "pass",
+      "before": {
+        "step": 231,
+        "turn": 5,
+        "hp": 148,
+        "max": 148,
+        "level": 30,
+        "peak": 148,
+        "hpLossForNextLevel": 3,
+        "form": 343,
+        "polymorphed": false,
+        "mortality": 0,
+        "gameover": false,
+        "drain": false,
+        "fire": false,
+        "fumbling": false,
+        "underwater": false,
+        "flying": false,
+        "levitating": false,
+        "canReachFloor": true,
+        "utrap": 0,
+        "xy": [
+          9,
+          12
+        ],
+        "terrain": 25,
+        "trap": {
+          "type": 10,
+          "seen": false
+        },
+        "floor": [],
+        "living": 0,
+        "nearby": 0,
+        "lycanthrope": -1,
+        "weapon": null,
+        "armor": null,
+        "gloves": null,
+        "shield": {
+          "id": 73,
+          "type": 150,
+          "letter": "b",
+          "quantity": 1,
+          "cursed": false,
+          "blessed": false,
+          "worn": 8,
+          "proof": true
+        },
+        "inventory": [
+          {
+            "id": 73,
+            "type": 150,
+            "letter": "b",
+            "quantity": 1,
+            "cursed": false,
+            "blessed": false,
+            "worn": 8,
+            "proof": true
+          }
+        ],
+        "phase": {
+          "toplin": 0,
+          "inGetlin": 0,
+          "inRead": 0,
+          "inMore": null,
+          "menuRequested": false,
+          "forceInvmenu": null,
+          "prompt": "",
+          "history": "",
+          "cursor": [
+            8,
+            13
+          ],
+          "topRows": [
+            "",
+            "",
+            ""
+          ],
+          "visibleMore": false,
+          "statusRows": [
+            "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+            "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:9 Xp:30"
+          ]
+        }
+      },
+      "after": {
+        "step": 246,
+        "turn": 6,
+        "hp": 140,
+        "max": 144,
+        "level": 30,
+        "peak": 148,
+        "hpLossForNextLevel": 3,
+        "form": 343,
+        "polymorphed": false,
+        "mortality": 0,
+        "gameover": false,
+        "drain": false,
+        "fire": false,
+        "fumbling": false,
+        "underwater": false,
+        "flying": false,
+        "levitating": false,
+        "canReachFloor": true,
+        "utrap": 0,
+        "xy": [
+          9,
+          12
+        ],
+        "terrain": 25,
+        "trap": {
+          "type": 10,
+          "seen": true
+        },
+        "floor": [],
+        "living": 0,
+        "nearby": 0,
+        "lycanthrope": -1,
+        "weapon": null,
+        "armor": null,
+        "gloves": null,
+        "shield": {
+          "id": 73,
+          "type": 150,
+          "letter": "b",
+          "quantity": 1,
+          "cursed": false,
+          "blessed": false,
+          "worn": 8,
+          "proof": true
+        },
+        "inventory": [
+          {
+            "id": 73,
+            "type": 150,
+            "letter": "b",
+            "quantity": 1,
+            "cursed": false,
+            "blessed": false,
+            "worn": 8,
+            "proof": true
+          }
+        ],
+        "phase": {
+          "toplin": 0,
+          "inGetlin": 0,
+          "inRead": 0,
+          "inMore": null,
+          "menuRequested": false,
+          "forceInvmenu": null,
+          "prompt": "",
+          "history": "",
+          "cursor": [
+            8,
+            13
+          ],
+          "topRows": [
+            "",
+            "",
+            ""
+          ],
+          "visibleMore": false,
+          "statusRows": [
+            "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+            "Dlvl:1 $:0 HP:140(144) Pw:350(350) AC:9 Xp:30"
+          ]
+        }
+      },
+      "transitions": {
+        "wishPrompt": {
+          "step": 158,
+          "turn": 4,
+          "hp": 148,
+          "max": 148,
+          "level": 30,
+          "peak": 148,
+          "hpLossForNextLevel": 3,
+          "form": 343,
+          "polymorphed": false,
+          "mortality": 0,
+          "gameover": false,
+          "drain": false,
+          "fire": false,
+          "fumbling": false,
+          "underwater": false,
+          "flying": false,
+          "levitating": false,
+          "canReachFloor": true,
+          "utrap": 0,
+          "xy": [
+            9,
+            12
+          ],
+          "terrain": 25,
+          "trap": null,
+          "floor": [],
+          "living": 0,
+          "nearby": 0,
+          "lycanthrope": -1,
+          "weapon": null,
+          "armor": null,
+          "gloves": null,
+          "shield": {
+            "id": 73,
+            "type": 150,
+            "letter": "b",
+            "quantity": 1,
+            "cursed": false,
+            "blessed": false,
+            "worn": 8,
+            "proof": true
+          },
+          "inventory": [
+            {
+              "id": 73,
+              "type": 150,
+              "letter": "b",
+              "quantity": 1,
+              "cursed": false,
+              "blessed": false,
+              "worn": 8,
+              "proof": true
+            }
+          ],
+          "phase": {
+            "toplin": 3,
+            "inGetlin": 1,
+            "inRead": 1,
+            "inMore": null,
+            "menuRequested": false,
+            "forceInvmenu": null,
+            "prompt": "For what do you wish? ",
+            "history": "For what do you wish? ",
+            "cursor": [
+              22,
+              0
+            ],
+            "topRows": [
+              "For what do you wish?",
+              "",
+              ""
+            ],
+            "visibleMore": false,
+            "statusRows": [
+              "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+              "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:9 Xp:30"
+            ]
+          }
+        },
+        "potionReady": {
+          "step": 198,
+          "turn": 4,
+          "hp": 148,
+          "max": 148,
+          "level": 30,
+          "peak": 148,
+          "hpLossForNextLevel": 3,
+          "form": 343,
+          "polymorphed": false,
+          "mortality": 0,
+          "gameover": false,
+          "drain": false,
+          "fire": false,
+          "fumbling": false,
+          "underwater": false,
+          "flying": false,
+          "levitating": false,
+          "canReachFloor": true,
+          "utrap": 0,
+          "xy": [
+            9,
+            12
+          ],
+          "terrain": 25,
+          "trap": null,
+          "floor": [],
+          "living": 0,
+          "nearby": 0,
+          "lycanthrope": -1,
+          "weapon": null,
+          "armor": null,
+          "gloves": null,
+          "shield": {
+            "id": 73,
+            "type": 150,
+            "letter": "b",
+            "quantity": 1,
+            "cursed": false,
+            "blessed": false,
+            "worn": 8,
+            "proof": true
+          },
+          "inventory": [
+            {
+              "id": 73,
+              "type": 150,
+              "letter": "b",
+              "quantity": 1,
+              "cursed": false,
+              "blessed": false,
+              "worn": 8,
+              "proof": true
+            },
+            {
+              "id": 75,
+              "type": 315,
+              "letter": "c",
+              "quantity": 1,
+              "cursed": true,
+              "blessed": false,
+              "worn": 0,
+              "proof": false
+            }
+          ],
+          "phase": {
+            "toplin": 0,
+            "inGetlin": 0,
+            "inRead": 0,
+            "inMore": null,
+            "menuRequested": false,
+            "forceInvmenu": null,
+            "prompt": "",
+            "history": "",
+            "cursor": [
+              8,
+              13
+            ],
+            "topRows": [
+              "",
+              "",
+              ""
+            ],
+            "visibleMore": false,
+            "statusRows": [
+              "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+              "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:9 Xp:30"
+            ]
+          }
+        },
+        "selection": {
+          "step": 199,
+          "turn": 4,
+          "hp": 148,
+          "max": 148,
+          "level": 30,
+          "peak": 148,
+          "hpLossForNextLevel": 3,
+          "form": 343,
+          "polymorphed": false,
+          "mortality": 0,
+          "gameover": false,
+          "drain": false,
+          "fire": false,
+          "fumbling": false,
+          "underwater": false,
+          "flying": false,
+          "levitating": false,
+          "canReachFloor": true,
+          "utrap": 0,
+          "xy": [
+            9,
+            12
+          ],
+          "terrain": 25,
+          "trap": null,
+          "floor": [],
+          "living": 0,
+          "nearby": 0,
+          "lycanthrope": -1,
+          "weapon": null,
+          "armor": null,
+          "gloves": null,
+          "shield": {
+            "id": 73,
+            "type": 150,
+            "letter": "b",
+            "quantity": 1,
+            "cursed": false,
+            "blessed": false,
+            "worn": 8,
+            "proof": true
+          },
+          "inventory": [
+            {
+              "id": 73,
+              "type": 150,
+              "letter": "b",
+              "quantity": 1,
+              "cursed": false,
+              "blessed": false,
+              "worn": 8,
+              "proof": true
+            },
+            {
+              "id": 75,
+              "type": 315,
+              "letter": "c",
+              "quantity": 1,
+              "cursed": true,
+              "blessed": false,
+              "worn": 0,
+              "proof": false
+            }
+          ],
+          "phase": {
+            "toplin": 3,
+            "inGetlin": 0,
+            "inRead": 0,
+            "inMore": null,
+            "menuRequested": false,
+            "forceInvmenu": null,
+            "prompt": "What do you want to drink? [c or ?*] ",
+            "history": "",
+            "cursor": [
+              37,
+              0
+            ],
+            "topRows": [
+              "What do you want to drink? [c or ?*]",
+              "",
+              ""
+            ],
+            "visibleMore": false,
+            "statusRows": [
+              "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+              "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:9 Xp:30"
+            ]
+          }
+        },
+        "healed": {
+          "step": 210,
+          "turn": 5,
+          "hp": 148,
+          "max": 148,
+          "level": 30,
+          "peak": 148,
+          "hpLossForNextLevel": 3,
+          "form": 343,
+          "polymorphed": false,
+          "mortality": 0,
+          "gameover": false,
+          "drain": false,
+          "fire": false,
+          "fumbling": false,
+          "underwater": false,
+          "flying": false,
+          "levitating": false,
+          "canReachFloor": true,
+          "utrap": 0,
+          "xy": [
+            9,
+            12
+          ],
+          "terrain": 25,
+          "trap": null,
+          "floor": [],
+          "living": 0,
+          "nearby": 0,
+          "lycanthrope": -1,
+          "weapon": null,
+          "armor": null,
+          "gloves": null,
+          "shield": {
+            "id": 73,
+            "type": 150,
+            "letter": "b",
+            "quantity": 1,
+            "cursed": false,
+            "blessed": false,
+            "worn": 8,
+            "proof": true
+          },
+          "inventory": [
+            {
+              "id": 73,
+              "type": 150,
+              "letter": "b",
+              "quantity": 1,
+              "cursed": false,
+              "blessed": false,
+              "worn": 8,
+              "proof": true
+            }
+          ],
+          "phase": {
+            "toplin": 0,
+            "inGetlin": 0,
+            "inRead": 0,
+            "inMore": null,
+            "menuRequested": false,
+            "forceInvmenu": null,
+            "prompt": "",
+            "history": "",
+            "cursor": [
+              8,
+              13
+            ],
+            "topRows": [
+              "",
+              "",
+              ""
+            ],
+            "visibleMore": false,
+            "statusRows": [
+              "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+              "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:9 Xp:30"
+            ]
+          }
+        },
+        "trapPrompt": {
+          "step": 211,
+          "turn": 5,
+          "hp": 148,
+          "max": 148,
+          "level": 30,
+          "peak": 148,
+          "hpLossForNextLevel": 3,
+          "form": 343,
+          "polymorphed": false,
+          "mortality": 0,
+          "gameover": false,
+          "drain": false,
+          "fire": false,
+          "fumbling": false,
+          "underwater": false,
+          "flying": false,
+          "levitating": false,
+          "canReachFloor": true,
+          "utrap": 0,
+          "xy": [
+            9,
+            12
+          ],
+          "terrain": 25,
+          "trap": null,
+          "floor": [],
+          "living": 0,
+          "nearby": 0,
+          "lycanthrope": -1,
+          "weapon": null,
+          "armor": null,
+          "gloves": null,
+          "shield": {
+            "id": 73,
+            "type": 150,
+            "letter": "b",
+            "quantity": 1,
+            "cursed": false,
+            "blessed": false,
+            "worn": 8,
+            "proof": true
+          },
+          "inventory": [
+            {
+              "id": 73,
+              "type": 150,
+              "letter": "b",
+              "quantity": 1,
+              "cursed": false,
+              "blessed": false,
+              "worn": 8,
+              "proof": true
+            }
+          ],
+          "phase": {
+            "toplin": 3,
+            "inGetlin": 1,
+            "inRead": 1,
+            "inMore": null,
+            "menuRequested": false,
+            "forceInvmenu": null,
+            "prompt": "For what do you wish? ",
+            "history": "For what do you wish? ",
+            "cursor": [
+              22,
+              0
+            ],
+            "topRows": [
+              "For what do you wish?",
+              "",
+              ""
+            ],
+            "visibleMore": false,
+            "statusRows": [
+              "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+              "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:9 Xp:30"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "setup": {
+    "cleanup": {
+      "step": 99,
+      "turn": 3,
+      "hp": 148,
+      "max": 148,
+      "level": 30,
+      "peak": 148,
+      "hpLossForNextLevel": 3,
+      "form": 343,
+      "polymorphed": false,
+      "mortality": 0,
+      "gameover": false,
+      "drain": false,
+      "fire": false,
+      "fumbling": false,
+      "underwater": false,
+      "flying": false,
+      "levitating": false,
+      "canReachFloor": true,
+      "utrap": 0,
+      "xy": [
+        9,
+        12
+      ],
+      "terrain": 25,
+      "trap": null,
+      "floor": [],
+      "living": 0,
+      "nearby": 0,
+      "lycanthrope": -1,
+      "weapon": null,
+      "armor": null,
+      "gloves": null,
+      "shield": null,
+      "inventory": [],
+      "phase": {
+        "toplin": 0,
+        "inGetlin": 0,
+        "inRead": 0,
+        "inMore": null,
+        "menuRequested": false,
+        "forceInvmenu": null,
+        "prompt": "",
+        "history": "",
+        "cursor": [
+          8,
+          13
+        ],
+        "topRows": [
+          "",
+          "",
+          ""
+        ],
+        "visibleMore": false,
+        "statusRows": [
+          "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+          "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:10 Xp:30"
+        ]
+      }
+    },
+    "levelReady": {
+      "step": 99,
+      "turn": 3,
+      "hp": 148,
+      "max": 148,
+      "level": 30,
+      "peak": 148,
+      "hpLossForNextLevel": 3,
+      "form": 343,
+      "polymorphed": false,
+      "mortality": 0,
+      "gameover": false,
+      "drain": false,
+      "fire": false,
+      "fumbling": false,
+      "underwater": false,
+      "flying": false,
+      "levitating": false,
+      "canReachFloor": true,
+      "utrap": 0,
+      "xy": [
+        9,
+        12
+      ],
+      "terrain": 25,
+      "trap": null,
+      "floor": [],
+      "living": 0,
+      "nearby": 0,
+      "lycanthrope": -1,
+      "weapon": null,
+      "armor": null,
+      "gloves": null,
+      "shield": null,
+      "inventory": [],
+      "phase": {
+        "toplin": 0,
+        "inGetlin": 0,
+        "inRead": 0,
+        "inMore": null,
+        "menuRequested": false,
+        "forceInvmenu": null,
+        "prompt": "",
+        "history": "",
+        "cursor": [
+          8,
+          13
+        ],
+        "topRows": [
+          "",
+          "",
+          ""
+        ],
+        "visibleMore": false,
+        "statusRows": [
+          "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+          "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:10 Xp:30"
+        ]
+      }
+    },
+    "shieldWish": {
+      "step": 100,
+      "turn": 3,
+      "hp": 148,
+      "max": 148,
+      "level": 30,
+      "peak": 148,
+      "hpLossForNextLevel": 3,
+      "form": 343,
+      "polymorphed": false,
+      "mortality": 0,
+      "gameover": false,
+      "drain": false,
+      "fire": false,
+      "fumbling": false,
+      "underwater": false,
+      "flying": false,
+      "levitating": false,
+      "canReachFloor": true,
+      "utrap": 0,
+      "xy": [
+        9,
+        12
+      ],
+      "terrain": 25,
+      "trap": null,
+      "floor": [],
+      "living": 0,
+      "nearby": 0,
+      "lycanthrope": -1,
+      "weapon": null,
+      "armor": null,
+      "gloves": null,
+      "shield": null,
+      "inventory": [],
+      "phase": {
+        "toplin": 3,
+        "inGetlin": 1,
+        "inRead": 1,
+        "inMore": null,
+        "menuRequested": false,
+        "forceInvmenu": null,
+        "prompt": "For what do you wish? ",
+        "history": "For what do you wish? ",
+        "cursor": [
+          22,
+          0
+        ],
+        "topRows": [
+          "For what do you wish?",
+          "",
+          ""
+        ],
+        "visibleMore": false,
+        "statusRows": [
+          "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+          "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:10 Xp:30"
+        ]
+      }
+    },
+    "shieldReady": {
+      "step": 145,
+      "turn": 3,
+      "hp": 148,
+      "max": 148,
+      "level": 30,
+      "peak": 148,
+      "hpLossForNextLevel": 3,
+      "form": 343,
+      "polymorphed": false,
+      "mortality": 0,
+      "gameover": false,
+      "drain": false,
+      "fire": false,
+      "fumbling": false,
+      "underwater": false,
+      "flying": false,
+      "levitating": false,
+      "canReachFloor": true,
+      "utrap": 0,
+      "xy": [
+        9,
+        12
+      ],
+      "terrain": 25,
+      "trap": null,
+      "floor": [],
+      "living": 0,
+      "nearby": 0,
+      "lycanthrope": -1,
+      "weapon": null,
+      "armor": null,
+      "gloves": null,
+      "shield": null,
+      "inventory": [
+        {
+          "id": 73,
+          "type": 150,
+          "letter": "b",
+          "quantity": 1,
+          "cursed": false,
+          "blessed": false,
+          "worn": 0,
+          "proof": true
+        }
+      ],
+      "phase": {
+        "toplin": 0,
+        "inGetlin": 0,
+        "inRead": 0,
+        "inMore": null,
+        "menuRequested": false,
+        "forceInvmenu": null,
+        "prompt": "",
+        "history": "",
+        "cursor": [
+          8,
+          13
+        ],
+        "topRows": [
+          "",
+          "",
+          ""
+        ],
+        "visibleMore": false,
+        "statusRows": [
+          "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+          "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:10 Xp:30"
+        ]
+      }
+    },
+    "wearPrompt": {
+      "step": 146,
+      "turn": 3,
+      "hp": 148,
+      "max": 148,
+      "level": 30,
+      "peak": 148,
+      "hpLossForNextLevel": 3,
+      "form": 343,
+      "polymorphed": false,
+      "mortality": 0,
+      "gameover": false,
+      "drain": false,
+      "fire": false,
+      "fumbling": false,
+      "underwater": false,
+      "flying": false,
+      "levitating": false,
+      "canReachFloor": true,
+      "utrap": 0,
+      "xy": [
+        9,
+        12
+      ],
+      "terrain": 25,
+      "trap": null,
+      "floor": [],
+      "living": 0,
+      "nearby": 0,
+      "lycanthrope": -1,
+      "weapon": null,
+      "armor": null,
+      "gloves": null,
+      "shield": null,
+      "inventory": [
+        {
+          "id": 73,
+          "type": 150,
+          "letter": "b",
+          "quantity": 1,
+          "cursed": false,
+          "blessed": false,
+          "worn": 0,
+          "proof": true
+        }
+      ],
+      "phase": {
+        "toplin": 3,
+        "inGetlin": 0,
+        "inRead": 0,
+        "inMore": null,
+        "menuRequested": false,
+        "forceInvmenu": null,
+        "prompt": "What do you want to wear? [b or ?*] ",
+        "history": "",
+        "cursor": [
+          36,
+          0
+        ],
+        "topRows": [
+          "What do you want to wear? [b or ?*]",
+          "",
+          ""
+        ],
+        "visibleMore": false,
+        "statusRows": [
+          "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+          "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:10 Xp:30"
+        ]
+      }
+    },
+    "worn": {
+      "step": 157,
+      "turn": 4,
+      "hp": 148,
+      "max": 148,
+      "level": 30,
+      "peak": 148,
+      "hpLossForNextLevel": 3,
+      "form": 343,
+      "polymorphed": false,
+      "mortality": 0,
+      "gameover": false,
+      "drain": false,
+      "fire": false,
+      "fumbling": false,
+      "underwater": false,
+      "flying": false,
+      "levitating": false,
+      "canReachFloor": true,
+      "utrap": 0,
+      "xy": [
+        9,
+        12
+      ],
+      "terrain": 25,
+      "trap": null,
+      "floor": [],
+      "living": 0,
+      "nearby": 0,
+      "lycanthrope": -1,
+      "weapon": null,
+      "armor": null,
+      "gloves": null,
+      "shield": {
+        "id": 73,
+        "type": 150,
+        "letter": "b",
+        "quantity": 1,
+        "cursed": false,
+        "blessed": false,
+        "worn": 8,
+        "proof": true
+      },
+      "inventory": [
+        {
+          "id": 73,
+          "type": 150,
+          "letter": "b",
+          "quantity": 1,
+          "cursed": false,
+          "blessed": false,
+          "worn": 8,
+          "proof": true
+        }
+      ],
+      "phase": {
+        "toplin": 0,
+        "inGetlin": 0,
+        "inRead": 0,
+        "inMore": null,
+        "menuRequested": false,
+        "forceInvmenu": null,
+        "prompt": "",
+        "history": "",
+        "cursor": [
+          8,
+          13
+        ],
+        "topRows": [
+          "",
+          "",
+          ""
+        ],
+        "visibleMore": false,
+        "statusRows": [
+          "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+          "Dlvl:1 $:0 HP:148(148) Pw:350(350) AC:9 Xp:30"
+        ]
+      }
+    }
+  },
+  "final": {
+    "step": 246,
+    "turn": 6,
+    "hp": 140,
+    "max": 144,
+    "level": 30,
+    "peak": 148,
+    "hpLossForNextLevel": 3,
+    "form": 343,
+    "polymorphed": false,
+    "mortality": 0,
+    "gameover": false,
+    "drain": false,
+    "fire": false,
+    "fumbling": false,
+    "underwater": false,
+    "flying": false,
+    "levitating": false,
+    "canReachFloor": true,
+    "utrap": 0,
+    "xy": [
+      9,
+      12
+    ],
+    "terrain": 25,
+    "trap": {
+      "type": 10,
+      "seen": true
+    },
+    "floor": [],
+    "living": 0,
+    "nearby": 0,
+    "lycanthrope": -1,
+    "weapon": null,
+    "armor": null,
+    "gloves": null,
+    "shield": {
+      "id": 73,
+      "type": 150,
+      "letter": "b",
+      "quantity": 1,
+      "cursed": false,
+      "blessed": false,
+      "worn": 8,
+      "proof": true
+    },
+    "inventory": [
+      {
+        "id": 73,
+        "type": 150,
+        "letter": "b",
+        "quantity": 1,
+        "cursed": false,
+        "blessed": false,
+        "worn": 8,
+        "proof": true
+      }
+    ],
+    "phase": {
+      "toplin": 0,
+      "inGetlin": 0,
+      "inRead": 0,
+      "inMore": null,
+      "menuRequested": false,
+      "forceInvmenu": null,
+      "prompt": "",
+      "history": "",
+      "cursor": [
+        8,
+        13
+      ],
+      "topRows": [
+        "",
+        "",
+        ""
+      ],
+      "visibleMore": false,
+      "statusRows": [
+        "Wizard the Mage                St:11 Dx:10 Co:15 In:18 Wi:12 Ch:9 Neutral",
+        "Dlvl:1 $:0 HP:140(144) Pw:350(350) AC:9 Xp:30"
+      ]
+    }
+  },
+  "snapshotsSHA256": "6fa61a6eb6b33a7d9bad44ee7c69e830f86dc396bcfa2f03ccca69c6f3b5298b",
+  "outputHashes": {
+    "screens": "9006166f6a233d2b1575120889cdc39170fee01ae1500f92b0fde872fdb4b1f8",
+    "cursors": "14874f32120d997e5a077b69c63646ee23e3e159d90425838cc83d57151ee7fa",
+    "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+    "slices": "4e1d9ce7a639397b5bc5efb7c29329d0b46b6792f48361ec98cdf31d6fbf9a29",
+    "frames": "939b181b0a77bc0da44a5ddda50b617f4695d41b72995a644ac63bbbc37030a4"
+  },
+  "plainHashes": {
+    "screens": "9006166f6a233d2b1575120889cdc39170fee01ae1500f92b0fde872fdb4b1f8",
+    "cursors": "14874f32120d997e5a077b69c63646ee23e3e159d90425838cc83d57151ee7fa",
+    "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+    "slices": "4e1d9ce7a639397b5bc5efb7c29329d0b46b6792f48361ec98cdf31d6fbf9a29",
+    "frames": "939b181b0a77bc0da44a5ddda50b617f4695d41b72995a644ac63bbbc37030a4"
+  },
+  "deferredHashes": {
+    "screens": "9006166f6a233d2b1575120889cdc39170fee01ae1500f92b0fde872fdb4b1f8",
+    "cursors": "14874f32120d997e5a077b69c63646ee23e3e159d90425838cc83d57151ee7fa",
+    "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+    "slices": "4e1d9ce7a639397b5bc5efb7c29329d0b46b6792f48361ec98cdf31d6fbf9a29",
+    "frames": "939b181b0a77bc0da44a5ddda50b617f4695d41b72995a644ac63bbbc37030a4"
+  },
+  "boundaries": 247,
+  "calls": 3142,
+  "frames": 0
+}

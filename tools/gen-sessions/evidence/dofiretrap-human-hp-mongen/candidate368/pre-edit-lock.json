@@ -1,0 +1,13 @@
+{
+  "beforeCandidateFile": true,
+  "beforeCandidateGameplay": true,
+  "createdUTC": "2026-11-27T04:17:09.586480+00:00",
+  "baselineRuntimeSHA256": "2b74bb698d3975fbae845838ab47bd9bf18154a5c1c088a73fbb31b04298b2a2",
+  "baselineReviewSealSHA256": "6073d196ca8a79ae1bc3d1b08de37a058020986c23dd2431641ca642d15fcad1",
+  "plannedChangeSHA256": "6d464997b17407824e78a7f65e290741384debed828e488744cb23e638aeb09a",
+  "patchSHA256": "bc0cd0473fb0413cd2a904e4d24046f9a145e9c88b85980e8d2db96bc2e8da91",
+  "beforeSHA256": "8cfeb889f9f13ea8122422d435c29399c54cd66890a67b21ce8f7c693efc6776",
+  "afterSHA256": "1eef9c0ccad297d2deef2f8059581171a855a97554485d5a39b5fa928e4842b4",
+  "sourceProbeSHA256": "7563da75381e7a8612fd07e943a128b2404f6ecc8b22cce90c27d83eb5ad69f7",
+  "onlyRuntimeFile": "js/trap.js"
+}

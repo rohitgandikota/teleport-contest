@@ -1,0 +1,26 @@
+{
+  "status": "sealed",
+  "kind": "human-hp-floor-candidate",
+  "members": 368,
+  "manifestSHA256": "2d81bc832b8977af6eae63d61e5569d8e0824ad57088a751862be94115cac419",
+  "runtimeSHA256": "dfb399f8e0127a8ef30afb0be93c72163044ef575baf4a31e5edd8299eb6ade0",
+  "patchSHA256": "bc0cd0473fb0413cd2a904e4d24046f9a145e9c88b85980e8d2db96bc2e8da91",
+  "ordinary": "1193/1193",
+  "nativeBefore": "4/5",
+  "nativeAfter": "5/5",
+  "completeProducers": 5,
+  "negativeOrdinaryRowsExact": 4,
+  "negativeNativeRowsExact": 4,
+  "negativeHashesExact": 20,
+  "neutrality": 10,
+  "retainedFireGates": 2,
+  "originalSourceFailuresPreserved": 8,
+  "inheritedComparisonDiagnosticsPreserved": 2,
+  "preGameSetupFailurePreserved": true,
+  "oneCandidateGameplayBatch": true,
+  "runtimeFiles": 280,
+  "changedRuntimeFiles": [
+    "js/trap.js"
+  ],
+  "newC": false
+}

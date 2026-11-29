@@ -1,0 +1,11 @@
+{
+  "originalProbeSHA256": "7563da75381e7a8612fd07e943a128b2404f6ecc8b22cce90c27d83eb5ad69f7",
+  "start": "const item=",
+  "end": "\nverifyPins();",
+  "bodySHA256": "6c16f9fdee3af628c7c084fb2944476dec7ec90d4591ba09627f78917d957d81",
+  "bodyBytes": 17336,
+  "originalAssertions": 1193,
+  "assertionsUnchanged": true,
+  "sourceReportsSavedToMemoryOnly": true,
+  "allCasesRequired": true
+}

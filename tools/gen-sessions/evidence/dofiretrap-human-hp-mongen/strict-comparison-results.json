@@ -1,0 +1,186 @@
+[
+  {
+    "exit": 0,
+    "timeout": false,
+    "label": "published",
+    "case": "sessions/seed1500-rogue-explore-move.session.json",
+    "seconds": 0.631,
+    "command": [
+      "node",
+      "--preserve-symlinks",
+      "--preserve-symlinks-main",
+      "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/published/frozen/ps_test_runner.mjs",
+      "--worker-session=/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/published/sessions/seed1500-rogue-explore-move.session.json"
+    ],
+    "logSHA256": "e4e6c630e7a94b24a2aa4cce138a3732cea96b4bef80b60aa8ebfb1d7dce3cb1",
+    "result": {
+      "session": "seed1500-rogue-explore-move.session.json",
+      "passed": true,
+      "metrics": {
+        "rngCalls": {
+          "matched": 2768,
+          "total": 2768
+        },
+        "screens": {
+          "matched": 40,
+          "total": 40
+        },
+        "cellsOnly": {
+          "matched": 40,
+          "total": 40
+        },
+        "cursors": {
+          "matched": 40,
+          "total": 40
+        },
+        "animFrames": {
+          "matched": 0,
+          "total": 0
+        }
+      },
+      "error": null,
+      "time": {
+        "ms": 191.85,
+        "moves": 39
+      }
+    }
+  },
+  {
+    "exit": 0,
+    "timeout": false,
+    "label": "candidate",
+    "case": "sessions/seed1500-rogue-explore-move.session.json",
+    "seconds": 0.467,
+    "command": [
+      "node",
+      "--preserve-symlinks",
+      "--preserve-symlinks-main",
+      "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/candidate/frozen/ps_test_runner.mjs",
+      "--worker-session=/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/candidate/sessions/seed1500-rogue-explore-move.session.json"
+    ],
+    "logSHA256": "22eecfccbb5467e82399a50478a3922f9553fb51120c7e86204bf92f56584db2",
+    "result": {
+      "session": "seed1500-rogue-explore-move.session.json",
+      "passed": true,
+      "metrics": {
+        "rngCalls": {
+          "matched": 2768,
+          "total": 2768
+        },
+        "screens": {
+          "matched": 40,
+          "total": 40
+        },
+        "cellsOnly": {
+          "matched": 40,
+          "total": 40
+        },
+        "cursors": {
+          "matched": 40,
+          "total": 40
+        },
+        "animFrames": {
+          "matched": 0,
+          "total": 0
+        }
+      },
+      "error": null,
+      "time": {
+        "ms": 189.08,
+        "moves": 39
+      }
+    }
+  },
+  {
+    "exit": 0,
+    "timeout": false,
+    "label": "published",
+    "case": "sessions/seed5006-tourist-stress-disaster.session.json",
+    "seconds": 0.732,
+    "command": [
+      "node",
+      "--preserve-symlinks",
+      "--preserve-symlinks-main",
+      "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/published/frozen/ps_test_runner.mjs",
+      "--worker-session=/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/published/sessions/seed5006-tourist-stress-disaster.session.json"
+    ],
+    "logSHA256": "2913aa8fd88ddaff1038dc1ca7c167f0f918fc961ab28fc140353e616638c744",
+    "result": {
+      "session": "seed5006-tourist-stress-disaster.session.json",
+      "passed": true,
+      "metrics": {
+        "rngCalls": {
+          "matched": 13923,
+          "total": 13923
+        },
+        "screens": {
+          "matched": 249,
+          "total": 249
+        },
+        "cellsOnly": {
+          "matched": 249,
+          "total": 249
+        },
+        "cursors": {
+          "matched": 249,
+          "total": 249
+        },
+        "animFrames": {
+          "matched": 0,
+          "total": 0
+        }
+      },
+      "error": null,
+      "time": {
+        "ms": 417.72,
+        "moves": 247
+      }
+    }
+  },
+  {
+    "exit": 0,
+    "timeout": false,
+    "label": "candidate",
+    "case": "sessions/seed5006-tourist-stress-disaster.session.json",
+    "seconds": 0.739,
+    "command": [
+      "node",
+      "--preserve-symlinks",
+      "--preserve-symlinks-main",
+      "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/candidate/frozen/ps_test_runner.mjs",
+      "--worker-session=/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-strict-timeout-review/candidate/sessions/seed5006-tourist-stress-disaster.session.json"
+    ],
+    "logSHA256": "381c4cb8472de8d3647a7cdb289fd70d913351882f0fa52e1e3cd778ade0b060",
+    "result": {
+      "session": "seed5006-tourist-stress-disaster.session.json",
+      "passed": true,
+      "metrics": {
+        "rngCalls": {
+          "matched": 13923,
+          "total": 13923
+        },
+        "screens": {
+          "matched": 249,
+          "total": 249
+        },
+        "cellsOnly": {
+          "matched": 249,
+          "total": 249
+        },
+        "cursors": {
+          "matched": 249,
+          "total": 249
+        },
+        "animFrames": {
+          "matched": 0,
+          "total": 0
+        }
+      },
+      "error": null,
+      "time": {
+        "ms": 421.89,
+        "moves": 247
+      }
+    }
+  }
+]

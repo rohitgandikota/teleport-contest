@@ -1,0 +1,117 @@
+{
+  "nativeExact": [
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "passed": 4,
+  "cases": 5,
+  "candidateCondition": true,
+  "negativeIndexes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reportSHA256": "25b0bb4400dde615b95dbc56c6bacac4fd040eddb56d2f9f33037a79a7369d71",
+  "firstDifferences": [
+    {
+      "index": 0,
+      "screen": {
+        "step": 7559,
+        "frozenEqual": false,
+        "fullStyleEqual": false,
+        "totalCells": 1920,
+        "matchingStyleCells": 1910,
+        "blankStyleMismatches": 0,
+        "nonblankStyleMismatches": 0,
+        "glyphMismatches": 10,
+        "firstFullStyleDifference": {
+          "x": 54,
+          "y": 0,
+          "c": {
+            "ch": "-",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": " ",
+            "color": 8,
+            "attr": 0
+          }
+        },
+        "firstFrozenDifference": {
+          "x": 54,
+          "y": 0,
+          "kind": "ch",
+          "c": {
+            "ch": "-",
+            "color": 8,
+            "attr": 0
+          },
+          "js": {
+            "ch": " ",
+            "color": 8,
+            "attr": 0
+          }
+        }
+      },
+      "cursor": {
+        "index": 7559,
+        "c": [
+          62,
+          0,
+          1
+        ],
+        "js": [
+          8,
+          13,
+          1
+        ]
+      },
+      "rng": null,
+      "slice": {
+        "step": 7559,
+        "expected": 3,
+        "actual": 19,
+        "first": {
+          "index": 3,
+          "c": null,
+          "js": "rn2(5)=0"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "screen": null,
+      "cursor": null,
+      "rng": null,
+      "slice": null
+    },
+    {
+      "index": 2,
+      "screen": null,
+      "cursor": null,
+      "rng": null,
+      "slice": null
+    },
+    {
+      "index": 3,
+      "screen": null,
+      "cursor": null,
+      "rng": null,
+      "slice": null
+    },
+    {
+      "index": 4,
+      "screen": null,
+      "cursor": null,
+      "rng": null,
+      "slice": null
+    }
+  ],
+  "runtimeVerifiedBeforeAndAfter": true,
+  "newC": false
+}

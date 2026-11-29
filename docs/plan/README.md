@@ -10,23 +10,28 @@ Ground rules are in `/CLAUDE.md`. Read that first if you have not.
 
 ---
 
-## Current focus, 2026-11-27
+## Current focus, 2026-11-29
 
-Fire-entry vision is pushed as `786d3781`. The next checkpoint restores the
+Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the
 Master Key's nearby-trap warnings, following C location counts, equipment
 conditions and turn order. All 12 native cases pass, versus six before. All
 959 maintained recordings, five retained artifact/save gates and 47 strict
-workers pass. The complete 1,250-file regression snapshot is fixed. The three
-installed portable gates reproduce all 318 checks before publication. Two source-backed glove
+workers pass. All 1,250 tested files match the published tree. The three
+installed portable gates reproduce all 318 checks. Two source-backed glove
 removal expectation corrections remain separate from the original failures.
 
 C confirms missing human level loss at the fire-damage HP floor. Four controls
 already match; the isolated and combined candidates now pass all five C cases
-and 1,193 focused checks. The full 960-recording regression is running. A
-separate source audit is reviewing Wizard-intervention setup failures. The latest official result,
-scored at 8:35 a.m. EST on November 27, is agentic rank 7 with 655 unmatched
-screens, 44/44 public and 44/56 held-out sessions passing. See STATUS for
-evidence and limits.
+and 1,193 focused checks. All 960 recordings and ten retained fire gates pass.
+Two initial public-worker timeouts are preserved; a bounded comparison on both
+published and candidate code finishes each in under 0.75s with exact output.
+The installed HP gate also passes all 1,193 checks before publication. Its
+gameplay report equals the isolated result; only the recorded runtime hash
+differs, as expected after composition. Separate source audits cover Wizard
+intervention, burden/exhaustion and Rogue-level summon selection. The latest official
+result, scored at 01:10 UTC on November 29, remains agentic rank 7 with 655
+unmatched screens, 44/44 public and 44/56 held-out sessions passing. See STATUS
+for evidence and limits.
 
 Chat speech guards and wear-command entry checks are verified on `ef2bfd2d`.
 All 934 recordings, 12 new native cases, 12 focused checks and 46 strict workers

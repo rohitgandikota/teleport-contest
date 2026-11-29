@@ -1,0 +1,27 @@
+{
+  "files": {
+    "HANDOFF.md": "658d9787d8e5cf8ec72418f061cbefa8979f3c21e1985a0c92349071e87ec03c",
+    "NEXT-PLAN.md": "edc07dbce57aebce45f13a74a7d344ceae8a08bf5d3562ec1b89133d3e875ffe",
+    "PLAN.md": "a0a9c6b29b72630abc02d0f2dd1f8da3d14dd5f0a9bd7afb4142ea15aa97f21d",
+    "SOURCE-REVIEW.md": "51bdd6dd4c3916344b5cd53d1b360c5e653220395efc4b403e17d76101798b61",
+    "STATUS.md": "e650c668f993d9e60f033d4d3ba224dee4ac070e6838cb7b4bffde998daae65d",
+    "evidence/maintained-native.session.json": "e0d2dbdf3849b12f733dee843ee7caf24b7a98fd8b020255ce887e3ccbe302af",
+    "evidence/maintained-recipe.json": "1b6c9bfdf2fccf28fceceae3602c7d691964b661b398c45713f239fca4f8b63d",
+    "proposal.json": "b896d53e6503435f2f13778657f381db32893cbd991fd15e663e2573047ce855",
+    "review/maintained-producer.json": "77df14429f1268be625b15d7c99f6ba97fafae50b10126cc2fe63dc96af9813c",
+    "review/reference-census.json": "933ff98bc88378f4eb31b2ce678a06ef155aa07b05ebfe46204d7dadce01feaf",
+    "review/verification.json": "21b4f230dc6b1ec1453634013d5931a19bf2f1051c3359557f70565a7366ac27",
+    "runtime.json": "2b74bb698d3975fbae845838ab47bd9bf18154a5c1c088a73fbb31b04298b2a2",
+    "source-pins.json": "7b74c6b30dfc397277f7c5079e786c0824487c77b07ec4a11730a266226817ab",
+    "verify.py": "dfd2e421dc72d8e3e8b1bb918c8a38a41edba8349394c0ae007d30d8bb74df3f"
+  },
+  "fileLinks": {
+    "evidence/maintained-native.session.json": "../../../../tools/gen-sessions/generated/spoteffects-owner.session.json",
+    "evidence/maintained-recipe.json": "../../../../tools/gen-sessions/recipes/spoteffects-owner.json",
+    "runtime.json": "../dofiretrap-slime-parent-composed/runtime.json"
+  },
+  "directoryLinks": {
+    "evidence/corrected-family": "../../dofiretrap-human-hp-corrected-source-audit",
+    "js": "../dofiretrap-slime-parent-composed/js"
+  }
+}

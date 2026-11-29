@@ -1,0 +1,43 @@
+{
+  "cases": 5,
+  "producers": 5,
+  "humanDispatches": 194,
+  "humanCrossings": [
+    {
+      "index": 0,
+      "cycles": [
+        82,
+        86,
+        90,
+        94
+      ]
+    },
+    {
+      "index": 1,
+      "cycles": [
+        82,
+        86,
+        90,
+        94
+      ]
+    },
+    {
+      "index": 2,
+      "cycles": []
+    },
+    {
+      "index": 3,
+      "cycles": []
+    },
+    {
+      "index": 4,
+      "cycles": []
+    }
+  ],
+  "sourceChecksSkipped": 0,
+  "checks": 1193,
+  "passed": 1185,
+  "newCExecuted": false,
+  "runtimeChanged": false,
+  "nativeParityClaimed": false
+}

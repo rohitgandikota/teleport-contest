@@ -1,0 +1,9 @@
+{
+  "status": "sealed",
+  "members": 32,
+  "manifestSHA256": "a8ad9671d1dfe99f32ad1461ef38d5ca6324d2f7e669e9eacb803235285d58bf",
+  "native": "4/5",
+  "negativeRowsExact": 4,
+  "candidateCondition": true,
+  "newC": false
+}

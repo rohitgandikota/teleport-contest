@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "--max-old-space-size=512",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-mongen-parent-review/baseline.mjs"
+  ],
+  "timeoutSeconds": 55,
+  "memoryMB": 512,
+  "timezone": "Etc/GMT+4",
+  "lockSHA256": "7a731900a2d2109fda65f89965264ba82ceb653f01800e31b30efc94093cb9d9",
+  "startedUTC": "2026-11-27T04:14:53.713271+00:00",
+  "exitCode": 1,
+  "timedOut": false,
+  "elapsedSeconds": 7.095
+}

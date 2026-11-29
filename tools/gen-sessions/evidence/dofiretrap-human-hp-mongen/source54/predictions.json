@@ -1,0 +1,4779 @@
+[
+  {
+    "name": "human-floor-corrected",
+    "human": true,
+    "resistant": false,
+    "initialLevel": 30,
+    "negative": false,
+    "requiresCrossing": true,
+    "cleanup": 99,
+    "cycles": [
+      {
+        "index": 0,
+        "cursed": true,
+        "letter": "c",
+        "wish": {
+          "start": 180,
+          "prompt": 181,
+          "end": 221
+        },
+        "quaff": {
+          "start": 221,
+          "select": 222,
+          "end": 233
+        },
+        "trapWish": {
+          "start": 233,
+          "prompt": 234,
+          "end": 254
+        },
+        "fire": {
+          "start": 254,
+          "end": 269
+        }
+      },
+      {
+        "index": 1,
+        "cursed": true,
+        "letter": "d",
+        "wish": {
+          "start": 269,
+          "prompt": 270,
+          "end": 310
+        },
+        "quaff": {
+          "start": 310,
+          "select": 311,
+          "end": 322
+        },
+        "trapWish": {
+          "start": 322,
+          "prompt": 323,
+          "end": 343
+        },
+        "fire": {
+          "start": 343,
+          "end": 358
+        }
+      },
+      {
+        "index": 2,
+        "cursed": true,
+        "letter": "e",
+        "wish": {
+          "start": 358,
+          "prompt": 359,
+          "end": 399
+        },
+        "quaff": {
+          "start": 399,
+          "select": 400,
+          "end": 411
+        },
+        "trapWish": {
+          "start": 411,
+          "prompt": 412,
+          "end": 432
+        },
+        "fire": {
+          "start": 432,
+          "end": 447
+        }
+      },
+      {
+        "index": 3,
+        "cursed": true,
+        "letter": "f",
+        "wish": {
+          "start": 447,
+          "prompt": 448,
+          "end": 488
+        },
+        "quaff": {
+          "start": 488,
+          "select": 489,
+          "end": 500
+        },
+        "trapWish": {
+          "start": 500,
+          "prompt": 501,
+          "end": 521
+        },
+        "fire": {
+          "start": 521,
+          "end": 536
+        }
+      },
+      {
+        "index": 4,
+        "cursed": true,
+        "letter": "g",
+        "wish": {
+          "start": 536,
+          "prompt": 537,
+          "end": 577
+        },
+        "quaff": {
+          "start": 577,
+          "select": 578,
+          "end": 589
+        },
+        "trapWish": {
+          "start": 589,
+          "prompt": 590,
+          "end": 610
+        },
+        "fire": {
+          "start": 610,
+          "end": 625
+        }
+      },
+      {
+        "index": 5,
+        "cursed": true,
+        "letter": "h",
+        "wish": {
+          "start": 625,
+          "prompt": 626,
+          "end": 666
+        },
+        "quaff": {
+          "start": 666,
+          "select": 667,
+          "end": 678
+        },
+        "trapWish": {
+          "start": 678,
+          "prompt": 679,
+          "end": 699
+        },
+        "fire": {
+          "start": 699,
+          "end": 714
+        }
+      },
+      {
+        "index": 6,
+        "cursed": true,
+        "letter": "i",
+        "wish": {
+          "start": 714,
+          "prompt": 715,
+          "end": 755
+        },
+        "quaff": {
+          "start": 755,
+          "select": 756,
+          "end": 767
+        },
+        "trapWish": {
+          "start": 767,
+          "prompt": 768,
+          "end": 788
+        },
+        "fire": {
+          "start": 788,
+          "end": 803
+        }
+      },
+      {
+        "index": 7,
+        "cursed": true,
+        "letter": "j",
+        "wish": {
+          "start": 803,
+          "prompt": 804,
+          "end": 844
+        },
+        "quaff": {
+          "start": 844,
+          "select": 845,
+          "end": 856
+        },
+        "trapWish": {
+          "start": 856,
+          "prompt": 857,
+          "end": 877
+        },
+        "fire": {
+          "start": 877,
+          "end": 892
+        }
+      },
+      {
+        "index": 8,
+        "cursed": true,
+        "letter": "k",
+        "wish": {
+          "start": 892,
+          "prompt": 893,
+          "end": 933
+        },
+        "quaff": {
+          "start": 933,
+          "select": 934,
+          "end": 945
+        },
+        "trapWish": {
+          "start": 945,
+          "prompt": 946,
+          "end": 966
+        },
+        "fire": {
+          "start": 966,
+          "end": 981
+        }
+      },
+      {
+        "index": 9,
+        "cursed": true,
+        "letter": "l",
+        "wish": {
+          "start": 981,
+          "prompt": 982,
+          "end": 1022
+        },
+        "quaff": {
+          "start": 1022,
+          "select": 1023,
+          "end": 1034
+        },
+        "trapWish": {
+          "start": 1034,
+          "prompt": 1035,
+          "end": 1055
+        },
+        "fire": {
+          "start": 1055,
+          "end": 1070
+        }
+      },
+      {
+        "index": 10,
+        "cursed": true,
+        "letter": "m",
+        "wish": {
+          "start": 1070,
+          "prompt": 1071,
+          "end": 1111
+        },
+        "quaff": {
+          "start": 1111,
+          "select": 1112,
+          "end": 1123
+        },
+        "trapWish": {
+          "start": 1123,
+          "prompt": 1124,
+          "end": 1144
+        },
+        "fire": {
+          "start": 1144,
+          "end": 1159
+        }
+      },
+      {
+        "index": 11,
+        "cursed": true,
+        "letter": "n",
+        "wish": {
+          "start": 1159,
+          "prompt": 1160,
+          "end": 1200
+        },
+        "quaff": {
+          "start": 1200,
+          "select": 1201,
+          "end": 1212
+        },
+        "trapWish": {
+          "start": 1212,
+          "prompt": 1213,
+          "end": 1233
+        },
+        "fire": {
+          "start": 1233,
+          "end": 1248
+        }
+      },
+      {
+        "index": 12,
+        "cursed": true,
+        "letter": "o",
+        "wish": {
+          "start": 1248,
+          "prompt": 1249,
+          "end": 1289
+        },
+        "quaff": {
+          "start": 1289,
+          "select": 1290,
+          "end": 1301
+        },
+        "trapWish": {
+          "start": 1301,
+          "prompt": 1302,
+          "end": 1322
+        },
+        "fire": {
+          "start": 1322,
+          "end": 1337
+        }
+      },
+      {
+        "index": 13,
+        "cursed": true,
+        "letter": "p",
+        "wish": {
+          "start": 1337,
+          "prompt": 1338,
+          "end": 1378
+        },
+        "quaff": {
+          "start": 1378,
+          "select": 1379,
+          "end": 1390
+        },
+        "trapWish": {
+          "start": 1390,
+          "prompt": 1391,
+          "end": 1411
+        },
+        "fire": {
+          "start": 1411,
+          "end": 1426
+        }
+      },
+      {
+        "index": 14,
+        "cursed": true,
+        "letter": "q",
+        "wish": {
+          "start": 1426,
+          "prompt": 1427,
+          "end": 1467
+        },
+        "quaff": {
+          "start": 1467,
+          "select": 1468,
+          "end": 1479
+        },
+        "trapWish": {
+          "start": 1479,
+          "prompt": 1480,
+          "end": 1500
+        },
+        "fire": {
+          "start": 1500,
+          "end": 1515
+        }
+      },
+      {
+        "index": 15,
+        "cursed": true,
+        "letter": "r",
+        "wish": {
+          "start": 1515,
+          "prompt": 1516,
+          "end": 1556
+        },
+        "quaff": {
+          "start": 1556,
+          "select": 1557,
+          "end": 1568
+        },
+        "trapWish": {
+          "start": 1568,
+          "prompt": 1569,
+          "end": 1589
+        },
+        "fire": {
+          "start": 1589,
+          "end": 1604
+        }
+      },
+      {
+        "index": 16,
+        "cursed": true,
+        "letter": "s",
+        "wish": {
+          "start": 1604,
+          "prompt": 1605,
+          "end": 1645
+        },
+        "quaff": {
+          "start": 1645,
+          "select": 1646,
+          "end": 1657
+        },
+        "trapWish": {
+          "start": 1657,
+          "prompt": 1658,
+          "end": 1678
+        },
+        "fire": {
+          "start": 1678,
+          "end": 1693
+        }
+      },
+      {
+        "index": 17,
+        "cursed": true,
+        "letter": "t",
+        "wish": {
+          "start": 1693,
+          "prompt": 1694,
+          "end": 1734
+        },
+        "quaff": {
+          "start": 1734,
+          "select": 1735,
+          "end": 1746
+        },
+        "trapWish": {
+          "start": 1746,
+          "prompt": 1747,
+          "end": 1767
+        },
+        "fire": {
+          "start": 1767,
+          "end": 1782
+        }
+      },
+      {
+        "index": 18,
+        "cursed": true,
+        "letter": "u",
+        "wish": {
+          "start": 1782,
+          "prompt": 1783,
+          "end": 1823
+        },
+        "quaff": {
+          "start": 1823,
+          "select": 1824,
+          "end": 1835
+        },
+        "trapWish": {
+          "start": 1835,
+          "prompt": 1836,
+          "end": 1856
+        },
+        "fire": {
+          "start": 1856,
+          "end": 1871
+        }
+      },
+      {
+        "index": 19,
+        "cursed": true,
+        "letter": "v",
+        "wish": {
+          "start": 1871,
+          "prompt": 1872,
+          "end": 1912
+        },
+        "quaff": {
+          "start": 1912,
+          "select": 1913,
+          "end": 1924
+        },
+        "trapWish": {
+          "start": 1924,
+          "prompt": 1925,
+          "end": 1945
+        },
+        "fire": {
+          "start": 1945,
+          "end": 1960
+        }
+      },
+      {
+        "index": 20,
+        "cursed": true,
+        "letter": "w",
+        "wish": {
+          "start": 1960,
+          "prompt": 1961,
+          "end": 2001
+        },
+        "quaff": {
+          "start": 2001,
+          "select": 2002,
+          "end": 2013
+        },
+        "trapWish": {
+          "start": 2013,
+          "prompt": 2014,
+          "end": 2034
+        },
+        "fire": {
+          "start": 2034,
+          "end": 2049
+        }
+      },
+      {
+        "index": 21,
+        "cursed": true,
+        "letter": "x",
+        "wish": {
+          "start": 2049,
+          "prompt": 2050,
+          "end": 2090
+        },
+        "quaff": {
+          "start": 2090,
+          "select": 2091,
+          "end": 2102
+        },
+        "trapWish": {
+          "start": 2102,
+          "prompt": 2103,
+          "end": 2123
+        },
+        "fire": {
+          "start": 2123,
+          "end": 2138
+        }
+      },
+      {
+        "index": 22,
+        "cursed": true,
+        "letter": "y",
+        "wish": {
+          "start": 2138,
+          "prompt": 2139,
+          "end": 2179
+        },
+        "quaff": {
+          "start": 2179,
+          "select": 2180,
+          "end": 2191
+        },
+        "trapWish": {
+          "start": 2191,
+          "prompt": 2192,
+          "end": 2212
+        },
+        "fire": {
+          "start": 2212,
+          "end": 2227
+        }
+      },
+      {
+        "index": 23,
+        "cursed": true,
+        "letter": "z",
+        "wish": {
+          "start": 2227,
+          "prompt": 2228,
+          "end": 2268
+        },
+        "quaff": {
+          "start": 2268,
+          "select": 2269,
+          "end": 2280
+        },
+        "trapWish": {
+          "start": 2280,
+          "prompt": 2281,
+          "end": 2301
+        },
+        "fire": {
+          "start": 2301,
+          "end": 2316
+        }
+      },
+      {
+        "index": 24,
+        "cursed": true,
+        "letter": "A",
+        "wish": {
+          "start": 2316,
+          "prompt": 2317,
+          "end": 2357
+        },
+        "quaff": {
+          "start": 2357,
+          "select": 2358,
+          "end": 2369
+        },
+        "trapWish": {
+          "start": 2369,
+          "prompt": 2370,
+          "end": 2390
+        },
+        "fire": {
+          "start": 2390,
+          "end": 2405
+        }
+      },
+      {
+        "index": 25,
+        "cursed": true,
+        "letter": "B",
+        "wish": {
+          "start": 2405,
+          "prompt": 2406,
+          "end": 2446
+        },
+        "quaff": {
+          "start": 2446,
+          "select": 2447,
+          "end": 2458
+        },
+        "trapWish": {
+          "start": 2458,
+          "prompt": 2459,
+          "end": 2479
+        },
+        "fire": {
+          "start": 2479,
+          "end": 2494
+        }
+      },
+      {
+        "index": 26,
+        "cursed": true,
+        "letter": "C",
+        "wish": {
+          "start": 2494,
+          "prompt": 2495,
+          "end": 2535
+        },
+        "quaff": {
+          "start": 2535,
+          "select": 2536,
+          "end": 2547
+        },
+        "trapWish": {
+          "start": 2547,
+          "prompt": 2548,
+          "end": 2568
+        },
+        "fire": {
+          "start": 2568,
+          "end": 2583
+        }
+      },
+      {
+        "index": 27,
+        "cursed": true,
+        "letter": "D",
+        "wish": {
+          "start": 2583,
+          "prompt": 2584,
+          "end": 2624
+        },
+        "quaff": {
+          "start": 2624,
+          "select": 2625,
+          "end": 2636
+        },
+        "trapWish": {
+          "start": 2636,
+          "prompt": 2637,
+          "end": 2657
+        },
+        "fire": {
+          "start": 2657,
+          "end": 2672
+        }
+      },
+      {
+        "index": 28,
+        "cursed": true,
+        "letter": "E",
+        "wish": {
+          "start": 2672,
+          "prompt": 2673,
+          "end": 2713
+        },
+        "quaff": {
+          "start": 2713,
+          "select": 2714,
+          "end": 2725
+        },
+        "trapWish": {
+          "start": 2725,
+          "prompt": 2726,
+          "end": 2746
+        },
+        "fire": {
+          "start": 2746,
+          "end": 2761
+        }
+      },
+      {
+        "index": 29,
+        "cursed": true,
+        "letter": "F",
+        "wish": {
+          "start": 2761,
+          "prompt": 2762,
+          "end": 2802
+        },
+        "quaff": {
+          "start": 2802,
+          "select": 2803,
+          "end": 2814
+        },
+        "trapWish": {
+          "start": 2814,
+          "prompt": 2815,
+          "end": 2835
+        },
+        "fire": {
+          "start": 2835,
+          "end": 2850
+        }
+      },
+      {
+        "index": 30,
+        "cursed": true,
+        "letter": "G",
+        "wish": {
+          "start": 2850,
+          "prompt": 2851,
+          "end": 2891
+        },
+        "quaff": {
+          "start": 2891,
+          "select": 2892,
+          "end": 2903
+        },
+        "trapWish": {
+          "start": 2903,
+          "prompt": 2904,
+          "end": 2924
+        },
+        "fire": {
+          "start": 2924,
+          "end": 2939
+        }
+      },
+      {
+        "index": 31,
+        "cursed": true,
+        "letter": "H",
+        "wish": {
+          "start": 2939,
+          "prompt": 2940,
+          "end": 2980
+        },
+        "quaff": {
+          "start": 2980,
+          "select": 2981,
+          "end": 2992
+        },
+        "trapWish": {
+          "start": 2992,
+          "prompt": 2993,
+          "end": 3013
+        },
+        "fire": {
+          "start": 3013,
+          "end": 3028
+        }
+      },
+      {
+        "index": 32,
+        "cursed": true,
+        "letter": "I",
+        "wish": {
+          "start": 3028,
+          "prompt": 3029,
+          "end": 3069
+        },
+        "quaff": {
+          "start": 3069,
+          "select": 3070,
+          "end": 3081
+        },
+        "trapWish": {
+          "start": 3081,
+          "prompt": 3082,
+          "end": 3102
+        },
+        "fire": {
+          "start": 3102,
+          "end": 3117
+        }
+      },
+      {
+        "index": 33,
+        "cursed": true,
+        "letter": "J",
+        "wish": {
+          "start": 3117,
+          "prompt": 3118,
+          "end": 3158
+        },
+        "quaff": {
+          "start": 3158,
+          "select": 3159,
+          "end": 3170
+        },
+        "trapWish": {
+          "start": 3170,
+          "prompt": 3171,
+          "end": 3191
+        },
+        "fire": {
+          "start": 3191,
+          "end": 3206
+        }
+      },
+      {
+        "index": 34,
+        "cursed": true,
+        "letter": "K",
+        "wish": {
+          "start": 3206,
+          "prompt": 3207,
+          "end": 3247
+        },
+        "quaff": {
+          "start": 3247,
+          "select": 3248,
+          "end": 3259
+        },
+        "trapWish": {
+          "start": 3259,
+          "prompt": 3260,
+          "end": 3280
+        },
+        "fire": {
+          "start": 3280,
+          "end": 3295
+        }
+      },
+      {
+        "index": 35,
+        "cursed": true,
+        "letter": "L",
+        "wish": {
+          "start": 3295,
+          "prompt": 3296,
+          "end": 3336
+        },
+        "quaff": {
+          "start": 3336,
+          "select": 3337,
+          "end": 3348
+        },
+        "trapWish": {
+          "start": 3348,
+          "prompt": 3349,
+          "end": 3369
+        },
+        "fire": {
+          "start": 3369,
+          "end": 3384
+        }
+      },
+      {
+        "index": 36,
+        "cursed": true,
+        "letter": "M",
+        "wish": {
+          "start": 3384,
+          "prompt": 3385,
+          "end": 3425
+        },
+        "quaff": {
+          "start": 3425,
+          "select": 3426,
+          "end": 3437
+        },
+        "trapWish": {
+          "start": 3437,
+          "prompt": 3438,
+          "end": 3458
+        },
+        "fire": {
+          "start": 3458,
+          "end": 3473
+        }
+      },
+      {
+        "index": 37,
+        "cursed": true,
+        "letter": "N",
+        "wish": {
+          "start": 3473,
+          "prompt": 3474,
+          "end": 3514
+        },
+        "quaff": {
+          "start": 3514,
+          "select": 3515,
+          "end": 3526
+        },
+        "trapWish": {
+          "start": 3526,
+          "prompt": 3527,
+          "end": 3547
+        },
+        "fire": {
+          "start": 3547,
+          "end": 3562
+        }
+      },
+      {
+        "index": 38,
+        "cursed": true,
+        "letter": "O",
+        "wish": {
+          "start": 3562,
+          "prompt": 3563,
+          "end": 3603
+        },
+        "quaff": {
+          "start": 3603,
+          "select": 3604,
+          "end": 3615
+        },
+        "trapWish": {
+          "start": 3615,
+          "prompt": 3616,
+          "end": 3636
+        },
+        "fire": {
+          "start": 3636,
+          "end": 3651
+        }
+      },
+      {
+        "index": 39,
+        "cursed": true,
+        "letter": "P",
+        "wish": {
+          "start": 3651,
+          "prompt": 3652,
+          "end": 3692
+        },
+        "quaff": {
+          "start": 3692,
+          "select": 3693,
+          "end": 3704
+        },
+        "trapWish": {
+          "start": 3704,
+          "prompt": 3705,
+          "end": 3725
+        },
+        "fire": {
+          "start": 3725,
+          "end": 3740
+        }
+      },
+      {
+        "index": 40,
+        "cursed": true,
+        "letter": "Q",
+        "wish": {
+          "start": 3740,
+          "prompt": 3741,
+          "end": 3781
+        },
+        "quaff": {
+          "start": 3781,
+          "select": 3782,
+          "end": 3793
+        },
+        "trapWish": {
+          "start": 3793,
+          "prompt": 3794,
+          "end": 3814
+        },
+        "fire": {
+          "start": 3814,
+          "end": 3829
+        }
+      },
+      {
+        "index": 41,
+        "cursed": true,
+        "letter": "R",
+        "wish": {
+          "start": 3829,
+          "prompt": 3830,
+          "end": 3870
+        },
+        "quaff": {
+          "start": 3870,
+          "select": 3871,
+          "end": 3882
+        },
+        "trapWish": {
+          "start": 3882,
+          "prompt": 3883,
+          "end": 3903
+        },
+        "fire": {
+          "start": 3903,
+          "end": 3918
+        }
+      },
+      {
+        "index": 42,
+        "cursed": true,
+        "letter": "S",
+        "wish": {
+          "start": 3918,
+          "prompt": 3919,
+          "end": 3959
+        },
+        "quaff": {
+          "start": 3959,
+          "select": 3960,
+          "end": 3971
+        },
+        "trapWish": {
+          "start": 3971,
+          "prompt": 3972,
+          "end": 3992
+        },
+        "fire": {
+          "start": 3992,
+          "end": 4007
+        }
+      },
+      {
+        "index": 43,
+        "cursed": true,
+        "letter": "T",
+        "wish": {
+          "start": 4007,
+          "prompt": 4008,
+          "end": 4048
+        },
+        "quaff": {
+          "start": 4048,
+          "select": 4049,
+          "end": 4060
+        },
+        "trapWish": {
+          "start": 4060,
+          "prompt": 4061,
+          "end": 4081
+        },
+        "fire": {
+          "start": 4081,
+          "end": 4096
+        }
+      },
+      {
+        "index": 44,
+        "cursed": true,
+        "letter": "U",
+        "wish": {
+          "start": 4096,
+          "prompt": 4097,
+          "end": 4137
+        },
+        "quaff": {
+          "start": 4137,
+          "select": 4138,
+          "end": 4149
+        },
+        "trapWish": {
+          "start": 4149,
+          "prompt": 4150,
+          "end": 4170
+        },
+        "fire": {
+          "start": 4170,
+          "end": 4185
+        }
+      },
+      {
+        "index": 45,
+        "cursed": true,
+        "letter": "V",
+        "wish": {
+          "start": 4185,
+          "prompt": 4186,
+          "end": 4226
+        },
+        "quaff": {
+          "start": 4226,
+          "select": 4227,
+          "end": 4238
+        },
+        "trapWish": {
+          "start": 4238,
+          "prompt": 4239,
+          "end": 4259
+        },
+        "fire": {
+          "start": 4259,
+          "end": 4274
+        }
+      },
+      {
+        "index": 46,
+        "cursed": true,
+        "letter": "W",
+        "wish": {
+          "start": 4274,
+          "prompt": 4275,
+          "end": 4315
+        },
+        "quaff": {
+          "start": 4315,
+          "select": 4316,
+          "end": 4327
+        },
+        "trapWish": {
+          "start": 4327,
+          "prompt": 4328,
+          "end": 4348
+        },
+        "fire": {
+          "start": 4348,
+          "end": 4363
+        }
+      },
+      {
+        "index": 47,
+        "cursed": true,
+        "letter": "X",
+        "wish": {
+          "start": 4363,
+          "prompt": 4364,
+          "end": 4404
+        },
+        "quaff": {
+          "start": 4404,
+          "select": 4405,
+          "end": 4416
+        },
+        "trapWish": {
+          "start": 4416,
+          "prompt": 4417,
+          "end": 4437
+        },
+        "fire": {
+          "start": 4437,
+          "end": 4452
+        }
+      },
+      {
+        "index": 48,
+        "cursed": true,
+        "letter": "Y",
+        "wish": {
+          "start": 4452,
+          "prompt": 4453,
+          "end": 4493
+        },
+        "quaff": {
+          "start": 4493,
+          "select": 4494,
+          "end": 4505
+        },
+        "trapWish": {
+          "start": 4505,
+          "prompt": 4506,
+          "end": 4526
+        },
+        "fire": {
+          "start": 4526,
+          "end": 4541
+        }
+      },
+      {
+        "index": 49,
+        "cursed": true,
+        "letter": "Z",
+        "wish": {
+          "start": 4541,
+          "prompt": 4542,
+          "end": 4582
+        },
+        "quaff": {
+          "start": 4582,
+          "select": 4583,
+          "end": 4594
+        },
+        "trapWish": {
+          "start": 4594,
+          "prompt": 4595,
+          "end": 4615
+        },
+        "fire": {
+          "start": 4615,
+          "end": 4630
+        }
+      },
+      {
+        "index": 50,
+        "cursed": true,
+        "letter": "a",
+        "wish": {
+          "start": 4630,
+          "prompt": 4631,
+          "end": 4671
+        },
+        "quaff": {
+          "start": 4671,
+          "select": 4672,
+          "end": 4683
+        },
+        "trapWish": {
+          "start": 4683,
+          "prompt": 4684,
+          "end": 4704
+        },
+        "fire": {
+          "start": 4704,
+          "end": 4719
+        }
+      },
+      {
+        "index": 51,
+        "cursed": true,
+        "letter": "c",
+        "wish": {
+          "start": 4719,
+          "prompt": 4720,
+          "end": 4760
+        },
+        "quaff": {
+          "start": 4760,
+          "select": 4761,
+          "end": 4772
+        },
+        "trapWish": {
+          "start": 4772,
+          "prompt": 4773,
+          "end": 4793
+        },
+        "fire": {
+          "start": 4793,
+          "end": 4808
+        }
+      },
+      {
+        "index": 52,
+        "cursed": true,
+        "letter": "d",
+        "wish": {
+          "start": 4808,
+          "prompt": 4809,
+          "end": 4849
+        },
+        "quaff": {
+          "start": 4849,
+          "select": 4850,
+          "end": 4861
+        },
+        "trapWish": {
+          "start": 4861,
+          "prompt": 4862,
+          "end": 4882
+        },
+        "fire": {
+          "start": 4882,
+          "end": 4897
+        }
+      },
+      {
+        "index": 53,
+        "cursed": true,
+        "letter": "e",
+        "wish": {
+          "start": 4897,
+          "prompt": 4898,
+          "end": 4938
+        },
+        "quaff": {
+          "start": 4938,
+          "select": 4939,
+          "end": 4950
+        },
+        "trapWish": {
+          "start": 4950,
+          "prompt": 4951,
+          "end": 4971
+        },
+        "fire": {
+          "start": 4971,
+          "end": 4986
+        }
+      },
+      {
+        "index": 54,
+        "cursed": true,
+        "letter": "f",
+        "wish": {
+          "start": 4986,
+          "prompt": 4987,
+          "end": 5027
+        },
+        "quaff": {
+          "start": 5027,
+          "select": 5028,
+          "end": 5039
+        },
+        "trapWish": {
+          "start": 5039,
+          "prompt": 5040,
+          "end": 5060
+        },
+        "fire": {
+          "start": 5060,
+          "end": 5075
+        }
+      },
+      {
+        "index": 55,
+        "cursed": true,
+        "letter": "g",
+        "wish": {
+          "start": 5075,
+          "prompt": 5076,
+          "end": 5116
+        },
+        "quaff": {
+          "start": 5116,
+          "select": 5117,
+          "end": 5128
+        },
+        "trapWish": {
+          "start": 5128,
+          "prompt": 5129,
+          "end": 5149
+        },
+        "fire": {
+          "start": 5149,
+          "end": 5164
+        }
+      },
+      {
+        "index": 56,
+        "cursed": true,
+        "letter": "h",
+        "wish": {
+          "start": 5164,
+          "prompt": 5165,
+          "end": 5205
+        },
+        "quaff": {
+          "start": 5205,
+          "select": 5206,
+          "end": 5217
+        },
+        "trapWish": {
+          "start": 5217,
+          "prompt": 5218,
+          "end": 5238
+        },
+        "fire": {
+          "start": 5238,
+          "end": 5253
+        }
+      },
+      {
+        "index": 57,
+        "cursed": true,
+        "letter": "i",
+        "wish": {
+          "start": 5253,
+          "prompt": 5254,
+          "end": 5294
+        },
+        "quaff": {
+          "start": 5294,
+          "select": 5295,
+          "end": 5306
+        },
+        "trapWish": {
+          "start": 5306,
+          "prompt": 5307,
+          "end": 5327
+        },
+        "fire": {
+          "start": 5327,
+          "end": 5342
+        }
+      },
+      {
+        "index": 58,
+        "cursed": true,
+        "letter": "j",
+        "wish": {
+          "start": 5342,
+          "prompt": 5343,
+          "end": 5383
+        },
+        "quaff": {
+          "start": 5383,
+          "select": 5384,
+          "end": 5395
+        },
+        "trapWish": {
+          "start": 5395,
+          "prompt": 5396,
+          "end": 5416
+        },
+        "fire": {
+          "start": 5416,
+          "end": 5431
+        }
+      },
+      {
+        "index": 59,
+        "cursed": true,
+        "letter": "k",
+        "wish": {
+          "start": 5431,
+          "prompt": 5432,
+          "end": 5472
+        },
+        "quaff": {
+          "start": 5472,
+          "select": 5473,
+          "end": 5484
+        },
+        "trapWish": {
+          "start": 5484,
+          "prompt": 5485,
+          "end": 5505
+        },
+        "fire": {
+          "start": 5505,
+          "end": 5520
+        }
+      },
+      {
+        "index": 60,
+        "cursed": true,
+        "letter": "l",
+        "wish": {
+          "start": 5520,
+          "prompt": 5521,
+          "end": 5561
+        },
+        "quaff": {
+          "start": 5561,
+          "select": 5562,
+          "end": 5573
+        },
+        "trapWish": {
+          "start": 5573,
+          "prompt": 5574,
+          "end": 5594
+        },
+        "fire": {
+          "start": 5594,
+          "end": 5609
+        }
+      },
+      {
+        "index": 61,
+        "cursed": true,
+        "letter": "m",
+        "wish": {
+          "start": 5609,
+          "prompt": 5610,
+          "end": 5650
+        },
+        "quaff": {
+          "start": 5650,
+          "select": 5651,
+          "end": 5662
+        },
+        "trapWish": {
+          "start": 5662,
+          "prompt": 5663,
+          "end": 5683
+        },
+        "fire": {
+          "start": 5683,
+          "end": 5698
+        }
+      },
+      {
+        "index": 62,
+        "cursed": true,
+        "letter": "n",
+        "wish": {
+          "start": 5698,
+          "prompt": 5699,
+          "end": 5739
+        },
+        "quaff": {
+          "start": 5739,
+          "select": 5740,
+          "end": 5751
+        },
+        "trapWish": {
+          "start": 5751,
+          "prompt": 5752,
+          "end": 5772
+        },
+        "fire": {
+          "start": 5772,
+          "end": 5787
+        }
+      },
+      {
+        "index": 63,
+        "cursed": true,
+        "letter": "o",
+        "wish": {
+          "start": 5787,
+          "prompt": 5788,
+          "end": 5828
+        },
+        "quaff": {
+          "start": 5828,
+          "select": 5829,
+          "end": 5840
+        },
+        "trapWish": {
+          "start": 5840,
+          "prompt": 5841,
+          "end": 5861
+        },
+        "fire": {
+          "start": 5861,
+          "end": 5876
+        }
+      },
+      {
+        "index": 64,
+        "cursed": true,
+        "letter": "p",
+        "wish": {
+          "start": 5876,
+          "prompt": 5877,
+          "end": 5917
+        },
+        "quaff": {
+          "start": 5917,
+          "select": 5918,
+          "end": 5929
+        },
+        "trapWish": {
+          "start": 5929,
+          "prompt": 5930,
+          "end": 5950
+        },
+        "fire": {
+          "start": 5950,
+          "end": 5965
+        }
+      },
+      {
+        "index": 65,
+        "cursed": true,
+        "letter": "q",
+        "wish": {
+          "start": 5965,
+          "prompt": 5966,
+          "end": 6006
+        },
+        "quaff": {
+          "start": 6006,
+          "select": 6007,
+          "end": 6018
+        },
+        "trapWish": {
+          "start": 6018,
+          "prompt": 6019,
+          "end": 6039
+        },
+        "fire": {
+          "start": 6039,
+          "end": 6054
+        }
+      },
+      {
+        "index": 66,
+        "cursed": true,
+        "letter": "r",
+        "wish": {
+          "start": 6054,
+          "prompt": 6055,
+          "end": 6095
+        },
+        "quaff": {
+          "start": 6095,
+          "select": 6096,
+          "end": 6107
+        },
+        "trapWish": {
+          "start": 6107,
+          "prompt": 6108,
+          "end": 6128
+        },
+        "fire": {
+          "start": 6128,
+          "end": 6143
+        }
+      },
+      {
+        "index": 67,
+        "cursed": true,
+        "letter": "s",
+        "wish": {
+          "start": 6143,
+          "prompt": 6144,
+          "end": 6184
+        },
+        "quaff": {
+          "start": 6184,
+          "select": 6185,
+          "end": 6196
+        },
+        "trapWish": {
+          "start": 6196,
+          "prompt": 6197,
+          "end": 6217
+        },
+        "fire": {
+          "start": 6217,
+          "end": 6232
+        }
+      },
+      {
+        "index": 68,
+        "cursed": true,
+        "letter": "t",
+        "wish": {
+          "start": 6232,
+          "prompt": 6233,
+          "end": 6273
+        },
+        "quaff": {
+          "start": 6273,
+          "select": 6274,
+          "end": 6285
+        },
+        "trapWish": {
+          "start": 6285,
+          "prompt": 6286,
+          "end": 6306
+        },
+        "fire": {
+          "start": 6306,
+          "end": 6321
+        }
+      },
+      {
+        "index": 69,
+        "cursed": true,
+        "letter": "u",
+        "wish": {
+          "start": 6321,
+          "prompt": 6322,
+          "end": 6362
+        },
+        "quaff": {
+          "start": 6362,
+          "select": 6363,
+          "end": 6374
+        },
+        "trapWish": {
+          "start": 6374,
+          "prompt": 6375,
+          "end": 6395
+        },
+        "fire": {
+          "start": 6395,
+          "end": 6410
+        }
+      },
+      {
+        "index": 70,
+        "cursed": true,
+        "letter": "v",
+        "wish": {
+          "start": 6410,
+          "prompt": 6411,
+          "end": 6451
+        },
+        "quaff": {
+          "start": 6451,
+          "select": 6452,
+          "end": 6463
+        },
+        "trapWish": {
+          "start": 6463,
+          "prompt": 6464,
+          "end": 6484
+        },
+        "fire": {
+          "start": 6484,
+          "end": 6499
+        }
+      },
+      {
+        "index": 71,
+        "cursed": true,
+        "letter": "w",
+        "wish": {
+          "start": 6499,
+          "prompt": 6500,
+          "end": 6540
+        },
+        "quaff": {
+          "start": 6540,
+          "select": 6541,
+          "end": 6552
+        },
+        "trapWish": {
+          "start": 6552,
+          "prompt": 6553,
+          "end": 6573
+        },
+        "fire": {
+          "start": 6573,
+          "end": 6588
+        }
+      },
+      {
+        "index": 72,
+        "cursed": true,
+        "letter": "x",
+        "wish": {
+          "start": 6588,
+          "prompt": 6589,
+          "end": 6629
+        },
+        "quaff": {
+          "start": 6629,
+          "select": 6630,
+          "end": 6641
+        },
+        "trapWish": {
+          "start": 6641,
+          "prompt": 6642,
+          "end": 6662
+        },
+        "fire": {
+          "start": 6662,
+          "end": 6677
+        }
+      },
+      {
+        "index": 73,
+        "cursed": true,
+        "letter": "y",
+        "wish": {
+          "start": 6677,
+          "prompt": 6678,
+          "end": 6718
+        },
+        "quaff": {
+          "start": 6718,
+          "select": 6719,
+          "end": 6730
+        },
+        "trapWish": {
+          "start": 6730,
+          "prompt": 6731,
+          "end": 6751
+        },
+        "fire": {
+          "start": 6751,
+          "end": 6766
+        }
+      },
+      {
+        "index": 74,
+        "cursed": true,
+        "letter": "z",
+        "wish": {
+          "start": 6766,
+          "prompt": 6767,
+          "end": 6807
+        },
+        "quaff": {
+          "start": 6807,
+          "select": 6808,
+          "end": 6819
+        },
+        "trapWish": {
+          "start": 6819,
+          "prompt": 6820,
+          "end": 6840
+        },
+        "fire": {
+          "start": 6840,
+          "end": 6855
+        }
+      },
+      {
+        "index": 75,
+        "cursed": true,
+        "letter": "A",
+        "wish": {
+          "start": 6855,
+          "prompt": 6856,
+          "end": 6896
+        },
+        "quaff": {
+          "start": 6896,
+          "select": 6897,
+          "end": 6908
+        },
+        "trapWish": {
+          "start": 6908,
+          "prompt": 6909,
+          "end": 6929
+        },
+        "fire": {
+          "start": 6929,
+          "end": 6944
+        }
+      },
+      {
+        "index": 76,
+        "cursed": true,
+        "letter": "B",
+        "wish": {
+          "start": 6944,
+          "prompt": 6945,
+          "end": 6985
+        },
+        "quaff": {
+          "start": 6985,
+          "select": 6986,
+          "end": 6997
+        },
+        "trapWish": {
+          "start": 6997,
+          "prompt": 6998,
+          "end": 7018
+        },
+        "fire": {
+          "start": 7018,
+          "end": 7033
+        }
+      },
+      {
+        "index": 77,
+        "cursed": true,
+        "letter": "C",
+        "wish": {
+          "start": 7033,
+          "prompt": 7034,
+          "end": 7074
+        },
+        "quaff": {
+          "start": 7074,
+          "select": 7075,
+          "end": 7086
+        },
+        "trapWish": {
+          "start": 7086,
+          "prompt": 7087,
+          "end": 7107
+        },
+        "fire": {
+          "start": 7107,
+          "end": 7122
+        }
+      },
+      {
+        "index": 78,
+        "cursed": true,
+        "letter": "D",
+        "wish": {
+          "start": 7122,
+          "prompt": 7123,
+          "end": 7163
+        },
+        "quaff": {
+          "start": 7163,
+          "select": 7164,
+          "end": 7175
+        },
+        "trapWish": {
+          "start": 7175,
+          "prompt": 7176,
+          "end": 7196
+        },
+        "fire": {
+          "start": 7196,
+          "end": 7211
+        }
+      },
+      {
+        "index": 79,
+        "cursed": true,
+        "letter": "E",
+        "wish": {
+          "start": 7211,
+          "prompt": 7212,
+          "end": 7252
+        },
+        "quaff": {
+          "start": 7252,
+          "select": 7253,
+          "end": 7264
+        },
+        "trapWish": {
+          "start": 7264,
+          "prompt": 7265,
+          "end": 7285
+        },
+        "fire": {
+          "start": 7285,
+          "end": 7300
+        }
+      },
+      {
+        "index": 80,
+        "cursed": false,
+        "letter": "F",
+        "wish": {
+          "start": 7300,
+          "prompt": 7301,
+          "end": 7343
+        },
+        "quaff": {
+          "start": 7343,
+          "select": 7344,
+          "end": 7355
+        },
+        "trapWish": {
+          "start": 7355,
+          "prompt": 7356,
+          "end": 7376
+        },
+        "fire": {
+          "start": 7376,
+          "end": 7391
+        }
+      },
+      {
+        "index": 81,
+        "cursed": true,
+        "letter": "G",
+        "wish": {
+          "start": 7391,
+          "prompt": 7392,
+          "end": 7432
+        },
+        "quaff": {
+          "start": 7432,
+          "select": 7433,
+          "end": 7444
+        },
+        "trapWish": {
+          "start": 7444,
+          "prompt": 7445,
+          "end": 7465
+        },
+        "fire": {
+          "start": 7465,
+          "end": 7480
+        }
+      },
+      {
+        "index": 82,
+        "cursed": true,
+        "letter": "H",
+        "wish": {
+          "start": 7480,
+          "prompt": 7481,
+          "end": 7521
+        },
+        "quaff": {
+          "start": 7521,
+          "select": 7522,
+          "end": 7533
+        },
+        "trapWish": {
+          "start": 7533,
+          "prompt": 7534,
+          "end": 7554
+        },
+        "fire": {
+          "start": 7554,
+          "end": 7569
+        }
+      },
+      {
+        "index": 83,
+        "cursed": true,
+        "letter": "I",
+        "wish": {
+          "start": 7569,
+          "prompt": 7570,
+          "end": 7610
+        },
+        "quaff": {
+          "start": 7610,
+          "select": 7611,
+          "end": 7622
+        },
+        "trapWish": {
+          "start": 7622,
+          "prompt": 7623,
+          "end": 7643
+        },
+        "fire": {
+          "start": 7643,
+          "end": 7658
+        }
+      },
+      {
+        "index": 84,
+        "cursed": false,
+        "letter": "J",
+        "wish": {
+          "start": 7658,
+          "prompt": 7659,
+          "end": 7701
+        },
+        "quaff": {
+          "start": 7701,
+          "select": 7702,
+          "end": 7713
+        },
+        "trapWish": {
+          "start": 7713,
+          "prompt": 7714,
+          "end": 7734
+        },
+        "fire": {
+          "start": 7734,
+          "end": 7749
+        }
+      },
+      {
+        "index": 85,
+        "cursed": true,
+        "letter": "K",
+        "wish": {
+          "start": 7749,
+          "prompt": 7750,
+          "end": 7790
+        },
+        "quaff": {
+          "start": 7790,
+          "select": 7791,
+          "end": 7802
+        },
+        "trapWish": {
+          "start": 7802,
+          "prompt": 7803,
+          "end": 7823
+        },
+        "fire": {
+          "start": 7823,
+          "end": 7838
+        }
+      },
+      {
+        "index": 86,
+        "cursed": true,
+        "letter": "L",
+        "wish": {
+          "start": 7838,
+          "prompt": 7839,
+          "end": 7879
+        },
+        "quaff": {
+          "start": 7879,
+          "select": 7880,
+          "end": 7891
+        },
+        "trapWish": {
+          "start": 7891,
+          "prompt": 7892,
+          "end": 7912
+        },
+        "fire": {
+          "start": 7912,
+          "end": 7927
+        }
+      },
+      {
+        "index": 87,
+        "cursed": true,
+        "letter": "M",
+        "wish": {
+          "start": 7927,
+          "prompt": 7928,
+          "end": 7968
+        },
+        "quaff": {
+          "start": 7968,
+          "select": 7969,
+          "end": 7980
+        },
+        "trapWish": {
+          "start": 7980,
+          "prompt": 7981,
+          "end": 8001
+        },
+        "fire": {
+          "start": 8001,
+          "end": 8016
+        }
+      },
+      {
+        "index": 88,
+        "cursed": false,
+        "letter": "N",
+        "wish": {
+          "start": 8016,
+          "prompt": 8017,
+          "end": 8059
+        },
+        "quaff": {
+          "start": 8059,
+          "select": 8060,
+          "end": 8071
+        },
+        "trapWish": {
+          "start": 8071,
+          "prompt": 8072,
+          "end": 8092
+        },
+        "fire": {
+          "start": 8092,
+          "end": 8107
+        }
+      },
+      {
+        "index": 89,
+        "cursed": true,
+        "letter": "O",
+        "wish": {
+          "start": 8107,
+          "prompt": 8108,
+          "end": 8148
+        },
+        "quaff": {
+          "start": 8148,
+          "select": 8149,
+          "end": 8160
+        },
+        "trapWish": {
+          "start": 8160,
+          "prompt": 8161,
+          "end": 8181
+        },
+        "fire": {
+          "start": 8181,
+          "end": 8196
+        }
+      },
+      {
+        "index": 90,
+        "cursed": true,
+        "letter": "P",
+        "wish": {
+          "start": 8196,
+          "prompt": 8197,
+          "end": 8237
+        },
+        "quaff": {
+          "start": 8237,
+          "select": 8238,
+          "end": 8249
+        },
+        "trapWish": {
+          "start": 8249,
+          "prompt": 8250,
+          "end": 8270
+        },
+        "fire": {
+          "start": 8270,
+          "end": 8285
+        }
+      },
+      {
+        "index": 91,
+        "cursed": true,
+        "letter": "Q",
+        "wish": {
+          "start": 8285,
+          "prompt": 8286,
+          "end": 8326
+        },
+        "quaff": {
+          "start": 8326,
+          "select": 8327,
+          "end": 8338
+        },
+        "trapWish": {
+          "start": 8338,
+          "prompt": 8339,
+          "end": 8359
+        },
+        "fire": {
+          "start": 8359,
+          "end": 8374
+        }
+      },
+      {
+        "index": 92,
+        "cursed": false,
+        "letter": "R",
+        "wish": {
+          "start": 8374,
+          "prompt": 8375,
+          "end": 8417
+        },
+        "quaff": {
+          "start": 8417,
+          "select": 8418,
+          "end": 8429
+        },
+        "trapWish": {
+          "start": 8429,
+          "prompt": 8430,
+          "end": 8450
+        },
+        "fire": {
+          "start": 8450,
+          "end": 8465
+        }
+      },
+      {
+        "index": 93,
+        "cursed": true,
+        "letter": "S",
+        "wish": {
+          "start": 8465,
+          "prompt": 8466,
+          "end": 8506
+        },
+        "quaff": {
+          "start": 8506,
+          "select": 8507,
+          "end": 8518
+        },
+        "trapWish": {
+          "start": 8518,
+          "prompt": 8519,
+          "end": 8539
+        },
+        "fire": {
+          "start": 8539,
+          "end": 8554
+        }
+      },
+      {
+        "index": 94,
+        "cursed": true,
+        "letter": "T",
+        "wish": {
+          "start": 8554,
+          "prompt": 8555,
+          "end": 8595
+        },
+        "quaff": {
+          "start": 8595,
+          "select": 8596,
+          "end": 8607
+        },
+        "trapWish": {
+          "start": 8607,
+          "prompt": 8608,
+          "end": 8628
+        },
+        "fire": {
+          "start": 8628,
+          "end": 8643
+        }
+      },
+      {
+        "index": 95,
+        "cursed": true,
+        "letter": "U",
+        "wish": {
+          "start": 8643,
+          "prompt": 8644,
+          "end": 8684
+        },
+        "quaff": {
+          "start": 8684,
+          "select": 8685,
+          "end": 8696
+        },
+        "trapWish": {
+          "start": 8696,
+          "prompt": 8697,
+          "end": 8717
+        },
+        "fire": {
+          "start": 8717,
+          "end": 8732
+        }
+      }
+    ],
+    "levelReady": 99,
+    "shieldWish": {
+      "start": 122,
+      "prompt": 123,
+      "end": 168
+    },
+    "wear": {
+      "start": 168,
+      "select": 169,
+      "letter": "b",
+      "end": 180
+    },
+    "mongen": {
+      "before": 99,
+      "menu": 101,
+      "search": 102,
+      "typed": 114,
+      "selected": 115,
+      "committed": 116,
+      "end": 122
+    }
+  },
+  {
+    "name": "drain-shield-floor-corrected",
+    "human": true,
+    "resistant": true,
+    "initialLevel": 30,
+    "negative": true,
+    "requiresCrossing": true,
+    "cleanup": 99,
+    "cycles": [
+      {
+        "index": 0,
+        "cursed": true,
+        "letter": "c",
+        "wish": {
+          "start": 194,
+          "prompt": 195,
+          "end": 235
+        },
+        "quaff": {
+          "start": 235,
+          "select": 236,
+          "end": 247
+        },
+        "trapWish": {
+          "start": 247,
+          "prompt": 248,
+          "end": 268
+        },
+        "fire": {
+          "start": 268,
+          "end": 283
+        }
+      },
+      {
+        "index": 1,
+        "cursed": true,
+        "letter": "d",
+        "wish": {
+          "start": 283,
+          "prompt": 284,
+          "end": 324
+        },
+        "quaff": {
+          "start": 324,
+          "select": 325,
+          "end": 336
+        },
+        "trapWish": {
+          "start": 336,
+          "prompt": 337,
+          "end": 357
+        },
+        "fire": {
+          "start": 357,
+          "end": 372
+        }
+      },
+      {
+        "index": 2,
+        "cursed": true,
+        "letter": "e",
+        "wish": {
+          "start": 372,
+          "prompt": 373,
+          "end": 413
+        },
+        "quaff": {
+          "start": 413,
+          "select": 414,
+          "end": 425
+        },
+        "trapWish": {
+          "start": 425,
+          "prompt": 426,
+          "end": 446
+        },
+        "fire": {
+          "start": 446,
+          "end": 461
+        }
+      },
+      {
+        "index": 3,
+        "cursed": true,
+        "letter": "f",
+        "wish": {
+          "start": 461,
+          "prompt": 462,
+          "end": 502
+        },
+        "quaff": {
+          "start": 502,
+          "select": 503,
+          "end": 514
+        },
+        "trapWish": {
+          "start": 514,
+          "prompt": 515,
+          "end": 535
+        },
+        "fire": {
+          "start": 535,
+          "end": 550
+        }
+      },
+      {
+        "index": 4,
+        "cursed": true,
+        "letter": "g",
+        "wish": {
+          "start": 550,
+          "prompt": 551,
+          "end": 591
+        },
+        "quaff": {
+          "start": 591,
+          "select": 592,
+          "end": 603
+        },
+        "trapWish": {
+          "start": 603,
+          "prompt": 604,
+          "end": 624
+        },
+        "fire": {
+          "start": 624,
+          "end": 639
+        }
+      },
+      {
+        "index": 5,
+        "cursed": true,
+        "letter": "h",
+        "wish": {
+          "start": 639,
+          "prompt": 640,
+          "end": 680
+        },
+        "quaff": {
+          "start": 680,
+          "select": 681,
+          "end": 692
+        },
+        "trapWish": {
+          "start": 692,
+          "prompt": 693,
+          "end": 713
+        },
+        "fire": {
+          "start": 713,
+          "end": 728
+        }
+      },
+      {
+        "index": 6,
+        "cursed": true,
+        "letter": "i",
+        "wish": {
+          "start": 728,
+          "prompt": 729,
+          "end": 769
+        },
+        "quaff": {
+          "start": 769,
+          "select": 770,
+          "end": 781
+        },
+        "trapWish": {
+          "start": 781,
+          "prompt": 782,
+          "end": 802
+        },
+        "fire": {
+          "start": 802,
+          "end": 817
+        }
+      },
+      {
+        "index": 7,
+        "cursed": true,
+        "letter": "j",
+        "wish": {
+          "start": 817,
+          "prompt": 818,
+          "end": 858
+        },
+        "quaff": {
+          "start": 858,
+          "select": 859,
+          "end": 870
+        },
+        "trapWish": {
+          "start": 870,
+          "prompt": 871,
+          "end": 891
+        },
+        "fire": {
+          "start": 891,
+          "end": 906
+        }
+      },
+      {
+        "index": 8,
+        "cursed": true,
+        "letter": "k",
+        "wish": {
+          "start": 906,
+          "prompt": 907,
+          "end": 947
+        },
+        "quaff": {
+          "start": 947,
+          "select": 948,
+          "end": 959
+        },
+        "trapWish": {
+          "start": 959,
+          "prompt": 960,
+          "end": 980
+        },
+        "fire": {
+          "start": 980,
+          "end": 995
+        }
+      },
+      {
+        "index": 9,
+        "cursed": true,
+        "letter": "l",
+        "wish": {
+          "start": 995,
+          "prompt": 996,
+          "end": 1036
+        },
+        "quaff": {
+          "start": 1036,
+          "select": 1037,
+          "end": 1048
+        },
+        "trapWish": {
+          "start": 1048,
+          "prompt": 1049,
+          "end": 1069
+        },
+        "fire": {
+          "start": 1069,
+          "end": 1084
+        }
+      },
+      {
+        "index": 10,
+        "cursed": true,
+        "letter": "m",
+        "wish": {
+          "start": 1084,
+          "prompt": 1085,
+          "end": 1125
+        },
+        "quaff": {
+          "start": 1125,
+          "select": 1126,
+          "end": 1137
+        },
+        "trapWish": {
+          "start": 1137,
+          "prompt": 1138,
+          "end": 1158
+        },
+        "fire": {
+          "start": 1158,
+          "end": 1173
+        }
+      },
+      {
+        "index": 11,
+        "cursed": true,
+        "letter": "n",
+        "wish": {
+          "start": 1173,
+          "prompt": 1174,
+          "end": 1214
+        },
+        "quaff": {
+          "start": 1214,
+          "select": 1215,
+          "end": 1226
+        },
+        "trapWish": {
+          "start": 1226,
+          "prompt": 1227,
+          "end": 1247
+        },
+        "fire": {
+          "start": 1247,
+          "end": 1262
+        }
+      },
+      {
+        "index": 12,
+        "cursed": true,
+        "letter": "o",
+        "wish": {
+          "start": 1262,
+          "prompt": 1263,
+          "end": 1303
+        },
+        "quaff": {
+          "start": 1303,
+          "select": 1304,
+          "end": 1315
+        },
+        "trapWish": {
+          "start": 1315,
+          "prompt": 1316,
+          "end": 1336
+        },
+        "fire": {
+          "start": 1336,
+          "end": 1351
+        }
+      },
+      {
+        "index": 13,
+        "cursed": true,
+        "letter": "p",
+        "wish": {
+          "start": 1351,
+          "prompt": 1352,
+          "end": 1392
+        },
+        "quaff": {
+          "start": 1392,
+          "select": 1393,
+          "end": 1404
+        },
+        "trapWish": {
+          "start": 1404,
+          "prompt": 1405,
+          "end": 1425
+        },
+        "fire": {
+          "start": 1425,
+          "end": 1440
+        }
+      },
+      {
+        "index": 14,
+        "cursed": true,
+        "letter": "q",
+        "wish": {
+          "start": 1440,
+          "prompt": 1441,
+          "end": 1481
+        },
+        "quaff": {
+          "start": 1481,
+          "select": 1482,
+          "end": 1493
+        },
+        "trapWish": {
+          "start": 1493,
+          "prompt": 1494,
+          "end": 1514
+        },
+        "fire": {
+          "start": 1514,
+          "end": 1529
+        }
+      },
+      {
+        "index": 15,
+        "cursed": true,
+        "letter": "r",
+        "wish": {
+          "start": 1529,
+          "prompt": 1530,
+          "end": 1570
+        },
+        "quaff": {
+          "start": 1570,
+          "select": 1571,
+          "end": 1582
+        },
+        "trapWish": {
+          "start": 1582,
+          "prompt": 1583,
+          "end": 1603
+        },
+        "fire": {
+          "start": 1603,
+          "end": 1618
+        }
+      },
+      {
+        "index": 16,
+        "cursed": true,
+        "letter": "s",
+        "wish": {
+          "start": 1618,
+          "prompt": 1619,
+          "end": 1659
+        },
+        "quaff": {
+          "start": 1659,
+          "select": 1660,
+          "end": 1671
+        },
+        "trapWish": {
+          "start": 1671,
+          "prompt": 1672,
+          "end": 1692
+        },
+        "fire": {
+          "start": 1692,
+          "end": 1707
+        }
+      },
+      {
+        "index": 17,
+        "cursed": true,
+        "letter": "t",
+        "wish": {
+          "start": 1707,
+          "prompt": 1708,
+          "end": 1748
+        },
+        "quaff": {
+          "start": 1748,
+          "select": 1749,
+          "end": 1760
+        },
+        "trapWish": {
+          "start": 1760,
+          "prompt": 1761,
+          "end": 1781
+        },
+        "fire": {
+          "start": 1781,
+          "end": 1796
+        }
+      },
+      {
+        "index": 18,
+        "cursed": true,
+        "letter": "u",
+        "wish": {
+          "start": 1796,
+          "prompt": 1797,
+          "end": 1837
+        },
+        "quaff": {
+          "start": 1837,
+          "select": 1838,
+          "end": 1849
+        },
+        "trapWish": {
+          "start": 1849,
+          "prompt": 1850,
+          "end": 1870
+        },
+        "fire": {
+          "start": 1870,
+          "end": 1885
+        }
+      },
+      {
+        "index": 19,
+        "cursed": true,
+        "letter": "v",
+        "wish": {
+          "start": 1885,
+          "prompt": 1886,
+          "end": 1926
+        },
+        "quaff": {
+          "start": 1926,
+          "select": 1927,
+          "end": 1938
+        },
+        "trapWish": {
+          "start": 1938,
+          "prompt": 1939,
+          "end": 1959
+        },
+        "fire": {
+          "start": 1959,
+          "end": 1974
+        }
+      },
+      {
+        "index": 20,
+        "cursed": true,
+        "letter": "w",
+        "wish": {
+          "start": 1974,
+          "prompt": 1975,
+          "end": 2015
+        },
+        "quaff": {
+          "start": 2015,
+          "select": 2016,
+          "end": 2027
+        },
+        "trapWish": {
+          "start": 2027,
+          "prompt": 2028,
+          "end": 2048
+        },
+        "fire": {
+          "start": 2048,
+          "end": 2063
+        }
+      },
+      {
+        "index": 21,
+        "cursed": true,
+        "letter": "x",
+        "wish": {
+          "start": 2063,
+          "prompt": 2064,
+          "end": 2104
+        },
+        "quaff": {
+          "start": 2104,
+          "select": 2105,
+          "end": 2116
+        },
+        "trapWish": {
+          "start": 2116,
+          "prompt": 2117,
+          "end": 2137
+        },
+        "fire": {
+          "start": 2137,
+          "end": 2152
+        }
+      },
+      {
+        "index": 22,
+        "cursed": true,
+        "letter": "y",
+        "wish": {
+          "start": 2152,
+          "prompt": 2153,
+          "end": 2193
+        },
+        "quaff": {
+          "start": 2193,
+          "select": 2194,
+          "end": 2205
+        },
+        "trapWish": {
+          "start": 2205,
+          "prompt": 2206,
+          "end": 2226
+        },
+        "fire": {
+          "start": 2226,
+          "end": 2241
+        }
+      },
+      {
+        "index": 23,
+        "cursed": true,
+        "letter": "z",
+        "wish": {
+          "start": 2241,
+          "prompt": 2242,
+          "end": 2282
+        },
+        "quaff": {
+          "start": 2282,
+          "select": 2283,
+          "end": 2294
+        },
+        "trapWish": {
+          "start": 2294,
+          "prompt": 2295,
+          "end": 2315
+        },
+        "fire": {
+          "start": 2315,
+          "end": 2330
+        }
+      },
+      {
+        "index": 24,
+        "cursed": true,
+        "letter": "A",
+        "wish": {
+          "start": 2330,
+          "prompt": 2331,
+          "end": 2371
+        },
+        "quaff": {
+          "start": 2371,
+          "select": 2372,
+          "end": 2383
+        },
+        "trapWish": {
+          "start": 2383,
+          "prompt": 2384,
+          "end": 2404
+        },
+        "fire": {
+          "start": 2404,
+          "end": 2419
+        }
+      },
+      {
+        "index": 25,
+        "cursed": true,
+        "letter": "B",
+        "wish": {
+          "start": 2419,
+          "prompt": 2420,
+          "end": 2460
+        },
+        "quaff": {
+          "start": 2460,
+          "select": 2461,
+          "end": 2472
+        },
+        "trapWish": {
+          "start": 2472,
+          "prompt": 2473,
+          "end": 2493
+        },
+        "fire": {
+          "start": 2493,
+          "end": 2508
+        }
+      },
+      {
+        "index": 26,
+        "cursed": true,
+        "letter": "C",
+        "wish": {
+          "start": 2508,
+          "prompt": 2509,
+          "end": 2549
+        },
+        "quaff": {
+          "start": 2549,
+          "select": 2550,
+          "end": 2561
+        },
+        "trapWish": {
+          "start": 2561,
+          "prompt": 2562,
+          "end": 2582
+        },
+        "fire": {
+          "start": 2582,
+          "end": 2597
+        }
+      },
+      {
+        "index": 27,
+        "cursed": true,
+        "letter": "D",
+        "wish": {
+          "start": 2597,
+          "prompt": 2598,
+          "end": 2638
+        },
+        "quaff": {
+          "start": 2638,
+          "select": 2639,
+          "end": 2650
+        },
+        "trapWish": {
+          "start": 2650,
+          "prompt": 2651,
+          "end": 2671
+        },
+        "fire": {
+          "start": 2671,
+          "end": 2686
+        }
+      },
+      {
+        "index": 28,
+        "cursed": true,
+        "letter": "E",
+        "wish": {
+          "start": 2686,
+          "prompt": 2687,
+          "end": 2727
+        },
+        "quaff": {
+          "start": 2727,
+          "select": 2728,
+          "end": 2739
+        },
+        "trapWish": {
+          "start": 2739,
+          "prompt": 2740,
+          "end": 2760
+        },
+        "fire": {
+          "start": 2760,
+          "end": 2775
+        }
+      },
+      {
+        "index": 29,
+        "cursed": true,
+        "letter": "F",
+        "wish": {
+          "start": 2775,
+          "prompt": 2776,
+          "end": 2816
+        },
+        "quaff": {
+          "start": 2816,
+          "select": 2817,
+          "end": 2828
+        },
+        "trapWish": {
+          "start": 2828,
+          "prompt": 2829,
+          "end": 2849
+        },
+        "fire": {
+          "start": 2849,
+          "end": 2864
+        }
+      },
+      {
+        "index": 30,
+        "cursed": true,
+        "letter": "G",
+        "wish": {
+          "start": 2864,
+          "prompt": 2865,
+          "end": 2905
+        },
+        "quaff": {
+          "start": 2905,
+          "select": 2906,
+          "end": 2917
+        },
+        "trapWish": {
+          "start": 2917,
+          "prompt": 2918,
+          "end": 2938
+        },
+        "fire": {
+          "start": 2938,
+          "end": 2953
+        }
+      },
+      {
+        "index": 31,
+        "cursed": true,
+        "letter": "H",
+        "wish": {
+          "start": 2953,
+          "prompt": 2954,
+          "end": 2994
+        },
+        "quaff": {
+          "start": 2994,
+          "select": 2995,
+          "end": 3006
+        },
+        "trapWish": {
+          "start": 3006,
+          "prompt": 3007,
+          "end": 3027
+        },
+        "fire": {
+          "start": 3027,
+          "end": 3042
+        }
+      },
+      {
+        "index": 32,
+        "cursed": true,
+        "letter": "I",
+        "wish": {
+          "start": 3042,
+          "prompt": 3043,
+          "end": 3083
+        },
+        "quaff": {
+          "start": 3083,
+          "select": 3084,
+          "end": 3095
+        },
+        "trapWish": {
+          "start": 3095,
+          "prompt": 3096,
+          "end": 3116
+        },
+        "fire": {
+          "start": 3116,
+          "end": 3131
+        }
+      },
+      {
+        "index": 33,
+        "cursed": true,
+        "letter": "J",
+        "wish": {
+          "start": 3131,
+          "prompt": 3132,
+          "end": 3172
+        },
+        "quaff": {
+          "start": 3172,
+          "select": 3173,
+          "end": 3184
+        },
+        "trapWish": {
+          "start": 3184,
+          "prompt": 3185,
+          "end": 3205
+        },
+        "fire": {
+          "start": 3205,
+          "end": 3220
+        }
+      },
+      {
+        "index": 34,
+        "cursed": true,
+        "letter": "K",
+        "wish": {
+          "start": 3220,
+          "prompt": 3221,
+          "end": 3261
+        },
+        "quaff": {
+          "start": 3261,
+          "select": 3262,
+          "end": 3273
+        },
+        "trapWish": {
+          "start": 3273,
+          "prompt": 3274,
+          "end": 3294
+        },
+        "fire": {
+          "start": 3294,
+          "end": 3309
+        }
+      },
+      {
+        "index": 35,
+        "cursed": true,
+        "letter": "L",
+        "wish": {
+          "start": 3309,
+          "prompt": 3310,
+          "end": 3350
+        },
+        "quaff": {
+          "start": 3350,
+          "select": 3351,
+          "end": 3362
+        },
+        "trapWish": {
+          "start": 3362,
+          "prompt": 3363,
+          "end": 3383
+        },
+        "fire": {
+          "start": 3383,
+          "end": 3398
+        }
+      },
+      {
+        "index": 36,
+        "cursed": true,
+        "letter": "M",
+        "wish": {
+          "start": 3398,
+          "prompt": 3399,
+          "end": 3439
+        },
+        "quaff": {
+          "start": 3439,
+          "select": 3440,
+          "end": 3451
+        },
+        "trapWish": {
+          "start": 3451,
+          "prompt": 3452,
+          "end": 3472
+        },
+        "fire": {
+          "start": 3472,
+          "end": 3487
+        }
+      },
+      {
+        "index": 37,
+        "cursed": true,
+        "letter": "N",
+        "wish": {
+          "start": 3487,
+          "prompt": 3488,
+          "end": 3528
+        },
+        "quaff": {
+          "start": 3528,
+          "select": 3529,
+          "end": 3540
+        },
+        "trapWish": {
+          "start": 3540,
+          "prompt": 3541,
+          "end": 3561
+        },
+        "fire": {
+          "start": 3561,
+          "end": 3576
+        }
+      },
+      {
+        "index": 38,
+        "cursed": true,
+        "letter": "O",
+        "wish": {
+          "start": 3576,
+          "prompt": 3577,
+          "end": 3617
+        },
+        "quaff": {
+          "start": 3617,
+          "select": 3618,
+          "end": 3629
+        },
+        "trapWish": {
+          "start": 3629,
+          "prompt": 3630,
+          "end": 3650
+        },
+        "fire": {
+          "start": 3650,
+          "end": 3665
+        }
+      },
+      {
+        "index": 39,
+        "cursed": true,
+        "letter": "P",
+        "wish": {
+          "start": 3665,
+          "prompt": 3666,
+          "end": 3706
+        },
+        "quaff": {
+          "start": 3706,
+          "select": 3707,
+          "end": 3718
+        },
+        "trapWish": {
+          "start": 3718,
+          "prompt": 3719,
+          "end": 3739
+        },
+        "fire": {
+          "start": 3739,
+          "end": 3754
+        }
+      },
+      {
+        "index": 40,
+        "cursed": true,
+        "letter": "Q",
+        "wish": {
+          "start": 3754,
+          "prompt": 3755,
+          "end": 3795
+        },
+        "quaff": {
+          "start": 3795,
+          "select": 3796,
+          "end": 3807
+        },
+        "trapWish": {
+          "start": 3807,
+          "prompt": 3808,
+          "end": 3828
+        },
+        "fire": {
+          "start": 3828,
+          "end": 3843
+        }
+      },
+      {
+        "index": 41,
+        "cursed": true,
+        "letter": "R",
+        "wish": {
+          "start": 3843,
+          "prompt": 3844,
+          "end": 3884
+        },
+        "quaff": {
+          "start": 3884,
+          "select": 3885,
+          "end": 3896
+        },
+        "trapWish": {
+          "start": 3896,
+          "prompt": 3897,
+          "end": 3917
+        },
+        "fire": {
+          "start": 3917,
+          "end": 3932
+        }
+      },
+      {
+        "index": 42,
+        "cursed": true,
+        "letter": "S",
+        "wish": {
+          "start": 3932,
+          "prompt": 3933,
+          "end": 3973
+        },
+        "quaff": {
+          "start": 3973,
+          "select": 3974,
+          "end": 3985
+        },
+        "trapWish": {
+          "start": 3985,
+          "prompt": 3986,
+          "end": 4006
+        },
+        "fire": {
+          "start": 4006,
+          "end": 4021
+        }
+      },
+      {
+        "index": 43,
+        "cursed": true,
+        "letter": "T",
+        "wish": {
+          "start": 4021,
+          "prompt": 4022,
+          "end": 4062
+        },
+        "quaff": {
+          "start": 4062,
+          "select": 4063,
+          "end": 4074
+        },
+        "trapWish": {
+          "start": 4074,
+          "prompt": 4075,
+          "end": 4095
+        },
+        "fire": {
+          "start": 4095,
+          "end": 4110
+        }
+      },
+      {
+        "index": 44,
+        "cursed": true,
+        "letter": "U",
+        "wish": {
+          "start": 4110,
+          "prompt": 4111,
+          "end": 4151
+        },
+        "quaff": {
+          "start": 4151,
+          "select": 4152,
+          "end": 4163
+        },
+        "trapWish": {
+          "start": 4163,
+          "prompt": 4164,
+          "end": 4184
+        },
+        "fire": {
+          "start": 4184,
+          "end": 4199
+        }
+      },
+      {
+        "index": 45,
+        "cursed": true,
+        "letter": "V",
+        "wish": {
+          "start": 4199,
+          "prompt": 4200,
+          "end": 4240
+        },
+        "quaff": {
+          "start": 4240,
+          "select": 4241,
+          "end": 4252
+        },
+        "trapWish": {
+          "start": 4252,
+          "prompt": 4253,
+          "end": 4273
+        },
+        "fire": {
+          "start": 4273,
+          "end": 4288
+        }
+      },
+      {
+        "index": 46,
+        "cursed": true,
+        "letter": "W",
+        "wish": {
+          "start": 4288,
+          "prompt": 4289,
+          "end": 4329
+        },
+        "quaff": {
+          "start": 4329,
+          "select": 4330,
+          "end": 4341
+        },
+        "trapWish": {
+          "start": 4341,
+          "prompt": 4342,
+          "end": 4362
+        },
+        "fire": {
+          "start": 4362,
+          "end": 4377
+        }
+      },
+      {
+        "index": 47,
+        "cursed": true,
+        "letter": "X",
+        "wish": {
+          "start": 4377,
+          "prompt": 4378,
+          "end": 4418
+        },
+        "quaff": {
+          "start": 4418,
+          "select": 4419,
+          "end": 4430
+        },
+        "trapWish": {
+          "start": 4430,
+          "prompt": 4431,
+          "end": 4451
+        },
+        "fire": {
+          "start": 4451,
+          "end": 4466
+        }
+      },
+      {
+        "index": 48,
+        "cursed": true,
+        "letter": "Y",
+        "wish": {
+          "start": 4466,
+          "prompt": 4467,
+          "end": 4507
+        },
+        "quaff": {
+          "start": 4507,
+          "select": 4508,
+          "end": 4519
+        },
+        "trapWish": {
+          "start": 4519,
+          "prompt": 4520,
+          "end": 4540
+        },
+        "fire": {
+          "start": 4540,
+          "end": 4555
+        }
+      },
+      {
+        "index": 49,
+        "cursed": true,
+        "letter": "Z",
+        "wish": {
+          "start": 4555,
+          "prompt": 4556,
+          "end": 4596
+        },
+        "quaff": {
+          "start": 4596,
+          "select": 4597,
+          "end": 4608
+        },
+        "trapWish": {
+          "start": 4608,
+          "prompt": 4609,
+          "end": 4629
+        },
+        "fire": {
+          "start": 4629,
+          "end": 4644
+        }
+      },
+      {
+        "index": 50,
+        "cursed": true,
+        "letter": "a",
+        "wish": {
+          "start": 4644,
+          "prompt": 4645,
+          "end": 4685
+        },
+        "quaff": {
+          "start": 4685,
+          "select": 4686,
+          "end": 4697
+        },
+        "trapWish": {
+          "start": 4697,
+          "prompt": 4698,
+          "end": 4718
+        },
+        "fire": {
+          "start": 4718,
+          "end": 4733
+        }
+      },
+      {
+        "index": 51,
+        "cursed": true,
+        "letter": "c",
+        "wish": {
+          "start": 4733,
+          "prompt": 4734,
+          "end": 4774
+        },
+        "quaff": {
+          "start": 4774,
+          "select": 4775,
+          "end": 4786
+        },
+        "trapWish": {
+          "start": 4786,
+          "prompt": 4787,
+          "end": 4807
+        },
+        "fire": {
+          "start": 4807,
+          "end": 4822
+        }
+      },
+      {
+        "index": 52,
+        "cursed": true,
+        "letter": "d",
+        "wish": {
+          "start": 4822,
+          "prompt": 4823,
+          "end": 4863
+        },
+        "quaff": {
+          "start": 4863,
+          "select": 4864,
+          "end": 4875
+        },
+        "trapWish": {
+          "start": 4875,
+          "prompt": 4876,
+          "end": 4896
+        },
+        "fire": {
+          "start": 4896,
+          "end": 4911
+        }
+      },
+      {
+        "index": 53,
+        "cursed": true,
+        "letter": "e",
+        "wish": {
+          "start": 4911,
+          "prompt": 4912,
+          "end": 4952
+        },
+        "quaff": {
+          "start": 4952,
+          "select": 4953,
+          "end": 4964
+        },
+        "trapWish": {
+          "start": 4964,
+          "prompt": 4965,
+          "end": 4985
+        },
+        "fire": {
+          "start": 4985,
+          "end": 5000
+        }
+      },
+      {
+        "index": 54,
+        "cursed": true,
+        "letter": "f",
+        "wish": {
+          "start": 5000,
+          "prompt": 5001,
+          "end": 5041
+        },
+        "quaff": {
+          "start": 5041,
+          "select": 5042,
+          "end": 5053
+        },
+        "trapWish": {
+          "start": 5053,
+          "prompt": 5054,
+          "end": 5074
+        },
+        "fire": {
+          "start": 5074,
+          "end": 5089
+        }
+      },
+      {
+        "index": 55,
+        "cursed": true,
+        "letter": "g",
+        "wish": {
+          "start": 5089,
+          "prompt": 5090,
+          "end": 5130
+        },
+        "quaff": {
+          "start": 5130,
+          "select": 5131,
+          "end": 5142
+        },
+        "trapWish": {
+          "start": 5142,
+          "prompt": 5143,
+          "end": 5163
+        },
+        "fire": {
+          "start": 5163,
+          "end": 5178
+        }
+      },
+      {
+        "index": 56,
+        "cursed": true,
+        "letter": "h",
+        "wish": {
+          "start": 5178,
+          "prompt": 5179,
+          "end": 5219
+        },
+        "quaff": {
+          "start": 5219,
+          "select": 5220,
+          "end": 5231
+        },
+        "trapWish": {
+          "start": 5231,
+          "prompt": 5232,
+          "end": 5252
+        },
+        "fire": {
+          "start": 5252,
+          "end": 5267
+        }
+      },
+      {
+        "index": 57,
+        "cursed": true,
+        "letter": "i",
+        "wish": {
+          "start": 5267,
+          "prompt": 5268,
+          "end": 5308
+        },
+        "quaff": {
+          "start": 5308,
+          "select": 5309,
+          "end": 5320
+        },
+        "trapWish": {
+          "start": 5320,
+          "prompt": 5321,
+          "end": 5341
+        },
+        "fire": {
+          "start": 5341,
+          "end": 5356
+        }
+      },
+      {
+        "index": 58,
+        "cursed": true,
+        "letter": "j",
+        "wish": {
+          "start": 5356,
+          "prompt": 5357,
+          "end": 5397
+        },
+        "quaff": {
+          "start": 5397,
+          "select": 5398,
+          "end": 5409
+        },
+        "trapWish": {
+          "start": 5409,
+          "prompt": 5410,
+          "end": 5430
+        },
+        "fire": {
+          "start": 5430,
+          "end": 5445
+        }
+      },
+      {
+        "index": 59,
+        "cursed": true,
+        "letter": "k",
+        "wish": {
+          "start": 5445,
+          "prompt": 5446,
+          "end": 5486
+        },
+        "quaff": {
+          "start": 5486,
+          "select": 5487,
+          "end": 5498
+        },
+        "trapWish": {
+          "start": 5498,
+          "prompt": 5499,
+          "end": 5519
+        },
+        "fire": {
+          "start": 5519,
+          "end": 5534
+        }
+      },
+      {
+        "index": 60,
+        "cursed": true,
+        "letter": "l",
+        "wish": {
+          "start": 5534,
+          "prompt": 5535,
+          "end": 5575
+        },
+        "quaff": {
+          "start": 5575,
+          "select": 5576,
+          "end": 5587
+        },
+        "trapWish": {
+          "start": 5587,
+          "prompt": 5588,
+          "end": 5608
+        },
+        "fire": {
+          "start": 5608,
+          "end": 5623
+        }
+      },
+      {
+        "index": 61,
+        "cursed": true,
+        "letter": "m",
+        "wish": {
+          "start": 5623,
+          "prompt": 5624,
+          "end": 5664
+        },
+        "quaff": {
+          "start": 5664,
+          "select": 5665,
+          "end": 5676
+        },
+        "trapWish": {
+          "start": 5676,
+          "prompt": 5677,
+          "end": 5697
+        },
+        "fire": {
+          "start": 5697,
+          "end": 5712
+        }
+      },
+      {
+        "index": 62,
+        "cursed": true,
+        "letter": "n",
+        "wish": {
+          "start": 5712,
+          "prompt": 5713,
+          "end": 5753
+        },
+        "quaff": {
+          "start": 5753,
+          "select": 5754,
+          "end": 5765
+        },
+        "trapWish": {
+          "start": 5765,
+          "prompt": 5766,
+          "end": 5786
+        },
+        "fire": {
+          "start": 5786,
+          "end": 5801
+        }
+      },
+      {
+        "index": 63,
+        "cursed": true,
+        "letter": "o",
+        "wish": {
+          "start": 5801,
+          "prompt": 5802,
+          "end": 5842
+        },
+        "quaff": {
+          "start": 5842,
+          "select": 5843,
+          "end": 5854
+        },
+        "trapWish": {
+          "start": 5854,
+          "prompt": 5855,
+          "end": 5875
+        },
+        "fire": {
+          "start": 5875,
+          "end": 5890
+        }
+      },
+      {
+        "index": 64,
+        "cursed": true,
+        "letter": "p",
+        "wish": {
+          "start": 5890,
+          "prompt": 5891,
+          "end": 5931
+        },
+        "quaff": {
+          "start": 5931,
+          "select": 5932,
+          "end": 5943
+        },
+        "trapWish": {
+          "start": 5943,
+          "prompt": 5944,
+          "end": 5964
+        },
+        "fire": {
+          "start": 5964,
+          "end": 5979
+        }
+      },
+      {
+        "index": 65,
+        "cursed": true,
+        "letter": "q",
+        "wish": {
+          "start": 5979,
+          "prompt": 5980,
+          "end": 6020
+        },
+        "quaff": {
+          "start": 6020,
+          "select": 6021,
+          "end": 6032
+        },
+        "trapWish": {
+          "start": 6032,
+          "prompt": 6033,
+          "end": 6053
+        },
+        "fire": {
+          "start": 6053,
+          "end": 6068
+        }
+      },
+      {
+        "index": 66,
+        "cursed": true,
+        "letter": "r",
+        "wish": {
+          "start": 6068,
+          "prompt": 6069,
+          "end": 6109
+        },
+        "quaff": {
+          "start": 6109,
+          "select": 6110,
+          "end": 6121
+        },
+        "trapWish": {
+          "start": 6121,
+          "prompt": 6122,
+          "end": 6142
+        },
+        "fire": {
+          "start": 6142,
+          "end": 6157
+        }
+      },
+      {
+        "index": 67,
+        "cursed": true,
+        "letter": "s",
+        "wish": {
+          "start": 6157,
+          "prompt": 6158,
+          "end": 6198
+        },
+        "quaff": {
+          "start": 6198,
+          "select": 6199,
+          "end": 6210
+        },
+        "trapWish": {
+          "start": 6210,
+          "prompt": 6211,
+          "end": 6231
+        },
+        "fire": {
+          "start": 6231,
+          "end": 6246
+        }
+      },
+      {
+        "index": 68,
+        "cursed": true,
+        "letter": "t",
+        "wish": {
+          "start": 6246,
+          "prompt": 6247,
+          "end": 6287
+        },
+        "quaff": {
+          "start": 6287,
+          "select": 6288,
+          "end": 6299
+        },
+        "trapWish": {
+          "start": 6299,
+          "prompt": 6300,
+          "end": 6320
+        },
+        "fire": {
+          "start": 6320,
+          "end": 6335
+        }
+      },
+      {
+        "index": 69,
+        "cursed": true,
+        "letter": "u",
+        "wish": {
+          "start": 6335,
+          "prompt": 6336,
+          "end": 6376
+        },
+        "quaff": {
+          "start": 6376,
+          "select": 6377,
+          "end": 6388
+        },
+        "trapWish": {
+          "start": 6388,
+          "prompt": 6389,
+          "end": 6409
+        },
+        "fire": {
+          "start": 6409,
+          "end": 6424
+        }
+      },
+      {
+        "index": 70,
+        "cursed": true,
+        "letter": "v",
+        "wish": {
+          "start": 6424,
+          "prompt": 6425,
+          "end": 6465
+        },
+        "quaff": {
+          "start": 6465,
+          "select": 6466,
+          "end": 6477
+        },
+        "trapWish": {
+          "start": 6477,
+          "prompt": 6478,
+          "end": 6498
+        },
+        "fire": {
+          "start": 6498,
+          "end": 6513
+        }
+      },
+      {
+        "index": 71,
+        "cursed": true,
+        "letter": "w",
+        "wish": {
+          "start": 6513,
+          "prompt": 6514,
+          "end": 6554
+        },
+        "quaff": {
+          "start": 6554,
+          "select": 6555,
+          "end": 6566
+        },
+        "trapWish": {
+          "start": 6566,
+          "prompt": 6567,
+          "end": 6587
+        },
+        "fire": {
+          "start": 6587,
+          "end": 6602
+        }
+      },
+      {
+        "index": 72,
+        "cursed": true,
+        "letter": "x",
+        "wish": {
+          "start": 6602,
+          "prompt": 6603,
+          "end": 6643
+        },
+        "quaff": {
+          "start": 6643,
+          "select": 6644,
+          "end": 6655
+        },
+        "trapWish": {
+          "start": 6655,
+          "prompt": 6656,
+          "end": 6676
+        },
+        "fire": {
+          "start": 6676,
+          "end": 6691
+        }
+      },
+      {
+        "index": 73,
+        "cursed": true,
+        "letter": "y",
+        "wish": {
+          "start": 6691,
+          "prompt": 6692,
+          "end": 6732
+        },
+        "quaff": {
+          "start": 6732,
+          "select": 6733,
+          "end": 6744
+        },
+        "trapWish": {
+          "start": 6744,
+          "prompt": 6745,
+          "end": 6765
+        },
+        "fire": {
+          "start": 6765,
+          "end": 6780
+        }
+      },
+      {
+        "index": 74,
+        "cursed": true,
+        "letter": "z",
+        "wish": {
+          "start": 6780,
+          "prompt": 6781,
+          "end": 6821
+        },
+        "quaff": {
+          "start": 6821,
+          "select": 6822,
+          "end": 6833
+        },
+        "trapWish": {
+          "start": 6833,
+          "prompt": 6834,
+          "end": 6854
+        },
+        "fire": {
+          "start": 6854,
+          "end": 6869
+        }
+      },
+      {
+        "index": 75,
+        "cursed": true,
+        "letter": "A",
+        "wish": {
+          "start": 6869,
+          "prompt": 6870,
+          "end": 6910
+        },
+        "quaff": {
+          "start": 6910,
+          "select": 6911,
+          "end": 6922
+        },
+        "trapWish": {
+          "start": 6922,
+          "prompt": 6923,
+          "end": 6943
+        },
+        "fire": {
+          "start": 6943,
+          "end": 6958
+        }
+      },
+      {
+        "index": 76,
+        "cursed": true,
+        "letter": "B",
+        "wish": {
+          "start": 6958,
+          "prompt": 6959,
+          "end": 6999
+        },
+        "quaff": {
+          "start": 6999,
+          "select": 7000,
+          "end": 7011
+        },
+        "trapWish": {
+          "start": 7011,
+          "prompt": 7012,
+          "end": 7032
+        },
+        "fire": {
+          "start": 7032,
+          "end": 7047
+        }
+      },
+      {
+        "index": 77,
+        "cursed": true,
+        "letter": "C",
+        "wish": {
+          "start": 7047,
+          "prompt": 7048,
+          "end": 7088
+        },
+        "quaff": {
+          "start": 7088,
+          "select": 7089,
+          "end": 7100
+        },
+        "trapWish": {
+          "start": 7100,
+          "prompt": 7101,
+          "end": 7121
+        },
+        "fire": {
+          "start": 7121,
+          "end": 7136
+        }
+      },
+      {
+        "index": 78,
+        "cursed": true,
+        "letter": "D",
+        "wish": {
+          "start": 7136,
+          "prompt": 7137,
+          "end": 7177
+        },
+        "quaff": {
+          "start": 7177,
+          "select": 7178,
+          "end": 7189
+        },
+        "trapWish": {
+          "start": 7189,
+          "prompt": 7190,
+          "end": 7210
+        },
+        "fire": {
+          "start": 7210,
+          "end": 7225
+        }
+      },
+      {
+        "index": 79,
+        "cursed": true,
+        "letter": "E",
+        "wish": {
+          "start": 7225,
+          "prompt": 7226,
+          "end": 7266
+        },
+        "quaff": {
+          "start": 7266,
+          "select": 7267,
+          "end": 7278
+        },
+        "trapWish": {
+          "start": 7278,
+          "prompt": 7279,
+          "end": 7299
+        },
+        "fire": {
+          "start": 7299,
+          "end": 7314
+        }
+      },
+      {
+        "index": 80,
+        "cursed": false,
+        "letter": "F",
+        "wish": {
+          "start": 7314,
+          "prompt": 7315,
+          "end": 7357
+        },
+        "quaff": {
+          "start": 7357,
+          "select": 7358,
+          "end": 7369
+        },
+        "trapWish": {
+          "start": 7369,
+          "prompt": 7370,
+          "end": 7390
+        },
+        "fire": {
+          "start": 7390,
+          "end": 7405
+        }
+      },
+      {
+        "index": 81,
+        "cursed": true,
+        "letter": "G",
+        "wish": {
+          "start": 7405,
+          "prompt": 7406,
+          "end": 7446
+        },
+        "quaff": {
+          "start": 7446,
+          "select": 7447,
+          "end": 7458
+        },
+        "trapWish": {
+          "start": 7458,
+          "prompt": 7459,
+          "end": 7479
+        },
+        "fire": {
+          "start": 7479,
+          "end": 7494
+        }
+      },
+      {
+        "index": 82,
+        "cursed": true,
+        "letter": "H",
+        "wish": {
+          "start": 7494,
+          "prompt": 7495,
+          "end": 7535
+        },
+        "quaff": {
+          "start": 7535,
+          "select": 7536,
+          "end": 7547
+        },
+        "trapWish": {
+          "start": 7547,
+          "prompt": 7548,
+          "end": 7568
+        },
+        "fire": {
+          "start": 7568,
+          "end": 7583
+        }
+      },
+      {
+        "index": 83,
+        "cursed": true,
+        "letter": "I",
+        "wish": {
+          "start": 7583,
+          "prompt": 7584,
+          "end": 7624
+        },
+        "quaff": {
+          "start": 7624,
+          "select": 7625,
+          "end": 7636
+        },
+        "trapWish": {
+          "start": 7636,
+          "prompt": 7637,
+          "end": 7657
+        },
+        "fire": {
+          "start": 7657,
+          "end": 7672
+        }
+      },
+      {
+        "index": 84,
+        "cursed": false,
+        "letter": "J",
+        "wish": {
+          "start": 7672,
+          "prompt": 7673,
+          "end": 7715
+        },
+        "quaff": {
+          "start": 7715,
+          "select": 7716,
+          "end": 7727
+        },
+        "trapWish": {
+          "start": 7727,
+          "prompt": 7728,
+          "end": 7748
+        },
+        "fire": {
+          "start": 7748,
+          "end": 7763
+        }
+      },
+      {
+        "index": 85,
+        "cursed": true,
+        "letter": "K",
+        "wish": {
+          "start": 7763,
+          "prompt": 7764,
+          "end": 7804
+        },
+        "quaff": {
+          "start": 7804,
+          "select": 7805,
+          "end": 7816
+        },
+        "trapWish": {
+          "start": 7816,
+          "prompt": 7817,
+          "end": 7837
+        },
+        "fire": {
+          "start": 7837,
+          "end": 7852
+        }
+      },
+      {
+        "index": 86,
+        "cursed": true,
+        "letter": "L",
+        "wish": {
+          "start": 7852,
+          "prompt": 7853,
+          "end": 7893
+        },
+        "quaff": {
+          "start": 7893,
+          "select": 7894,
+          "end": 7905
+        },
+        "trapWish": {
+          "start": 7905,
+          "prompt": 7906,
+          "end": 7926
+        },
+        "fire": {
+          "start": 7926,
+          "end": 7941
+        }
+      },
+      {
+        "index": 87,
+        "cursed": true,
+        "letter": "M",
+        "wish": {
+          "start": 7941,
+          "prompt": 7942,
+          "end": 7982
+        },
+        "quaff": {
+          "start": 7982,
+          "select": 7983,
+          "end": 7994
+        },
+        "trapWish": {
+          "start": 7994,
+          "prompt": 7995,
+          "end": 8015
+        },
+        "fire": {
+          "start": 8015,
+          "end": 8030
+        }
+      },
+      {
+        "index": 88,
+        "cursed": false,
+        "letter": "N",
+        "wish": {
+          "start": 8030,
+          "prompt": 8031,
+          "end": 8073
+        },
+        "quaff": {
+          "start": 8073,
+          "select": 8074,
+          "end": 8085
+        },
+        "trapWish": {
+          "start": 8085,
+          "prompt": 8086,
+          "end": 8106
+        },
+        "fire": {
+          "start": 8106,
+          "end": 8121
+        }
+      },
+      {
+        "index": 89,
+        "cursed": true,
+        "letter": "O",
+        "wish": {
+          "start": 8121,
+          "prompt": 8122,
+          "end": 8162
+        },
+        "quaff": {
+          "start": 8162,
+          "select": 8163,
+          "end": 8174
+        },
+        "trapWish": {
+          "start": 8174,
+          "prompt": 8175,
+          "end": 8195
+        },
+        "fire": {
+          "start": 8195,
+          "end": 8210
+        }
+      },
+      {
+        "index": 90,
+        "cursed": true,
+        "letter": "P",
+        "wish": {
+          "start": 8210,
+          "prompt": 8211,
+          "end": 8251
+        },
+        "quaff": {
+          "start": 8251,
+          "select": 8252,
+          "end": 8263
+        },
+        "trapWish": {
+          "start": 8263,
+          "prompt": 8264,
+          "end": 8284
+        },
+        "fire": {
+          "start": 8284,
+          "end": 8299
+        }
+      },
+      {
+        "index": 91,
+        "cursed": true,
+        "letter": "Q",
+        "wish": {
+          "start": 8299,
+          "prompt": 8300,
+          "end": 8340
+        },
+        "quaff": {
+          "start": 8340,
+          "select": 8341,
+          "end": 8352
+        },
+        "trapWish": {
+          "start": 8352,
+          "prompt": 8353,
+          "end": 8373
+        },
+        "fire": {
+          "start": 8373,
+          "end": 8388
+        }
+      },
+      {
+        "index": 92,
+        "cursed": false,
+        "letter": "R",
+        "wish": {
+          "start": 8388,
+          "prompt": 8389,
+          "end": 8431
+        },
+        "quaff": {
+          "start": 8431,
+          "select": 8432,
+          "end": 8443
+        },
+        "trapWish": {
+          "start": 8443,
+          "prompt": 8444,
+          "end": 8464
+        },
+        "fire": {
+          "start": 8464,
+          "end": 8479
+        }
+      },
+      {
+        "index": 93,
+        "cursed": true,
+        "letter": "S",
+        "wish": {
+          "start": 8479,
+          "prompt": 8480,
+          "end": 8520
+        },
+        "quaff": {
+          "start": 8520,
+          "select": 8521,
+          "end": 8532
+        },
+        "trapWish": {
+          "start": 8532,
+          "prompt": 8533,
+          "end": 8553
+        },
+        "fire": {
+          "start": 8553,
+          "end": 8568
+        }
+      },
+      {
+        "index": 94,
+        "cursed": true,
+        "letter": "T",
+        "wish": {
+          "start": 8568,
+          "prompt": 8569,
+          "end": 8609
+        },
+        "quaff": {
+          "start": 8609,
+          "select": 8610,
+          "end": 8621
+        },
+        "trapWish": {
+          "start": 8621,
+          "prompt": 8622,
+          "end": 8642
+        },
+        "fire": {
+          "start": 8642,
+          "end": 8657
+        }
+      },
+      {
+        "index": 95,
+        "cursed": true,
+        "letter": "U",
+        "wish": {
+          "start": 8657,
+          "prompt": 8658,
+          "end": 8698
+        },
+        "quaff": {
+          "start": 8698,
+          "select": 8699,
+          "end": 8710
+        },
+        "trapWish": {
+          "start": 8710,
+          "prompt": 8711,
+          "end": 8731
+        },
+        "fire": {
+          "start": 8731,
+          "end": 8746
+        }
+      }
+    ],
+    "levelReady": 99,
+    "shieldWish": {
+      "start": 122,
+      "prompt": 123,
+      "end": 182
+    },
+    "wear": {
+      "start": 182,
+      "select": 183,
+      "letter": "b",
+      "end": 194
+    },
+    "mongen": {
+      "before": 99,
+      "menu": 101,
+      "search": 102,
+      "typed": 114,
+      "selected": 115,
+      "committed": 116,
+      "end": 122
+    }
+  },
+  {
+    "name": "human-highmax-corrected",
+    "human": true,
+    "resistant": false,
+    "initialLevel": 30,
+    "negative": true,
+    "requiresCrossing": false,
+    "cleanup": 99,
+    "cycles": [
+      {
+        "index": 0,
+        "cursed": true,
+        "letter": "c",
+        "wish": {
+          "start": 157,
+          "prompt": 158,
+          "end": 198
+        },
+        "quaff": {
+          "start": 198,
+          "select": 199,
+          "end": 210
+        },
+        "trapWish": {
+          "start": 210,
+          "prompt": 211,
+          "end": 231
+        },
+        "fire": {
+          "start": 231,
+          "end": 246
+        }
+      }
+    ],
+    "levelReady": 99,
+    "shieldWish": {
+      "start": 99,
+      "prompt": 100,
+      "end": 145
+    },
+    "wear": {
+      "start": 145,
+      "select": 146,
+      "letter": "b",
+      "end": 157
+    }
+  },
+  {
+    "name": "human-level-one-corrected",
+    "human": true,
+    "resistant": false,
+    "initialLevel": 1,
+    "negative": true,
+    "requiresCrossing": false,
+    "cleanup": 99,
+    "cycles": [
+      {
+        "index": 0,
+        "cursed": true,
+        "letter": "c",
+        "wish": {
+          "start": 209,
+          "prompt": 210,
+          "end": 250
+        },
+        "quaff": {
+          "start": 250,
+          "select": 251,
+          "end": 262
+        },
+        "trapWish": {
+          "start": 262,
+          "prompt": 263,
+          "end": 283
+        },
+        "fire": {
+          "start": 283,
+          "end": 298
+        }
+      }
+    ],
+    "levelReady": 151,
+    "shieldWish": {
+      "start": 151,
+      "prompt": 152,
+      "end": 197
+    },
+    "wear": {
+      "start": 197,
+      "select": 198,
+      "letter": "b",
+      "end": 209
+    }
+  },
+  {
+    "name": "healthy-minotaur-trigger",
+    "human": false,
+    "negative": true,
+    "requiresCrossing": false,
+    "fire": {
+      "start": 133,
+      "end": 143
+    },
+    "oldHealthyHashIndex": "3"
+  }
+]

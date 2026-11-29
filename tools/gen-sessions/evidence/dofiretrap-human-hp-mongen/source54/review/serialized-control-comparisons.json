@@ -1,0 +1,36 @@
+{
+  "readOnlyAfterBatch": true,
+  "initialComparisonSHA256": "51f079b4fae5a91dda233fb3c2ea4e3b4c52b9209ff5d51a755e27c9b9c86b93",
+  "initialInMemoryPasses": 1,
+  "initialInMemoryFailuresPreserved": [
+    2,
+    3
+  ],
+  "comparison": "Unmodified saved report files compared as whole bytes, with no field removal or normalization.",
+  "cause": "Initial in-memory-to-JSON comparison reports undefined mh/mhmax properties omitted during JSON serialization. Original failure receipt is unchanged.",
+  "rows": [
+    {
+      "index": 2,
+      "completeSerializedBytesEqual": true,
+      "bytes": 28455,
+      "sha256": "df989a4f95ca8b3836ac75926216f1e64b79568972f28a05644110480e28142d",
+      "allFiveHashesEqual": true
+    },
+    {
+      "index": 3,
+      "completeSerializedBytesEqual": true,
+      "bytes": 28329,
+      "sha256": "07303326dde7e43ccc9498dd6bd47c62aa7ed0c6f847e7bc2883d275a9dfbc70",
+      "allFiveHashesEqual": true
+    },
+    {
+      "index": 4,
+      "completeSerializedBytesEqual": true,
+      "bytes": 7446,
+      "sha256": "f530467c17bb5fcaf3b61875a1eee3be497ec2b154c9599d1c6a17dd07d63d01",
+      "allFiveHashesEqual": true
+    }
+  ],
+  "gameplayRerun": false,
+  "probeChanged": false
+}

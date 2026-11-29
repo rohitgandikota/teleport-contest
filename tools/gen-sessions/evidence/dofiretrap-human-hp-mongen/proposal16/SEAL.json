@@ -1,0 +1,15 @@
+{
+  "status": "sealed",
+  "kind": "source-only-unexecuted-mongen-proposal",
+  "members": 16,
+  "manifestSHA256": "3a5bdc499465e97702d213b561931a4b0afe159fbacce5b0d3e14073f8be66b1",
+  "proposalSHA256": "b896d53e6503435f2f13778657f381db32893cbd991fd15e663e2573047ce855",
+  "sourceFiles": 31,
+  "sourceRanges": 41,
+  "runtimeFiles": 280,
+  "newGameplay": false,
+  "newC": false,
+  "runtimeCandidate": false,
+  "awaitingNewBatchAuthorization": true,
+  "source44And45Unchanged": true
+}

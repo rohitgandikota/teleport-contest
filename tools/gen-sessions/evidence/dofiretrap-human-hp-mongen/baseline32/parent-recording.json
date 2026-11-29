@@ -1,0 +1,33 @@
+{
+  "startedAt": "2026-11-27T04:10:37.988360+00:00",
+  "command": [
+    "node",
+    "/Users/rohit/research/code/contest/scripts/record-session.mjs",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-mongen-parent-minimal.session.json",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-mongen-parent-native.session.json"
+  ],
+  "input": ".cache/restart-20261122/dofiretrap-human-hp-mongen-parent-minimal.session.json",
+  "inputSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "primaryRecipeSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "sourceSealSHA256": "596100885b74ac727295dbd4eb0b3f4ad0cd6a39dfa32ebf3489cfb048a42cb5",
+  "binarySha256": "ba4dbc1c823f8d4b0cfb6fd594d00ff0ff5754daaaa2036bee15baeffdf85aa7",
+  "recorderSha256": "b129caee2ca3941b30c36f5c26644bd37ff610344332eb511c474b8709b70648",
+  "cPin": "16ff59115315917b93185d026aeefea06db9b0f4",
+  "timezone": "Etc/GMT+4",
+  "raw": ".cache/restart-20261122/dofiretrap-human-hp-mongen-parent-native.session.json",
+  "exit": 0,
+  "closedAt": "2026-11-27T04:10:40.023994+00:00",
+  "log": ".cache/restart-20261122/dofiretrap-human-hp-mongen-parent-native-recording.log",
+  "logSHA256": "c50bdd3381018a679629c32a0da093881020c972fa47c34d35931e3f491fbcec",
+  "rawSha256": "a4288ae68cdb12f9fda42f3bf92be1614124cc6b4d6fe84e3ab2deb2bc3a20dd",
+  "bytes": 7678482,
+  "segments": 5,
+  "boundaries": 18170,
+  "keys": 18165,
+  "calls": 20237,
+  "frames": 0,
+  "fiveInputFieldsAndPresencePreserved": true,
+  "allKeysExact": true,
+  "rootMetadataPreserved": true,
+  "cExecutedOnce": true
+}

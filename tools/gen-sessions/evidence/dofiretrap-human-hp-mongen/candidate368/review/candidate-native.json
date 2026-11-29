@@ -1,0 +1,377 @@
+[
+  {
+    "segment": 0,
+    "name": "human-floor-corrected",
+    "boundaries": {
+      "expected": 8733,
+      "actual": 8733
+    },
+    "frozenScreens": 8733,
+    "fullStyleScreens": 8733,
+    "matchingStyleCells": 16767360,
+    "totalCells": 16767360,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 8733,
+      "actual": 8733,
+      "matched": 8733,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 5569,
+      "rawActual": 5569,
+      "discardedEntries": 0,
+      "expected": 5569,
+      "actual": 5569,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 8733,
+      "actual": 8733,
+      "matched": 8733,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 8733,
+      "actualSlices": 8733,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "88ae713ed87e8f297a86a9a35c3a8a73942ff81af9779abaf68bb877f6ca96d4",
+        "cursors": "064a72c4a24b0025b828caef898aeedcf3c00038e39ecf68dc3fba290fb4d2b2",
+        "calls": "5d626f3691ed458658246e38ce79f241e9d7cd4eed2c5e5b24383e91005fd526",
+        "slices": "995a7b3448d02a80e3cbf5ad3de85986855b968d25289f2c4d819b9b5b32a598",
+        "frames": "8d8c1776cadca0516ec24a6e8ea55bf634537932323e537401e5d74cdefcf049"
+      },
+      "js": {
+        "screens": "8abe0f26fc1a6f1ccbd5bb4b51609b5a3bbbd5201e8ef2192a8186438a1c1d44",
+        "cursors": "064a72c4a24b0025b828caef898aeedcf3c00038e39ecf68dc3fba290fb4d2b2",
+        "calls": "dc0b0b4bfec46e472f12762a57f552e79bc927b216b2e2d49ae29aa211a9cecd",
+        "slices": "940fade56c9a74c05a390bb951a09c282a3a4c31b922c63798ef245bf6a6ac5a",
+        "frames": "8d8c1776cadca0516ec24a6e8ea55bf634537932323e537401e5d74cdefcf049"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "dc0b0b4bfec46e472f12762a57f552e79bc927b216b2e2d49ae29aa211a9cecd",
+        "slices": "940fade56c9a74c05a390bb951a09c282a3a4c31b922c63798ef245bf6a6ac5a"
+      },
+      "js": {
+        "calls": "dc0b0b4bfec46e472f12762a57f552e79bc927b216b2e2d49ae29aa211a9cecd",
+        "slices": "940fade56c9a74c05a390bb951a09c282a3a4c31b922c63798ef245bf6a6ac5a"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 1,
+    "name": "drain-shield-floor-corrected",
+    "boundaries": {
+      "expected": 8747,
+      "actual": 8747
+    },
+    "frozenScreens": 8747,
+    "fullStyleScreens": 8747,
+    "matchingStyleCells": 16794240,
+    "totalCells": 16794240,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 8747,
+      "actual": 8747,
+      "matched": 8747,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 5569,
+      "rawActual": 5569,
+      "discardedEntries": 0,
+      "expected": 5569,
+      "actual": 5569,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 8747,
+      "actual": 8747,
+      "matched": 8747,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 8747,
+      "actualSlices": 8747,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "8a7182b2c8be599631a1f16d1e1f20f21b174068e02d17d97a01099328244e14",
+        "cursors": "86865224b4252742491f57be4b8d9d09a01e238acdf25e828ffd18e125af4c7d",
+        "calls": "4bdf8967a2fc567feca22d4b48f1a5a3400c58b941470321ef1942dd798e583b",
+        "slices": "8a84098a1334d2766bc127aa77490d9b8bceefcfc34577b9c9ab5fcdd1c68a67",
+        "frames": "9f38d5ee9b43e38fecfa05bc18ce496c6a1b9ab8e70c3cef043038643ef1d0a8"
+      },
+      "js": {
+        "screens": "cce43d9a33a65cb4c05b5adc24c22894de30e8e40b602c8739104bb8c0c614fb",
+        "cursors": "86865224b4252742491f57be4b8d9d09a01e238acdf25e828ffd18e125af4c7d",
+        "calls": "f447b7953b2218f13b6396f25340e28c1a9f93b986d529513943f38d6ed582bb",
+        "slices": "29255fac011d666b76937f89a7a6a9f8159a7c826706feb57608804ecf6859f2",
+        "frames": "9f38d5ee9b43e38fecfa05bc18ce496c6a1b9ab8e70c3cef043038643ef1d0a8"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "f447b7953b2218f13b6396f25340e28c1a9f93b986d529513943f38d6ed582bb",
+        "slices": "29255fac011d666b76937f89a7a6a9f8159a7c826706feb57608804ecf6859f2"
+      },
+      "js": {
+        "calls": "f447b7953b2218f13b6396f25340e28c1a9f93b986d529513943f38d6ed582bb",
+        "slices": "29255fac011d666b76937f89a7a6a9f8159a7c826706feb57608804ecf6859f2"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 2,
+    "name": "human-highmax-corrected",
+    "boundaries": {
+      "expected": 247,
+      "actual": 247
+    },
+    "frozenScreens": 247,
+    "fullStyleScreens": 247,
+    "matchingStyleCells": 474240,
+    "totalCells": 474240,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 247,
+      "actual": 247,
+      "matched": 247,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 3142,
+      "rawActual": 3142,
+      "discardedEntries": 0,
+      "expected": 3142,
+      "actual": 3142,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 247,
+      "actual": 247,
+      "matched": 247,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 247,
+      "actualSlices": 247,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "aa3f8def0b8c332933c5e14a8d7bf5dd5be2928fa24f69c404ce51517567ace7",
+        "cursors": "14874f32120d997e5a077b69c63646ee23e3e159d90425838cc83d57151ee7fa",
+        "calls": "ef6d005b65bbd9a6cf421251282e3782526a752193f99def432dadb38f4cd2dc",
+        "slices": "f81aaca24d176f446a60e8ee8afa0d011234a1de0b0b9ec9270411efc587d292",
+        "frames": "939b181b0a77bc0da44a5ddda50b617f4695d41b72995a644ac63bbbc37030a4"
+      },
+      "js": {
+        "screens": "9006166f6a233d2b1575120889cdc39170fee01ae1500f92b0fde872fdb4b1f8",
+        "cursors": "14874f32120d997e5a077b69c63646ee23e3e159d90425838cc83d57151ee7fa",
+        "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+        "slices": "4e1d9ce7a639397b5bc5efb7c29329d0b46b6792f48361ec98cdf31d6fbf9a29",
+        "frames": "939b181b0a77bc0da44a5ddda50b617f4695d41b72995a644ac63bbbc37030a4"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+        "slices": "4e1d9ce7a639397b5bc5efb7c29329d0b46b6792f48361ec98cdf31d6fbf9a29"
+      },
+      "js": {
+        "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+        "slices": "4e1d9ce7a639397b5bc5efb7c29329d0b46b6792f48361ec98cdf31d6fbf9a29"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 3,
+    "name": "human-level-one-corrected",
+    "boundaries": {
+      "expected": 299,
+      "actual": 299
+    },
+    "frozenScreens": 299,
+    "fullStyleScreens": 299,
+    "matchingStyleCells": 574080,
+    "totalCells": 574080,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 299,
+      "actual": 299,
+      "matched": 299,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 3142,
+      "rawActual": 3142,
+      "discardedEntries": 0,
+      "expected": 3142,
+      "actual": 3142,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 299,
+      "actual": 299,
+      "matched": 299,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 299,
+      "actualSlices": 299,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "f282d698bcba35f8b53dbd0b2c0abdfd2d7acac3f5186cc121f27bbfe0eb9b6f",
+        "cursors": "778c2981eaf5413f37c62a391fbddbc8a178ade19c0026b8d205d5b9ed93f138",
+        "calls": "ef6d005b65bbd9a6cf421251282e3782526a752193f99def432dadb38f4cd2dc",
+        "slices": "bb8c486af77218dd0bb452bcc184a49b587784422c889e329924c3ad569ad7b3",
+        "frames": "8a907057003e7a82471a982589e8bf9409e530e8f284275867fbe8ee3ebe011a"
+      },
+      "js": {
+        "screens": "fdf1cb3096ffb4aa957decc9af0be2b67445809b5210366e2972373eb87820c4",
+        "cursors": "778c2981eaf5413f37c62a391fbddbc8a178ade19c0026b8d205d5b9ed93f138",
+        "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+        "slices": "8090e02a1b5e7ed4b0866f94a3d4068ebff86118f43946e1c15603cc21af8bef",
+        "frames": "8a907057003e7a82471a982589e8bf9409e530e8f284275867fbe8ee3ebe011a"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+        "slices": "8090e02a1b5e7ed4b0866f94a3d4068ebff86118f43946e1c15603cc21af8bef"
+      },
+      "js": {
+        "calls": "7db48ab5f226309c064bd48119281ca475736c30d0c274c0043ade4bfe53f49d",
+        "slices": "8090e02a1b5e7ed4b0866f94a3d4068ebff86118f43946e1c15603cc21af8bef"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 4,
+    "name": "healthy-minotaur-trigger",
+    "boundaries": {
+      "expected": 144,
+      "actual": 144
+    },
+    "frozenScreens": 144,
+    "fullStyleScreens": 144,
+    "matchingStyleCells": 276480,
+    "totalCells": 276480,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 144,
+      "actual": 144,
+      "matched": 144,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 2815,
+      "rawActual": 2815,
+      "discardedEntries": 0,
+      "expected": 2815,
+      "actual": 2815,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 144,
+      "actual": 144,
+      "matched": 144,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 144,
+      "actualSlices": 144,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "3f9f40448c9ead70b7e40d668d813c2109ae4541c62d501ed0ac4a6abe279901",
+        "cursors": "4d18745245f3796287f428c67e5bff6269026d8b2a3134cd6b602c8c037bf6f4",
+        "calls": "5e0062e1b19c1cdc003208681582136cb6f985062fef4a57d65e84609094b7be",
+        "slices": "7a7dedbf23e9834a112191b4a453a26ae3ab946a545127b8b3c0d14477ad8302",
+        "frames": "c4b37863c7b402e33923a25d89716ec888f86f17c8d3068f4f0096fd510cdb03"
+      },
+      "js": {
+        "screens": "d596863bdb2a48724367a640af6213896dad1a155ada0357e739892c36d821b7",
+        "cursors": "4d18745245f3796287f428c67e5bff6269026d8b2a3134cd6b602c8c037bf6f4",
+        "calls": "51fac02dee3a3d66f0bd628fae205f3889146df908445197df598c2b87f5d2e8",
+        "slices": "4e643d20f5fc03998f0d1849259e82d937848c87bcbe578dca8a95b44ba805ee",
+        "frames": "c4b37863c7b402e33923a25d89716ec888f86f17c8d3068f4f0096fd510cdb03"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "51fac02dee3a3d66f0bd628fae205f3889146df908445197df598c2b87f5d2e8",
+        "slices": "4e643d20f5fc03998f0d1849259e82d937848c87bcbe578dca8a95b44ba805ee"
+      },
+      "js": {
+        "calls": "51fac02dee3a3d66f0bd628fae205f3889146df908445197df598c2b87f5d2e8",
+        "slices": "4e643d20f5fc03998f0d1849259e82d937848c87bcbe578dca8a95b44ba805ee"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  }
+]

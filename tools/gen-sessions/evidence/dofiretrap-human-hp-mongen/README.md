@@ -1,0 +1,13 @@
+# Human fire maximum-HP floor regression
+
+The C owner saves the old human maximum, restores the smaller of that maximum and minuhpmax(1), calls losexp(NULL) without Drain_resistance, then clamps current HP and marks botl. Five locked ordinary inputs cover the nonresistant crossing, real drain-resistance shield, high maximum, level1 and minotaur. Original source54 has1185/1193 checks; candidate368 has1193/1193. Native baseline is4/5 and candidate5/5,18,170 boundaries/20,237 calls/zero frames. The parent's later combined result is separate evidence, not a promotion replay.
+
+The public gate uses fresh passive observation, plain runs and deferred EOF. All1193 assertion bodies are preserved. No full output streams are written. The optional report contains compact state/output hashes and counts. Every complete serialized ordinary row must match its sealed candidate digest; the four negative rows and20 hashes remain exact, including the original15-hash control proof. Two original in-memory versus JSON diagnostics remain visible separately, with complete serialized-row equality as the distinct proof.
+
+Source44 and45 failed producer/reach attempts, source54's original eight failures, the parent preparation KeyError and the candidate's initial runtime-pin setup failure remain preserved in their immutable packets. Selected original seals, reviews, summaries and receipts are included here. This is compact provenance, not a claim that every historical packet member is installed publicly. Historical C build and cache paths inside receipts are provenance only and are never accessed by the gate.
+
+The canonical raw bytes remain a4288ae68cdb12f9fda42f3bf92be1614124cc6b4d6fe84e3ab2deb2bc3a20dd. The maintained recipe adds four root registry metadata fields only; recipe-derivation.json proves exact reconstruction of the recorded primary016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda. All root metadata from that recorded primary, all five fields/presence, every key, integrity and the five original window predicates are checked before game imports. The added five primary branch assertions are supplementary and must also pass. No auxiliary requirements file belongs under recipes/.
+
+Only five branch-requirements rows are supplied, all src/trap.c/dofiretrap. Coverage IDs mode.debug and traps.projectile-physical already exist. No whole registry file is supplied.
+
+Already-below-floor ordinary entry, isolated botl visibility, alternate defenses and whole dofiretrap parity remain unproved. Runtime/helper changes are outside this promotion. Current installed modules are used through relative imports; no historical runtime pin or environment selector determines execution.

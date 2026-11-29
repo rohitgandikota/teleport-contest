@@ -1,0 +1,18 @@
+{
+  "status": "sealed",
+  "kind": "recording-metadata-only",
+  "members": 7,
+  "manifestSHA256": "6a08c362b6c177264e7014f861592d44a9c806b3b5be77eba8d2c7dea4a6c11b",
+  "sourcePacketSealSHA256": "596100885b74ac727295dbd4eb0b3f4ad0cd6a39dfa32ebf3489cfb048a42cb5",
+  "primaryRecipeSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "onlyChangedRootFields": [
+    "source",
+    "name"
+  ],
+  "exactInputTuples": 5,
+  "exactKeys": 18165,
+  "exactBoundaries": 18170,
+  "newGameplay": false,
+  "newC": false,
+  "candidate": false
+}

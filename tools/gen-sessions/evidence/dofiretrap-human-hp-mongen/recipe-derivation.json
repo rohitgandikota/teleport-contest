@@ -1,0 +1,16 @@
+{
+  "recordedPrimarySHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "canonicalRecipeSHA256": "de0dc782ece7accddb0d323a5a177fe230d0308d6f6192222f9eb9815669b3bf",
+  "onlyAddedRootFields": [
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "recordedRootReconstructionBytesExact": true,
+  "inputsAndSegmentMetadataUnchanged": true,
+  "rawUnchangedSHA256": "a4288ae68cdb12f9fda42f3bf92be1614124cc6b4d6fe84e3ab2deb2bc3a20dd",
+  "nativeWindowPredicatesUnchangedSHA256": "17e2a5232ee2e3e8536da70398aafb1a4c84c184f672e09445d43a8030145331",
+  "reason": "Register five branch rows and reuse existing coverage IDs; canonical includes are supplementary to all five exact pre-C window predicates.",
+  "originalPreCAssertionsNotRewritten": true
+}

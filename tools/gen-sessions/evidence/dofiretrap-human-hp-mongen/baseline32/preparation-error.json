@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-11-27T04:10:37.779360+00:00",
+  "phase": "native-predicate preparation, before file creation or C",
+  "error": "KeyError: 'cycles' for the minotaur control, which has a single fire field rather than a cycles array.",
+  "newCExecuted": false,
+  "gameplayRerun": false,
+  "correction": "Use the existing fire field for this control; all inputs and original source predicates remain unchanged."
+}

@@ -1,0 +1,24 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: runtime.json
++ actual - expected
+
++ 'dfb399f8e0127a8ef30afb0be93c72163044ef575baf4a31e5edd8299eb6ade0'
+- '2b74bb698d3975fbae845838ab47bd9bf18154a5c1c088a73fbb31b04298b2a2'
+
+    at verifyPins (file:///Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-mongen-candidate/probe.mjs:17:16)
+    at file:///Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-mongen-candidate/probe.mjs:19:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:646:26)
+    at async file:///Users/rohit/research/code/contest/.cache/restart-20261122/dofiretrap-human-hp-mongen-candidate/batch.mjs:6:1 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'dfb399f8e0127a8ef30afb0be93c72163044ef575baf4a31e5edd8299eb6ade0',
+  expected: '2b74bb698d3975fbae845838ab47bd9bf18154a5c1c088a73fbb31b04298b2a2',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.3.0

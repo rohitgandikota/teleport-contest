@@ -1,0 +1,38 @@
+{
+  "purpose": "Suggested recorder primary metadata, not a new native recording.",
+  "sourcePacketSealSHA256": "596100885b74ac727295dbd4eb0b3f4ad0cd6a39dfa32ebf3489cfb048a42cb5",
+  "originalRecipeSHA256": "1fbcbeffb47a149abba743f4d43850b10d84afd9a1087270ade690d9cf79cab8",
+  "derivedRecipeSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "originalInputLockSHA256": "1c6e0ac8d32fbe25fa1d187a04c0903610211e581a610c80a4d24d0648d962f4",
+  "changes": [
+    {
+      "path": "/source",
+      "before": "proposal",
+      "after": "c"
+    },
+    {
+      "path": "/name",
+      "before": "dofiretrap-human-hp-corrected",
+      "after": "dofiretrap-human-hp-mongen"
+    }
+  ],
+  "allOtherRootMetadataUnchanged": true,
+  "segmentsDeepEqual": true,
+  "fiveFieldsAndPresenceExact": true,
+  "segmentNamesUnchanged": true,
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "tuplesSHA256": "c52e5db09743bf6a55932e1f14fed084b4ac439dd0fe720b7551930b664df286",
+  "allKeysSHA256": "c42b81f619065c3364b74124160233bcd9a81cc5ab403efdbb9eccf8e2391da8",
+  "cases": 5,
+  "keys": 18165,
+  "boundaries": 18170,
+  "newCExecuted": false,
+  "newGameplay": false,
+  "runtimeCandidate": false
+}

@@ -1,0 +1,16 @@
+{
+  "createdAt": "2026-11-29T04:16:23.700043+00:00",
+  "originalFailureSHA256": "bc8e7b628f46f34907d64cdf1e04d0a321ea1b82e79b51341f3924d957fc780a",
+  "cases": [
+    "sessions/seed1500-rogue-explore-move.session.json",
+    "sessions/seed5006-tourist-stress-disaster.session.json"
+  ],
+  "timeoutSeconds": 8,
+  "heapOverride": false,
+  "comparativeRuns": 4,
+  "retries": 0,
+  "runtimeMaps": {
+    "published": "1138304979af5eee8138f6ac2a43d7ad2d6b6bae2420f4081c9199077f64673a",
+    "candidate": "909295dd4a05ef421b83a14f030767b409892d240dd41720f2046b64fbfa3e87"
+  }
+}

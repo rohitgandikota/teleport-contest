@@ -1,0 +1,38 @@
+{
+  "files": {
+    "HANDOFF.md": "a3c05eeb3e94eb281df051cc1042bf778c10c2c4cec22f0553ae334a35d1d944",
+    "PLAN.md": "ff283cf83eba7b5f236dc53f61bc6d3ca1ca248447cb76cca8ab22e68584db5a",
+    "STATUS.md": "16f53991063f1fb41ace78952944fd0f3c7a88e035d71dbb0ac74b1fd9b62e86",
+    "baseline.mjs": "4a58021b7204f53cb90df016554b3ee8d25f7fa7fbaf5e32d47637f7abbb01e8",
+    "batch-lock.json": "7a731900a2d2109fda65f89965264ba82ceb653f01800e31b30efc94093cb9d9",
+    "frozen/screen-decode.mjs": "cb4a0fbfed3dda28c14736e6ae9c8b9eb8c87d75916c50d6df80f40eb0368cbe",
+    "minimal.session.json": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+    "native-predicates.json": "17e2a5232ee2e3e8536da70398aafb1a4c84c184f672e09445d43a8030145331",
+    "native.session.json": "a4288ae68cdb12f9fda42f3bf92be1614124cc6b4d6fe84e3ab2deb2bc3a20dd",
+    "package.json": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+    "parent-input-lock.json": "f96dada0af5bc2f82a877b30ee9146af176cf4d2adc95cb91bdaeeed4f044eb1",
+    "parent-recording.json": "b7033d903407954e882f1b65a885ad004a1ad98cc7a86dc0700d2b20acec45d6",
+    "preflight.mjs": "73a40d31ff055015fc812b7d2ef29ab215174e75a9e8e1517f35e463d4cf0816",
+    "preparation-error.json": "346e512144266dff9c72e07b2b23f6f80042ce89b117cb646b0e6161b328f96f",
+    "recipe.json": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+    "reports/baseline-facts.json": "fee8774e87d65a6768f2215eae5df87d9b26523724e7b1ab5e89c121e03d170b",
+    "reports/baseline-native.json": "25b0bb4400dde615b95dbc56c6bacac4fd040eddb56d2f9f33037a79a7369d71",
+    "reports/baseline.log": "e0f99424a490e6dc3ad905e68633aa058a55e00fcfdff97fab9b74c996c01490",
+    "reports/batch-receipt.json": "f451c709ce054089f61cb758ce042a91980477b3f534e084897f823eb199894e",
+    "reports/batch-start.json": "6577187b1174bcad9a662f2fed3117120e41904adb7ceffca1cdb1667195b53a",
+    "reports/final-verification.json": "708510da7f25df3ce1d6edc89bed10d8e7e2f5bced6882cedd3c41645fdca416",
+    "reports/preflight.json": "23ca186daaf41acf8fa318725d2fa219e843f9ff3cd5b30c3ff4c0663644c659",
+    "reports/seal-verification.json": "dc9e16be28d8e9ad9e776071faf339571aacbfa4ba68124163c6ea166fc946fc",
+    "run-once.py": "4a21e1c6bfa99fee470a71e833135282a507fd3022236a73f84013881b62b7b3",
+    "runtime.json": "2b74bb698d3975fbae845838ab47bd9bf18154a5c1c088a73fbb31b04298b2a2",
+    "tools/gen-sessions/assertions.mjs": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc",
+    "tools/gen-sessions/screen-decode.mjs": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0",
+    "tools/tty-text-window-native-gate.mjs": "a466e4b8a0f1f00291fdcd3ec25d52ba4ebd45b98ba4100559405a5cba3d9e3c",
+    "verify.py": "d6ab42fec7b62247f710f7a321253a12fafc89c05dd2604ae8e63320af77b18f"
+  },
+  "directoryLinks": {
+    "js": "../dofiretrap-slime-parent-composed/js",
+    "evidence/source": "../../dofiretrap-human-hp-mongen-source-audit",
+    "evidence/metadata": "../../dofiretrap-human-hp-mongen-recording-metadata"
+  }
+}

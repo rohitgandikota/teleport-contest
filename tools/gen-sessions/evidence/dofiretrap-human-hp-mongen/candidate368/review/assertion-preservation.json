@@ -1,0 +1,96 @@
+{
+  "assertions": [
+    {
+      "index": 0,
+      "checks": 583,
+      "originalPassed": 575,
+      "candidatePassed": 583,
+      "namesKindsAndOrderExact": true
+    },
+    {
+      "index": 1,
+      "checks": 583,
+      "originalPassed": 583,
+      "candidatePassed": 583,
+      "namesKindsAndOrderExact": true
+    },
+    {
+      "index": 2,
+      "checks": 11,
+      "originalPassed": 11,
+      "candidatePassed": 11,
+      "namesKindsAndOrderExact": true
+    },
+    {
+      "index": 3,
+      "checks": 11,
+      "originalPassed": 11,
+      "candidatePassed": 11,
+      "namesKindsAndOrderExact": true
+    },
+    {
+      "index": 4,
+      "checks": 5,
+      "originalPassed": 5,
+      "candidatePassed": 5,
+      "namesKindsAndOrderExact": true
+    }
+  ],
+  "sourceProbeSHA256": "7563da75381e7a8612fd07e943a128b2404f6ecc8b22cce90c27d83eb5ad69f7",
+  "originalFailuresPreserved": [
+    {
+      "index": 0,
+      "failures": [
+        {
+          "kind": "source",
+          "name": "cycle82: C conditional experience loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        },
+        {
+          "kind": "source",
+          "name": "cycle82: C maximum restoration and loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        },
+        {
+          "kind": "source",
+          "name": "cycle86: C conditional experience loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        },
+        {
+          "kind": "source",
+          "name": "cycle86: C maximum restoration and loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        },
+        {
+          "kind": "source",
+          "name": "cycle90: C conditional experience loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        },
+        {
+          "kind": "source",
+          "name": "cycle90: C maximum restoration and loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        },
+        {
+          "kind": "source",
+          "name": "cycle94: C conditional experience loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        },
+        {
+          "kind": "source",
+          "name": "cycle94: C maximum restoration and loss",
+          "pass": false,
+          "error": "Expected values to be strictly equal:\n\n30 !== 29\n"
+        }
+      ]
+    }
+  ],
+  "wrapperReverseBytesProof": "wrapper-verification.json"
+}

@@ -1,5 +1,82 @@
 # STATUS — live handoff board
 
+## 2026-11-29: human HP checkpoint ready to publish
+
+Promotion245 is verified and installed: 67 payloads including the unchanged
+C raw, five branch rows appended (4,830 total), coverage 111 unchanged.
+The fresh installed gate passes all 1,193 assertions in 4.039s. All five row
+digests, four complete negatives, 20 negative hashes and ten neutrality checks
+match the isolated candidate. The whole-report byte comparison initially fails
+only because `currentTrapSHA256` correctly identifies different tested files:
+isolated candidate 1eef9c0c versus composed/main dd3e1318. Every other field is
+exactly equal. The comparison proof records both hashes and the initial failed
+equality assertion without editing reports or rerunning gameplay. Earlier
+parent composition already proved byte equality of all five original complete
+case files and the native report.
+
+Full960, ten retained gates and source audit pass. Preserve the two initial
+strict timeouts, the four subsequent bounded comparative workers and their
+unconfirmed cause in the public parent proof. Stage only the explicit HP
+checkpoint paths, verify all 1,251 tested Git blobs, commit and immediately
+push. Promotion seal:
+36e632355d4209d840a904a0de70f0af47fe6f722e4022d4cda6bdb75765b77d.
+
+Wizard premise review is sealed at
+320c1b96947f45f3e1519879e7fe12a28aba1bbb63bb50bb81bf3c742f8949c7.
+The shield failure is real and its actual cause is unproved; no correction is
+allowed. Prayer completed but Escape suppressed its ordinary finish message.
+Neither is a countdown guard. Parent approved metadata-only preparation of
+the same three original inputs for one later C recording, preserving every
+old failure and making no prediction of intervention arm or C survival.
+Euclid owns that preparation. Leibniz audits burden/exhaustion source; Sartre
+now audits the separate Rogue-level pick_nasty retry condition, source-only.
+
+## 2026-11-29: Master Key pushed; human HP full960 verified
+
+Master Key is pushed as `e036e6c0350a61c5ee04d01756c0f50356e9f2e9`.
+Remote main matches. All 1,250 tested Git blobs match the published tree;
+publication receipt SHA:
+1879e44f6b700cf6b4ccfd2fc8028637e73e4ce05920683b1465631b577306d5.
+
+Main now contains only the unpublished human HP-floor runtime change in
+`js/trap.js`, exactly matching combined runtime c88fe4b. Its original C raw is
+installed. Full960 completed successfully on November 27 at 14:47 UTC: all
+960 recordings, 975,331 screens/cursors, 20,927,409 random calls and 33,380
+frames. All 1,251 files stayed fixed, two workers, default 45s and no retries.
+Verification SHA: 345156603fbebfcdeb824323d088db22d9122256269ddc47502e1e6ebf67411a.
+All-files SHA: fc91523053b8601ec53a2c01dbfd38206b718822ff437cbe78319ef8d0fa18b2.
+The first later SSH poll failed with exit 255; read-only reconnection retrieved
+the completed result. No regression run was restarted.
+
+All ten retained fire gates pass and source audit is empty. The first local
+45-target strict run had two eight-second timeouts: seed1500 and seed5006.
+The new HP recording did not time out. Preserve that failed log and receipt.
+A separately fixed baseline/candidate comparison ran those two workers once
+each under the same eight-second limit, with no heap or timeout override:
+published 0.631s/0.732s, candidate 0.467s/0.739s, all metrics exact. Results SHA:
+68b215e5a7588838b57cf5bad1fbe6bc36692c28571c24b96d9d32cd2e1cc9e0.
+The original timeout cause remains unconfirmed. Do not rewrite the first run
+as passing or claim that the long HP fixture caused it. No runtime change was
+needed. The original 43 successful workers plus both targeted candidate checks
+cover all 45 under the original limit across those invocations.
+
+Sartre is finishing `dofiretrap-human-hp-mongen-promotion`: one ordinary gate,
+five branch rows, original 1,193 assertions and failure history preserved.
+Parent must verify/install it, run its fresh installed gate, compare all
+reports, append rows from 4,825 to 4,830, commit and push immediately. Preserve
+the timeout diagnostics in the public parent proof. Do not rerun full960.
+
+Euclid is completing read-only Wizard-premise review. Leibniz is auditing
+missing burden/exhaustion turn-loop logic on fixed c88fe4b, source-only. Both
+own separate packets and have no main/runtime/C authorization yet. Transport
+disconnects were resumed with instructions to inspect receipts before work.
+
+Official snapshot fetched at 04:17 UTC November 29 remains rank 7 agentic,
+rank 11 overall and 655 unmatched. Our lastScored is 01:10:39 UTC November 29;
+public 44/44, held-out 44/56, held-out screen parity 95.0099%. No scored commit
+SHA is supplied. Snapshot SHA:
+2eba0438f73cac91eab7381478888943b8e3f832fc950c7a8431a0ca782f3e95.
+
 ## 2026-11-27: Master Key ready to publish; combined HP fix passes
 
 Master Key promotion104 is installed: 74 payloads, three exact C recordings

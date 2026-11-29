@@ -1,0 +1,27 @@
+{
+  "beforeAnyCandidateGameplay": true,
+  "createdUTC": "2026-11-27T04:21:48.707490+00:00",
+  "initialFiles": {
+    "review/initial-setup/input-lock.json": "0c00341ddfb67a703f25a96851c19f7bf720a21b3d9c72672860a5db8265f51d",
+    "review/initial-setup/probe.mjs": "64a6823b91fc046fdfc6758fe16b1184143a37e3634d0af6425c24fed5ea113f",
+    "review/initial-setup/probe-adaptation.json": "d04abbaf64a8436f86f1f16cdf4c356b10c80c9af4505f655d59f6d4877725dc",
+    "review/initial-setup/batch-start.json": "a3aa7ad9b3e799cca022b788f5649bda5e4d0e8a8db0955faf5c56d7f772fd69",
+    "review/initial-setup/batch-receipt.json": "1139630995cff25c0144f21b42e7f7ccab71488220269b2eb89b6d7964b67918",
+    "review/initial-setup/native-preflight.json": "2307229bc59d3ce889f598d9012b1186ef025ee5a4b23a9d1e38204279802973",
+    "review/initial-setup/ADAPTATION.md": "4e2fcbe5683e51e89450d1504f5fb7e62e9b01de17d08e1ff79daa76cc57bed1",
+    "review/initial-setup/seal-verification.json": "fe715916ecf939cdab03007f14b2fcbb1679a27489bcaac878918e6073118f55",
+    "review/initial-setup/wrapper-verification.json": "2b83e52220ab5645231285f6f999b71f0d5f37c8a3a4edce4b573611c46a2a49",
+    "review/initial-setup/batch.log": "81d1d5c2822a714c6fc5335a7897d78de961cccd37f2b25607d4edb80280c310",
+    "review/initial-setup/probe-adaptation.diff": "145bd65b7bc9c922047f270dcae95babaa94366e6d480e226f8a595e657e2afd"
+  },
+  "originalInputLockSHA256": "0c00341ddfb67a703f25a96851c19f7bf720a21b3d9c72672860a5db8265f51d",
+  "correctedInputLockSHA256": "e7a35efe1d195018e6f4225e589d9d2d32a50cba2f292eb750dd6bca06816425",
+  "runtimeUnchangedSHA256": "dfb399f8e0127a8ef30afb0be93c72163044ef575baf4a31e5edd8299eb6ade0",
+  "patchUnchangedSHA256": "bc0cd0473fb0413cd2a904e4d24046f9a145e9c88b85980e8d2db96bc2e8da91",
+  "before": "{...read('source-pins.json').files,...runtime}",
+  "after": "{...read('source-pins.json').files,...lock.files,...runtime}",
+  "reason": "Historical runtime.json digest was applied to candidate metadata.",
+  "assertionBodiesUnchanged": true,
+  "gameImportsReached": false,
+  "candidateGameplayRunsBeforeCorrection": 0
+}

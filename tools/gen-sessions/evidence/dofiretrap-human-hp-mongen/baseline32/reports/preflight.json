@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "beforeGameplayImports": true,
+  "sourceSealMembers": 54,
+  "metadataSealMembers": 7,
+  "runtimePins": 280,
+  "rawSHA256": "a4288ae68cdb12f9fda42f3bf92be1614124cc6b4d6fe84e3ab2deb2bc3a20dd",
+  "recipeSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "predicatesSHA256": "17e2a5232ee2e3e8536da70398aafb1a4c84c184f672e09445d43a8030145331",
+  "source": "c",
+  "version": 5,
+  "cases": 5,
+  "keys": 18165,
+  "boundaries": 18170,
+  "calls": 20237,
+  "frames": 0,
+  "rootMetadataExact": true,
+  "fiveFieldsAndPresenceExact": true,
+  "allKeysExact": true,
+  "integrityErrors": [],
+  "lockedPredicates": 5,
+  "newC": false
+}

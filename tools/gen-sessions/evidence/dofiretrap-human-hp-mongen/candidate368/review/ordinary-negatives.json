@@ -1,0 +1,26 @@
+[
+  {
+    "index": 1,
+    "sha256": "2f0ad0eca76059022627020f4ce26bcaa9a4414b58de8ae2b7cded7ded3f6c90",
+    "originalSHA256": "2f0ad0eca76059022627020f4ce26bcaa9a4414b58de8ae2b7cded7ded3f6c90",
+    "completeBytesExact": true
+  },
+  {
+    "index": 2,
+    "sha256": "df989a4f95ca8b3836ac75926216f1e64b79568972f28a05644110480e28142d",
+    "originalSHA256": "df989a4f95ca8b3836ac75926216f1e64b79568972f28a05644110480e28142d",
+    "completeBytesExact": true
+  },
+  {
+    "index": 3,
+    "sha256": "07303326dde7e43ccc9498dd6bd47c62aa7ed0c6f847e7bc2883d275a9dfbc70",
+    "originalSHA256": "07303326dde7e43ccc9498dd6bd47c62aa7ed0c6f847e7bc2883d275a9dfbc70",
+    "completeBytesExact": true
+  },
+  {
+    "index": 4,
+    "sha256": "f530467c17bb5fcaf3b61875a1eee3be497ec2b154c9599d1c6a17dd07d63d01",
+    "originalSHA256": "f530467c17bb5fcaf3b61875a1eee3be497ec2b154c9599d1c6a17dd07d63d01",
+    "completeBytesExact": true
+  }
+]

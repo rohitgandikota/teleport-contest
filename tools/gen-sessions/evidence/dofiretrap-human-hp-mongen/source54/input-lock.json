@@ -1,0 +1,194 @@
+{
+  "beforeGameplay": true,
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "tuples": [
+    [
+      {
+        "field": "name",
+        "present": true,
+        "value": "human-floor-corrected"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "value": 9770
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "value": "20000112093000"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist,!safe_wait,!debug_mongen\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:plain\n"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "value": " #levelchange\r30\r                             l    \u001b\u001b\u0017blessed scroll of genocide\r    \u001b\u001bra  *\r    \u001b\u001bmO:debug_mongen\r\r    \u001b\u001b\u0017uncursed fireproof +0 small shield\r        \u001b\u001bWb        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqc        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqd        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqe        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqf        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqg        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqh        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqi        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqj        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqk        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bql        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqm        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqn        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqo        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqp        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqq        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqr        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqs        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqt        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqu        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqv        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqw        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqx        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqy        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqz        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqA        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqB        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqC        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqD        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqE        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqF        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqG        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqH        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqI        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqJ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqK        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqL        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqM        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqN        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqO        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqP        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqQ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqR        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqS        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqT        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqU        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqV        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqW        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqX        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqY        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqZ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqa        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqc        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqd        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqe        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqf        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqg        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqh        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqi        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqj        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqk        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bql        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqm        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqn        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqo        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqp        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqq        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqr        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqs        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqt        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqu        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqv        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqw        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqx        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqy        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqz        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqA        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqB        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqC        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqD        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqE        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqF        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqG        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqH        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqI        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqJ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqK        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqL        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqM        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqN        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqO        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqP        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqQ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqR        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqS        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqT        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqU        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "value": "drain-shield-floor-corrected"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "value": 9770
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "value": "20000112093000"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist,!safe_wait,!debug_mongen\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:plain\n"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "value": " #levelchange\r30\r                             l    \u001b\u001b\u0017blessed scroll of genocide\r    \u001b\u001bra  *\r    \u001b\u001bmO:debug_mongen\r\r    \u001b\u001b\u0017uncursed fireproof +0 shield of drain resistance\r        \u001b\u001bWb        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqc        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqd        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqe        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqf        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqg        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqh        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqi        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqj        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqk        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bql        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqm        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqn        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqo        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqp        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqq        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqr        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqs        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqt        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqu        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqv        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqw        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqx        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqy        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqz        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqA        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqB        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqC        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqD        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqE        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqF        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqG        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqH        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqI        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqJ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqK        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqL        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqM        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqN        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqO        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqP        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqQ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqR        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqS        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqT        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqU        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqV        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqW        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqX        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqY        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqZ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqa        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqc        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqd        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqe        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqf        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqg        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqh        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqi        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqj        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqk        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bql        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqm        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqn        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqo        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqp        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqq        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqr        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqs        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqt        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqu        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqv        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqw        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqx        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqy        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqz        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqA        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqB        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqC        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqD        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqE        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqF        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqG        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqH        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqI        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqJ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqK        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqL        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqM        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqN        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqO        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqP        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqQ        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017uncursed potion of full healing\r        \u001b\u001bqR        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqS        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqT        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqU        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "value": "human-highmax-corrected"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "value": 9770
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "value": "20000112093000"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist,!safe_wait,!debug_mongen\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:plain\n"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "value": " #levelchange\r30\r                             l    \u001b\u001b\u0017blessed scroll of genocide\r    \u001b\u001bra  *\r    \u001b\u001b\u0017uncursed fireproof +0 small shield\r        \u001b\u001bWb        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqc        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "value": "human-level-one-corrected"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "value": 9770
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "value": "20000112093000"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist,!safe_wait,!debug_mongen\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:plain\n"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "value": " #levelchange\r30\r                             l    \u001b\u001b\u0017blessed scroll of genocide\r    \u001b\u001bra  *\r    \u001b\u001b#levelchange\r1\r                                   \u001b\u001b\u0017uncursed fireproof +0 small shield\r        \u001b\u001bWb        \u001b\u001b\u0017cursed potion of full healing\r        \u001b\u001bqc        \u001b\u001b\u0017fire trap\r        \u001b\u001b#sit\r        \u001b\u001b"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "value": "healthy-minotaur-trigger"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "value": 99812
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "value": "20000110090000"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "value": "OPTIONS=name:Desired,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,!debug_mongen,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "value": " \u0017blessed scroll of genocide\r    \u001b\u001bra  *\r    \u001b\u001bh #polyself\rminotaur\r   \u001b\u001b\u0017uncursed gauntlets of fumbling\r   \u001b\u001bWb   \u001b\u001b\u0017fire trap\r   \u001b\u001b#sit\r   \u001b\u001b"
+      }
+    ]
+  ],
+  "tuplesSHA256": "c52e5db09743bf6a55932e1f14fed084b4ac439dd0fe720b7551930b664df286",
+  "allKeysSHA256": "c42b81f619065c3364b74124160233bcd9a81cc5ab403efdbb9eccf8e2391da8",
+  "cases": 5,
+  "keys": 18165,
+  "boundaries": 18170,
+  "negativeIndices": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "unchangedControlIndices": [
+    2,
+    3,
+    4
+  ],
+  "retainedNegativeHashes": {
+    "screens": "d596863bdb2a48724367a640af6213896dad1a155ada0357e739892c36d821b7",
+    "cursors": "4d18745245f3796287f428c67e5bff6269026d8b2a3134cd6b602c8c037bf6f4",
+    "calls": "51fac02dee3a3d66f0bd628fae205f3889146df908445197df598c2b87f5d2e8",
+    "slices": "4e643d20f5fc03998f0d1849259e82d937848c87bcbe578dca8a95b44ba805ee",
+    "frames": "c4b37863c7b402e33923a25d89716ec888f86f17c8d3068f4f0096fd510cdb03"
+  },
+  "files": {
+    "recipe.json": "1fbcbeffb47a149abba743f4d43850b10d84afd9a1087270ade690d9cf79cab8",
+    "predictions.json": "17556ff80128323573fbb7360ede0e6caaf52d0ee225d16f12e7ad03f1fc98ad",
+    "producer-provenance.json": "649d3ade3aa8074f247f9bce4c5a5a066fd75e34bf1b33385de139d4bb17b819",
+    "probe.mjs": "7563da75381e7a8612fd07e943a128b2404f6ecc8b22cce90c27d83eb5ad69f7",
+    "run-once.py": "99a92d4d681aab963580944974b078f4211dbaf4d9d1dae1ac03728ed306c2bd",
+    "source-pins.json": "6a2c63243a7fd9ee3f46e0382af2364b8b7dc5b77731e8121cd80d5a9fbfb5a0",
+    "runtime.json": "2b74bb698d3975fbae845838ab47bd9bf18154a5c1c088a73fbb31b04298b2a2",
+    "PLAN.md": "8fe671916a5696513461c7b1cd468de32903aa81fe4a3995d93bda8e71a8bc03",
+    "ADAPTATION.md": "3a7d6bfaadde6b3988143fefabb4bfd22c93db75f98673cf7c91341854ee274a",
+    "package.json": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+    "retained-controls.json": "d4ed752fe6538e95f8cea9163ea99ea8455aa82e4cc053726bd61ed810c15480",
+    "verify-input.py": "baaba3267c1263d9700e5f6ec6cfff4d6bc2d0c11fcbded0dc750457061b5311",
+    "review/assertion-preservation.json": "fd4caf23bae359f9a26368ac0c9fe436e8ba30187c0b555220d4eb4ac8daea65",
+    "review/probe-additions.diff": "19deb16d95a7899cba740b0914b503175e8ff594793d2a6f82f3488468a86424",
+    "review/inherited-verification.json": "bde49fe848d5e8c5ca2b4b806015e9bd55107dc8334f422fa5630ed00ad95787",
+    "review/syntax.json": "b3da0c06abc9c72e9368d30b348583c31236ce0d4a1aa1e48e4a35082eb8541a",
+    "review/pre-batch-status.md": "9670246222c9c237012fbf4a33ff45a74422178e6d258759d4122ed5856a8ece"
+  },
+  "oneWorker": true,
+  "maxOldSpaceMB": 512,
+  "timeoutSeconds": 55,
+  "newCExecuted": false,
+  "noAdaptiveInput": true
+}

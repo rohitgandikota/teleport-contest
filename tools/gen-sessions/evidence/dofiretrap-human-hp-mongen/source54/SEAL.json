@@ -1,0 +1,20 @@
+{
+  "status": "sealed",
+  "kind": "ordinary-source-qualified-human-hp-crossings",
+  "members": 54,
+  "manifestSHA256": "32857eef1ef1e7227831c650cdf9632b0a45be051747fce46825ee1b94ae3ec4",
+  "inputLockSHA256": "1c6e0ac8d32fbe25fa1d187a04c0903610211e581a610c80a4d24d0648d962f4",
+  "checks": "1185/1193",
+  "completeProducers": 5,
+  "qualifiedHumanFires": 194,
+  "qualifiedCrossings": 8,
+  "sourceFailuresPreserved": 8,
+  "initialSupplementalComparisonFailuresPreserved": 2,
+  "unchangedCompleteSerializedControlRows": 3,
+  "unchangedControlHashes": 15,
+  "neutralityComparisons": 10,
+  "oneSourceBatch": true,
+  "newC": false,
+  "candidate": false,
+  "oldSeals44_45_16Unchanged": true
+}

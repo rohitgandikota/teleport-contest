@@ -1,0 +1,79 @@
+{
+  "originalRecipeSHA256": "1b6c9bfdf2fccf28fceceae3602c7d691964b661b398c45713f239fca4f8b63d",
+  "originalRawSHA256": "e0d2dbdf3849b12f733dee843ee7caf24b7a98fd8b020255ce887e3ccbe302af",
+  "originalSource": "c",
+  "originalVersion": 5,
+  "originalSegment": 6,
+  "originalFiveFields": [
+    {
+      "field": "name",
+      "present": true,
+      "value": "fire-ice-recursion"
+    },
+    {
+      "field": "seed",
+      "present": true,
+      "value": 9770
+    },
+    {
+      "field": "datetime",
+      "present": true,
+      "value": "20000112093000"
+    },
+    {
+      "field": "nethackrc",
+      "present": true,
+      "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist,!safe_wait,!debug_mongen\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:plain\n"
+    },
+    {
+      "field": "moves",
+      "present": true,
+      "value": " #levelchange\r30\r                             l    \u001b\u001b\u0017blessed scroll of genocide\r    \u001b\u001bra  *\r    \u001b\u001b\u0017uncursed amulet of magical breathing\r    \u001b\u001bPb    \u001b\u001b\u0017uncursed ring of fire resistance\r    \u001b\u001bPcl    \u001b\u001b\u0017uncursed wand of cold\r    \u001b\u001b\u0017pool\r    \u001b\u001bzd>    \u001b\u001b\u0017fire trap\r    \u001b\u001bhl    \u001b\u001bi    \u001b\u001b"
+    }
+  ],
+  "originalAllKeysSHA256": "e155a47dbad71c5c2040e6c95c87dac457005d5cae7a6b5a3125c6358ee29d69",
+  "preservedPrefix": " #levelchange\r30\r                             l    \u001b\u001b\u0017blessed scroll of genocide\r    \u001b\u001bra  *\r    \u001b\u001b",
+  "prefixLength": 99,
+  "prefixSHA256": "76bb4fd03812522842149d31d0c9efad2a795c82baaa6994a3c27e4904696224",
+  "preservedFields": [
+    "seed",
+    "datetime",
+    "nethackrc"
+  ],
+  "changedFields": [
+    "name",
+    "moves"
+  ],
+  "unusedOriginalMetadata": [
+    "steps"
+  ],
+  "retainedMinotaurFieldsExact": true,
+  "inputsDerivedBeforeNewGameplay": true,
+  "correction": "No Fumbling; newly wished unseen trap per sit; real item-selection checkpoints.",
+  "fixedHumanCycles": [
+    96,
+    96,
+    1,
+    1
+  ],
+  "maxBoostCycles": [
+    80,
+    84,
+    88,
+    92
+  ],
+  "maxBoostReason": "C uncursed full healing adds4 on overflow, permitting another attempt after an exact-floor landing.",
+  "outcomeDependentInput": false,
+  "newNativeEvidence": false,
+  "mongenMenuInsertion": {
+    "proposalSHA256": "b896d53e6503435f2f13778657f381db32893cbd991fd15e663e2573047ce855",
+    "afterKeys": 99,
+    "indices": [
+      0,
+      1
+    ],
+    "literal": "mO:debug_mongen\r\r    \u001b\u001b",
+    "RCChanged": false,
+    "newCombinedNativeEvidence": false
+  }
+}

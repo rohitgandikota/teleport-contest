@@ -1,0 +1,10 @@
+{
+  "sourceRecipeSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "sourceSealSHA256": "596100885b74ac727295dbd4eb0b3f4ad0cd6a39dfa32ebf3489cfb048a42cb5",
+  "primaryRecipeSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "minimalSHA256": "016225075151a41edca9363f6f879644fcd0c67b869bb0e21048702122ddfbda",
+  "segments": 5,
+  "keys": 18165,
+  "preserveAllRootMetadata": true,
+  "beforeC": true
+}

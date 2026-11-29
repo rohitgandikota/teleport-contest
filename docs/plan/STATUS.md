@@ -144,6 +144,27 @@ Source pins, paired timings and logs are in p2ref/map-projection-checks/
 result.json and timing-summary.json. Portable import without drawnGlyphs
 and the public pending-transfer representation remain explicit gaps.
 
+Outgoing levels now convert their fresh saved graph to native retained owners
+once, when stored. Later captures borrow that graph while still validating
+and capturing every map, entity and scheduler record. Legacy disk records keep
+their existing detached conversion. Five focused alias/time controls and seven
+paired retained suites pass, including 218 undo checks and the 85-check route.
+All 27 selected C cases retain their 2,907 exact boundaries. Current composition
+also passes the 157-boundary Monk pool trace and all six quest import cases.
+Across four alternating profiled runs, median capture with 24 levels falls
+from 164.2 to 128.4 ms; the fixed 400-key route, including departure costs,
+falls from 12.93–13.42 to 10.46–10.50 seconds. Median undo/redo stays near
+97 ms. This is a capture improvement, not full undo performance credit.
+Receipts: p2ref/outgoing-save-checks/RESULT.json and
+p2ref/outgoing-save-current/result.json. Raw profiles remain on NFS.
+
+The old local restart-20261122 cache was archived and removed after every file
+and link matched the NFS archive. The 309,862,400-byte archive is
+p2ref/archives/restart-20261122-local-20261130.tar.gz, SHA-256
+5e496ce4d6a7583eba632cd687d771bd24ab2e58ceb9989e19b24cb2cb9a02e1.
+Its adjacent .manifest.json.gz and .verified.json retain the index and receipt.
+The local cache folder now contains only ARCHIVE.json pointing to that copy.
+
 An independent raw C capture now explains all 17 styled-blank failures in the
 swimmer, death-score and barbarian Air cases. The raw output recompresses to
 the original recordings byte for byte. The published port matches all 2,150

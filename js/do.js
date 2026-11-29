@@ -4,6 +4,7 @@ import { extension_water_support_at } from './extension-queries.js';
 import { ACCESSIBLE } from './const.js';
 import { nh_callback_run } from './nhlua.js';
 import { savelev } from './save.js';
+import { retainSavedLevel } from './livesnap_retained.js';
 import { assign_graphics, PRIMARYSET, ROGUESET } from './symbols.js';
 import { check_gold_symbol } from './botl.js';
 import { allow_all } from './pickup.js';
@@ -1166,7 +1167,8 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
         (game.saved_levels ||= new Map());
         const record = savelev(ledger_no(game.u.uz), true);
         if (!cant_go_back)
-            game.saved_levels.set(`${game.u.uz.dnum}:${game.u.uz.dlevel}`, record);
+            game.saved_levels.set(`${game.u.uz.dnum}:${game.u.uz.dlevel}`,
+                retainSavedLevel(record, game.u.uz));
         (game.visited_ledgers ||= new Set())
             .add(`${game.u.uz.dnum}:${game.u.uz.dlevel}`);
         if (cant_go_back) {

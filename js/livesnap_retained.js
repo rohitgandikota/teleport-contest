@@ -45,6 +45,12 @@ function savedLevelOwners(record, address) {
     // Clone the other owners together to retain their entity/target aliases.
     const { locations, ...owners } = record;
     const level = Object.assign(Object.create(Object.getPrototypeOf(record)), clone(owners), { locations });
+    return retainSavedLevel(level, address);
+}
+
+// Consume a fresh savelev() copy at the outgoing-level store boundary.
+// Keep its complete graph, including terrain references into native actors.
+export function retainSavedLevel(level, address) {
     const last = nativeInteger(level._saved_omoves, 'level.lastActiveMove');
     if (level._saved_format) {
         level.flags.stasis_until += last;
@@ -54,7 +60,7 @@ function savedLevelOwners(record, address) {
     // Saving already rewound these text pointers. Do not strip or reset time.
     level.lev_engr = level._saved_engravings || level.lev_engr || [];
     const track = level._saved_track || {};
-    return { kind: 'native level', address, level, lastActiveMove: last, owners: {
+    return { kind: 'native level', address: { ...address }, level, lastActiveMove: last, owners: {
         stairs: level._saved_stairs, updest: level._saved_updest, dndest: level._saved_dndest,
         timer_base: level._saved_timers?.timers || [], light_sources: level._saved_lights || [],
         worms: level._saved_worms, regions: level._saved_regions || [],

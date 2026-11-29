@@ -589,6 +589,7 @@ export function init_dungeons() {
     };
 
     game.dungeons = [];
+    game.dungeon_keys = [];
     game.sp_levchn = [];
     game.branches = [];
     game.branch_id = 0;
@@ -601,6 +602,8 @@ export function init_dungeons() {
     let i = 0, cl = 0;
     for (const entry of dungeonData) {
         if (init_dungeon_dungeons(entry, pd, i)) {
+            // Keep ruleset identity independent of the mutable display name.
+            game.dungeon_keys.push(game.dungeons[i].dname);
             for (; cl < pd.n_levs; cl++) {
                 init_level(i, cl, pd);
             }

@@ -2,6 +2,16 @@
 
 ## Phase Two is now the ranking target
 
+Dungeon topology and level overview now project into actual native owners.
+Canonical dungeon keys remain separate from display names; branch chains,
+shared overview branch links, theme tables, anchors, annotations, visits and
+retention stay distinct. All eight groups pass under restricted Node 25,
+including both external records and full ordinary-base state. Five topology
+reinstalls preserve 41 following observations. Six selected regressions also
+pass, including all 453 C boundaries. Receipt:
+p2ref/js-checks/dungeon-current-result.json. Other knowledge, progress, overlays,
+context and retained-level paging still precede full installation.
+
 Dungeon theme scripts now retain their actual shuffled alignment table. The
 temple builder reads its own dungeon's table instead of the core script's
 table. Traditional saves omit that interpreter state. Three focused groups

@@ -12,6 +12,7 @@ node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
 node tools/phase2-properties-test.mjs
 node tools/phase2-themes-test.mjs
+node tools/phase2-dungeon-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
 node tools/phase2-adapter-test.mjs
@@ -30,6 +31,14 @@ base record, independent core/theme/level script tables in native temple
 generation, and omission of interpreter caches from traditional saves. All
 three groups and six regression suites pass under restricted Node 25, including
 all 453 C boundaries. Receipt: `p2ref/js-checks/themes-current-result.json`.
+
+The dungeon suite covers complete topology and level overview from both
+external records, shared branch identity, canonical dungeon keys, distinct
+retention/visit/overview facts, sparse room slots, cemetery chains, alignment
+masks and consistency failures. Ordinary base play matches the full external
+state. Five topology reinstalls preserve 41 following observations. All eight
+groups and six selected regressions pass under restricted Node 25, including
+all 453 C boundaries. Receipt: `p2ref/js-checks/dungeon-current-result.json`.
 
 The checker and driver suite load the public `phase2-adapter.mjs` entry point.
 Under Node 25.6.0 it preserves all 453 maintained C boundaries and six animation

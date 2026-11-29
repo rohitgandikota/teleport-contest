@@ -47,6 +47,10 @@ recorder patches. The normative contracts are in `phase2/`.
    Per-dungeon theme scripts now retain the alignment order actually used by
    temple generation, independently of core and special-level scripts. Three
    focused checks and all 453 C boundaries pass under restricted Node 25.
+   Dungeon topology and level overview now pass eight groups on Node 25,
+   including both external records and ordinary base state. Five topology
+   reinstalls preserve 41 following observations. Remaining knowledge,
+   progress, overlays and context still need native projection.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no

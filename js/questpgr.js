@@ -340,8 +340,11 @@ async function deliver_by_window(msg, how) {
 const HOWTOPUT2I = { pline: 1, window: 2, text: 2, menu: 3, default: 0 };
 
 export async function com_pager_core(section, msgid, showerror) {
-    /* nhl_init() — the Lua state, and its rn2(3), rn2(2) */
-    nhl_init();
+    // src/questpgr.c:489: the private quest state is initialized once.
+    if (!game.questlua) {
+        nhl_init();
+        game.questlua = true;
+    }
 
     const sect = questtext[section];
     if (!sect) return false;
@@ -395,10 +398,12 @@ export async function qt_pager(msgid) {
 }
 
 // src/questpgr.c:150 stinky_nemesis(), inspect the raw death text without
-// displaying it. Loading quest.lua still creates a Lua state and consumes its
-// two alignment-shuffle draws.
+// displaying it. C routes this through the same cached quest interpreter.
 export function stinky_nemesis() {
-    nhl_init();
+    if (!game.questlua) {
+        nhl_init();
+        game.questlua = true;
+    }
     const section = questtext[game.urole.filecode];
     let entry = section?.killed_nemesis;
     if (!entry) {

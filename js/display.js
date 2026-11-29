@@ -2195,19 +2195,6 @@ export function serialize_terminal_grid(display) {
 }
 
 // ── Build screen output ──
-/* frozen/screen-decode.mjs DEC_MAP — the judge's cell comparator translates
-   ONLY these DEC letters to Unicode before diffing. A DEC char outside this
-   set (S_pool's '`', the ▒/°/± family beyond 'a') is compared by its raw
-   byte, so the grid must store the raw byte for it: a literal '◆' can never
-   match C's '`'. Do NOT widen this to terminal.js's full DEC_TO_UNICODE. */
-export const CMP_DEC_MAP = {
-    'l': '┌', 'q': '─', 'k': '┐',
-    'x': '│', 'm': '└', 'j': '┘',
-    't': '├', 'u': '┤', 'w': '┬',
-    'v': '┴', 'n': '┼', 'a': '▒',
-    '~': '·',
-};
-
 /* Paint one gbuf cell to the terminal grid. The DEC→Unicode translation
    is for the browser-facing grid; the frozen serializer re-encodes it. */
 function _paint_map_cell(display, x, y, g = gbuf_at(x, y), background = null) {
@@ -2240,7 +2227,7 @@ function _paint_map_cell(display, x, y, g = gbuf_at(x, y), background = null) {
     // win/tty/termcap.c:755 nomux_putch() ignores control bytes.
     if (raw.charCodeAt(0) < 0x20)
         return;
-    const ch = dec ? (CMP_DEC_MAP[raw] || raw) : raw;
+    const ch = dec ? (DEC_TO_UNICODE[raw] || raw) : raw;
     // win/tty/wintty.c:3923 frame highlighting precedes pet and inverse.
     // term_start_bgcolor's escape bypasses nomux; its attribute precedence does not.
     const frame = use_color() && background && background.framecolor !== NO_COLOR;

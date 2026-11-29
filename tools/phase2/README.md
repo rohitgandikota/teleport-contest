@@ -6,6 +6,8 @@ Run the maintained color cases with:
 node tools/phase2-reference-check.mjs tools/phase2/terminal-colors.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/version.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/quest-cache.session.json.gz
+node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
 node tools/phase2-adapter-test.mjs
 node tools/phase2-session-test.mjs
@@ -89,6 +91,29 @@ the reference recorder build is unchanged. The maintained fixture is 291,144
 bytes compressed. Raw recordings are under
 `p2ref/recordings/base-owners-20261129-sartre/`; generator and verification
 receipts are under `p2ref/generator-checks/` and `p2ref/js-checks/`.
+
+The quest fixture adds six C cases, 116 boundaries and 47,255 RNG calls:
+legacy-warmed and cold home/locate/goal routes, no-query controls and a real
+disk-save/restore pair. The quest interpreter now initializes once per process.
+Failed and raw lookups share the same readiness marker; traditional saves omit
+it. Three focused owner groups cover those branches and sequential new games.
+
+All 116 boundaries match every cell, cursor and RNG slice under Node 25.6.0.
+The initial candidate had 11 screen failures from the old partial DEC mapping;
+the engine now uses the full frozen terminal table for map, mixed-text and
+farlook characters, as Phase Two requires. Expected recordings are unchanged.
+The reference checker shares disk storage across a document's segments, matching
+the recorder's process sequence. All 349 maintained C boundaries and six frames,
+driver/resume, history and disk-save suites pass. Receipt:
+`p2ref/js-checks/quest-cache-current-result.json`.
+
+The gzip fixture is 151,018 bytes, SHA-256
+`cb6fe8ac894e115e40aa1df115896556562099666e79e5b22a0c27162f815495`.
+Its original raw hash is
+`343616ce8e169a1340faffd38b7b64b9c38e8f883fb9ef05de343cc1168fb5ae`;
+raw data remains in `p2ref/recordings/quest-cache-owner-20261129-sartre/`.
+Nemesis-death gameplay, WIZKIT suppression, long-line window promotion and
+synthesized quest synopses remain outside this checkpoint.
 
 ## Extension components
 

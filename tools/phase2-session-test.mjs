@@ -5,7 +5,7 @@ import { createSession as createEngineSession } from '../phase2-adapter.mjs';
 import { runSegment } from '../js/jsmain.js';
 import { game } from '../js/gstate.js';
 import { decodeScreen } from '../frozen/screen-decode.mjs';
-import { CMP_DEC_MAP } from '../js/display.js';
+import { DEC_TO_UNICODE } from '../js/terminal.js';
 
 const config = {
     seed: 1,
@@ -112,7 +112,7 @@ try {
         for (let f = 0; f < bulkFrames[i].length; f++) {
             const expected = bulkFrames[i][f];
             const cells = decodeScreen(expected.screen).map(row => row.map(cell => ({
-                ch: cell.decgfx ? (CMP_DEC_MAP[cell.ch] || cell.ch) : cell.ch,
+                ch: cell.decgfx ? (DEC_TO_UNICODE[cell.ch] || cell.ch) : cell.ch,
                 // The frozen bulk serializer writes raw NetHack black as
                 // ANSI30; the Phase Two capture resolves it to bright black.
                 color: cell.color === 8 ? 'default' : cell.color === 0 ? 8 : cell.color,

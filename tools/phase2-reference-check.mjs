@@ -4,6 +4,7 @@ import { gunzipSync } from 'node:zlib';
 import { isDeepStrictEqual as equal } from 'node:util';
 import { createSession } from '../phase2-adapter.mjs';
 import { DEC_TO_UNICODE } from '../js/terminal.js';
+import { InMemoryStorage } from '../js/storage.js';
 
 // The legacy decoder uses 8 for both default and ANSI bright black. Keep the
 // Phase Two color domains distinct, including inside animation frames.
@@ -51,12 +52,14 @@ const reports = [];
 for (const path of process.argv.slice(2)) {
     const bytes = await readFile(path);
     const document = JSON.parse(path.endsWith('.gz') ? gunzipSync(bytes) : bytes);
+    // Recorder segments share disk saves, but each starts a fresh C process.
+    const storage = new InMemoryStorage();
     for (const segment of document.segments) {
         const config = {};
         for (const key of ['seed', 'datetime', 'tzOffset', 'nethackrc', 'jsModules',
             'unix_username', 'configfile_path', 'historyLimit'])
             if (Object.hasOwn(segment, key)) config[key] = segment[key];
-        const { session, observation } = await createSession(config);
+        const { session, observation } = await createSession(config, { storage });
         let current = observation;
         const report = { name: segment.name, boundaries: segment.steps.length,
             screens: 0, cursors: 0, rng: 0, animationBatches: 0, animationFrames: 0,

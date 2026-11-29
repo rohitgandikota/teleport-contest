@@ -2,6 +2,19 @@
 
 ## Phase Two is now the ranking target
 
+Quest text now shares one lazily initialized interpreter across visible and
+raw lookups, including failed lookups. The marker is omitted from traditional
+saves and resets in a new process. Map, mixed-text and farlook rendering now
+use the complete DEC-to-Unicode table required by Phase Two. This fixes the
+remaining pool-cell differences in the new quest recordings without changing
+their expected output. All 116 quest boundaries across six C cases now match
+every cell, cursor and RNG slice, including actual save-and-restore. Combined
+with the prior fixtures, restricted Node 25 passes 349 C boundaries and six
+animation frames, plus the driver, resume, history and disk-save suites.
+Three focused cache groups also pass. The 151,018-byte maintained fixture
+retains the original recording hash; raw data stays on NFS. Receipt:
+p2ref/js-checks/quest-cache-current-result.json.
+
 The complete HistoryState projection now retains suppression text, message
 kind, historical hiding identity, hint counters, cooldowns, delayed shape
 changes, decor, journal flags/order and wishes alongside the tty ring. The

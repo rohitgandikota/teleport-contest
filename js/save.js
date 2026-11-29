@@ -47,7 +47,7 @@ export const SAVE_SKIP_KEYS = new Set([
     'nhDisplay', 'coreCtx', 'dispCtx', 'storage',
     '_preNhgetchHook', '_pendingDisplay', 'coder', 'rc', 'unported',
     'currentSeed', 'fixed_datetime', 'fixed_tzOffset', 'configfile_path', 'animationFrame',
-    'program_state', 'luacore', 'wportal',
+    'program_state', 'luacore', 'questlua', 'wportal',
     // include/decl.h:536: lastinvnr is never saved or restored.
     'lastinvnr',
     // include/decl.h:586: instance counter, not part of savegamestate().

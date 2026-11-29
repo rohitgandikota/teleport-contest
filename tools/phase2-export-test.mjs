@@ -129,10 +129,21 @@ test('Quendor export captures registered types, retained levels and live module 
             assert.deepEqual(extension[field], expected[field]);
         assert.deepEqual(record.config.jsModules, references.quendor.config.jsModules);
         assert.ok(record.game.manifest.levels.length > 1);
+        const descriptionKey = 'ai.mazesofmenace.phase2.map-descriptions.v1';
+        const level = record.game.manifest.currentLevel;
+        const descriptions = record.game.parts[level].extensions[descriptionKey].descriptions;
+        assert.deepEqual(descriptions, [...game.level.mapDescriptions]
+            .sort((a, b) => a.position[1] - b.position[1] || a.position[0] - b.position[0]));
+        assert.ok(record.game.manifest.requirements.includes(descriptionKey));
+        const originalText = descriptions[0].text;
+        game.level.mapDescriptions.find(d => d.position[0] === descriptions[0].position[0]
+            && d.position[1] === descriptions[0].position[1]).text = 'Changed landmark';
         const state = game.extensionHost.states.get('quendor');
         assert.deepEqual(extension.moduleState.quendor, state.snapshot());
         state.api.set('mirror_complete', true);
         const changed = await neutralExport(session);
+        assert.equal(changed.game.parts[level].extensions[descriptionKey].descriptions[0].text, 'Changed landmark');
+        assert.equal(descriptions[0].text, originalText);
         assert.equal(changed.game.parts.global.extensions[moduleKey].moduleState.quendor.mirror_complete, true);
         assert.equal(extension.moduleState.quendor.mirror_complete, false);
     } finally { await session.close(); }

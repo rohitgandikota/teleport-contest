@@ -141,6 +141,10 @@ export function captureRegion(r, index, part, entities, lastActiveMove, inactive
 // which an inactive GameMap alone cannot represent.
 export function projectLevelFeatures(state, id, entities, tables) {
     const d = state.levels.get(id), e = d.entities, o = d.ordering, last = nativeInteger(d.lastActiveMove, id);
+    const descriptionKey = 'ai.mazesofmenace.phase2.map-descriptions.v1';
+    const extensions = ext(d.extensions);
+    const mapDescriptions = structuredClone(extensions[descriptionKey]?.descriptions || []);
+    delete extensions[descriptionKey];
     const stairs = o.stairs.map(key => { const s = e.stairs[key]; return { sx: s.position[0], sy: s.position[1],
         tolev: nativeLevel(s.destinationLevel, tables), up: s.up, isladder: s.ladder,
         u_traversed: s.traversedByHero, extensions: ext(s.extensions) }; });
@@ -151,7 +155,7 @@ export function projectLevelFeatures(state, id, entities, tables) {
         lev_engr: o.engravings.map(key => projectEngraving(e.engravings[key])), bonesinfo: linked(cemetery),
         damagelist: e.shopDamage.map(dam => ({ ...projectTerrainFlags(dam.originalTerrain, tables),
             x: dam.position[0], y: dam.position[1], when: nativeInteger(dam.createdMove, id), cost: nativeInteger(dam.repairCost, id) })),
-        extensions: ext(d.extensions) },
+        extensions, mapDescriptions },
         root: { stairs: linked(stairs), updest: projectArrival(d.arrival.upDestination), dndest: projectArrival(d.arrival.downDestination),
             regions, max_regions: d.regionAllocationCapacity ?? regions.length,
             exclusion_zones: d.exclusions.map(z => ({ zonetype: exclusions.indexOf(z.type), ...rect(z.rectangle) })),
@@ -159,6 +163,12 @@ export function projectLevelFeatures(state, id, entities, tables) {
 }
 
 export function captureLevelFeatures(level, root, id, lastActiveMove, entities, tables, inactive = false) {
+    const descriptionKey = 'ai.mazesofmenace.phase2.map-descriptions.v1';
+    const extensions = ext(level.extensions);
+    delete extensions[descriptionKey];
+    if (level.mapDescriptions?.length)
+        extensions[descriptionKey] = { descriptions: structuredClone(level.mapDescriptions)
+            .sort((a, b) => a.position[1] - b.position[1] || a.position[0] - b.position[0]) };
     const traps = (level.traps || []).map(t => captureTrap(t, tables)), engr = (level.lev_engr || []).map(captureEngraving);
     const stairs = chain(root.stairs).map(s => ({ id: featureId('stair', s.sx, s.sy), position: [s.sx, s.sy],
         destinationLevel: wireLevel(s.tolev, tables), up: !!s.up, ladder: !!s.isladder,
@@ -177,7 +187,7 @@ export function captureLevelFeatures(level, root, id, lastActiveMove, entities, 
         exclusions: (root.exclusion_zones || []).map(z => ({ type: exclusions[z.zonetype], rectangle: rectangle(z) })),
         heroTrack: { capacity: 100, count: root.utcnt ?? 0, nextIndex: root.utpnt ?? 0,
             slots: Array.from({ length: 100 }, (_, i) => pair(root.utrack?.[i] || { x: 0, y: 0 })) },
-        specialState: { kind: 'none', data: {} }, extensions: ext(level.extensions) };
+        specialState: { kind: 'none', data: {} }, extensions };
 }
 
 // src/worm.c save_worm()/rest_worm(): the last node is a hidden head helper.

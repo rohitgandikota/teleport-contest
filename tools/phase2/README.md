@@ -16,6 +16,8 @@ node tools/phase2-tutorial-state-test.mjs
 node tools/phase2-livesnap-worn-test.mjs
 node tools/phase2-presentation-test.mjs
 node tools/phase2-export-test.mjs
+node tools/phase2-import-test.mjs
+node tools/phase2-vision-derivation-test.mjs
 node tools/phase2-host-bootstrap-test.mjs
 node tools/phase2-extension-attacks-test.mjs
 node tools/phase2-menu-count-test.mjs
@@ -46,6 +48,17 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The public import suite starts with both unchanged external records before any
+new game exists. It checks exact re-export, zero import RNG, complete subsequent
+observations, actual tutorial exit and hallucination, live Quendor state,
+disabled code and large host sequence counters. Forty fresh imports preserve
+134 observations. The supplied base continuation matches its four reference
+screens and 62 calls. The supplied Quendor continuation matches all 1,163
+reference calls and the native port's 31 observations and 54 animation frames.
+Its later landmark-painting mismatch with reference screens remains a separate
+gameplay defect, shared by native and imported play. The vision suite covers
+21 cache derivation groups without drawing or changing remembered state.
 
 The public export suite validates complete records through `exportLivesnap()`.
 It checks the ordinary base reference, neutral continuation, detached returned

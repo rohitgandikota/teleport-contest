@@ -24,8 +24,10 @@ are in `phase2/`.
    explicit in the input reader. The root adapter also preserves all 1,296
    maintained new-C boundaries, including six animation frames, and supports
    traditional save-and-exit followed by restore in the same module graph.
-   Public export now assembles validated native records. Fresh import remains
-   explicitly unsupported until its host and derivation transaction is complete.
+   Public export assembles validated native records. Public fresh import now
+   installs the complete native state, module closures, vision and saved glyph
+   buffer without replay or RNG. Missing glyph buffers still reject pending
+   their separate presentation reconstruction; undo/redo remain unfinished.
    A separate host bootstrap now creates windows and module definitions without
    gameplay, input reads, storage access or RNG. Eleven groups pass on Node 25;
    four ordinary startup controls preserve their complete observations.

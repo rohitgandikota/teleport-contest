@@ -685,7 +685,7 @@ function view_from(srow, scol, cs_rows, cs_left, cs_right, range = 0, func = nul
 
 // src/vision.c:314 rogue_vision() — the Rogue level: a lit room is seen to
 // its walls (including its doorways), and everything adjacent is seen.
-function rogue_vision(next, rmin, rmax) {
+function rogue_vision(next, rmin, rmax, updateMap) {
     const u = game.u;
     const rooms = game.level?.rooms || [];
     const rnum = (game.level.at(u.ux, u.uy).roomno ?? 0) - ROOMOFFSET; /* no SHARED... */
@@ -702,7 +702,8 @@ function rogue_vision(next, rmin, rmax) {
             for (let zx = start; zx <= stop; zx++) {
                 if (r.rlit) {
                     next[zy][zx] = COULD_SEE | IN_SIGHT;
-                    game.level.at(zx, zy).seenv = SVALL; /* see the walls */
+                    if (updateMap)
+                        game.level.at(zx, zy).seenv = SVALL; /* see the walls */
                 } else
                     next[zy][zx] = COULD_SEE;
             }
@@ -732,7 +733,7 @@ function rogue_vision(next, rmin, rmax) {
              * positions are not updated because they were already in sight.
              * So, we have to do it here.
              */
-            if (in_door && (zx === u.ux || zy === u.uy))
+            if (updateMap && in_door && (zx === u.ux || zy === u.uy))
                 newsym(zx, zy);
         }
     }
@@ -740,6 +741,18 @@ function rogue_vision(next, rmin, rmax) {
 
 // C ref: vision_recalc(control)
 export function vision_recalc(control = 0) {
+    vision_recalc_core(control, true);
+}
+
+// Livesnap derivations: rebuild native caches before presentation without
+// observing terrain, drawing glyphs or notifying monsters.
+export function derive_vision() {
+    init_vision_globals();
+    vision_reset();
+    vision_recalc_core(0, false);
+}
+
+function vision_recalc_core(control, updateMap) {
     const u = game.u;
     if (!u || !game.level) return;
     game.vision_full_recalc = 0;
@@ -764,7 +777,7 @@ export function vision_recalc(control = 0) {
                including underwater and in pits, so monsters can see us. */
             view_from(u.uy, u.ux, next, next_rmin, next_rmax);
         } else if (Is_rogue_level(u.uz)) {
-            rogue_vision(next, next_rmin, next_rmax);
+            rogue_vision(next, next_rmin, next_rmax, updateMap);
         /* src/vision.c:577. Away from the Plane of Water, an underwater
            hero can only see adjacent squares which are also pools. */
         } else if (Underwater() && !Is_waterlevel(u.uz)) {
@@ -802,7 +815,7 @@ export function vision_recalc(control = 0) {
         const old_rmax = game._viz_rmax;
         game.viz_array = next;
         game.active_buf = game.active_buf === 0 ? 1 : 0;
-        if (old_array && game.level) {
+        if (updateMap && old_array && game.level) {
             for (let row = 0; row < ROWNO; row++) {
                 const start = old_rmin
                     ? Math.min(old_rmin[row], next_rmin[row])
@@ -816,11 +829,12 @@ export function vision_recalc(control = 0) {
                 }
             }
         }
-        if (u.ux > 0)
+        if (updateMap && u.ux > 0)
             newsym(u.ux, u.uy);
         game._viz_rmin = next_rmin;
         game._viz_rmax = next_rmax;
-        notice_all_mons(true); /* vision.c:856 */
+        if (updateMap)
+            notice_all_mons(true); /* vision.c:856 */
         return;
     }
 
@@ -843,23 +857,26 @@ export function vision_recalc(control = 0) {
                     const loc = level.at(col, row);
                     const oldseenv = loc.seenv || 0;
                     next[row][col] |= IN_SIGHT;
-                    loc.seenv = SVALL;
-                    if (!(old_row_val & IN_SIGHT) || oldseenv !== SVALL)
-                        newsym(col, row);
+                    if (updateMap) {
+                        loc.seenv = SVALL;
+                        if (!(old_row_val & IN_SIGHT) || oldseenv !== SVALL)
+                            newsym(col, row);
+                    }
                 }
                 next_rmin[row] = Math.min(start, next_rmin[row]);
                 next_rmax[row] = Math.max(stop, next_rmax[row]);
             }
         } else {
             next[uy][ux] |= IN_SIGHT;
-            level.at(ux, uy).seenv = SVALL;
+            if (updateMap)
+                level.at(ux, uy).seenv = SVALL;
             next_rmin[uy] = Math.min(ux, next_rmin[uy]);
             next_rmax[uy] = Math.max(ux, next_rmax[uy]);
         }
     }
 
     /* src/vision.c:703 — set the correct bits for all light sources */
-    do_light_sources(next);
+    do_light_sources(next, updateMap);
 
     // Compute IN_SIGHT from COULD_SEE + lighting
     for (let row = 0; row < ROWNO; row++) {
@@ -900,7 +917,7 @@ export function vision_recalc(control = 0) {
 
     const old_rmin = game._viz_rmin;
     const old_rmax = game._viz_rmax;
-    if (old_array && game.level) {
+    if (updateMap && old_array && game.level) {
         for (let row = 0; row < ROWNO; row++) {
             const old_row = old_array[row];
             const next_row = next[row];
@@ -971,7 +988,8 @@ export function vision_recalc(control = 0) {
     game._viz_rmin = next_rmin;
     game._viz_rmax = next_rmax;
 
-    notice_all_mons(true); /* vision.c:856 */
+    if (updateMap)
+        notice_all_mons(true); /* vision.c:856 */
 }
 
 // C ref: cansee(x, y)

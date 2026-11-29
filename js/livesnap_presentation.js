@@ -15,7 +15,8 @@ import { condtests, project_status_hilites, capture_status_hilites, install_stat
     bot_via_windowport, status_initialize } from './botl.js';
 import { adjust_menu_promptstyle, new_status_window } from './tty/wintty.js';
 import { addtopl } from './tty/topl.js';
-import { stored_glyph_image, show_glyph_image, paint_saved_glyphs, glyphmap } from './display.js';
+import { stored_glyph_image, show_glyph_image, paint_saved_glyphs, glyphmap,
+    map_description_style, update_darkroom_symbol } from './display.js';
 import { cmap_names as S } from './drawing_data.js';
 import { COLNO, ROWNO, BL_TIME, GLYPH_SWALLOW_OFF, GLYPH_MON_FEM_OFF, GLYPH_MON_MALE_OFF,
     GLYPH_UNEXPLORED_OFF, custom_ureps, custom_nhcolor, NH_BASIC_COLOR,
@@ -189,6 +190,7 @@ export function installPresentationOptions(stage) {
     condtests.forEach((c, i) => { c.enabled = c.choice = stage.conditions.includes(i); c.test = false; });
     install_symbol_sets(stage.sets, stage.overrides, stage.custom, stage.which);
     maybe_shuffle_customizations(); // native appearance mapping, no random draw
+    update_darkroom_symbol();
     adjust_menu_promptstyle(game.iflags.menu_headings);
 }
 
@@ -214,6 +216,12 @@ export function installPresentationWindow(stage, tables, { paintStatus = true, w
             } else cell = projectRememberedGlyph(r, tables, gs_showsyms);
             const image = stored_glyph_image(cell);
             image.disp_color = game.flags.color !== false ? glyphmap()[n].sym.color : NO_COLOR;
+            const style = map_description_style(x, y, cell.glyph);
+            if (style) {
+                if (style.ch !== undefined) image.disp_ch = style.ch;
+                if (style.decgfx !== undefined) image.disp_decgfx = style.decgfx;
+                if (style.color !== undefined) image.disp_color = style.color;
+            }
             // win/tty/wintty.c:3922-3938. Pet highlighting precedes inverse;
             // paint_saved_glyphs applies its native terminal attribute.
             const flags = image.disp_glyphflags;

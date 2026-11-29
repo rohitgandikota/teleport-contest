@@ -2,6 +2,35 @@
 
 ## Phase Two is now the ranking target
 
+The public adapter now imports portable saves into a fresh native host without
+startup replay, level generation, gameplay callbacks or RNG. Both supplied records
+re-export every saved field exactly. Forty fresh imports preserve 134 ordinary,
+tutorial, hallucinated and Quendor-prefix observations. The external base
+continuation matches all four reference screens and 62 RNG calls. The longer
+Quendor continuation preserves all 31 native observations, 54 animation frames
+and 1,163 reference RNG calls; native and imported play share a remaining
+landmark-painting difference from the reference during combat.
+
+Map descriptions now project into and capture from the native level owner;
+saved glyph painting uses the same landmark overrides as ordinary drawing.
+Dark-floor symbols and visibility/light caches derive without modifying map
+memory. The importer restores module closures, history, tutorial suspension,
+saved undo preference and unbounded host sequence metadata. A missing saved
+glyph list still rejects explicitly pending its presentation reconstruction.
+Undo/redo and deferred-transfer portability remain unfinished. Verification
+receipts are p2ref/js-checks/import-current-result.json,
+import-final-current-result.json and import-hang-current-result.json.
+All eight import groups, all 25 selected suites, 3,658 maintained C boundaries
+and the seven-fixture timeout gate pass on restricted Node 25.
+
+A debugger audit now measures C's two unused punishment glyphs as zero at
+moves 6, with no writes after initialization. Its normal and debugger runs
+match all seven boundaries and 2,845 RNG calls. This diagnostic removes only
+the unsupported `,mods:none` option, so it is labeled projection evidence,
+not reproduction of the unchanged official input. The supplied records retain
+their unexplored values; the unavailable portable writer is not attributed.
+Raw evidence: p2ref/punishment-base-projection-native/.
+
 Fresh hosts now initialize native windows, input owners and enabled module
 definitions without character creation, callbacks, storage access or RNG.
 Eleven groups pass, including four unchanged ordinary controls. Extension

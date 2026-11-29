@@ -17,7 +17,8 @@ const record = await session.exportLivesnap();
 assert.equal(record.format, 'mazes-phase2-session-3');
 assert.equal(record.game.parts.global.identity.gameId, game.gameId);
 assert.equal(record.game.manifest.checkpoint.moves, String(game.moves));
-await assert.rejects(importLivesnap({}, config, { storage }), /Native Livesnap import is not implemented/);
+await assert.rejects(importLivesnap({}, config, { storage }), /Livesnap/);
+await assert.rejects(importLivesnap(record, config, { storage }), /Close the active session/);
 assert.deepEqual([game.coreCtx, game.dispCtx], before);
 assert.equal(getRngLog().length, calls);
 assert.deepEqual(game.nhDisplay.grid.map(r => r.map(c => c.ch)),

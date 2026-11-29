@@ -1,0 +1,63 @@
+{
+  "constructed": {
+    "seed": 99812,
+    "datetime": "20000110090000",
+    "role": "Wizard",
+    "cases": [
+      "lit",
+      "dark",
+      "blind",
+      "hallucinated",
+      "xray-two",
+      "xray-zero",
+      "pit",
+      "swallowed",
+      "rogue-lit",
+      "rogue-dark",
+      "underwater",
+      "underwater-blind",
+      "water-plane",
+      "floor-light",
+      "carried-light",
+      "monster-light",
+      "geometry-blockers"
+    ],
+    "memorySentinels": "After ordinary expected arrays are captured, replace only seenv/waslit with deterministic historical-memory sentinels; derive must preserve these and every non-cache owner."
+  },
+  "ordinary": [
+    {
+      "name": "ordinary-symbol-status-history",
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=symset:DECgraphics,time,hilite_pet,hilite_pile\n",
+      "moves": "2sF\u001bi\u001b\u0010\u001b\u0012#\u001b"
+    },
+    {
+      "name": "hallucination-display-rng",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=!safe_wait\n",
+      "moves": " #wizintrinsic\r5h\r  \u001b\u001b..........  \u001b\u001b\u001b\u001bV"
+    }
+  ],
+  "external": [
+    "base",
+    "quendor"
+  ],
+  "cacheExclusions": [
+    "viz_array",
+    "active_buf",
+    "_viz_rmin",
+    "_viz_rmax",
+    "vis_step",
+    "vis_start_col",
+    "vis_start_row",
+    "cs_rows",
+    "cs_left",
+    "cs_right",
+    "vision_full_recalc",
+    "iflags.vision_inited"
+  ],
+  "expectation": "Exact ordinary arrays; complete non-cache native/gameplay, glyphs, terminal, messages and all RNG contexts/log unchanged. Repeated derivation identical. Fixed ordinary output and continuation unchanged."
+}

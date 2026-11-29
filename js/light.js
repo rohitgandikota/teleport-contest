@@ -224,11 +224,13 @@ function light_obj_location(id) {
 
 // src/light.c:169 do_light_sources() — set TEMP_LIT in the vision system's
 // next-array for every location lit by a source.
-export function do_light_sources(cs_rows) {
+export function do_light_sources(cs_rows, updateSources = true) {
     const u = game.u;
     let at_hero_range = 0;
 
-    for (const ls of lights()) {
+    for (const source of updateSources ? lights() : (game.light_sources || [])) {
+        // Import derives lighting without changing native source coordinates/flags.
+        const ls = updateSources ? source : { ...source };
         ls.flags &= ~LSF_SHOW;
 
         /* Check for moved light sources. */

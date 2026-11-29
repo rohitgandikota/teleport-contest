@@ -6,7 +6,7 @@ import { GameDisplay } from './game_display.js';
 import { NO_COLOR, CLR_GRAY, CLR_BLACK } from './terminal.js';
 import { getRngLog } from './rng.js';
 import { resetInputState } from './input.js';
-import { captureSessionRecord } from './livesnap_session.js';
+import { captureSessionRecord, readSessionRecord, installSessionRecord } from './livesnap_session.js';
 
 let activeSession = null;
 let nextGameId = 1;
@@ -42,8 +42,8 @@ export class PhaseTwoSession extends NethackGame {
         super({ ...config, tzOffset: config.tzOffset ?? 0, storage: context.storage });
         this.config = config;
         this._gameId = `game:js-${nextGameId++}`;
-        this._inputSequence = 0;
-        this._generation = 0;
+        this._inputSequence = 0n;
+        this._generation = 0n;
         this._result = deferred();
         this._input = null;
         this._inputKind = 'prompt';
@@ -126,7 +126,7 @@ export class PhaseTwoSession extends NethackGame {
         if (this._closed || this._terminal || this._error
             || !this._input || this._inputKind !== 'command')
             throw new Error('Livesnap export requires a waiting command boundary');
-        const record = captureSessionRecord(this.config, this._inputSequence, this._generation + 1);
+        const record = captureSessionRecord(this.config, this._inputSequence, this._generation + 1n);
         this._generation++;
         return record;
     }
@@ -202,6 +202,22 @@ export async function createEngineSession(config, context = {}) {
     session._driver = session._drive();
     try {
         return { session, observation: await session._result.promise };
+    } catch (error) {
+        await session.close();
+        throw error;
+    }
+}
+
+export async function importEngineLivesnap(record, config, context = {}) {
+    const { state, launch } = readSessionRecord(record, config);
+    const enabled = (state.config.jsModules || []).map(module => module.id);
+    const session = await createEngineHost(launch, context, enabled);
+    try {
+        session._gameId = state.manifest.gameId;
+        session._inputSequence = BigInt(state.manifest.checkpoint.inputSequence);
+        session._generation = BigInt(state.manifest.generation);
+        const observation = await session.restoreCommandBoundary(() => installSessionRecord(state));
+        return { session, observation };
     } catch (error) {
         await session.close();
         throw error;

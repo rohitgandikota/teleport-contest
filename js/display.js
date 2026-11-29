@@ -1011,8 +1011,13 @@ export function reglyph_darkroom() {
                     loc.remembered_glyph = darkroomsym_cell();
             }
         }
-    // src/display.c:1851, keep the active dark floor symbol in sync.
-    gs_showsyms.P[CM.S_darkroom] = dark_room && use_color()
+    update_darkroom_symbol();
+}
+
+// src/display.c:1851. Import needs this derived symbol without reglyphing
+// any remembered terrain or consulting the old visibility cache.
+export function update_darkroom_symbol() {
+    gs_showsyms.P[CM.S_darkroom] = game.flags?.dark_room !== false && use_color()
         ? { ...gs_showsyms.P[CM.S_room] }
         : { ch: showsym_other(SYM_NOTHING), dec: false };
 }
@@ -1029,6 +1034,29 @@ export function reglyph_darkroom() {
 export function gbuf_at(x, y) {
     const rows = (game.gbuf ||= []);
     return (rows[y] ||= [])[x];
+}
+
+// API.md:1581-1611. This display layer changes no terrain, memory or glyph
+// identity. Saved buffers use the same style without running newsym.
+export function map_description_style(x, y, glyph) {
+    const loc = game.level?.at(x, y);
+    const landmark = glyph?.kind === 'cmap' && loc?.seenv
+        ? game.level.mapDescriptions?.find(entry => entry.position[0] === x
+            && entry.position[1] === y) : null;
+    if (!landmark) return null;
+    const background = back_to_glyph(loc, x, y).cmap;
+    if (glyph.cmap !== background
+        && !(background === CM.S_room && glyph.cmap === CM.S_darkroom)) return null;
+    const style = {};
+    if (landmark.glyph !== undefined) {
+        const index = defsyms.findIndex(symbol => symbol.name === landmark.glyph);
+        const symbol = index >= 0 ? showsym(index) : null;
+        style.ch = symbol ? symbol.ch : landmark.glyph;
+        style.decgfx = symbol ? !!symbol.dec : false;
+    }
+    if (landmark.color !== undefined && use_color())
+        style.color = extensionColors[landmark.color] ?? NO_COLOR;
+    return style;
 }
 
 export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr = 0, glyph = undefined) {
@@ -1112,24 +1140,11 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
         color = NO_COLOR;
         decgfx = false;
     }
-    // phase2/extensions/API.md:1581-1611. Only the actual background takes
-    // a landmark's painted glyph. Traps, objects and monsters retain priority.
-    const landmark = glyph?.kind === 'cmap' && loc.seenv
-        ? game.level.mapDescriptions?.find(entry => entry.position[0] === x
-            && entry.position[1] === y) : null;
-    if (landmark) {
-        const background = back_to_glyph(loc, x, y).cmap;
-        if (glyph.cmap === background
-            || (background === CM.S_room && glyph.cmap === CM.S_darkroom)) {
-            if (landmark.glyph !== undefined) {
-                const index = defsyms.findIndex(symbol => symbol.name === landmark.glyph);
-                const symbol = index >= 0 ? showsym(index) : null;
-                ch = symbol ? symbol.ch : landmark.glyph;
-                decgfx = symbol ? !!symbol.dec : false;
-            }
-            if (landmark.color !== undefined && use_color())
-                color = extensionColors[landmark.color] ?? NO_COLOR;
-        }
+    const style = map_description_style(x, y, glyph);
+    if (style) {
+        if (style.ch !== undefined) ch = style.ch;
+        if (style.decgfx !== undefined) decgfx = style.decgfx;
+        if (style.color !== undefined) color = style.color;
     }
     /* Debug-only cell watch (never set during scoring): log who writes a
        watched map cell. globalThis.__cell_watch = {cells: [[x,y],...]} */

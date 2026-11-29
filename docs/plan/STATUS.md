@@ -2,6 +2,20 @@
 
 ## Phase Two is now the ranking target
 
+Selected extensions now install through normal startup before native object,
+monster, artifact and dungeon setup. The host runs the supplied level builders,
+native object creation and read-only queries; map landmarks and version/dungeon
+labels use module declarations. All five unchanged Quendor builders construct
+successfully. Public startup reaches the first branch level with all 2,490 RNG
+calls equal to the official example. Two enabled launches around a disabled
+launch retain no cross-game types or state: 48 cursors and 38 complete screens
+match, with only the example's custom banner row excluded on ten observations.
+This is not a complete example pass. Gameplay hook callsites, further runtime
+operations, module saves and undo remain incomplete. All 12 selected suites
+pass under restricted Node 25.6.0, including 60 component groups, 349 exact C
+boundaries, driver/resume and disk-save checks. Receipt:
+p2ref/js-checks/extensions-host-current-result.json.
+
 Quest text now shares one lazily initialized interpreter across visible and
 raw lookups, including failed lookups. The marker is omitted from traditional
 saves and resets in a new process. Map, mixed-text and farlook rendering now

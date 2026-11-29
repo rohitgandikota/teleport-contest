@@ -93,6 +93,7 @@ import { trapname } from './trap.js';
 import { showsym_other, SYM_BOULDER, showsym as active_showsym } from './symbols.js';
 import { visctrl } from './hacklib.js';
 import { VERSION_BANNER_LINE, VERSION_OPTIONS_TEXT } from './version_data.js';
+import { extensionVersionLine } from './extensions.js';
 
 function note_unported_pager(what) {
     (game.unported ||= new Set()).add('pager:' + what);
@@ -602,6 +603,10 @@ function lookat(x, y) {
         }
     } else if (glyph.kind === 'obj') {
         buf = look_at_object(x, y, glyph);
+    } else if (glyph.kind === 'cmap' && game.level.mapDescriptions?.some(
+        entry => entry.position[0] === x && entry.position[1] === y)) {
+        buf = game.level.mapDescriptions.find(entry => entry.position[0] === x
+            && entry.position[1] === y).text;
     } else if (glyph_is_trap(glyph)) {
         const tnum = glyph_to_trap(glyph);
 
@@ -1039,6 +1044,9 @@ export function do_screen_description(cc, looked, sym) {
         const loc = game.level?.at(cc.x, cc.y);
         sympair = { ch: loc?.disp_ch || ' ', dec: !!loc?.disp_decgfx };
         prefix = `${decoded_ch(sympair.ch, sympair.dec)}        `;
+        // A described background also needs lookat when its symbol is unique.
+        need_to_look = glyph?.kind === 'cmap' && !!game.level.mapDescriptions?.some(
+            entry => entry.position[0] === cc.x && entry.position[1] === cc.y);
     } else {
         sympair = { ch: sym, dec: false };
         prefix = `${sym}        `;
@@ -1740,6 +1748,8 @@ export async function doextversion() {
     /* the version banner, then dat/options (js/version_data.js) */
     const win = tty_create_nhwindow(NHW_TEXT);
     tty_putstr(win, 0, VERSION_BANNER_LINE);
+    const extensions = extensionVersionLine(game.extensionChoices ?? []);
+    if (extensions) tty_putstr(win, 0, extensions);
     for (const line of VERSION_OPTIONS_TEXT)
         tty_putstr(win, 0, line);
     await tty_display_nhwindow(win);

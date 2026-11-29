@@ -157,6 +157,7 @@ export class PhaseTwoSession extends NethackGame {
         this._closed = true;
         this._input?.reject(closed);
         await this._driver;
+        game.extensionHost?.close?.();
         this._input = null;
         if (activeSession === this) activeSession = null;
     }

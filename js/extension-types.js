@@ -4,9 +4,10 @@ import { mons, NUMMONS, MFLAGS, ATTKS, MSOUND } from './monst_data.js';
 import { artifact_names, artifact_records } from './artilist_data.js';
 import { mstrength } from './mondata.js';
 import { NODIR, ARM_GLOVES, ARM_BOOTS } from './const.js';
+import { game } from './gstate.js';
 
 // src/decl.c:90 materialnm[], indexed by include/objclass.h material values.
-const materialNames = ['mysterious', 'liquid', 'wax', 'organic', 'flesh',
+export const materialNames = ['mysterious', 'liquid', 'wax', 'organic', 'flesh',
     'paper', 'cloth', 'leather', 'wooden', 'bone', 'dragonhide', 'iron',
     'metal', 'copper', 'silver', 'gold', 'platinum', 'mithril', 'plastic',
     'glass', 'gemstone', 'stone'];
@@ -41,7 +42,7 @@ const sounds = {
     moo: MSOUND.MS_MOO, wail: MSOUND.MS_WAIL,
 };
 // src/coloratt.c:12 colornames[], excluding NO_COLOR/transparent.
-const colors = { black: 0, red: 1, green: 2, brown: 3, blue: 4, magenta: 5,
+export const colors = { black: 0, red: 1, green: 2, brown: 3, blue: 4, magenta: 5,
     cyan: 6, gray: 7, grey: 7, orange: 9, 'light green': 10, yellow: 11,
     'light blue': 12, 'light magenta': 13, 'light cyan': 14, white: 15,
     purple: 5, 'light purple': 13, 'bright purple': 13, 'bright red': 9,
@@ -74,7 +75,13 @@ function enumValue(table, value, id, field) {
     return table[value];
 }
 function defaultName(spec) { return spec.id.slice(spec.id.indexOf(':') + 1).replaceAll('_', ' '); }
-function nativeObjectName(index) {
+export function extensionObjectType(otyp) {
+    return game.extensionHost?.types.objects[otyp - NUM_OBJECTS];
+}
+export function extensionArtifactType(art) {
+    return game.extensionHost?.types.artifacts[art - artifact_names.length];
+}
+export function nativeObjectName(index) {
     // objnam.c obj_typename/simple_typename, with the native type known and
     // no player-given name, shuffled appearance or role-specific alias.
     const base = obj_descr[index].oc_name;

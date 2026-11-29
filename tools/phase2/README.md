@@ -21,13 +21,35 @@ default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
 
 The checker and driver suite load the public `phase2-adapter.mjs` entry point.
-Under Node 25.6.0 it preserves all 233 maintained C boundaries and six animation
+Under Node 25.6.0 it preserves all 349 maintained C boundaries and six animation
 frames, plus 285 bulk-driver observations and nine frames. The adapter check
 also exercises traditional save-and-exit, restoration from the supplied store,
 closed-session rejection and a fresh launch in the same module graph. The 362
 resume observations and 31 disk-save path checks remain unchanged.
 Portable checkpoint methods still reject explicitly; native Livesnap, undo and
 enabled-module gameplay remain incomplete.
+
+The extension host now installs selected code before native tables and dungeon
+setup. Its native table, object API and builder tests pass 18, 23 and 19 groups.
+The unchanged supplied builders create all five levels. Run their checks with:
+
+```sh
+node tools/phase2-extension-native-tables-test.mjs
+node tools/phase2-extension-objects-test.mjs
+node tools/phase2-extension-builders-test.mjs
+node tools/phase2-extension-entry-test.mjs
+```
+
+The public entry test follows the first 23 keys of the official Quendor game,
+including the selector, version pages, wizard dungeon menu and branch arrival.
+All 2,490 RNG calls match the supplied stream. Two enabled games separated by a
+disabled game verify fresh type tables and module state. Across the enabled
+games, all 48 cursors and 38 complete screens match. Ten observations exclude
+only their one custom Reference-banner row; every other cell is compared.
+The separate pinned-C version recordings compare their full banners exactly.
+This test does not claim later puzzle hooks, module save/restore or undo.
+All 12 selected suites pass under restricted Node 25.6.0, including the 349
+maintained C boundaries. Receipt: `p2ref/js-checks/extensions-host-current-result.json`.
 
 The history suite also verifies configured capacity through ten actual starts,
 including unsigned negative input and tty clamping to 20 through 128 entries.

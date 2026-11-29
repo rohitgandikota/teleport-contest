@@ -101,6 +101,7 @@ import { com_pager } from './questpgr.js';
 import { player_selection, plnamesuffix, tty_init_nhwindows } from './plselect.js';
 import { adjust_menu_promptstyle, ATR_INVERSE, tty_create_nhwindow, NHW_MESSAGE } from './tty/wintty.js';
 import { remember_topl } from './tty/topl.js';
+import { installGameExtensions } from './extension-host.js';
 import { NO_COLOR } from './terminal.js';
 
 // src/allmain.c:698 init_sound_disp_gamewindows(), before character selection.
@@ -244,6 +245,10 @@ export async function newgame() {
             }
         }
     }
+
+    // Module selection is final. Register code and types before any native
+    // table reset or saved-state installation.
+    await installGameExtensions();
 
     /* sys/unix/unixmain.c — after the name is final, try to restore a
        saved game. A successful recover reinstalls the whole game state;

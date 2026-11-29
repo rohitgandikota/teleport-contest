@@ -65,6 +65,25 @@ RNG, cursors and animation frames still match. Preserve quest-current-1.log and
 quest-order-898-baseline.json while diagnosing the missing reset. This prevents
 claiming arbitrary session-order parity from the passing grouped corpus.
 
+Ordinary Livesnap imports now reconstruct a missing drawn map from installed
+native owners without RNG or knowledge writes. Shared display selectors keep
+gameplay and restoration decisions together. An absent presentation uses the
+schema defaults. Supplied glyph lists, including empty and hallucinated lists,
+remain authoritative. Active hallucination without a saved list still rejects
+before replacing the current game; missing historical random images remain an
+explicit unsupported case. Reconstructed ordinary imports emit their actual
+drawn list on export; null-input presentation byte identity is not claimed.
+
+Eleven composed suites pass, including 159 import checks, 129 checks across
+eight ordinary views, reflections, undo and five quest imports. Four final
+restricted Node 25 checks pass. All 44 original public recipes retain exactly
+the 89804f0b results: 11,380/11,405 screens and all RNG slices, cursors and 1,423
+frames. The 25 strict screen discrepancies remain visible. Receipts are under
+p2ref/missing-glyph-tourist-composed/: review/final-focused-summary.json,
+review/public.json, parent-retained-result.json and parent-final-result.json.
+The initial test incorrectly read omitted wire defaults without the decoder;
+its failure is preserved separately from the corrected passing assertion.
+
 Undo and redo now retain complete command-boundary state, including inactive
 levels, timers, extension state, pending private transfers and exact display.
 History keeps the configured move window, preserves canceled extended prompts

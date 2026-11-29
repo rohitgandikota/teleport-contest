@@ -26,8 +26,9 @@ are in `phase2/`.
    traditional save-and-exit followed by restore in the same module graph.
    Public export assembles validated native records. Public fresh import now
    installs the complete native state, module closures, vision and saved glyph
-   buffer without replay or RNG. Missing glyph buffers still reject pending
-   their separate presentation reconstruction. Undo/redo now use the same
+   buffer without replay or RNG. Ordinary missing glyph buffers now reconstruct
+   from native owners; hallucinated imports still require a saved list.
+   Undo/redo now use the same
    detached state owners, as described in step 5.
    A separate host bootstrap now creates windows and module definitions without
    gameplay, input reads, storage access or RNG. Eleven groups pass on Node 25;
@@ -153,6 +154,14 @@ are in `phase2/`.
    extension transfers still lack a registered landing/message wire owner.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
+   Ordinary imports without a drawn map now share pure display decisions with
+   gameplay. Missing presentation uses neutral schema defaults. Supplied lists,
+   including empty and hallucinated lists, remain authoritative. Reconstruction
+   changes no gameplay knowledge and consumes no RNG. Eleven composed suites,
+   including 129 checks across eight ordinary views, and four final restricted
+   checks pass. All 44 public recipes retain their prior exact comparisons.
+   Hallucination without historical glyphs remains unsupported; an ordinary
+   reconstructed import exports its actual list rather than preserving null.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no

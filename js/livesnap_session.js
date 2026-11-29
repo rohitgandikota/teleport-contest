@@ -73,8 +73,13 @@ export function captureSessionState(launch, inputSequence, generation, root = ga
 export function readSessionRecord(input, config) {
     const state = decodeLivesnap(input, { schema, registry });
     const launch = resolveLivesnapConfig(state.config, config);
-    check(state.presentation && state.presentation.drawnGlyphs !== null,
-        'presentation.drawnGlyphs', 'restoration without a saved glyph buffer is not implemented');
+    // include/youprop.h:116-120. Missing historical random images cannot be
+    // reconstructed under the Livesnap import's no-RNG contract.
+    const props = state.global.hero.properties, resistance = props['hallucination resistance'];
+    const hallucinating = BigInt(props.hallucination.intrinsic) !== 0n
+        && BigInt(resistance.intrinsic) === 0n && BigInt(resistance.extrinsic) === 0n;
+    check(state.presentation?.drawnGlyphs != null || !hallucinating,
+        'presentation.drawnGlyphs', 'hallucinated restoration requires a saved glyph list');
     return { state, launch };
 }
 

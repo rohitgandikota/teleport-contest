@@ -1,0 +1,39 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "binarySha256": "7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919",
+  "recorderSha256": "446ee6cd92a2f4ec3b9f218d259a9be61b2c8d242dfdade205a37f34d605322d",
+  "artifactsRoot": "/share/NFS/u/rohit/research/contest/p2ref",
+  "fixtures": [
+    {
+      "path": "bones-movement.session.json.gz",
+      "source": "c",
+      "version": 5,
+      "gzipSha256": "9e6d6bb8d713dcc7e59e0a01f6842a6b96031237e1ffa80e0019467439fe34c7",
+      "rawSha256": "6cf21c8451809e3b38a83c3e7eab462da4012b99c17d1407bfd3701e20b6f9db",
+      "cases": 4,
+      "boundaries": 224,
+      "rngCalls": 21209,
+      "frames": 0
+    },
+    {
+      "path": "vault-guard.session.json.gz",
+      "source": "c",
+      "version": 5,
+      "gzipSha256": "b9d6c2a3c4d9a0e23f0b6e973ee3f833d3bb3fd40c138011e20cd82badc154bd",
+      "rawSha256": "bffd05cbb4b6dc409b4507c1d9dbf3848114192e68bfceb33d67373473ac8af7",
+      "cases": 1,
+      "boundaries": 308,
+      "rngCalls": 13902,
+      "frames": 49
+    }
+  ],
+  "origins": {
+    "bones-movement": "prayer-rng-audit/controls-native/native.session.json.gz",
+    "vault-guard": "leaderboard-new-reference-all/seed0012-monk-vault-escort.session.json.gz"
+  },
+  "notes": [
+    "Both C recordings use explicit UTC and are unchanged by the runtime fixes.",
+    "Bones controls share storage across four segments: the bones producer, loaded-bones rest, declined-bones rest, and a fresh-level rest.",
+    "Vault input is the complete original 307-key public recipe, independently recorded against the Phase Two C binary."
+  ]
+}

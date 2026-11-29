@@ -57,6 +57,12 @@ are in `phase2/`.
    1,100 exact boundaries and 68,235 RNG calls; all 4,981 maintained boundaries
    and 20 selected suites pass under restricted Node 25. The 134 query controls
    preserve queued answers and C's response-array identity distinction.
+   Bones monsters now restart with C's zero movement budget, and a vault
+   guard moved off-map no longer triggers an invalid repaint. Regenerated
+   data files follow the pinned C text. Five maintained cases add 532 exact
+   boundaries; all 21 selected suites and 5,513 maintained boundaries pass
+   on restricted Node 25. The unchanged 44 public recipes recover 158 screens
+   without losing matching screens, cursors, RNG slices or animation batches.
    Duplicate compound configuration diagnostics remain a known gap.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external

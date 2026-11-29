@@ -28,6 +28,7 @@ node tools/phase2-reference-check.mjs tools/phase2/inventory-options.session.jso
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-query-menu-test.mjs
 node tools/phase2-reference-check.mjs tools/phase2/native-menus.session.json.gz tools/phase2/native-tipping.session.json.gz tools/phase2/query-menu.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/bones-movement.session.json.gz tools/phase2/vault-guard.session.json.gz
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
@@ -55,6 +56,15 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The bones and vault fixtures cover five C cases, 532 boundaries and 35,111
+RNG calls. Bones controls use shared storage to create, load and decline a
+bones level, plus a fresh-level control. The complete vault recipe covers
+guard entry, escort and disappearance. Every cell, cursor, RNG slice and
+animation frame matches. `gameplay-fixes-provenance.json` records the unchanged
+reference hashes and NFS origins. The broader original ten-death recipe still
+has six styled-blank screen mismatches, although its RNG slices all match;
+that diagnostic remains a failure rather than a filtered regression fixture.
 
 The native-menu fixtures add 20 C cases, 1,100 boundaries and 68,235 RNG calls.
 They cover the five added context-menu actions, menu-form yes/no prompts,

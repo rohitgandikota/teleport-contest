@@ -2,6 +2,19 @@
 
 ## Phase Two is now the ranking target
 
+Bones restoration now resets each monster's movement before the next turn,
+as C getlev does. Vault guard cleanup skips repainting the off-map sentinel.
+The data-file generator also incorporates the current C help text. Together
+these changes recover 158 screens in the unchanged 44-recipe new-C comparison:
+11,371/11,405 screens, 11,404 RNG slices, all cursors and all 1,423 frames.
+Thirty-nine whole cases match; no case loses a matching observation component.
+Five maintained C cases add 532 exact boundaries and 35,111 RNG calls.
+All 21 selected suites, 5,513 maintained boundaries, the seven-fixture timeout
+gate and actual ability worker pass on restricted Node 25. Receipts:
+p2ref/gameplay-fixes-checks/gameplay-fixes-current-result.json,
+gameplay-fixes-public-result.json and gameplay-fixes-hang-current-result.json.
+These are controlled diagnostics, not an official Phase Two score.
+
 Native context menus now offer prayer, engraving, attributes, message recall
 and jumping in C order. Canonical yes/no response sets honor `query_menu`,
 including default selection and queued answers. Container tipping counts

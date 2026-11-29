@@ -1,0 +1,360 @@
+{
+  "groups": {
+    "attackTypes": {
+      "claw": {
+        "value": 1
+      },
+      "bite": {
+        "value": 2
+      },
+      "kick": {
+        "value": 3
+      },
+      "butt": {
+        "value": 4
+      },
+      "touch": {
+        "value": 5
+      },
+      "sting": {
+        "value": 6
+      },
+      "hug": {
+        "value": 7
+      },
+      "spit": {
+        "value": 10
+      },
+      "breath": {
+        "value": 12
+      },
+      "gaze": {
+        "value": 15
+      },
+      "tentacle": {
+        "value": 16
+      },
+      "weapon": {
+        "value": 254
+      }
+    },
+    "damageTypes": {
+      "physical": {
+        "value": 0
+      },
+      "magic_missile": {
+        "value": 1
+      },
+      "fire": {
+        "value": 2
+      },
+      "cold": {
+        "value": 3
+      },
+      "sleep": {
+        "value": 4
+      },
+      "shock": {
+        "value": 6
+      },
+      "poison": {
+        "value": 7
+      },
+      "acid": {
+        "value": 8
+      },
+      "blind": {
+        "value": 11
+      },
+      "stun": {
+        "value": 12
+      },
+      "slow": {
+        "value": 13
+      },
+      "paralyze": {
+        "value": 14
+      },
+      "drain_life": {
+        "value": 15
+      },
+      "drain_energy": {
+        "value": 16
+      },
+      "wound_legs": {
+        "value": 17
+      },
+      "stick": {
+        "value": 19
+      },
+      "rust": {
+        "value": 24
+      },
+      "confuse": {
+        "value": 25
+      },
+      "drain_dexterity": {
+        "value": 30
+      },
+      "drain_constitution": {
+        "value": 31
+      },
+      "disease": {
+        "value": 33
+      },
+      "decay": {
+        "value": 34
+      },
+      "hallucinate": {
+        "value": 36
+      },
+      "corrode": {
+        "value": 42
+      }
+    },
+    "resistances": {
+      "fire": {
+        "value": 1
+      },
+      "cold": {
+        "value": 2
+      },
+      "sleep": {
+        "value": 4
+      },
+      "disintegration": {
+        "value": 8
+      },
+      "shock": {
+        "value": 16
+      },
+      "poison": {
+        "value": 32
+      },
+      "acid": {
+        "value": 64
+      },
+      "stone": {
+        "value": 128
+      }
+    },
+    "sounds": {
+      "silent": {
+        "value": 0
+      },
+      "bark": {
+        "value": 1
+      },
+      "mew": {
+        "value": 2
+      },
+      "roar": {
+        "value": 3
+      },
+      "growl": {
+        "value": 5
+      },
+      "squeak": {
+        "value": 6
+      },
+      "squawk": {
+        "value": 7
+      },
+      "chirp": {
+        "value": 8
+      },
+      "hiss": {
+        "value": 9
+      },
+      "buzz": {
+        "value": 10
+      },
+      "grunt": {
+        "value": 11
+      },
+      "neigh": {
+        "value": 12
+      },
+      "moo": {
+        "value": 13
+      },
+      "wail": {
+        "value": 14
+      }
+    }
+  },
+  "materials": {
+    "mysterious": {
+      "value": 0
+    },
+    "liquid": {
+      "value": 1
+    },
+    "wax": {
+      "value": 2
+    },
+    "organic": {
+      "value": 3
+    },
+    "flesh": {
+      "value": 4
+    },
+    "paper": {
+      "value": 5
+    },
+    "cloth": {
+      "value": 6
+    },
+    "leather": {
+      "value": 7
+    },
+    "wooden": {
+      "value": 8
+    },
+    "bone": {
+      "value": 9
+    },
+    "dragonhide": {
+      "value": 10
+    },
+    "iron": {
+      "value": 11
+    },
+    "metal": {
+      "value": 12
+    },
+    "copper": {
+      "value": 13
+    },
+    "silver": {
+      "value": 14
+    },
+    "gold": {
+      "value": 15
+    },
+    "platinum": {
+      "value": 16
+    },
+    "mithril": {
+      "value": 17
+    },
+    "plastic": {
+      "value": 18
+    },
+    "glass": {
+      "value": 19
+    },
+    "gemstone": {
+      "value": 20
+    },
+    "stone": {
+      "value": 21
+    }
+  },
+  "colors": {
+    "black": {
+      "value": 0,
+      "monsterAllowed": true
+    },
+    "red": {
+      "value": 1,
+      "monsterAllowed": true
+    },
+    "green": {
+      "value": 2,
+      "monsterAllowed": true
+    },
+    "brown": {
+      "value": 3,
+      "monsterAllowed": true
+    },
+    "blue": {
+      "value": 4,
+      "monsterAllowed": true
+    },
+    "magenta": {
+      "value": 5,
+      "monsterAllowed": true
+    },
+    "cyan": {
+      "value": 6,
+      "monsterAllowed": true
+    },
+    "gray": {
+      "value": 7,
+      "monsterAllowed": true
+    },
+    "orange": {
+      "value": 9,
+      "monsterAllowed": true
+    },
+    "light green": {
+      "value": 10,
+      "monsterAllowed": true
+    },
+    "yellow": {
+      "value": 11,
+      "monsterAllowed": true
+    },
+    "light blue": {
+      "value": 12,
+      "monsterAllowed": true
+    },
+    "light magenta": {
+      "value": 13,
+      "monsterAllowed": true
+    },
+    "light cyan": {
+      "value": 14,
+      "monsterAllowed": true
+    },
+    "white": {
+      "value": 15,
+      "monsterAllowed": true
+    },
+    "no color": {
+      "value": 8,
+      "monsterAllowed": false
+    },
+    "transparent": {
+      "value": 8,
+      "monsterAllowed": false
+    },
+    "purple": {
+      "value": 5,
+      "monsterAllowed": true
+    },
+    "light purple": {
+      "value": 13,
+      "monsterAllowed": true
+    },
+    "bright purple": {
+      "value": 13,
+      "monsterAllowed": true
+    },
+    "grey": {
+      "value": 7,
+      "monsterAllowed": true
+    },
+    "bright red": {
+      "value": 9,
+      "monsterAllowed": true
+    },
+    "bright green": {
+      "value": 10,
+      "monsterAllowed": true
+    },
+    "bright blue": {
+      "value": 12,
+      "monsterAllowed": true
+    },
+    "bright magenta": {
+      "value": 13,
+      "monsterAllowed": true
+    },
+    "bright cyan": {
+      "value": 14,
+      "monsterAllowed": true
+    }
+  }
+}

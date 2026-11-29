@@ -164,6 +164,17 @@ Properties, appearance, punishment glyphs and complete entity/level allocation
 remain unfinished; this is not a full Livesnap import. The corrected source
 hash is a3128d18e20d9bd3db30229c62af01280f9266fa554ce418e7edbb6378a3dc08.
 NFS evidence is in p2ref/js-checks/hero-registration-current-result.json.
+The hero checkpoint is pushed as `e7224aad`.
+
+Extension registration, native type construction and six core operations now
+pass 204 and 28 checks on Node 25.6.0 under restricted reads and disabled string
+code generation. Supplied modules register six object, five monster and one
+artifact additions with separate identities and zero RNG. Native type arrays
+stay unchanged until the remaining reset-owner integration installs additions.
+Core checks cover real input, paging, passage wrapping and queue neutrality.
+All previous 117 metadata/state/hook/loader checks pass. Runtime files match
+the sealed registration packet. Enabled-module gameplay, level builders and
+remaining hook sites still need integration.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

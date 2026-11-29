@@ -86,8 +86,9 @@ real state and listener APIs. No native gameplay operation is exercised here.
 All 117 checks pass on Node 25.6.0 with a 512 MiB heap, restricted filesystem
 reads and string code generation disabled. Static import cycles and source/defer
 import phases remain unsupported; browser execution has not been checked.
-The selector is checked separately below. Native API operations, types, level
-construction and gameplay hook call sites remain unfinished.
+The selector and additional host components are checked separately below.
+Native table installation, level construction, most API operations and gameplay
+hook call sites remain unfinished.
 
 The loader vendors the pure JavaScript minimal build of es-module-lexer 3.0.5,
 under its MIT license. `es-module-lexer-source.json` records its upstream source,
@@ -111,6 +112,28 @@ check accepted and canceled choices, and preserve both RNG and prompt state.
 The existing 285-observation driver, 31 file-path checks and 42 new-C color
 boundaries also pass. Enabled-module gameplay and saved-module loading still
 need the remaining host integration.
+
+```sh
+node tools/phase2-extension-registration-test.mjs
+node tools/phase2-extension-core-test.mjs
+```
+
+Registration follows module order: content, branch definition, native level
+builders, install callback, then notices. Type construction copies native
+templates, applies only declared overrides and allocates separate module
+identities. It returns additions for the native reset owners to install;
+shared generated tables remain intact. The core operations call the existing
+message, input, passage-window and RNG owners.
+
+Node 25.6.0 passes 204 registration/type checks and 28 native-core checks with
+restricted reads, a 512 MiB heap and string code generation disabled. Supplied
+module registration builds six object, five monster and one artifact records
+without RNG; computed monster difficulties match the API's stated values.
+The core checks exercise awaited input, message paging, passage wrapping and
+pagination, and canned/repeat queue neutrality. The prior 117 metadata, state,
+hook and loader checks also pass. These tests do not establish module gameplay.
+Installing additions into native reset owners and connecting builders and
+gameplay hooks remain required before enabling Quendor.
 
 ## Command resumption
 

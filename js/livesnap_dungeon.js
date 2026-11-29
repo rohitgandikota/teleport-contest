@@ -73,7 +73,6 @@ export function projectDungeonState(state, tables) {
             end1: endpoint(b.endpointA), end2: endpoint(b.endpointB), end1_up: b.endOrientation === 'endpoint A upward' };
         root.branches.push(n); branches.set(id, n);
     }
-    root.branch_id = Math.max(-1, ...root.branches.map(b => b.id)) + 1;
     for (const id of r.specialLevelOrder) {
         const s = r.specialLevels[id];
         root.sp_levchn.push({ proto: nativeText(s.key), dlevel: nativeLevel(s.level, t),

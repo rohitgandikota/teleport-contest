@@ -16,6 +16,7 @@ node tools/phase2-properties-test.mjs
 node tools/phase2-themes-test.mjs
 node tools/phase2-dungeon-test.mjs
 node tools/phase2-progress-test.mjs
+node tools/phase2-identity-test.mjs
 node tools/phase2-engraving-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
@@ -43,6 +44,15 @@ masks and consistency failures. Ordinary base play matches the full external
 state. Five topology reinstalls preserve 41 following observations. All eight
 groups and six selected regressions pass under restricted Node 25, including
 all 453 C boundaries. Receipt: `p2ref/js-checks/dungeon-current-result.json`.
+
+The identity suite covers counters, pinned time, player setup and all 92 gameplay
+option fields from both external records. It exercises six key layouts, native
+bindings/autocompletion, ordered compiled rules, RNG-free Priest derivation,
+explicit unsupported-state rejection and exact branch-counter composition.
+Three reinstalls retain 20 total ordinary observations. All eleven groups,
+seven selected regression suites and the six-fixture timeout gate pass under
+restricted Node 25, including all 1,296 C boundaries. Receipts:
+`p2ref/js-checks/identity-current-result.json` and `identity-hang-current-result.json`.
 
 The progress suite covers both external records, all quest fields and artifact
 flags, species counters, egg recognition, static corpse flags, all 21 oracle

@@ -2,13 +2,26 @@
 
 ## Phase Two is now the ranking target
 
+Identity, time, player setup and all 92 gameplay option fields now use native
+owners. Detached command staging reuses the real binding/layout functions;
+fresh games reset imported autocomplete flags. The exact next branch counter
+belongs to identity and is no longer recomputed from dungeon topology. Eleven
+groups pass under restricted Node 25, including both external records, all six
+key layouts, compiled ordered rules and three reinstalls preserving 20 total
+ordinary observations. All eight selected suites and the six-fixture timeout
+gate pass, including all 1,296 C boundaries. Receipts:
+p2ref/js-checks/identity-current-result.json and identity-hang-current-result.json.
+Distinct active/parked polymorph genders, hidden command backup bindings and
+anonymous light counters remain explicit unsupported states. Remaining object
+knowledge/overlays, context and retained-level paging still block full import.
+
 Progress state now projects into the actual quest, artifact, species, oracle
 and killer owners. Egg knowledge shares species vitality flags; oracle file
 offsets retain their current removal order. All six groups pass under restricted
 Node 25, including both external records, full ordinary-base state and three
 reinstalls preserving 16 following observations without RNG or display effects.
 Six selected regression suites pass, including all 1,296 C boundaries. Receipt:
-p2ref/js-checks/progress-current-result.json. Identity/time/options are next;
+p2ref/js-checks/progress-current-result.json. Identity/time/options are above;
 remaining knowledge, overlays, context and paging still block full import/undo.
 
 Quendor's first lever now moves the Mirror Box through the generic rectangle

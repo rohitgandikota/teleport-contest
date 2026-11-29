@@ -55,8 +55,11 @@ recorder patches. The normative contracts are in `phase2/`.
    reinstalls preserve 41 following observations. Progress and egg knowledge
    now use native quest, artifact, vitality, oracle and killer owners. Six groups
    pass on restricted Node 25, including three reinstalls preserving 16 following
-   observations and all 1,296 C boundaries. Remaining knowledge, overlays,
-   identity/time/options and context still need native projection.
+   observations and all 1,296 C boundaries. Identity, time, player setup and
+   all 92 gameplay option fields pass eleven groups on restricted Node 25,
+   including all six key layouts, exact branch-counter composition, three
+   reinstalls and all 1,296 C boundaries. Remaining object knowledge, overlays,
+   context and retained-level paging still need native projection.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

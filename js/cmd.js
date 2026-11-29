@@ -4026,34 +4026,34 @@ const restonspace = {
 
 // src/cmd.c cmdbind_get/add/remove/swapkeys. The array keeps C's linked-list
 // order: new bindings go first; replacing a command keeps its position.
-export function cmdbind_get(key) {
-    return key ? game.Cmd?.cmdbinds?.find(bind => bind.key === key) || null : null;
+export function cmdbind_get(key, owner = game) {
+    return key ? owner.Cmd?.cmdbinds?.find(bind => bind.key === key) || null : null;
 }
 
-function cmdbind_add(key, cmd, userbind) {
+function cmdbind_add(key, cmd, userbind, owner = game) {
     if (!key)
         return;
-    const bind = cmdbind_get(key);
+    const bind = cmdbind_get(key, owner);
     if (!cmd && bind) {
-        cmdbind_remove(key);
+        cmdbind_remove(key, owner);
     } else if (bind) {
         bind.cmd = cmd;
         bind.userbind = userbind;
         bind.param = null;
     } else {
-        ((game.Cmd ||= {}).cmdbinds ||= []).unshift({ key, cmd, userbind, param: null });
+        ((owner.Cmd ||= {}).cmdbinds ||= []).unshift({ key, cmd, userbind, param: null });
     }
 }
 
-function cmdbind_remove(key) {
-    const binds = game.Cmd?.cmdbinds;
+function cmdbind_remove(key, owner = game) {
+    const binds = owner.Cmd?.cmdbinds;
     const index = binds?.findIndex(bind => bind.key === key) ?? -1;
     if (index >= 0)
         binds.splice(index, 1);
 }
 
-function cmdbind_swapkeys(key1, key2) {
-    const bind1 = cmdbind_get(key1), bind2 = cmdbind_get(key2);
+function cmdbind_swapkeys(key1, key2, owner = game) {
+    const bind1 = cmdbind_get(key1, owner), bind2 = cmdbind_get(key2, owner);
     if (bind1 && bind2) {
         bind1.key = key2;
         bind2.key = key1;
@@ -4076,12 +4076,12 @@ export function count_bind_keys() {
 }
 
 // src/cmd.c:2662 bind_key(), the command and optional parameter for one key.
-export function bind_key(key, command, user = true) {
+export function bind_key(key, command, user = true, owner = game) {
     const fromBytes = command instanceof Uint8Array;
     if (fromBytes)
         command = String.fromCharCode(...command).split('\0', 1)[0];
     if (!strcmpi(command, 'nothing')) {
-        cmdbind_remove(key);
+        cmdbind_remove(key, owner);
         return true;
     }
 
@@ -4094,14 +4094,14 @@ export function bind_key(key, command, user = true) {
     for (const extcmd of extcmdlist) {
         if (strcmpi(buf, extcmd.ef_txt) || (extcmd.flags & INTERNALCMD))
             continue;
-        cmdbind_add(key, extcmd, user);
+        cmdbind_add(key, extcmd, user, owner);
         if (extcmd.flags & CMD_PARAM) {
             if (param === null)
                 config_error_add(`'${buf}' requires a parameter`);
             else if (!param)
                 config_error_add('Required parameter cannot be empty');
             else
-                cmdbind_get(key).param = fromBytes ? param.slice(0, 30) : String.fromCharCode(
+                cmdbind_get(key, owner).param = fromBytes ? param.slice(0, 30) : String.fromCharCode(
                     ...new TextEncoder().encode(param).slice(0, 30));
         } else if (param)
             config_error_add(`'${buf}' does not take a parameter`);
@@ -4111,28 +4111,28 @@ export function bind_key(key, command, user = true) {
 }
 
 // src/cmd.c commands_init(): default keys and number-pad alternatives.
-function commands_init() {
+function commands_init(owner = game) {
     for (const cmd of extcmdlist)
         if (cmd.key)
-            cmdbind_add(cmd.key, cmd, false);
+            cmdbind_add(cmd.key, cmd, false, owner);
     for (const [key, name] of [
         ['\x0c', 'redraw'], ['h', 'help'], ['j', 'jump'], ['k', 'kick'],
         ['l', 'loot'], ['\x0e', 'annotate'], ['N', 'name'], ['u', 'untrap'],
         ['5', 'run'], ['\xb5', 'rush'], ['-', 'fight'],
         ['\xcf', 'overview'], ['\xb2', 'twoweapon'], ['\xce', 'name'],
     ])
-        bind_key(key.charCodeAt(0), name, false);
+        bind_key(key.charCodeAt(0), name, false, owner);
 }
 
 // src/cmd.c update_rest_on_space(): remember a configured space command while
 // the option temporarily replaces it with wait.
-export function update_rest_on_space() {
-    const Cmd = game.Cmd;
-    const bind = cmdbind_get(32);
+export function update_rest_on_space(owner = game) {
+    const Cmd = owner.Cmd;
+    const bind = cmdbind_get(32, owner);
     if (bind && bind.cmd !== restonspace)
         Cmd.unrestonspace = bind.cmd;
-    cmdbind_add(32, game.flags?.rest_on_space ? restonspace : Cmd.unrestonspace || null,
-                false);
+    cmdbind_add(32, owner.flags?.rest_on_space ? restonspace : Cmd.unrestonspace || null,
+                false, owner);
 }
 
 // src/cmd.c keylist_putcmds() — one category's bound keys, then the
@@ -4343,10 +4343,10 @@ export function ext_func_tab_from_func(fn) {
     return null;
 }
 
-export function cmd_from_func(name) {
+export function cmd_from_func(name, owner = game) {
     let ret = '\0';
     const fn = extcmdlist.find(cmd => cmd.ef_txt === name)?.ef_funct;
-    for (const bind of game.Cmd.cmdbinds) {
+    for (const bind of owner.Cmd.cmdbinds) {
         const i = bind.key;
         /* skip space; we'll use it below as last resort if no other
            keystroke invokes space's command */
@@ -4356,7 +4356,7 @@ export function cmd_from_func(name) {
            been bound to something other than what number_pad assigns */
         if (((i >= '0'.charCodeAt(0) && i <= '9'.charCodeAt(0))
              || (i === '-'.charCodeAt(0) && name === 'fight'))
-            && !game.Cmd?.num_pad)
+            && !owner.Cmd?.num_pad)
             continue;
 
         if (bind.cmd && bind.cmd.ef_funct === fn) {
@@ -4366,7 +4366,7 @@ export function cmd_from_func(name) {
                 ret = String.fromCharCode(i);
         }
     }
-    const sp = cmdbind_get(32);
+    const sp = cmdbind_get(32, owner);
     if (sp?.cmd && sp.cmd.ef_funct === fn)
         return ' ';
     return ret;
@@ -4593,22 +4593,28 @@ const move_funcs = [
 ];
 // src/cmd.c reset_commands(): restore the previous direction keys before
 // installing a new layout. Even an unchanged number_pad option does this.
-export function reset_commands(initial) {
+export function reset_commands(initial, owner = game) {
     const sdir = 'hykulnjb><', sdir_swap_yz = 'hzkulnjb><',
           ndir = '47896321><', ndir_phone_layout = '41236987><';
-    const Cmd = (game.Cmd ||= {});
+    const Cmd = (owner.Cmd ||= {});
     let updated = 0;
 
     if (initial) {
+        // A fresh process starts with the compiled autocomplete flags.
+        // Detached Livesnap staging must not change the live command table.
+        if (owner === game)
+            for (const cmd of extcmdlist)
+                if (cmd.flags & EXTCMD_FLAGS.AUTOCOMP_ADJ)
+                    cmd.flags ^= EXTCMD_FLAGS.AUTOCOMP_ADJ | AUTOCOMPLETE;
         updated = 1;
         Cmd.num_pad = false;
         Cmd.pcHack_compat = Cmd.phone_layout = Cmd.swap_yz = false;
-        commands_init();
+        commands_init(owner);
     } else {
         for (const bind of Cmd.back_dir_cmd || [])
-            cmdbind_add(bind.key, bind.cmd, false);
+            cmdbind_add(bind.key, bind.cmd, false, owner);
 
-        const iflags = game.iflags || {};
+        const iflags = owner.iflags || {};
         let flagtemp = !!iflags.num_pad;
         if (flagtemp !== Cmd.num_pad) {
             Cmd.num_pad = flagtemp;
@@ -4620,7 +4626,7 @@ export function reset_commands(initial) {
             ++updated;
             // y, Y, ^Y, M-y, M-Y and M-^Y trade places with their z forms.
             for (const c of [121, 89, 25, 249, 217, 153])
-                cmdbind_swapkeys(c, c + 1);
+                cmdbind_swapkeys(c, c + 1, owner);
         }
         flagtemp = (iflags.num_pad_mode & 1) ? Cmd.num_pad : false;
         if (flagtemp !== Cmd.pcHack_compat) {
@@ -4628,9 +4634,9 @@ export function reset_commands(initial) {
             ++updated;
             const key = '0'.charCodeAt(0) | 0x80;
             if (flagtemp)
-                cmdbind_add(key, ext_func_tab_from_func(dotypeinv), false);
+                cmdbind_add(key, ext_func_tab_from_func(dotypeinv), false, owner);
             else
-                cmdbind_remove(key);
+                cmdbind_remove(key, owner);
         }
         flagtemp = (iflags.num_pad_mode & 2) ? Cmd.num_pad : false;
         if (flagtemp !== Cmd.phone_layout) {
@@ -4638,8 +4644,8 @@ export function reset_commands(initial) {
             ++updated;
             for (let i = 0; i < 3; i++) {
                 const c = '1'.charCodeAt(0) + i;
-                cmdbind_swapkeys(c, c + 6);
-                cmdbind_swapkeys(c | 0x80, (c | 0x80) + 6);
+                cmdbind_swapkeys(c, c + 6, owner);
+                cmdbind_swapkeys(c | 0x80, (c | 0x80) + 6, owner);
             }
         }
     }
@@ -4663,21 +4669,21 @@ export function reset_commands(initial) {
             } else if (mode === MV_RUSH) {
                 key &= 0x1f;
             }
-            Cmd.back_dir_cmd.push({ key, cmd: cmdbind_get(key)?.cmd || null });
-            cmdbind_remove(key);
+            Cmd.back_dir_cmd.push({ key, cmd: cmdbind_get(key, owner)?.cmd || null });
+            cmdbind_remove(key, owner);
         }
     }
     for (let dir = 0; dir < N_DIRS; dir++) {
         const key = Cmd.dirchars.charCodeAt(dir);
-        cmdbind_add(key, ext_func_tab_from_func(move_funcs[dir][MV_WALK]), false);
+        cmdbind_add(key, ext_func_tab_from_func(move_funcs[dir][MV_WALK]), false, owner);
         const runkey = Cmd.num_pad ? key | 0x80
             : Cmd.dirchars[dir].toUpperCase().charCodeAt(0);
-        cmdbind_add(runkey, ext_func_tab_from_func(move_funcs[dir][MV_RUN]), false);
+        cmdbind_add(runkey, ext_func_tab_from_func(move_funcs[dir][MV_RUN]), false, owner);
         if (!Cmd.num_pad)
-            cmdbind_add(key & 0x1f, ext_func_tab_from_func(move_funcs[dir][MV_RUSH]), false);
+            cmdbind_add(key & 0x1f, ext_func_tab_from_func(move_funcs[dir][MV_RUSH]), false, owner);
     }
-    update_rest_on_space();
-    Cmd.extcmd_char = cmd_from_func('#');
+    update_rest_on_space(owner);
+    Cmd.extcmd_char = cmd_from_func('#', owner);
 }
 
 // src/cmd.c:461 can_do_extcmd() — the Lua cmd_before callbacks (the

@@ -5,7 +5,7 @@
 // Recovery in restore.js rebuilds process services and initializes role data
 // and the Lua core in C's order before play resumes.
 
-import { RANGE_LEVEL, RANGE_GLOBAL, REST_GSTATE, OBJ_FREE, has_omonst, OMONST, FULL_MOON } from './const.js';
+import { RANGE_LEVEL, RANGE_GLOBAL, REST_GSTATE, REST_LEVELS, OBJ_FREE, has_omonst, OMONST, FULL_MOON } from './const.js';
 import { game } from './gstate.js';
 import { change_luck } from './attrib.js';
 import { pline, tty_clear_nhwindow_message, docrt } from './display.js';
@@ -387,6 +387,9 @@ export function savelev(lev, release = false) {
     state.saving = (state.saving || 0) + 1;
     try {
         const level = game.level;
+        // src/save.c:562, preserve the loaded timestamp when copying an inactive level.
+        const timestamp = (!game.u.uz.dlevel || state.restoring === REST_LEVELS)
+            ? (level._saved_omoves ?? game.moves) : game.moves;
         if (game.iflags?.purge_monsters)
             dmonsfree();
         if (game.objs_deleted)
@@ -397,7 +400,7 @@ export function savelev(lev, release = false) {
         }
         level._saved_format = 1;
         level._saved_ledger = lev;
-        level._saved_omoves = game.moves;
+        level._saved_omoves = timestamp;
         level._saved_stairs = game.stairs;
         level._saved_updest = { ...game.updest };
         level._saved_dndest = { ...game.dndest };
@@ -422,7 +425,7 @@ export function savelev(lev, release = false) {
         }
         const saved = gamestate_decode(gamestate_encode(level));
         // C's relative fields are stored in this record, never in live owners.
-        saved.flags.stasis_until = (saved.flags.stasis_until || 0) - game.moves;
+        saved.flags.stasis_until = (saved.flags.stasis_until || 0) - timestamp;
         savemonchn(saved.monsters, false);
         saveobjchn(saved.objects, false);
         saveobjchn(saved.buriedobjs, false);

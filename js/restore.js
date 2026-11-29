@@ -5,7 +5,8 @@ import { impossible } from './pline.js';
 import { place_object } from './mkobj.js';
 import { OBJ_FREE, OBJ_FLOOR, OBJ_INVENT, W_BALL, W_CHAIN, W_WEP,
     REST_GSTATE, REST_LEVELS, REST_CURRENT_LEVEL, RANGE_LEVEL, RANGE_GLOBAL,
-    Is_rogue_level, gm_levelchange, Upolyd, has_omonst, OMONST } from './const.js';
+    Is_rogue_level, gm_levelchange, Upolyd, has_omonst, OMONST,
+    has_edog, EDOG, TERRAIN_FALLOUT_MASK } from './const.js';
 import { gamestate_encode, gamestate_decode, SAVE_SKIP_KEYS, savelev,
     savefruitchn, delete_savefile } from './save.js';
 import { restore_timers, relink_timers, run_timers, TIMER_OBJECT,
@@ -388,6 +389,15 @@ function rest_stairs(saved, relative) {
         stairway_add(stair.sx, stair.sy, stair.up, stair.isladder, destination);
         game.stairs.u_traversed = stair.u_traversed;
     }
+    // src/restore.c:1019, undo stairway_add()'s prepend reversal.
+    let sprev = null, scur = game.stairs;
+    while (scur) {
+        const snxt = scur.next;
+        scur.next = sprev;
+        sprev = scur;
+        scur = snxt;
+    }
+    game.stairs = sprev;
 }
 
 // src/restore.c:1047 getlev(), the ordinary (non-bones) level-load contract.
@@ -403,7 +413,7 @@ export async function getlev(record) {
         game.updest = { ...level._saved_updest };
         game.dndest = { ...level._saved_dndest };
         if (relative)
-            level.flags.stasis_until += game.moves;
+            level.flags.stasis_until += game.moves - elapsed;
         for (const room of [...(level.rooms || []), ...(level.subrooms || [])])
             room.resident = null;
         const lastRoom = level.rooms?.[(level.nroom || 0) - 1];
@@ -412,7 +422,7 @@ export async function getlev(record) {
         restore_light_sources(level._saved_lights);
         level.monsters = restmonchn(level.monsters, relative);
         rest_worm(level._saved_worms);
-        level.traps = (level.traps || []).reverse();
+        level.traps = level.traps || [];
         for (const trap of level.traps)
             if (relative && state.restoring !== REST_GSTATE && trap.dst?.dnum === game.u.uz.dnum)
                 trap.dst.dlevel += game.u.uz.dlevel;
@@ -420,14 +430,18 @@ export async function getlev(record) {
         level.buriedobjs = [];
         game.billobjs = [];
         level.objects = restobjchn(level.objects, relative);
-        await find_lev_obj();
         level.buriedobjs = restobjchn(buried, relative);
         game.billobjs = restobjchn(level._saved_billobjs, relative);
         rest_engravings(level._saved_engravings || level.lev_engr);
         level.monAt = new Map();
-        for (const mon of level.monsters) {
+        // src/restore.c:1247, floor placement reads the restored shop resident.
+        for (const mon of level.monsters)
             if (mon.isshk)
                 set_residency(mon, false);
+        await find_lev_obj();
+        for (const mon of level.monsters) {
+            if (mon.mstate & TERRAIN_FALLOUT_MASK)
+                game.pending_terrain_effects |= mon.mstate & TERRAIN_FALLOUT_MASK;
             if (mon.m_id === game.u.usteed_mid) {
                 game.u.usteed = mon;
                 game.u.usteed_mid = 0;
@@ -445,8 +459,12 @@ export async function getlev(record) {
             }
             if (!game.u.uz.dlevel || state.restoring === REST_LEVELS)
                 continue;
-            if (elapsed > 0)
+            if (elapsed > 0) {
+                // src/restore.c:1287, restmon based relative pet hunger on now.
+                if (relative && has_edog(mon))
+                    EDOG(mon).hungrytime -= elapsed;
                 await mon_catchup_elapsed_time(mon, elapsed);
+            }
             await restore_cham(mon);
             if (elapsed > 0 && elapsed > rnd(10))
                 await hide_monst(mon);
@@ -455,7 +473,7 @@ export async function getlev(record) {
         rest_regions({ moves: level._saved_regions_moves ?? game.moves,
             regions: level._saved_regions || [] }, false);
         await restore_waterlevel();
-        game.exclusion_zones = (level._saved_exclusion_zones || []).slice().reverse();
+        game.exclusion_zones = (level._saved_exclusion_zones || []).slice();
         const track = level._saved_track;
         if (track) {
             game.utcnt = track.utcnt;

@@ -2,6 +2,19 @@
 
 ## Phase Two is now the ranking target
 
+Ordinary level reload now preserves written stair/trap/exclusion order, absolute
+stasis deadlines and inactive-copy timestamps. Live pet hunger accounts for
+time away before catch-up, shop residents are installed before floor placement,
+and pending terrain bits are retained. Ten groups pass under restricted Node 25.
+Three actual leave/wait/return or cancel cases retain all 15 pinned pre-change
+stream hashes across 25 observations. Constructed cases independently check the
+affected owners and preserve native light/damage/timer ordering controls.
+All nine selected suites and the six-fixture timeout gate pass, including all
+1,296 C boundaries and disk-save paths. Receipts:
+p2ref/js-checks/level-restore-current-result.json and level-restore-hang-current-result.json.
+No new C recording was made for these constructed values. The pure retained-level
+bridge and native terrain-fallout producer/consumer remain separate work.
+
 Object knowledge and static overlays now project into native object/description
 tables, class discovery slots and the fruit chain. Both sides of appearance
 exchanges are retained; shared description conflicts reject before installation.

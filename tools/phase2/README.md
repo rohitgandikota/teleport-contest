@@ -12,6 +12,7 @@ node tools/phase2-reference-check.mjs tools/phase2/adjabil-source-feedback.sessi
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
+node tools/phase2-level-restore-test.mjs
 node tools/phase2-properties-test.mjs
 node tools/phase2-themes-test.mjs
 node tools/phase2-dungeon-test.mjs
@@ -31,6 +32,16 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The level-restore suite covers native saved chain order, stasis and idle time,
+pet hunger before catch-up, shop residency before floor placement and terrain
+bits. Light/damage reversal and tied-timer insertion remain explicit controls.
+The three fixed ordinary cases retain all 15 pre-change stream hashes across
+25 observations; inputs and hashes are in `level-restore-controls.json`.
+All ten groups, eight selected regression suites and the six-fixture timeout
+gate pass under restricted Node 25, including all 1,296 C boundaries. Receipts:
+`p2ref/js-checks/level-restore-current-result.json` and `level-restore-hang-current-result.json`.
+Constructed values are source checks, not new independent C recordings.
 
 The theme suite checks the actual dungeon alignment order against the official
 base record, independent core/theme/level script tables in native temple

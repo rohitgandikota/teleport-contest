@@ -1351,6 +1351,8 @@ export const MON_STILL_ARRIVING = 0x100;
 export const MON_ENDGAME_MIGR = 0x40;
 export const MON_OBLITERATE = 0x80;
 export const MON_PARKED = 0x200;
+// include/monst.h:73, pending terrain effects survive level placement.
+export const TERRAIN_FALLOUT_MASK = 0x70000000;
 export const MON_OFF_MAP_BITS = MON_OFFMAP | MON_DETACH | MON_LIMBO | MON_MIGRATING
     | MON_ENDGAME_FREE | MON_ENDGAME_MIGR | MON_BUBBLEMOVE | MON_PARKED;
 export const M_AP_TYPMASK = 0x7;

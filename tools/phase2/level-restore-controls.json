@@ -1,0 +1,72 @@
+{
+  "config": {
+    "seed": 1,
+    "datetime": "20000110090000",
+    "tzOffset": 0,
+    "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,playmode:debug,pettype:none,!checkpoint\n"
+  },
+  "cases": [
+    {
+      "name": "leave-wait-return",
+      "groups": [
+        "\u00162\n",
+        "...",
+        "\u0016 1\n"
+      ],
+      "levels": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "elapsed": 3,
+      "streams": {
+        "screens": "bf40048d2bf4b90255dd1d2082a3527f04abb3e6f102219545951796cbe8623a",
+        "cursors": "2cd2f3387fd980ae5036bccb5c6e6107b15654a359c9943934aeca5a8254ac52",
+        "rng": "261a0527b0470f87eabc66501e63e821aeb0a7fb92c1eefc48ec37fbcfae8867",
+        "slices": "55c9893fce1cdcf76f31a645f6caefa66d13d21a7c0a9baa2d8fdfaaed0383dd",
+        "frames": "bf0077cf664e94e64924481687b6698b868329c03f281147f54f16ab099d7df3"
+      }
+    },
+    {
+      "name": "leave-immediate-return",
+      "groups": [
+        "\u00162\n",
+        "\u0016 1\n"
+      ],
+      "levels": [
+        1,
+        2,
+        1
+      ],
+      "elapsed": 0,
+      "streams": {
+        "screens": "2f9706f966ec6e015ee9d4ad31f5a26cb96a49eb0b626e47867d1b41f849a9d0",
+        "cursors": "c5c67f6930b42c011bd594dc011e4ba2a0ba9a7d4f9918f0d6cee7057ad5cd8d",
+        "rng": "e97b4e51e07b834715c01feaae78fe323d5b5164534ba19daf8a997d4510e361",
+        "slices": "66c2830cef725432c045f5fdb4ffcbb768a7725ecebef175407b1de073e65b87",
+        "frames": "fdbe274dfb6fdf2e63df5fe56c4ef676477280dff1a4758ad13d74cbcbea5954"
+      }
+    },
+    {
+      "name": "cancel-no-travel",
+      "groups": [
+        "\u0016\u001b",
+        "..."
+      ],
+      "levels": [
+        1,
+        1,
+        1
+      ],
+      "elapsed": 3,
+      "streams": {
+        "screens": "8b87cec2078a459126bc717b4778c1ff0f380d7e79d1ce8b3bdb52a96048e29b",
+        "cursors": "c7fb9d1c912f2f44d6e4eb60cb5f8cd47bba74054febdf80382932c6410f2e7a",
+        "rng": "90464b6f2c3b1b1059dbd42203d13582dea379a68f857f8beeefcaf189301481",
+        "slices": "cfaebc5dc29bb46338b4e77eaf2ff9c730af371fd1aa103d0f6cdfe1f0442718",
+        "frames": "2512cce3fee33a347bbb2519e16d29b883c5daadc74609224cb68215c50f3593"
+      }
+    }
+  ]
+}

@@ -63,6 +63,11 @@ recorder patches. The normative contracts are in `phase2/`.
    discovery/price/fruit producers and five reinstalls preserving 20 following
    observations. Remaining context, scripts, tutorial state and retained-level
    paging still need native projection.
+   Ordinary level restoration now preserves native chain order, timestamps,
+   pet hunger and shop residency. Ten groups pass on restricted Node 25,
+   including three real cases with all 15 pre-change stream hashes retained,
+   all 1,296 C boundaries and traditional save paths. Continuous import still
+   requires the separate pure retained-level bridge.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

@@ -13,6 +13,7 @@ node tools/phase2-reference-check.mjs tools/phase2/tutorial-state.session.json.g
 node tools/phase2-gameplay-state-test.mjs
 node tools/phase2-hero-state-test.mjs
 node tools/phase2-tutorial-state-test.mjs
+node tools/phase2-livesnap-worn-test.mjs
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
@@ -41,6 +42,16 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The worn-authority suite checks every hero slot, independent artifact effects,
+embedded skin, carried/free/floor punishment, suspended inventory and monster
+armor aggregates. Competing slots, missing bits, orphan claims and unknown bits
+reject without changing the input document. Both external records retain exact
+canonical exports. All 31 constructed checks and eight related restoration
+suites pass under restricted Node 25. Receipt:
+`p2ref/js-checks/worn-current-result.json` and `worn-suspension-current-result.json`.
+These are document consistency
+controls, not new C recordings or complete session import.
 
 The gameplay and hero suites check detached projection, canonical capture,
 native owner composition, room-slot identity and five live reinstalls preserving

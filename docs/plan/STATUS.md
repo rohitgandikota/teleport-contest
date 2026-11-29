@@ -2,6 +2,15 @@
 
 ## Phase Two is now the ranking target
 
+Livesnap equipment validation now checks independent references and worn masks
+against the registry, including suspended tutorial inventory, embedded skin,
+carried punishment balls and monster armor aggregates. All 31 constructed
+authority checks and eight related restoration suites pass under restricted
+Node 25. Both external records retain exact canonical exports. Receipt:
+p2ref/js-checks/worn-current-result.json and worn-suspension-current-result.json.
+This validates document consistency;
+it is not additional ordinary C gameplay evidence or a complete importer.
+
 Gameplay owners now stage and capture together, including hero properties,
 equipment, command context, retained levels and all three RNG streams. Five
 aggregate groups and six hero groups pass. Room creation indices now remain

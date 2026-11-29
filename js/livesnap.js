@@ -411,7 +411,7 @@ function partIdentity(state) {
     requireValue(requirements.has(MAP_DESCRIPTIONS) === described, 'requirements', 'map description requirement mismatch');
 }
 
-function entityGraph(state, refKinds) {
+function entityGraph(state, refKinds, registry) {
     const byRef = new Map(), byKind = new Map(), parts = [state.global, ...state.levels.values()];
     const keyFor = (part, kind, id) => `${part}#/entities/${kind}/${id}`;
     for (const part of parts) for (const [kind, records] of Object.entries(part.entities)) {
@@ -541,10 +541,80 @@ function entityGraph(state, refKinds) {
             requireValue(!seen.has(parent), node.id, 'container ownership cycle'); seen.add(parent);
         }
     }
-    for (const [slot, ref] of Object.entries(state.global.hero.equipment)) {
-        if (plain(ref) && own(ref, '$ref'))
-            requireValue(state.inventory.includes(resolve(ref, 'global', 'objects')),
-                         `equipment.${slot}`, 'equipment outside hero inventory');
+    // FIELDS 10.4: references and worn masks are independent authorities.
+    const rules = registry.bitsets;
+    const flags = new Map(rules.objectWornMask.flags.map(f => [f.key, BigInt(f.value)]));
+    const bits = names => names.reduce((mask, name) => mask | flags.get(name), 0n);
+    const allowed = BigInt(rules.objectWornMask.allowedMask);
+    const artifacts = bits(['carried artifact effect', 'invoked artifact effect']);
+    const weapons = bits(['primary weapon', 'secondary weapon', 'quiver']);
+    const aggregate = bits(rules.monsterAggregateFlags);
+    const worn = new Map(), expected = new Map(), skins = new Set(), carriedBalls = new Set();
+    const punishmentUsed = new Set();
+    for (const node of byKind.get('objects')?.values() || []) {
+        const mask = BigInt(node.record.wornMask);
+        requireValue((mask & ~allowed) === 0n, `${node.id}.wornMask`, 'unknown worn bit');
+        worn.set(node, mask);
+    }
+    const equip = (node, mask, path) => {
+        requireValue((worn.get(node) & mask) === mask, path, 'required worn bits missing');
+        expected.set(node, (expected.get(node) || 0n) | mask);
+    };
+    function heroEquipment(hero, inventory, path) {
+        const used = new Set();
+        for (const [slot, names] of Object.entries(rules.heroEquipmentSlots)) {
+            const ref = hero.equipment[slot];
+            if (ref === null) continue;
+            const node = resolve(ref, 'global', 'objects');
+            requireValue(inventory.includes(node), `${path}.equipment.${slot}`, 'equipment outside hero inventory');
+            requireValue(!used.has(node), `${path}.equipment.${slot}`, 'object occupies competing equipment slots');
+            used.add(node);
+            equip(node, bits(names), `${path}.equipment.${slot}`);
+            if (slot === 'skin') skins.add(node);
+        }
+        for (const [slot, names] of Object.entries(rules.punishmentSlots)) {
+            const ref = hero.punishment[slot];
+            if (ref === null) continue;
+            const node = resolve(ref, 'global', 'objects'), placement = node.record.placement;
+            const carried = slot === 'ball' && inventory.includes(node);
+            const free = node.partId === 'global' && placement.kind === 'free';
+            const floor = node.partId === hero.level && placement.kind === 'floor';
+            requireValue(carried || free || floor, `${path}.punishment.${slot}`, 'incompatible punishment ownership');
+            requireValue(!punishmentUsed.has(node), `${path}.punishment.${slot}`, 'competing punishment references');
+            punishmentUsed.add(node);
+            equip(node, bits(names), `${path}.punishment.${slot}`);
+            if (carried) carriedBalls.add(node);
+        }
+    }
+    heroEquipment(state.global.hero, state.inventory, 'hero');
+    const suspension = state.global.tutorial.suspension;
+    if (suspension) {
+        const ids = suspension.hero.inventory;
+        requireValue(new Set(ids).size === ids.length, 'tutorial.suspension.hero.inventory', 'duplicate inventory identity');
+        const inventory = ids.map(id => local('global', 'objects', id));
+        requireValue(inventory.every(node => node.record.placement.kind === 'free'
+            && !state.inventory.includes(node)), 'tutorial.suspension.hero.equipment', 'suspended equipment inventory must be sequestered free objects');
+        heroEquipment(suspension.hero, inventory, 'tutorial.suspension.hero');
+    }
+    for (const node of byKind.get('monsters')?.values() || []) {
+        let union = 0n;
+        for (const object of node.contents) {
+            const mask = worn.get(object) & aggregate;
+            requireValue((union & mask) === 0n, `${node.id}.wornMask`, 'competing monster equipment slot');
+            union |= mask;
+            if (mask) equip(object, mask, `${object.id}.wornMask`);
+        }
+        if (node.record.wielded)
+            equip(resolve(node.record.wielded, node.partId, 'objects'), flags.get('primary weapon'), `${node.id}.wielded`);
+        requireValue(BigInt(node.record.wornMask) === union, `${node.id}.wornMask`, 'monster aggregate differs from carried armor/accessories');
+    }
+    for (const [node, mask] of worn) {
+        requireValue((mask & ~artifacts) === (expected.get(node) || 0n), `${node.id}.wornMask`, 'worn mask disagrees with equipment or punishment references');
+        let slots = mask & ~artifacts;
+        if (skins.has(node)) slots &= ~flags.get('embedded skin');
+        // mkobj.c:3499: a carried punishment ball may also occupy one weapon slot.
+        if (carriedBalls.has(node) && (slots & weapons)) slots &= ~flags.get('punishment ball');
+        requireValue((slots & (slots - 1n)) === 0n, `${node.id}.wornMask`, 'object occupies multiple worn slots');
     }
     const timers = byKind.get('timers') || new Map(), queue = state.global.scheduler.timerQueue;
     requireValue(queue.length === timers.size && new Set(queue).size === queue.length,
@@ -644,7 +714,7 @@ export function decodeLivesnap(input, contract) {
     validateTime(state);
     validateModules(state, registry);
     validateMapDescriptions(state, registry);
-    state.entities = entityGraph(state, types.refKinds);
+    state.entities = entityGraph(state, types.refKinds, registry);
     state.global.rng = rngStates(state.global.rng, true);
     return state;
 }

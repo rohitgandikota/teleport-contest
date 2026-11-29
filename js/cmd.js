@@ -80,7 +80,7 @@ import { mintrap, Trap_Effect_Finished, Trap_Caught_Mon, Trap_Moved_Mon,
          Trap_Killed_Mon } from './trap.js';
 import { experience, more_experienced, newexplevel } from './exper.js';
 import { LL_CONDUCT } from './const.js';
-import { Blind, Flying, Hallucination, Levitation, Stealth }
+import { Blind, Flying, Hallucination, Jumping, Levitation, Stealth }
     from './youprop.js';
 import { u_on_newpos } from './teleport.js';
 import { in_out_region } from './region.js';
@@ -113,7 +113,7 @@ import { worn, ia_dotakeoff, remarm_swapwep, reset_remarm } from './do_wear.js';
 import { name_ok, call_ok } from './do_name.js';
 import { wearmask_to_obj, armcat_to_wornmask } from './worn.js';
 import { doorganize, adjust_split } from './invent.js';
-import { dosacrifice } from './pray.js';
+import { dopray, dosacrifice } from './pray.js';
 import { dorub } from './apply.js';
 import { doinvoke } from './artifact.js';
 import { dip_into } from './potion.js';
@@ -1643,10 +1643,12 @@ const MCMD_NOTHING = 0,
     MCMD_DOWN = 19, MCMD_DISMOUNT = 20, MCMD_MONABILITY = 21,
     MCMD_PICKUP = 22, MCMD_LOOT = 23, MCMD_TIP = 24, MCMD_EAT = 25,
     MCMD_DROP = 26, MCMD_REST = 27, MCMD_LOOK_HERE = 28, MCMD_LOOK_AT = 29,
-    MCMD_ATTACK_NEXT2U = 30, MCMD_UNTRAP_HERE = 31, MCMD_OFFER = 32,
-    MCMD_INVENTORY = 33, MCMD_CAST_SPELL = 34,
+    MCMD_PRAY = 30, MCMD_ENGRAVE = 31, MCMD_ATTRIBUTES = 32,
+    MCMD_PREVIOUS_MESSAGES = 33,
+    MCMD_ATTACK_NEXT2U = 34, MCMD_UNTRAP_HERE = 35, MCMD_OFFER = 36,
+    MCMD_INVENTORY = 37, MCMD_CAST_SPELL = 38, MCMD_JUMP = 39,
 
-    MCMD_THROW_OBJ = 35, MCMD_TRAVEL = 36;
+    MCMD_THROW_OBJ = 40, MCMD_TRAVEL = 41;
 
 // src/cmd.c:4422 mcmd_addmenu() — the act is the entry's identifier
 function mcmd_addmenu(win, act, txt) {
@@ -1723,6 +1725,10 @@ function there_cmd_menu_self(win, x, y, act) {
     mcmd_addmenu(win, MCMD_REST, 'Rest one turn'), ++K;
     mcmd_addmenu(win, MCMD_SEARCH, 'Search around you'), ++K;
     mcmd_addmenu(win, MCMD_LOOK_HERE, 'Look at what is here'), ++K;
+    mcmd_addmenu(win, MCMD_PRAY, 'Pray here'), ++K;
+    mcmd_addmenu(win, MCMD_ENGRAVE, 'Engrave here'), ++K;
+    mcmd_addmenu(win, MCMD_ATTRIBUTES, 'View attributes'), ++K;
+    mcmd_addmenu(win, MCMD_PREVIOUS_MESSAGES, 'Access memories'), ++K;
 
     if (num_spells() > 0)
         mcmd_addmenu(win, MCMD_CAST_SPELL, 'Cast a spell'), ++K;
@@ -1732,6 +1738,8 @@ function there_cmd_menu_self(win, x, y, act) {
             mcmd_addmenu(win, MCMD_UNTRAP_HERE,
                          'Attempt to disarm trap'), ++K;
     }
+    if (Jumping())
+        mcmd_addmenu(win, MCMD_JUMP, 'Jump'), ++K;
     return K;
 }
 
@@ -2037,12 +2045,27 @@ async function act_on_act(act, dx, dy) {
         cmdq_add_ec(CQ_CANNED, dountrap);
         cmdq_add_dir(CQ_CANNED, 0, 0, 1);
         break;
+    case MCMD_PRAY:
+        cmdq_add_ec(CQ_CANNED, dopray);
+        break;
+    case MCMD_ENGRAVE:
+        cmdq_add_ec(CQ_CANNED, doengrave);
+        break;
+    case MCMD_ATTRIBUTES:
+        cmdq_add_ec(CQ_CANNED, doattributes);
+        break;
+    case MCMD_PREVIOUS_MESSAGES:
+        cmdq_add_key(CQ_CANNED, '\x10');
+        break;
     case MCMD_OFFER:
         cmdq_add_ec(CQ_CANNED, dosacrifice);
         cmdq_add_userinput(CQ_CANNED);
         break;
     case MCMD_CAST_SPELL:
         cmdq_add_ec(CQ_CANNED, docast);
+        break;
+    case MCMD_JUMP:
+        cmdq_add_ec(CQ_CANNED, dojump);
         break;
     default:
         break;

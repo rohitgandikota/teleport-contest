@@ -2516,7 +2516,7 @@ export async function list_vanquished(defquery, ask) {
                     defquery = 'y';
             }
             c = await tty_yn_function('Do you want an account of creatures vanquished?',
-                                      allow_yn, defquery, true);
+                                      allow_yn, defquery, true, false);
         } else {
             c = defquery;
         }
@@ -2692,7 +2692,7 @@ export async function list_genocided(defquery, ask) {
             (ngenocided) ? ' genocided' : ''}${
             (nextinct && ngenocided) ? ' and extinct' : ''}?`;
         c = ask ? await tty_yn_function(buf, (ngone > 1) ? 'ynaq' : 'ynq\x1ba',
-                                        defquery, true)
+                                        defquery, true, false)
                 : defquery;
         if (c === 'q')
             game.done_stopprint = (game.done_stopprint | 0) + 1;

@@ -2,6 +2,17 @@
 
 ## Phase Two is now the ranking target
 
+Native context menus now offer prayer, engraving, attributes, message recall
+and jumping in C order. Canonical yes/no response sets honor `query_menu`,
+including default selection and queued answers. Container tipping counts
+eligible targets before prompting and skips a redundant destination menu.
+Apple feedback follows recorder patch 008 on every platform. Twenty new C
+cases match all 1,100 boundaries and 68,235 RNG calls. The 134 query controls,
+all 20 selected suites, all 4,981 maintained C boundaries, the seven-fixture
+timeout gate and actual ability worker pass under restricted Node 25.
+Receipts: p2ref/native-menus-checks/native-menus-current-result.json and
+native-menus-hang-current-result.json.
+
 The patched tty inventory options now appear in the menu with native setters,
 disabled-mode labels and saved `iflags` ownership. The version option uses the
 shared current-version formatter. Eighteen new C cases match all 223 boundaries
@@ -11,16 +22,23 @@ timeout gate and the actual 843-boundary worker pass on restricted Node 25.
 Receipts: p2ref/options-checks/inventory-options-current-result.json and
 inventory-options-hang-current-result.json.
 
-The leaderboard still reports the old 44-public/56-held-out format. Its
-Nov 29 13:37 UTC result drops from 97.98% to 39.96% combined screen matching,
-but publishes no scored revision. Four old public key sequences now match the
-new C reference completely under an explicit shared UTC setting. The fifth,
-rogue-snake-swamp, improves from 25/302 to 301/302 new-reference screens after
-the option fix; its remaining query-menu frame is a real missing behavior.
-This controlled comparison supports a reference-version contribution to the
-drop, not an attribution of every lost point or an official Phase Two score.
-Evidence: p2ref/leaderboard-new-reference-attribution-utc/. Duplicate compound
-configuration diagnostics also remain a known general-parser gap.
+The captured Nov 29 13:37 UTC leaderboard result drops from 97.98% to 39.96%
+combined screen matching, without a scored revision. A later HTTP refresh
+serves an older Nov 29 01:10 UTC result instead: public 100%, held-out 95.01%.
+Both use the old 44-public/56-held-out format. Do not infer score recovery from
+the older snapshot or report the controlled comparison as an official score.
+
+All 44 public recipes have now been independently re-recorded against the
+pinned new C binary with explicit UTC when their original timezone is absent.
+Published c5291390 matches 11,208/11,405 screens; this menu checkpoint matches
+11,213, with 37/44 whole cases exact. All 1,423 animation frames match and
+11,393 RNG slices match. Remaining strict screen differences include real
+gameplay gaps, configuration-path differences and styled spaces compressed by
+the recorder. None are excluded from these counts. The study supports a
+reference-version contribution to the drop; it does not attribute every lost
+point. Evidence: p2ref/leaderboard-new-reference-all/result.json and
+p2ref/native-menus-checks/native-menus-public-result.json. Duplicate compound
+configuration diagnostics also remain a general-parser gap.
 
 Reflected glyphs now use their own native color at the destination, including
 custom glyph metadata and positional module/hero overrides. The unchanged

@@ -26,6 +26,8 @@ node tools/phase2-reflection-color-test.mjs
 node tools/phase2-inventory-options-test.mjs
 node tools/phase2-reference-check.mjs tools/phase2/inventory-options.session.json.gz tools/phase2/inventory-options-interactive.session.json.gz
 node tools/phase2-menu-count-test.mjs
+node tools/phase2-query-menu-test.mjs
+node tools/phase2-reference-check.mjs tools/phase2/native-menus.session.json.gz tools/phase2/native-tipping.session.json.gz tools/phase2/query-menu.session.json.gz
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
@@ -53,6 +55,18 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The native-menu fixtures add 20 C cases, 1,100 boundaries and 68,235 RNG calls.
+They cover the five added context-menu actions, menu-form yes/no prompts,
+container target selection and cancellation, and patch 008's ordinary and
+hallucinated apple feedback. Tipping skips the destination menu when only the
+floor is eligible. The 134 query controls also check queued/repeated answers,
+all five native response sets and the two disclosure callers whose copied or
+literal responses stay inline. Fixture hashes are in
+`native-menus-provenance.json`; raw records remain on NFS.
+All 20 selected suites, all 4,981 maintained C boundaries and the existing
+timeout gate pass on restricted Node 25. Receipts are under
+`p2ref/native-menus-checks/native-menus-{current,hang-current}-result.json`.
 
 The inventory-option fixtures contain 18 independently recorded C cases,
 223 boundaries and 42,660 RNG calls. They cover the tty capabilities added by

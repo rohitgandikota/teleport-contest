@@ -1,0 +1,26 @@
+{
+  "source": "nethack-c/recorder f08b2abe387955a52602b0e2e9495f402bd9b703 with recorder patches 001-009",
+  "kit": "65d54696c5998f9355fcf9c9fe319d6fb3d17c97",
+  "cBinarySha256": "7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919",
+  "recorderSha256": "446ee6cd92a2f4ec3b9f218d259a9be61b2c8d242dfdade205a37f34d605322d",
+  "timezone": "Each segment explicitly sets tzOffset:0.",
+  "artifacts": {
+    "native-menus.session.json.gz": {
+      "sha256": "850ab7470241f35c3dd9c9a60bc1eb4292c9ba583f9d80ca74a8ce78bf24af7a",
+      "nfsDirectory": "/share/NFS/u/rohit/research/contest/p2ref/native-menus-reference"
+    },
+    "native-tipping.session.json.gz": {
+      "sha256": "35e85d8387907787dd0904436fa9bb1aae1b46fa07490799cace80a6af7ba8a9",
+      "nfsDirectory": "/share/NFS/u/rohit/research/contest/p2ref/native-tipping-reference"
+    },
+    "query-menu.session.json.gz": {
+      "sha256": "6e0f9d9caa9016cd24650f74de06baddd8e4075a42bfa9d6ffdeaaa9d9d04d50",
+      "nfsDirectory": "/share/NFS/u/rohit/research/contest/p2ref/query-menu-native"
+    }
+  },
+  "coverage": {
+    "cases": 20,
+    "boundaries": 1100,
+    "rngCalls": 68235
+  }
+}

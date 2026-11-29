@@ -51,8 +51,13 @@ are in `phase2/`.
    use their native owners. Eighteen independent C cases add 223 boundaries;
    six fresh public imports preserve the saved preferences. The combined
    3,881-boundary corpus and all 17 selected suites pass on restricted Node 25.
-   Duplicate compound configuration diagnostics and menu-style yes/no queries
-   remain separate known gaps.
+   Native context actions, menu-style yes/no queries and container destination
+   selection now match the current C owners. Patch 008's apple feedback also
+   uses the native UNIX branch. Twenty more independently recorded cases add
+   1,100 exact boundaries and 68,235 RNG calls; all 4,981 maintained boundaries
+   and 20 selected suites pass under restricted Node 25. The 134 query controls
+   preserve queued answers and C's response-array identity distinction.
+   Duplicate compound configuration diagnostics remain a known gap.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

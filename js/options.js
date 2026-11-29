@@ -10,6 +10,7 @@ import { new_status_window } from './tty/wintty.js';
 import { notice_all_mons_flush } from './hack.js';
 import { display_file } from './pager.js';
 import { optmenu } from './dat_files.js';
+import { status_version } from './version.js';
 import { reset_commands, bind_key, count_bind_keys, update_rest_on_space } from './cmd.js';
 import { set_vanq_order } from './insight.js';
 import { pline, docrt, bot, reglyph_darkroom, flush_screen } from './display.js';
@@ -317,6 +318,7 @@ export function parseoptions(opts, tinitial, tfrom_file, result) {
         && !(opt.name === 'number_pad' && (opts.length <= 10 || negated || tinitial))
         && !(opt.name === 'fruit' && negated)
         && !(opt.name === 'msghistory' && negated)
+        && opt.name !== 'perminv_mode'
         && opt.name !== 'hilite_status' && opt.name !== 'menu_headings'
         && opt.name !== 'petattr' && opt.name !== 'msg_window') {
         config_error_add(`Missing value for '${opt.name}'`);
@@ -369,6 +371,8 @@ export function parseoptions(opts, tinitial, tfrom_file, result) {
                 return false;
             }
         }
+        if (opt.name === 'perm_invent' && !tinitial && !negated && !can_set_perm_invent())
+            return false;
         result.opts[opt.name] = !negated;
         (result.optSetInConfig ||= {})[opt.name] = true;
         // Later number_pad lines call update_rest_on_space during startup.
@@ -379,6 +383,30 @@ export function parseoptions(opts, tinitial, tfrom_file, result) {
         if (opt.name === 'hilite_pet') {
             set_bool_optval('hilite_pet', !negated);
             boolopt_side_effects('hilite_pet');
+        }
+    } else if (opt.name === 'perminv_mode') {
+        // src/options.c optfn_perminv_mode(): named prefixes, aliases and digits.
+        const op = sep < 0 ? '' : opts.slice(sep + 1);
+        if (negated && op) {
+            config_error_add('The perminv_mode option may not both have a value and be negated.');
+            return false;
+        }
+        if (!op && !negated)
+            config_error_add(`Missing parameter for '${opts}'`);
+        if (op || negated) {
+            const mode = negated ? InvOptNone : perminv_modes.findIndex(([name, alias], i) =>
+                name && (name.toLowerCase().startsWith(op.toLowerCase())
+                    || alias.toLowerCase().startsWith(op.toLowerCase()) || op[0] === String(i)));
+            const iflags = game.iflags ||= {};
+            const next = mode < 0 ? InvOptNone : mode;
+            if (!tinitial && (iflags.perminv_mode !== next || !!iflags.perm_invent !== !!next))
+                game.opt_need_redraw = true;
+            iflags.perminv_mode = next;
+            iflags.perm_invent = result.opts.perm_invent = next !== InvOptNone;
+            if (mode < 0) {
+                config_error_add(`Unknown perminv_mode parameter '${op}'`);
+                return false;
+            }
         }
     } else if (opt.name === 'petattr') {
         // src/options.c:3138 optfn_petattr(), do_set. optlist.h rejects
@@ -1413,10 +1441,8 @@ const opt_epilog = [
 
 /* src/options.c:9787 wc_options[] / :9823 wc2_options[] and the tty
    windowport's wincap masks (win/tty/wintty.c:98): which window-capability
-   options the running interface supports. The reference tty build has
-   WC_COLOR|WC_HILITE_PET|WC_INVERSE|WC_EIGHT_BIT_IN (TTY_PERM_INVENT is
-   off: perm_invent is absent from the recorded '?g' list) and the wc2 set
-   below. */
+   options the running interface supports. Recorder patch 007 adds
+   WC_PERM_INVENT to the tty capabilities without enabling its window. */
 const wc_option_names = [
     'ascii_map', 'color', 'eight_bit_tty', 'hilite_pet', 'perm_invent',
     'perminv_mode', 'popup_dialog', 'player_selection', 'preload_tiles',
@@ -1428,7 +1454,7 @@ const wc_option_names = [
     'vary_msgcount', 'windowcolors', 'mouse_support',
 ];
 const wc_supported_names = ['color', 'eight_bit_tty', 'hilite_pet',
-                            'use_inverse'];
+                            'perm_invent', 'perminv_mode', 'use_inverse'];
 const wc2_option_names = [
     'armorstatus', 'fullscreen', 'guicolor', 'hilite_status', 'hitpointbar',
     'menu_shift', 'petattr', 'softkeyboard', 'status hilite rules',
@@ -1657,6 +1683,7 @@ export const iflag_boolean_options = new Set([
     'undo', // recorder patch 007: the saved history preference is independent of gameplay flags
     'autodescribe', 'cmdassist', 'fireassist', 'menu_overlay', 'menu_tab_sep',
     'customcolors', 'customsymbols', 'bgcolors', 'eight_bit_tty',
+    'perm_invent',
     'debug_hunger', 'debug_mongen', 'debug_overwrite_stairs',
     'menucolors', /* iflags.use_menu_color */
     'whatis_menu', /* iflags.getloc_usemenu */
@@ -1905,6 +1932,16 @@ function get_option_value(o) {
         return (p === 'c') ? 'cat' : (p === 'd') ? 'dog'
                : (p === 'h') ? 'horse' : (p === 'n') ? 'none' : 'random';
     }
+    case 'perminv_mode': {          /* src/options.c optfn_perminv_mode */
+        const mode = game.iflags?.perminv_mode ?? InvOptNone;
+        let value = perminv_modes[mode][2];
+        if (mode !== InvOptNone && !game.iflags?.perm_invent) {
+            value = mode === 8 ? value.replace(' currently', '')
+                : value.replace(' inventory', ' invent');
+            value += mode & InvSparse ? ' (Off)' : " ('perm_invent' is Off)";
+        }
+        return value;
+    }
     case 'soundlib':                /* src/options.c:3824 optfn_soundlib */
         return 'nosound';           /* get_soundlib_name(): no soundlib built */
     case 'boulder':                 /* src/options.c:1240 optfn_boulder */
@@ -2015,7 +2052,7 @@ function get_option_value(o) {
            bare version number */
         const vi = game.flags?.versinfo ?? 1;
         const g = (vi & 2) !== 0, b = (vi & 4) !== 0, n = (vi & 1) !== 0;
-        const vers = '5.0.0';       /* src/version.c:89 status_version() */
+        const vers = status_version(false);
         return `${vi}: ${g ? 'name' : ''}${b && g ? '+' : ''}`
                + `${b ? 'branch' : ''}${n && (b || g) ? '+' : ''}`
                + `${n ? 'number' : ''} (${vers})`;
@@ -2690,6 +2727,12 @@ function boolopt_side_effects(name) {
     case 'showrace': case 'use_inverse': case 'hilite_pile':
     case 'color':
         game.opt_need_redraw = true;
+        break;
+    case 'perm_invent':
+        if (game.iflags.perm_invent)
+            game.iflags.perm_invent = can_set_perm_invent();
+        game.opt_need_redraw = true;
+        game.opt_need_glyph_reset = true;
         break;
     case 'customcolors':
         game.opt_reset_customcolors = true;
@@ -4140,6 +4183,9 @@ async function parseoptions_interactive(buf) {
                 new_status_window();
         } else if (name === 'statushilites') {
             /* iflags.hilite_delta was written by parseoptions() */
+        } else if (name === 'perm_invent') {
+            set_bool_optval(name, value);
+            boolopt_side_effects(name);
         } else if (name === 'safe_pet' || name === 'bgcolors' || name === 'eight_bit_tty') {
             set_bool_optval(name, value);
         } else {

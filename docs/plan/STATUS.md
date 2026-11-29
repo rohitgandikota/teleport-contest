@@ -2,6 +2,26 @@
 
 ## Phase Two is now the ranking target
 
+The patched tty inventory options now appear in the menu with native setters,
+disabled-mode labels and saved `iflags` ownership. The version option uses the
+shared current-version formatter. Eighteen new C cases match all 223 boundaries
+and 42,660 RNG calls; six public imports preserve their inventory preferences.
+All 17 selected suites, all 3,881 maintained C boundaries, the seven-fixture
+timeout gate and the actual 843-boundary worker pass on restricted Node 25.
+Receipts: p2ref/options-checks/inventory-options-current-result.json and
+inventory-options-hang-current-result.json.
+
+The leaderboard still reports the old 44-public/56-held-out format. Its
+Nov 29 13:37 UTC result drops from 97.98% to 39.96% combined screen matching,
+but publishes no scored revision. Four old public key sequences now match the
+new C reference completely under an explicit shared UTC setting. The fifth,
+rogue-snake-swamp, improves from 25/302 to 301/302 new-reference screens after
+the option fix; its remaining query-menu frame is a real missing behavior.
+This controlled comparison supports a reference-version contribution to the
+drop, not an attribution of every lost point or an official Phase Two score.
+Evidence: p2ref/leaderboard-new-reference-attribution-utc/. Duplicate compound
+configuration diagnostics also remain a known general-parser gap.
+
 Reflected glyphs now use their own native color at the destination, including
 custom glyph metadata and positional module/hero overrides. The unchanged
 Quendor continuation now matches all 85 C screens, 54 animation frames and

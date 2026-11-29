@@ -27,7 +27,7 @@ import { NO_COLOR, ATR_INVERSE as TERM_INVERSE } from './terminal.js';
 const displayBooleans = {
     useColor: ['flags', 'color', true], useInverse: ['flags', 'use_inverse', true],
     customColors: ['iflags', 'customcolors', true], customSymbols: ['iflags', 'customsymbols', true],
-    hitPointBar: ['flags', 'hitpointbar', false], persistentInventory: ['flags', 'perm_invent', false],
+    hitPointBar: ['flags', 'hitpointbar', false], persistentInventory: ['iflags', 'perm_invent', false],
     menuOverlay: ['iflags', 'menu_overlay', true], useMenuColor: ['iflags', 'menucolors', false],
     topScoresWindow: ['flags', 'toptenwin', false],
 };

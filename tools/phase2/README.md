@@ -23,6 +23,8 @@ node tools/phase2-extension-attacks-test.mjs
 node tools/phase2-extension-monster-actions-test.mjs
 node tools/phase2-landmark-paint-test.mjs
 node tools/phase2-reflection-color-test.mjs
+node tools/phase2-inventory-options-test.mjs
+node tools/phase2-reference-check.mjs tools/phase2/inventory-options.session.json.gz tools/phase2/inventory-options-interactive.session.json.gz
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
@@ -51,6 +53,22 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The inventory-option fixtures contain 18 independently recorded C cases,
+223 boundaries and 42,660 RNG calls. They cover the tty capabilities added by
+recorder patch 007, inventory-mode names, aliases and numeric values, disabled
+mode labels, real menu toggles and all seven version-display combinations.
+The inventory preference and its mode also survive six fresh public imports.
+The port uses the native `iflags` owner, and the version option calls the same
+formatter as the status line. No persistent inventory window is drawn by this
+C build. Binary, recorder and fixture hashes are in
+`inventory-options-provenance.json`; raw records remain on NFS.
+
+A separate duplicate-compound configuration diagnostic still fails: C reports
+`perminv_mode` specified twice, while the general JS configuration parser does
+not. Its unchanged evidence remains in `p2ref/inventory-options-reference/`.
+The valid single-negation control is separately recorded in
+`p2ref/inventory-options-reference-v2/`; no failing expected screen was edited.
 
 The public import suite starts with both unchanged external records before any
 new game exists. It checks exact re-export, zero import RNG, complete subsequent

@@ -46,6 +46,13 @@ are in `phase2/`.
    gate pass, including all 1,296 C boundaries. These new private-state checks
    follow C source; they do not add independent C recordings or improve the
    already-matching screen fixture.
+   Patch 007's tty inventory capabilities now appear in the options menu.
+   The preference, mode setter, disabled-mode label and version formatter
+   use their native owners. Eighteen independent C cases add 223 boundaries;
+   six fresh public imports preserve the saved preferences. The combined
+   3,881-boundary corpus and all 17 selected suites pass on restricted Node 25.
+   Duplicate compound configuration diagnostics and menu-style yes/no queries
+   remain separate known gaps.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

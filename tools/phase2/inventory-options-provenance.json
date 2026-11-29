@@ -1,0 +1,17 @@
+{
+  "source": "nethack-c/recorder f08b2abe387955a52602b0e2e9495f402bd9b703 with recorder patches 001-009",
+  "kit": "65d54696c5998f9355fcf9c9fe319d6fb3d17c97",
+  "cBinarySha256": "7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919",
+  "recorderSha256": "446ee6cd92a2f4ec3b9f218d259a9be61b2c8d242dfdade205a37f34d605322d",
+  "timezone": "Each segment explicitly sets tzOffset:0.",
+  "artifacts": {
+    "inventory-options.session.json.gz": {
+      "sha256": "b81edf446b15e7c6b1ae173c410c00604d4d4308bd5e806848edc5296654c314",
+      "nfsDirectory": "/share/NFS/u/rohit/research/contest/p2ref/inventory-options-reference-v2"
+    },
+    "inventory-options-interactive.session.json.gz": {
+      "sha256": "01c032effb51929ec9f079cdd213d46b04ba68e23824564665d38b3ea6ae1a96",
+      "nfsDirectory": "/share/NFS/u/rohit/research/contest/p2ref/inventory-options-interactive-reference"
+    }
+  }
+}

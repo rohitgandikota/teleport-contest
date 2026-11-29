@@ -2342,7 +2342,8 @@ export async function rhack(key) {
         // Read key from input
         live_input = true;
         await flush_screen(1);
-        key = await nhgetch();
+        // phase2/README.md: only parse's first read is a save boundary.
+        key = await nhgetch(continuedPrefix ? 'prompt' : 'command');
         game.command_count = 0;
         /* NOTE: the pre-dispatch topline clear happens BELOW, after the
            count-prefix digits are collected — a digit key leaves the
@@ -2367,7 +2368,7 @@ export async function rhack(key) {
         && (num_pad_count ? ch0 === 'n' : (ch0 >= '0' && ch0 <= '9'))) {
         let cnt = 0;
         if (num_pad_count) {
-            key = await nhgetch();
+            key = await nhgetch('count');
             ch0 = String.fromCharCode(key);
         }
         while (ch0 >= '0' && ch0 <= '9') {
@@ -2388,7 +2389,7 @@ export async function rhack(key) {
                     display.setCursor(
                         Math.min(ctext.length, (display.cols ?? 80) - 1), 0);
             }
-            key = await nhgetch();
+            key = await nhgetch('count');
             ch0 = String.fromCharCode(key);
         }
         if (ch0 === '\x1b') {          /* esc cancels count (TH) */

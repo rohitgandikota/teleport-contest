@@ -1,0 +1,129 @@
+// phase2/README.md: one suspended game, advanced one key at a time.
+import { NethackGame } from './jsmain.js';
+import { game } from './gstate.js';
+import { moveloop_core } from './allmain.js';
+import { GameDisplay } from './game_display.js';
+import { NO_COLOR, CLR_GRAY } from './terminal.js';
+import { getRngLog } from './rng.js';
+import { resetInputState } from './input.js';
+
+let activeSession = null;
+const closed = new Error('Session closed');
+
+function deferred() {
+    let resolve, reject;
+    const promise = new Promise((yes, no) => { resolve = yes; reject = no; });
+    return { promise, resolve, reject };
+}
+
+// The engine grid uses NetHack colors. Gray has an empty tty hilite string,
+// like NO_COLOR; it is the terminal default, not an explicit ANSI white.
+export function captureScreen(display) {
+    return {
+        cells: display.grid.map(row => row.map(({ ch, color, attr }) => ({
+            ch,
+            color: color === NO_COLOR || color === CLR_GRAY ? 'default' : color,
+            attr,
+        }))),
+        cursor: { row: display.cursorRow, col: display.cursorCol, visible: true },
+    };
+}
+
+export class PhaseTwoSession extends NethackGame {
+    constructor(config, context) {
+        super({ ...config, storage: context.storage });
+        this.config = config;
+        this._result = deferred();
+        this._input = null;
+        this._inputKind = 'prompt';
+        this._closed = false;
+        this._terminal = false;
+        const display = new GameDisplay(null);
+        display.clearScreen();
+        display.readKey = () => {
+            this._input = deferred();
+            this._publish(this._inputKind === 'command' ? 'command' : 'prompt');
+            return this._input.promise;
+        };
+        this._pendingDisplay = display;
+    }
+
+    _installCaptureHook() {
+        game._preNhgetchHook = (kind = 'prompt') => { this._inputKind = kind; };
+    }
+
+    async animationFrame() {
+        this._pendingAnimFrames.push(captureScreen(this._display));
+    }
+
+    _publish(phase) {
+        const log = getRngLog();
+        const rng = log.slice(this._lastRngIdx)
+            .filter(call => !call.startsWith('~'))
+            .map(call => call.split(' @')[0]);
+        this._lastRngIdx = log.length;
+        const observation = {
+            phase,
+            turn: game.moves,
+            screen: captureScreen(this._display),
+            rng,
+            animationFrames: this._pendingAnimFrames,
+        };
+        this._pendingAnimFrames = [];
+        this._result.resolve(observation);
+    }
+
+    async _drive() {
+        try {
+            await this.start();
+            while (!game.program_state?.gameover && !game.program_state_gameover)
+                await moveloop_core();
+            this._terminal = true;
+            this._publish('terminal');
+        } catch (error) {
+            if (error !== closed) {
+                this._error = error;
+                this._result.reject(error);
+            }
+        }
+    }
+
+    async step(key) {
+        if (this._closed || this._terminal)
+            throw new Error('Session is not accepting input');
+        if (this._error) throw this._error;
+        if (typeof key !== 'string' || [...key].length !== 1)
+            throw new TypeError('step requires one character');
+        if (!this._input)
+            throw new Error('A step is already in progress');
+        this._result = deferred();
+        const input = this._input;
+        this._input = null;
+        input.resolve(key.codePointAt(0));
+        return this._result.promise;
+    }
+
+    async close() {
+        if (this._closed) return;
+        this._closed = true;
+        this._input?.reject(closed);
+        await this._driver;
+        this._input = null;
+        if (activeSession === this) activeSession = null;
+    }
+}
+
+export async function createEngineSession(config, context = {}) {
+    if (activeSession)
+        throw new Error('Close the active session before starting another');
+    resetInputState();
+    const session = new PhaseTwoSession(config, context);
+    activeSession = session;
+    session._driver = session._drive();
+    try {
+        return { session, observation: await session._result.promise };
+    } catch (error) {
+        await session.close();
+        throw error;
+    }
+}

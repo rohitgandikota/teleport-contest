@@ -16,6 +16,11 @@ recorder patches. The normative contracts are in `phase2/`.
    command boundaries in the command reader. Return structured terminal cells,
    cursor, core RNG calls and every animation frame. Test prefixes, counts,
    prompts, terminal transitions and sequential sessions in one module graph.
+   The internal driver in `js/phase2_session.js` now passes 285 observations
+   and nine complete animation frames against the existing bulk driver, both
+   locally and under Node 25.6.0 on NFS. Its command/count/prefix markers are
+   explicit in the input reader. The root adapter and Livesnap wiring remain
+   unfinished; these checks establish driving consistency, not updated-C parity.
 3. Port updated C behavior in its existing owners, including generated data.
    Record new C cases on NFS and compare complete observations. Preserve old
    recordings as historical evidence; intentional upstream changes are not
@@ -45,6 +50,9 @@ The new C recorder is built on tokyo under
 The private toolchain uses extracted packages, no system installation, and
 the build uses two CPUs. Build success is verified; gameplay is not yet checked.
 Compact receipts are in `.cache/restart-20261122/phase2-reference-nfs/`.
+The pinned Node runtime is `p2ref/node-v25.6.0-linux-x64/bin/node`, verified
+against the official archive checksum. Focused source checks use the reusable
+`p2ref/js-checks/` directory, with only one maintained recording recipe.
 Keep reference builds and large recording jobs on NFS. Copy only compact
 results and maintained fixtures needed for an active check.
 

@@ -2,6 +2,20 @@
 
 ## Phase Two is now the ranking target
 
+Kit integration is pushed as `725f500f`. The official delta calculator reports
+8,042 added normalized bytes and full 50/50 size credit against the Phase One
+anchor. This is not an overall correctness or leaderboard score.
+
+The internal incremental driver is implemented in `js/phase2_session.js`.
+`tools/phase2-session-test.mjs` passes 285 observations and nine complete
+animation frames locally and on NFS with Node 25.6.0. It checks prompt and
+command phases, counts, prefixes, terminal exit, close at suspended readers,
+sequential games and exact bulk-driver screens, RNG, cursor and animation
+pixels/order. The root adapter, updated-C parity, portable state, undo and
+extensions are still incomplete. Parent owns the driver and command boundaries;
+the other three source audits now also own isolated implementations of their
+parts. No new C gameplay has been recorded yet.
+
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,
 with the same655 unmatched screens. The old feed still carries contestPhase
@@ -37,8 +51,8 @@ Kit checks verify all 43 supplied files, 26 JavaScript syntax checks, 10 JSON
 files, shell syntax and preserved ancestry. package.json selects js, and the
 adapter remains unimplemented. See phase2.md for the implementation sequence.
 
-The verified weapon checkpoint is pushed as f1876573. Publish the kit
-integration, then implement the adapter and move verification to its C reference. Existing5.0 recordings will
+The verified weapon checkpoint is pushed as f1876573. The kit is also pushed.
+Complete the adapter and move verification to its C reference. Existing5.0 recordings will
 intentionally diverge after upstream changes and must not block Phase Two
 updates. Active scrolltele/restore packets may finish their authorized sealed
 stage, but no further old-reference C recording/candidate is authorized yet.

@@ -2,6 +2,17 @@
 
 ## Phase Two is now the ranking target
 
+Object knowledge and static overlays now project into native object/description
+tables, class discovery slots and the fruit chain. Both sides of appearance
+exchanges are retained; shared description conflicts reject before installation.
+Price bounds, class-specific direction masks and derived probability totals stay
+distinct from names and encounters. All eight groups pass under restricted
+Node 25, including both external records, native producers, full ordinary-base
+state and five reinstalls preserving 20 following observations without RNG or
+display effects. All eight selected suites pass, including all 1,296 C boundaries.
+Receipt: p2ref/js-checks/knowledge-current-result.json. Command context, scripts,
+tutorial state and retained-level paging still precede complete import/undo.
+
 Extension floor-stack movement, monster shoves and hero hurtling now use the
 native extraction, placement, relocation and forced-flight owners. Registered
 floating support also applies in pool effects and hurtle landings. All 24 new

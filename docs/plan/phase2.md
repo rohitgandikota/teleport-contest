@@ -58,8 +58,11 @@ recorder patches. The normative contracts are in `phase2/`.
    observations and all 1,296 C boundaries. Identity, time, player setup and
    all 92 gameplay option fields pass eleven groups on restricted Node 25,
    including all six key layouts, exact branch-counter composition, three
-   reinstalls and all 1,296 C boundaries. Remaining object knowledge, overlays,
-   context and retained-level paging still need native projection.
+   reinstalls and all 1,296 C boundaries. Object knowledge and both appearance
+   tables now pass eight groups under restricted Node 25, including native
+   discovery/price/fruit producers and five reinstalls preserving 20 following
+   observations. Remaining context, scripts, tutorial state and retained-level
+   paging still need native projection.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

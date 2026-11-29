@@ -17,6 +17,7 @@ node tools/phase2-themes-test.mjs
 node tools/phase2-dungeon-test.mjs
 node tools/phase2-progress-test.mjs
 node tools/phase2-identity-test.mjs
+node tools/phase2-knowledge-test.mjs
 node tools/phase2-engraving-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
@@ -44,6 +45,15 @@ masks and consistency failures. Ordinary base play matches the full external
 state. Five topology reinstalls preserve 41 following observations. All eight
 groups and six selected regressions pass under restricted Node 25, including
 all 453 C boundaries. Receipt: `p2ref/js-checks/dungeon-current-result.json`.
+
+The knowledge suite covers all named object and appearance-only slots in both
+external records, shared descriptions, class-specific direction meanings,
+class-ordered discoveries, probability totals, price bounds and fruit identities.
+Actual discovery, price and fruit producers update the installed owners.
+Five reinstalls preserve 20 following ordinary observations without RNG or
+display effects. All eight groups and seven selected regression suites pass
+under restricted Node 25, including all 1,296 C boundaries. Receipt:
+`p2ref/js-checks/knowledge-current-result.json`.
 
 The identity suite covers counters, pinned time, player setup and all 92 gameplay
 option fields from both external records. It exercises six key layouts, native

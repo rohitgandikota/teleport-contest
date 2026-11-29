@@ -7,6 +7,7 @@
 // body is skipped leaves its prompt's keystrokes to be read as commands.
 
 import { POLY_CONTROLLED } from './const.js';
+import * as PROP from './const.js';
 import { polyself } from './polyself.js';
 import { game } from './gstate.js';
 import { u_at, COULD_SEE, IN_SIGHT, TEMP_LIT, WM_MASK, IS_WALL, IS_ROOM, IS_DOOR, SDOOR, CORR, Never_mind, NEUTRAL, MIGR_EXACT_XY, MGIVENNAME, plur, Is_stronghold, Is_botlevel, ARM } from './const.js';
@@ -68,7 +69,7 @@ import { G_UNIQ, G_EXTINCT, MON_OFFMAP, MON_MIGRATING, MON_LIMBO,
 import { size_wseg } from './worm.js';
 import { engr_stats } from './engrave.js';
 import { light_stats } from './light.js';
-import { timer_stats } from './timeout.js';
+import { timer_stats, propertynames } from './timeout.js';
 import { region_stats } from './region.js';
 import { overview_stats } from './dungeon.js';
 import { on_level, In_W_tower, ledger_no } from './dungeon.js';
@@ -463,47 +464,9 @@ const WIZ_INTRINSICS = [
 ];
 
 function wiz_intrinsic_timeout(key) {
-    if (key === 'ACID_RES' || key === 'STONE_RES')
-        return (game.u.intrinsic?.[key === 'ACID_RES'
-            ? 'HAcid_resistance' : 'HStone_resistance'] || 0) & TIMEOUT;
-    if (key === 'SICK' || key === 'STONED' || key === 'SLIMED' || key === 'VOMITING')
-        return (game.u.uprops?.[key] || 0) & TIMEOUT;
-    if (key === 'UNCHANGING' || key === 'FREE_ACTION')
-        return (game.u.intrinsic?.[key === 'UNCHANGING'
-            ? 'HUnchanging' : 'HFree_action'] || 0) & TIMEOUT;
-    if (key === 'HALF_PHDAM' || key === 'HALF_SPDAM')
-        return (game.u.intrinsic?.[key === 'HALF_PHDAM'
-            ? 'HHalf_physical_damage' : 'HHalf_spell_damage'] || 0) & TIMEOUT;
-    if (key === 'STRANGLED')
-        return (game.u.intrinsic?.HStrangled || 0) & TIMEOUT;
-    if (key === 'MAGICAL_BREATHING' || key === 'PASSES_WALLS')
-        return (game.u.intrinsic?.[key === 'PASSES_WALLS'
-            ? 'HPasses_walls' : 'HMagical_breathing'] || 0) & TIMEOUT;
-    if (key === 'CONFUSION')
-        return game.u.intrinsic?.HConfusion | 0;
-    if (key === 'HALLUC')
-        return (game.u.intrinsic?.HHallucination | 0) & TIMEOUT;
-    if (key === 'BLINDED')
-        return (game.u.intrinsic?.HBlinded | 0) & TIMEOUT;
-    if (key === 'DEAF')
-        return (game.u.intrinsic?.HDeaf | 0) & TIMEOUT;
-    if (key === 'WOUNDED_LEGS')
-        return (game.u.intrinsic?.HWounded_legs || 0) & TIMEOUT;
-    if (key === 'LEVITATION')
-        return (game.u.intrinsic?.HLevitation || 0) & TIMEOUT;
-    if (key === 'GLIB')
-        return (game.u.intrinsic?.HGlib | 0) & TIMEOUT;
-    if (key === 'SEE_INVIS')
-        return (game.u.intrinsic?.HSee_invisible | 0) & TIMEOUT;
-    if (key === 'FAST')
-        return (game.u.intrinsic?.HFast | 0) & TIMEOUT;
-    if (key === 'STUNNED')
-        return (game.u.intrinsic?.HStun | 0) & TIMEOUT;
-    if (key === 'FUMBLING')
-        return (game.u.intrinsic?.HFumbling | 0) & TIMEOUT;
-    if (key === 'DETECT_MONSTERS')
-        return (game.u.intrinsic?.HDetect_monsters | 0) & TIMEOUT;
-    return Number(game.u.wiz_intrinsic_timeouts?.[key]) || 0;
+    const property = propertynames.find(p => p.prop_num === PROP[key]);
+    const owner = property.key.startsWith('H') ? game.u.intrinsic : game.u.uprops;
+    return (owner?.[property.key] || 0) & TIMEOUT;
 }
 
 // src/wizcmds.c:949 wiz_intrinsic(). The menu and ordinary timeout updates
@@ -665,19 +628,10 @@ export async function wiz_intrinsic() {
             await pline(`Timeout for ${name} ${oldtimeout
                 ? 'increased by' : 'set to'} ${amount}.`);
         } else {
-            const timeout = oldtimeout + amount;
-            const uprops = (game.u.uprops ||= {});
-            const bases = (game.u.wiz_intrinsic_base_props ||= {});
-            if (!oldtimeout && !Object.hasOwn(bases, key)) {
-                bases[key] = {
-                    had: Object.hasOwn(uprops, key),
-                    value: uprops[key],
-                };
-            }
-            (game.u.wiz_intrinsic_timeouts ||= {})[key] = timeout;
-            /* C stores these timers in u.uprops[p].intrinsic, so direct
-               property readers must see the timed value immediately. */
-            uprops[key] = timeout;
+            /* src/wizcmds.c:1072: increment the intrinsic word, not gear. */
+            const { incr_itimeout } = await import('./potion.js');
+            const property = propertynames.find(p => p.prop_num === PROP[key]);
+            incr_itimeout(property.key, amount);
             (game.disp ||= {}).botl = true;
             await pline(`Timeout for ${name} ${oldtimeout
                 ? 'increased by' : 'set to'} ${amount}.`);

@@ -2,6 +2,17 @@
 
 ## Phase Two is now the ranking target
 
+Wizard intrinsic grants now update native intrinsic words instead of equipment
+effects and a separate shadow countdown. The ordered timeout loop also includes
+invulnerability, adornment, fixed abilities and life saving. All 23 focused
+groups pass, including equipment changes during a timer and elf level changes.
+All nine selected suites, all 1,296 C boundaries and the six-fixture timeout
+gate pass on restricted Node 25. Receipts:
+p2ref/js-checks/wizard-intrinsic-current-result.json and
+wizard-intrinsic-hang-current-result.json. Existing C screens were already
+matching; private-word and expiry checks are source-backed constructed controls.
+Warning-species initialization and legacy shadow-map saves remain separate.
+
 Retained-level collection and installation now preserve inactive native owners
 without running save, load, placement, RNG or callbacks. The live active map
 wins over its stale cache; active bill objects do not reappear from old headers.

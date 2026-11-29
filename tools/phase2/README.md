@@ -10,6 +10,7 @@ node tools/phase2-reference-check.mjs tools/phase2/quest-cache.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/history-witnesses.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/adjabil-source-feedback.session.json.gz
 node tools/phase2-menu-count-test.mjs
+node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
 node tools/phase2-level-owners-test.mjs
 node tools/phase2-level-restore-test.mjs
@@ -36,6 +37,16 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The wizard-intrinsic suite checks native timeout ownership independently of
+equipment and racial source bits, the four restored expiry slots, prayer
+freezing, cancellation and specialized setters. All 23 groups pass, together
+with nine selected suites and the six-fixture timeout gate under restricted
+Node 25. All 1,296 C boundaries remain exact, including the unchanged 843-boundary
+ability fixture. Receipts: `p2ref/js-checks/wizard-intrinsic-current-result.json`
+and `wizard-intrinsic-hang-current-result.json`. Private-word and expiry controls
+are source-backed constructed checks; warning-species initialization, extreme
+source bits and old JS shadow-map saves remain outside this checkpoint.
 
 The retained-level suite checks detached inactive records, shared timer targets,
 pet and remnant time fields, dormant regions and bubbles, recoverable engraving

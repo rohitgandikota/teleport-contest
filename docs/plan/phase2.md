@@ -32,6 +32,12 @@ recorder patches. The normative contracts are in `phase2/`.
    Six fixed ability cases add 843 exact boundaries after correcting menu
    search counts and polymorphed maximum HP on level gain. The combined
    1,296-boundary set passes under restricted Node 25 and the timeout gate.
+   Wizard intrinsic grants now use native intrinsic words, preserving equipment
+   effects independently. Four missing native timeout slots now expire in the
+   canonical loop. All 23 focused groups, nine selected suites and the timeout
+   gate pass, including all 1,296 C boundaries. These new private-state checks
+   follow C source; they do not add independent C recordings or improve the
+   already-matching screen fixture.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

@@ -1693,7 +1693,7 @@ export async function nh_timeout() {
         'HFire_resistance', 'HCold_resistance', 'HSleep_resistance',
         'HDisint_resistance', 'HShock_resistance', 'HPoison_resistance',
         'HAcid_resistance', 'HStone_resistance', 'HDrain_resistance',
-        'HSick_resistance', 'HAntimagic', 'HStun',
+        'HSick_resistance', 'HInvulnerable', 'HAntimagic', 'HStun',
         'HConfusion', 'HBlinded', 'HDeaf',
         'SICK', 'STONED', 'HStrangled',
         'VOMITING', 'HGlib', 'SLIMED',
@@ -1702,7 +1702,7 @@ export async function nh_timeout() {
         'HSee_invisible', 'HTelepat', 'HWarning',
         'HWarn_of_mon', 'HUndead_warning', 'HSearching',
         'HClairvoyant', 'HInfravision', 'HDetect_monsters',
-        'HBlnd_resist', 'HInvis', 'HDisplaced',
+        'HBlnd_resist', 'HAdorned', 'HInvis', 'HDisplaced',
         'HStealth', 'HAggravate_monster', 'HConflict',
         'HJumping', 'HTeleportation', 'HTeleport_control',
         'HLevitation', 'HFlying', 'HWwalking',
@@ -1711,6 +1711,7 @@ export async function nh_timeout() {
         'HRegeneration', 'HEnergy_regeneration', 'HProtection',
         'HProtection_from_shape_changers', 'HPolymorph', 'HPolymorph_control',
         'HUnchanging', 'HFast', 'HReflecting', 'HFree_action',
+        'HFixed_abil', 'HLifesaved',
     ]) {
         const props = key.startsWith('H') ? intr : (u.uprops ||= {});
         const v = props[key];
@@ -1999,30 +2000,6 @@ export async function nh_timeout() {
             if (!Protection_from_shape_changers())
                 restartcham();
             break;
-        }
-    }
-
-    /* wiz_intrinsic_timeout() keeps properties without a dedicated live
-       HFoo slot here. They are still ordinary u.uprops timeouts in C and
-       lose one turn in the same loop. */
-    const wiz = game.u.wiz_intrinsic_timeouts;
-    if (wiz) {
-        for (const key of Object.keys(wiz)) {
-            if (typeof wiz[key] !== 'number' || wiz[key] <= 0)
-                continue;
-            const remaining = --wiz[key];
-            if (remaining === 0) {
-                delete wiz[key];
-                const base = game.u.wiz_intrinsic_base_props?.[key];
-                if (base?.had)
-                    (game.u.uprops ||= {})[key] = base.value;
-                else if (game.u.uprops)
-                    delete game.u.uprops[key];
-                if (game.u.wiz_intrinsic_base_props)
-                    delete game.u.wiz_intrinsic_base_props[key];
-            } else {
-                (game.u.uprops ||= {})[key] = remaining;
-            }
         }
     }
 

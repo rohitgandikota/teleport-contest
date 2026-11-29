@@ -55,6 +55,7 @@ export const SAVE_SKIP_KEYS = new Set([
     // Traditional C save files omit these function-static message gates.
     // Continuous saves and undo retain them through their per-game owners.
     'do_not_annoy', 'elemental_clog_msgmv',
+    'wish_history', '_lua_ver_known',
     // C rebuilds command bindings from this process's configuration. Command
     // queues and the one-time key-help message also start fresh after restore.
     'Cmd', 'cmd_bind', 'command_queue', 'dowhatdoes_once',

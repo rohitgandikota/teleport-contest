@@ -157,6 +157,28 @@ hook and loader checks also pass. These tests do not establish module gameplay.
 Installing additions into native reset owners and connecting builders and
 gameplay hooks remain required before enabling Quendor.
 
+## Complete history state
+
+```sh
+node tools/phase2-history-state-test.mjs
+```
+
+The complete history projection covers every HistoryState field, including
+the tty ring, suppression text, message classifications, hint counters,
+cooldowns, journal flags and wish history. Seven groups pass on Node 25.6.0:
+the official base example's entire history, both external records, non-neutral
+fields, rejection before mutation, wish-ring rules, real journal filtering
+and actual wish-menu continuation through seven history reinstalls. Capture
+and installation do not paint, read input or draw RNG. Native integer owners
+reject int64 values they cannot represent exactly; tty ring limitations still
+apply. This is a complete history owner, not a complete game importer.
+
+The source audit also restored missing event flags, the debug wish-history
+producer/menu and the RNG-free version-discovery flag. Journal display now
+honors the native spoiler filter. The new wish-menu path has not yet been
+compared with a dedicated C recording. Existing C and driver/restore checks
+pass; receipts are in `p2ref/js-checks/history-state-current-result.json`.
+
 ## Command resumption
 
 ```sh

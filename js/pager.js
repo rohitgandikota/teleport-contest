@@ -1745,6 +1745,8 @@ async function do_supplemental_info(name, pm, without_asking) {
 
 // src/version.c:169 doextversion()
 export async function doextversion() {
+    // src/version.c:339 insert_rtoption(): cached discovery, now RNG-free.
+    game._lua_ver_known = true;
     /* the version banner, then dat/options (js/version_data.js) */
     const win = tty_create_nhwindow(NHW_TEXT);
     tty_putstr(win, 0, VERSION_BANNER_LINE);

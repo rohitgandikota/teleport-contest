@@ -2,6 +2,22 @@
 
 ## Phase Two is now the ranking target
 
+The complete HistoryState projection now retains suppression text, message
+kind, historical hiding identity, hint counters, cooldowns, delayed shape
+changes, decor, journal flags/order and wishes alongside the tty ring. The
+ordinary official base example matches its full supplied history. Both
+external histories install without input, painting, RNG or source mutation.
+Missing producers are fixed: wizard wishes keep the native bounded prefix
+history and menu; conduct/wish journal events retain their category bits;
+version discovery retains its flag without Lua RNG. Chronicle display hides
+spoilers outside debug mode. Traditional saves omit the new process history.
+Seven new groups and all 13 prior history groups pass on restricted Node 25,
+including seven complete-history reinstalls through actual wish menus. The
+233 maintained C boundaries, driver/resume and disk-save checks remain exact.
+The new wish-menu behavior is source-checked and tested in JS; its dedicated
+C recording is pending. Receipt: p2ref/js-checks/history-state-current-result.json.
+Full native game import/export and undo remain incomplete.
+
 Message-window creation now applies the configured history capacity, including
 the C unsigned conversion and tty limits of 20 through 128. Startup and level
 changes also retain the insurance checkpoint's pending-message copy. Thirteen

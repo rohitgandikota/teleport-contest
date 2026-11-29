@@ -171,7 +171,7 @@ const {
     LEMBAS_WAFER,
 } = ONAMES;
 
-import { GameMap } from './game.js';
+import { GameMap, roomIndex } from './game.js';
 import { rn2, rnd, rn1 } from './rng.js';
 import { init_rect, rnd_rect, get_rect, split_rects } from './rect.js';
 import { themerooms, themeroom_fills } from './themerms_data.js';
@@ -1863,7 +1863,6 @@ function sort_rooms() {
     for (let i = 0; i < n; i++) {
         if (g.level.rooms[i]) {
             oldToNew[g.level.rooms[i].roomnoidx] = i;
-            g.level.rooms[i].roomnoidx = i;
         }
     }
     for (let x = 1; x < COLNO; x++)
@@ -1879,7 +1878,7 @@ function sort_rooms() {
 // C ref: mklev.c topologize()
 export function topologize(croom) {
     if (!croom || croom.irregular) return;
-    const roomno = (croom.roomnoidx ?? -1) + ROOMOFFSET;
+    const roomno = roomIndex(game.level, croom) + ROOMOFFSET;
     const lowx = croom.lx, lowy = croom.ly;
     const hix = croom.hx, hiy = croom.hy;
     if (!game.level || roomno < ROOMOFFSET) return;
@@ -2501,7 +2500,7 @@ export function somexy(croom, c) {
        the room, and it cost draws too: every rejected try in C is another
        somex/somey pair. */
     if (croom.irregular) {
-        const i = (croom.roomnoidx ?? -1) + ROOMOFFSET;
+        const i = roomIndex(game.level, croom) + ROOMOFFSET;
         let try_cnt = 0;
 
         while (try_cnt++ < 100) {

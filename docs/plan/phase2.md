@@ -2,9 +2,11 @@
 
 Phase One is closed. The official anchor is
 `e036e6c0350a61c5ee04d01756c0f50356e9f2e9`; keep it in Git ancestry.
-The supplied kit is `8b4efc1a38d411aae39e16c29313c9e4a0f45d87`, and the
-C reference is `f08b2abe387955a52602b0e2e9495f402bd9b703` with its nine
-recorder patches. The normative contracts are in `phase2/`.
+The integrated kit is `65d54696c5998f9355fcf9c9fe319d6fb3d17c97`, and the
+C reference is `f08b2abe387955a52602b0e2e9495f402bd9b703` with ten recorder
+patches. The existing NFS binary and maintained recordings retain the earlier
+nine-patch build; patch 010 changes pointer diagnostics. The normative contracts
+are in `phase2/`.
 
 ## Implementation order and checks
 
@@ -84,6 +86,13 @@ recorder patches. The normative contracts are in `phase2/`.
    ordinary route pairs preserving 36 observations and 15 pinned stream hashes.
    Full state assembly still owns hero, context, scripts, tutorial, presentation
    and active bubble installation.
+   Gameplay assembly now composes the hero and other native owners, with five
+   aggregate and six hero groups passing. Tutorial suspension and hunger now
+   pass eight groups and two new independent C cases. All 12 selected component
+   suites, all 3,658 maintained C boundaries and the seven-fixture timeout gate
+   pass on Node 25. The supplied records round trip exactly; the ordinary-base
+   comparison documents its two unused zero-glyph differences in the test.
+   Full session import still needs presentation, module closures and installation.
    Engravings retain arbitrary recoverable prefixes and independent byte
    offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with

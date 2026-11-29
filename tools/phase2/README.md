@@ -9,6 +9,10 @@ node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/quest-cache.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/history-witnesses.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/adjabil-source-feedback.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/tutorial-state.session.json.gz
+node tools/phase2-gameplay-state-test.mjs
+node tools/phase2-hero-state-test.mjs
+node tools/phase2-tutorial-state-test.mjs
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
@@ -37,6 +41,31 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The gameplay and hero suites check detached projection, canonical capture,
+native owner composition, room-slot identity and five live reinstalls preserving
+eight following observations. Both external records round trip exactly. The
+ordinary-base assertion explicitly records its two unused punishment glyphs:
+the example stores unexplored, but C's zero-initialized fields denote a giant
+ant. Production capture retains the native value. No other field is excluded.
+
+The tutorial suite checks native suspension, inventory order and worn masks,
+entry/exit, callback registration, continuous versus disk-load policy and four
+hunger reinstalls. The new C fixture contains two independent cases, 2,362
+boundaries and 19,664 RNG calls. Every screen, cursor, RNG slice and animation
+batch matches. Original input tuples are in `tutorial-state-inputs.json`.
+The raw recording stays at `p2ref/tutorial-state/tutorial-state.session.json`
+on NFS, SHA-256 `9e2b0881d5e066eab9a04614e24a46d502669c3a0a73675f544aa5315a68e399`.
+It uses the original pinned f08 C binary and nine recorder patches, before
+the upstream patch 010 integration. The compact gzip retains those exact bytes.
+
+All five gameplay, six hero, eight tutorial and nineteen codec groups pass.
+All 12 selected component suites, all 3,658 C boundaries across 40 cases and
+the seven-fixture timeout gate pass on Node 25.6.0. Component and C comparison
+checks use its filesystem and code-generation restrictions. The actual legacy
+worker also matches all 843 ability-fixture boundaries and 15,175 RNG calls.
+Receipts: `p2ref/js-checks/gameplay-tutorial-fixed-current-result.json` and
+`gameplay-tutorial-hang-current-result.json`. Full import and undo remain separate.
 
 The wizard-intrinsic suite checks native timeout ownership independently of
 equipment and racial source bits, the four restored expiry slots, prayer

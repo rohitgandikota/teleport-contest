@@ -40,6 +40,7 @@ import { ONAMES, OCLASSES, MATERIALS } from './objects_data.js';
 import { mkobj_at, mksobj_at, add_to_container, set_corpsenm } from './mkobj.js';
 import { stock_room } from './shknam.js';
 import { fill_zoo } from './mkroom.js';
+import { roomIndex } from './game.js';
 import { OBJ_NAME, OBJ_DESCR } from './objnam.js';
 import { obj_resists } from './zap.js';
 import { OBJ_BURIED, OBJ_FREE } from './obj.js';
@@ -419,7 +420,7 @@ export function add_doors_to_room(croom) {
 function maybe_add_door(x, y, croom) {
     const loc = game.level.at(x, y);
     if (!loc) return;
-    const rmno = (croom.roomnoidx ?? -ROOMOFFSET) + ROOMOFFSET;
+    const rmno = roomIndex(game.level, croom) + ROOMOFFSET;
     if (croom.hx >= 0
         && ((!croom.irregular && inside_room(croom, x, y))
             || loc.roomno === rmno
@@ -1646,7 +1647,7 @@ export function def_char_to_objclass(ch) {
 // tightening it to the floor would reject placements C accepts.
 export function inside_room(croom, x, y) {
     if (croom.irregular) {
-        const i = (croom.roomnoidx ?? -1) + ROOMOFFSET;
+        const i = roomIndex(game.level, croom) + ROOMOFFSET;
         const loc = game.level?.at(x, y);
         return !!loc && !loc.edge && loc.roomno === i;
     }

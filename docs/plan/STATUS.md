@@ -2,6 +2,29 @@
 
 ## Phase Two is now the ranking target
 
+Gameplay owners now stage and capture together, including hero properties,
+equipment, command context, retained levels and all three RNG streams. Five
+aggregate groups and six hero groups pass. Room creation indices now remain
+distinct from sorted map slots, including mimic room lookup. Initial previous
+level and pet goal invalidation also follow the pinned C owners.
+
+Tutorial entry/exit now suspends and restores native inventory, spells,
+discoveries, vitality and hero state. The end-turn hunger callback creates its
+single blessed ration and completes after both acknowledgements. Eight groups
+pass, including actual entry/exit and four reinstalls. Two new independent C
+cases match all 2,362 boundaries and 19,664 RNG calls. Together, all 12 selected
+component suites, all 3,658 maintained C boundaries and the seven-fixture
+timeout gate pass on restricted Node 25. The actual 843-boundary legacy worker
+also passes. Receipts: p2ref/js-checks/gameplay-tutorial-fixed-current-result.json
+and gameplay-tutorial-hang-current-result.json.
+
+Both supplied external records stage and capture exactly. The ordinary-base
+comparison documents one reference discrepancy: its two unused punishment
+glyphs are unexplored, while C's zero-initialized fields denote a giant ant.
+The implementation preserves the native value; the test adjusts only its
+expected copy for these two named fields. Full session import, presentation,
+module closure restoration and undo remain unfinished.
+
 Wizard intrinsic grants now update native intrinsic words instead of equipment
 effects and a separate shadow countdown. The ordered timeout loop also includes
 invulnerability, adornment, fixed abilities and life saving. All 23 focused

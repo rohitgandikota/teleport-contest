@@ -1490,10 +1490,8 @@ export function set_mimic_sym(mtmp) {
     const lev = game.level.at(mx, my);
     const typ = lev?.typ;
     const roomno = (lev?.roomno ?? 0) - ROOMOFFSET;
-    const mimicRoom = roomno < 0 ? null
-        : [...(game.level.rooms || []).slice(0, game.level.nroom),
-           ...(game.level.subrooms || [])]
-            .find(r => r?.roomnoidx === roomno);
+    const mimicRoom = roomno < 0 ? null : game.level.rooms[roomno]
+        || game.level.subrooms?.find(r => r.roomnoidx === roomno);
     const rt = mimicRoom?.rtype ?? 0;
     let ap_type, appear, s_sym = null;
 

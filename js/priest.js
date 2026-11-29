@@ -16,6 +16,7 @@ import { buzz } from './zap.js';
 import { linedup } from './mthrowu.js';
 import { a_gname_at, halu_gname } from './pray.js';
 import { game } from './gstate.js';
+import { roomIndex } from './game.js';
 import { mon_learns_traps } from './trap.js';
 import { ALL_TRAPS } from './const.js';
 import { impossible } from './pline.js';
@@ -96,8 +97,7 @@ export function priestini(lvl, sroom, sx, sy, sanctum) {
     const priest = makemon(prim, px, py, MMFLAGS.MM_EPRI);
     if (priest) {
         priest.epri = {
-            shroom: ((sroom.roomnoidx ?? game.level.rooms.indexOf(sroom))
-                     + ROOMOFFSET),
+            shroom: roomIndex(game.level, sroom) + ROOMOFFSET,
             shralign: Amask2align(game.level.at(sx, sy)?.altarmask ?? 0),
             shrpos: { x: sx, y: sy },
             shrlevel: { dnum: lvl.dnum, dlevel: lvl.dlevel },

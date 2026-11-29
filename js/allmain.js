@@ -185,6 +185,8 @@ export async function newgame_moveloop_preamble(resuming = false) {
         g.defer_see_monsters = false;
         await see_monsters();
     }
+    // src/allmain.c:93. Initial placement must see uz0.dlevel == 0 first.
+    g.u.uz0.dlevel = g.u.uz.dlevel;
 }
 
 // C ref: allmain.c newgame()
@@ -412,9 +414,9 @@ export async function newgame() {
     // seed-specific topology.
     g.u = g.u || {};
     g.u.uz = { dnum: 0, dlevel: 1 };
-    /* src/u_init.c:979/984 + src/allmain.c:97 — u.uz0 starts on the same
-       level; onquest()'s Not_firsttime reads it. */
-    g.u.uz0 = { dnum: 0, dlevel: 1 };
+    // src/u_init.c:984. u_on_newpos records the initial previous position;
+    // moveloop_preamble marks this level as the previous level afterward.
+    g.u.uz0 = { dnum: 0, dlevel: 0 };
     g.flags = g.flags || {};
     // src/options.c:3967 initoptions: flags.vanq_sortmode = VANQ_MLVL_MNDX
     g.flags.vanq_sortmode ??= VANQ_MLVL_MNDX;
@@ -1258,7 +1260,7 @@ async function moveloop_core_tail() {
         && g.multi && (g.context.travel ? !(g.moves % 7) : !(g.multi % 7))
         && g.flags.time && g.context.run)
         g.disp.botl = true;
-    if (g.nhcb?.end_turn?.length) nh_callback_run('end_turn');
+    if (g.nhcb?.end_turn?.length) await nh_callback_run('end_turn');
     if (g.extensionHost?.hooks.has('end_turn')) {
         await g.extensionHost.dispatch('end_turn', { timeSpent: !!g.context.move });
         await flush_screen(1);

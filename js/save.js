@@ -48,6 +48,8 @@ export const SAVE_SKIP_KEYS = new Set([
     '_preNhgetchHook', '_pendingDisplay', 'coder', 'rc', 'unported',
     'currentSeed', 'fixed_datetime', 'fixed_tzOffset', 'configfile_path', 'animationFrame',
     'program_state', 'luacore', 'questlua', 'nhcore_call_available', 'wportal',
+    // nhlib.lua's local tutorial_events table is fresh in a new interpreter.
+    'tutorial_hunger_warning_completed',
     // The per-dungeon theme interpreters are fresh after a C disk restore.
     'luathemes', '_luathemes_loaded',
     // include/decl.h:536: lastinvnr is never saved or restored.

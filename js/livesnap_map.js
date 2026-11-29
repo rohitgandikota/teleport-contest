@@ -30,7 +30,7 @@ function alias(t) {
     if (t === 'DOOR' || t === 'SDOOR') return 'doormask';
     if (t.startsWith('DRAWBRIDGE_')) return 'drawbridgemask';
     if (['TREE', 'SINK', 'THRONE', 'FOUNTAIN'].includes(t)) return 'looted';
-    return { ALTAR: 'altarmask', LADDER: 'ladder', ICE: 'icedpool', GRAVE: 'emptygrave' }[t] || 'flags';
+    return { ALTAR: 'altarmask', LADDER: 'ladder', STAIRS: 'ladder', ICE: 'icedpool', GRAVE: 'emptygrave' }[t] || 'flags';
 }
 function namedMask(t) {
     return wall(t) || ['SDOOR', 'DOOR', 'ALTAR', 'DRAWBRIDGE_UP', 'DRAWBRIDGE_DOWN'].includes(t) ? 31

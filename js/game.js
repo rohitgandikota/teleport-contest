@@ -4,6 +4,13 @@
 import { COLNO, ROWNO, STONE } from './const.js';
 import { NO_COLOR } from './terminal.js';
 
+// C's room pointer subtraction uses its current slot, not roomnoidx, which
+// preserves creation order. Subroom slots stay fixed across sorting/loading.
+export function roomIndex(level, room) {
+    const index = level.rooms.indexOf(room);
+    return index >= 0 ? index : (level.subrooms || []).includes(room) ? room.roomnoidx : -1;
+}
+
 // A single map cell. Mirrors C's struct rm.
 export function makeLocation() {
     return {

@@ -18,6 +18,7 @@
 // 0 from one that is not.
 
 import { game } from './gstate.js';
+import { roomIndex } from './game.js';
 import { COLNO, ROWNO, ROOMOFFSET, MAX_TYPE, MATCH_WALL, IS_STWALL,
          W_RANDOM, W_NORTH, W_SOUTH, W_EAST, W_WEST } from './const.js';
 import { rn2 } from './rng.js';
@@ -270,7 +271,7 @@ export function selection_from_mkroom(croom) {
     if (!croom)
         return sel;
 
-    const rmno = (croom.roomnoidx ?? -1) + ROOMOFFSET;
+    const rmno = roomIndex(game.level, croom) + ROOMOFFSET;
 
     for (let y = croom.ly; y <= croom.hy; y++)
         for (let x = croom.lx; x <= croom.hx; x++) {

@@ -106,6 +106,22 @@ test('missing required fields, unknown core fields and directory disagreements r
     reject(r => { r.game.parts.global.time.moves = '7'; });
 });
 
+test('compact map columns omit only complete arrays of their declared default', () => {
+    const state = decodeLivesnap(originals.base, contract), map = state.levels.get('level:1').map;
+    const before = encodeLivesnap(state, contract);
+    for (const [field, definition] of [['columns', 'mapColumns'], ['memory', 'cellMemoryColumns']]) {
+        for (const [key, property] of Object.entries(contract.schema.$defs[definition].properties)) {
+            map[field][key] ??= Array.from({ length: 1680 }, () => copy(property['x-livesnap-columnDefault']));
+        }
+    }
+    assert.equal(encodeLivesnap(state, contract), before);
+    map.columns.terrainTransitionResidue[0] = 1;
+    const columns = JSON.parse(encodeLivesnap(state, contract)).game.parts['level:1'].map.columns;
+    assert.equal(columns.terrainTransitionResidue.length, 1680);
+    assert.equal(columns.terrainTransitionResidue[0], 1);
+    assert.equal(Object.hasOwn(columns, 'graveDisturbed'), false);
+});
+
 test('typed references, duplicate IDs, ownership and pile consistency reject', () => {
     reject(r => { r.game.parts.global.hero.equipment.primaryWeapon.$ref = '#/entities/objects/object:9999'; });
     reject(r => {

@@ -1073,14 +1073,14 @@ export function dog_goal(mtmp, edog, after, udist, whappr) {
             gx = cp.x;
             gy = cp.y;
             if (edog)
-                edog.ogoal = { x: 0, y: 0 };
+                edog.ogoal.x = 0;
         } else {
             /* assume master hasn't moved far, and reuse previous goal */
             if (edog && edog.ogoal && edog.ogoal.x
                 && (edog.ogoal.x !== omx || edog.ogoal.y !== omy)) {
                 gx = edog.ogoal.x;
                 gy = edog.ogoal.y;
-                edog.ogoal = { x: 0, y: 0 };
+                edog.ogoal.x = 0;
             } else {
                 const fard = { dist: FARAWAY * FARAWAY, x: FARAWAY, y: FARAWAY };
                 do_clear_area(omx, omy, 9, wantdoor, fard);
@@ -1097,7 +1097,7 @@ export function dog_goal(mtmp, edog, after, udist, whappr) {
             }
         }
     } else if (edog) {
-        edog.ogoal = { x: 0, y: 0 };
+        edog.ogoal.x = 0;
     }
 
     /* src/dogmove.c — gg is ONE struct shared by dog_goal and dog_move; our

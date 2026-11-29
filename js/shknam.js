@@ -13,6 +13,7 @@ import { noit_mon_nam } from './do_name.js';
 import { rnd } from './rng.js';
 import { OCLASSES, ONAMES, MATERIALS } from './objects_data.js';
 import { game } from './gstate.js';
+import { roomIndex } from './game.js';
 import { mon_learns_traps } from './trap.js';
 import { ALL_TRAPS } from './const.js';
 import { rn2 } from './rng.js';
@@ -264,8 +265,7 @@ async function shkinit(shp, sroom) {
     mon_learns_traps(shk, ALL_TRAPS); /* we know all the traps already */
     shk.eshk = shk.mextra.eshk;
     Object.assign(shk.eshk, {
-        shoproom: ((sroom.roomnoidx ?? game.level.rooms.indexOf(sroom))
-                   + ROOMOFFSET),
+        shoproom: roomIndex(game.level, sroom) + ROOMOFFSET,
         shoptype: sroom.rtype,
         shoplevel: { dnum: game.u.uz.dnum, dlevel: game.u.uz.dlevel },
         shd: { ...game.level.doors[sh] },

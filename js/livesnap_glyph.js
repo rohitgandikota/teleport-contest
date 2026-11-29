@@ -15,6 +15,14 @@ const altars = ['unaligned', 'chaotic', 'neutral', 'lawful', null];
 const monCount = C.GLYPH_MON_FEM_OFF - C.GLYPH_MON_MALE_OFF;
 const objCount = C.GLYPH_CMAP_STONE_OFF - C.GLYPH_OBJ_OFF;
 const terrain = (symbol, wallSet = null, altarAlignment = null) => ({ kind: 'terrain', symbol, wallSet, altarAlignment });
+
+// include/display.h cmap_to_glyph, for caches predating numeric glyph IDs.
+export function levelWallSet(root, address) {
+    if (address.dnum === root.mines_dnum) return 'Mines';
+    if (root.dungeons[address.dnum].flags.hellish) return 'Gehennom';
+    if (address.dnum === root.knox_level?.dnum && address.dlevel === root.knox_level.dlevel) return 'Fort Ludios';
+    return address.dnum === root.sokoban_dnum ? 'Sokoban' : 'main';
+}
 function baseIndex(tables, kind, key, count) {
     const index = tables.index(kind, key);
     check(index < count, key, 'native glyph numbering does not yet include this extension type'); return index;

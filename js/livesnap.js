@@ -214,6 +214,8 @@ function schemaCodec(schema, types) {
                 if (!own(value, key) && !own(child, 'default')) continue;
                 const input = own(value, key) ? value[key] : child.default;
                 const output = apply(child, input, `${path}.${key}`, compact);
+                if (compact && own(child, 'x-livesnap-columnDefault')
+                    && output.every(cell => equal(cell, child['x-livesnap-columnDefault']))) continue;
                 if (compact && own(child, 'default')) {
                     if (!compactDefaults.has(child))
                         compactDefaults.set(child, apply(child, child.default, `${path}.${key}`, true));

@@ -80,6 +80,7 @@ export function l_nhcore_init() {
     game.splev_align = nhl_init();
     game.luacore = true;
     game.nhcore_call_available = { enter_tutorial: true, leave_tutorial: true };
+    game.tutorial_hunger_warning_completed = false;
 }
 
 // src/nhlua.c:1499 restore_luadata(). Hand-ported Lua data is in game state.
@@ -204,8 +205,31 @@ function tutorial_cmd_before(cmd) {
     return true;
 }
 
+// dat/nhlib.lua:225-255 tutorial_turn(): remove the single event after it runs.
+async function tutorial_turn() {
+    if (!game.tutorial_hunger_warning_completed && game.u.uhunger < 148) {
+        const { readobjnam } = await import('./objnam.js');
+        const { place_object } = await import('./mkobj.js');
+        const { newsym, pline, display_nhwindow_message } = await import('./display.js');
+        const { cmd_from_func } = await import('./cmd.js');
+        const { visctrl } = await import('./hacklib.js');
+        const obj = await readobjnam('blessed food ration', null);
+        // nhlobj.c:413: outside mklev, cvt_to_abscoord leaves u.ux/u.uy unchanged.
+        await place_object(obj, game.u.ux, game.u.uy);
+        await newsym(game.u.ux, game.u.uy);
+        await pline("Looks like you're getting hungry.  You'll starve to death, unless you eat something.");
+        await display_nhwindow_message();
+        const key = cmd_from_func('eat');
+        await pline(`Comestibles are eaten with '${key !== '\0' ? visctrl(key) : '#eat'}'`);
+        await display_nhwindow_message();
+        game.tutorial_hunger_warning_completed = true;
+    }
+    // Lua tutorial_turn returns nil; nh_callback_run stops this hook's chain.
+    return false;
+}
+
 /* the Lua-side callback functions nh.callback() can name */
-const lua_callback_functions = { tutorial_cmd_before };
+const lua_callback_functions = { tutorial_cmd_before, tutorial_turn };
 
 // src/nhlua.c:1664 nhl_callback() — nh.callback(cbname, fn, remove):
 // register (or remove) a Lua function for one of the nhcb_name hooks
@@ -223,12 +247,20 @@ export function nh_callback(cbname, fn, remove = false) {
 // dat/nhlib.lua nh_callback_run(cbname, ...): every registered function
 // runs in order; a false return stops the chain and is the result
 export function nh_callback_run(cbname, ...args) {
-    for (const fn of (game.nhcb?.[cbname] || [])) {
-        const f = lua_callback_functions[fn];
-        if (f && f(...args) === false)
-            return false;
+    const names = game.nhcb?.[cbname] || [];
+    return run(0);
+
+    function run(start) {
+        for (let i = start; i < names.length; i++) {
+            const f = lua_callback_functions[names[i]];
+            const result = f && f(...args);
+            if (result instanceof Promise)
+                return result.then(ok => ok === false ? false : run(i + 1));
+            if (result === false)
+                return false;
+        }
+        return true;
     }
-    return true;
 }
 
 export async function tutorial(entering) {
@@ -237,29 +269,25 @@ export async function tutorial(entering) {
        tutorial callbacks off, so a later wizard-mode re-entry keeps the
        hero's inventory */
     const avail = (game.nhcore_call_available ||= { enter_tutorial: true, leave_tutorial: true });
-    if (!avail[entering ? 'enter_tutorial' : 'leave_tutorial'])
-        return;
+    if (avail[entering ? 'enter_tutorial' : 'leave_tutorial']) {
+        if (entering) {
+            /* dat/nhlib.lua:203 tutorial_enter(): register before saving. */
+            nh_callback('cmd_before', 'tutorial_cmd_before');
+            nh_callback('end_turn', 'tutorial_turn');
+            await nhl_gamestate_save();
+        } else {
+            /* dat/nhlib.lua:214 tutorial_leave(): remove before restoring. */
+            nh_callback('cmd_before', 'tutorial_cmd_before', true);
+            nh_callback('end_turn', 'tutorial_turn', true);
+            await nhl_gamestate_restore();
+        }
+    }
     if (!entering) { /* after leaving, can't go back */
         avail.enter_tutorial = avail.leave_tutorial = false;
     }
-    if (entering) {
-        await nhl_gamestate_save();
-        /* dat/nhlib.lua:194 tutorial_enter(): add the tutorial branch
-           callbacks */
-        nh_callback('cmd_before', 'tutorial_cmd_before');
-        nh_callback('end_turn', 'tutorial_turn');
-    } else {
-        await nhl_gamestate_restore();
-        /* dat/nhlib.lua:206 tutorial_leave(): remove them */
-        nh_callback('cmd_before', 'tutorial_cmd_before', true);
-        nh_callback('end_turn', 'tutorial_turn', true);
-    }
-    /* nhlib.lua also registers cmd_before (blacklists #save) and end_turn
-       (the low-hunger food-ration event) callbacks; the end_turn event
-       only acts when u.uhunger < 148, which is recorded when reached */
 }
 
-// src/nhlua.c:2058 nhl_gamestate() — the save arm: strip the inventory
+// src/nhlua.c:1716 nhl_gamestate() — the save arm: strip the inventory
 // into gmst_invent, snapshot u, discoveries, mvitals and the spellbook.
 function nhl_gamestate_save() {
     const g = game;
@@ -278,7 +306,7 @@ function nhl_gamestate_save() {
                 const freed = freeinv(otmp);
                 const remember = () => {
                     otmp.owornmask = wornmask; /* flag for later restore */
-                    invent.push(otmp);
+                    invent.unshift(otmp); /* C prepends to gg.gmst_invent */
                 };
                 return freed ? freed.then(remember) : remember();
             };
@@ -323,7 +351,7 @@ async function nhl_gamestate_restore() {
     for (const otmp of g.gmst.invent) {
         const wornmask = otmp.owornmask;
         otmp.owornmask = 0;
-        addinv_nomerge(otmp);
+        await addinv_nomerge(otmp);
         if (wornmask)
             await setworn(otmp, wornmask);
     }

@@ -27,7 +27,7 @@ import { artifact_light, exist_artifact, artifact_exists } from './artifact.js';
 import { obj_is_burning, save_light_sources, restore_light_sources,
          relink_light_sources } from './light.js';
 import { end_burn, save_timers, restore_timers, relink_timers } from './timeout.js';
-import { GameMap } from './game.js';
+import { GameMap, roomIndex } from './game.js';
 import { deltrap } from './trap.js';
 import { free_oname, christen_monst } from './do_name.js';
 import { is_quest_artifact } from './questpgr.js';
@@ -281,11 +281,11 @@ export async function fixuporacle(oracle) {
     oracle.mpeaceful = 1;
     const rooms = [...game.level.rooms, ...(game.level.subrooms || [])];
     let roomno = game.level.at(oracle.mx, oracle.my).roomno - ROOMOFFSET;
-    const atroom = rooms.find((r, i) => (r.roomnoidx ?? i) === roomno);
+    const atroom = rooms.find(r => roomIndex(game.level, r) === roomno);
     if (roomno >= 0 && atroom?.rtype === DELPHI)
         return true;
     const original = rooms.find(r => r.orig_rtype === DELPHI);
-    const index = original ? (original.roomnoidx ?? rooms.indexOf(original)) : -1;
+    const index = original ? roomIndex(game.level, original) : -1;
     if (original && roomno !== index) {
         const cc = {x: Math.trunc((original.lx + original.hx) / 2),
                     y: Math.trunc((original.ly + original.hy) / 2)};

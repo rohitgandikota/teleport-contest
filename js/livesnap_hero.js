@@ -2,6 +2,9 @@
 // Pure native hero fields. This slice does not install a game, properties,
 // disguise/glyph state, or the independently owned equipment objects.
 import { LivesnapError } from './livesnap.js';
+import { projectAppearance, captureAppearance } from './livesnap_monster.js';
+import { projectRememberedGlyph, captureRememberedGlyph, captureGlyphNumber } from './livesnap_glyph.js';
+import { installHeroProperties, captureHeroProperties } from './livesnap_properties.js';
 
 const attributes = ['strength', 'intelligence', 'wisdom', 'dexterity', 'constitution', 'charisma'];
 const components = { current: 'acurr', maximum: 'amax', bonus: 'abon',
@@ -304,4 +307,70 @@ export function captureHeroLinks(root, nativeObjects, nativeMonsters, parts) {
         riding: { steed: ref(u.usteed, 'monsters') },
         punishment: { ball: ref(u.uball, 'objects'), chain: ref(u.uchain, 'objects') },
     };
+}
+
+const punishmentOrders = [[], ['ball', 'chain'], ['chain', 'ball']];
+
+function heroRegistry(tables) {
+    return { ...tables.registry, enums: { ...tables.registry.enums,
+        object: [...tables.entries('object')], monster: [...tables.entries('monster')] } };
+}
+
+export function heroFreeObjects(root) {
+    return [root.u.uball, root.u.uchain].filter(object => object && object.where === 0);
+}
+
+// C zeroes struct you; an unset JS field therefore means glyph 0, not -1.
+// The live ball owner stores a cached cell after punishment starts.
+export function capturePunishmentGlyph(value, tables, wallSet) {
+    return typeof value === 'object' && value !== null
+        ? captureRememberedGlyph(value, tables, wallSet) : captureGlyphNumber(value ?? 0, tables);
+}
+
+function punishmentTogether(u) {
+    return u.uball?.where === 1 && u.uchain?.where === 1
+        && u.uball.ox === u.uchain.ox && u.uball.oy === u.uchain.oy;
+}
+
+// FIELDS 5: join the independently owned hero fields after entity allocation.
+// Do not call setworn, set_uasmon or placebc: those recompute saved state.
+export function projectHeroState(state, tables, symbols, entities) {
+    const root = projectHeroScalars(state, heroRegistry(tables), tables);
+    const links = projectHeroLinks(state, entities.objects, entities.monsters);
+    Object.assign(root.u, links.u);
+    root.invent = links.invent; root.ubashmsg = links.ubashmsg;
+    const h = state.global.hero, p = h.punishment;
+    installHeroProperties(root.u, h.properties, tables.registry);
+    root.youmonst.mextra = { mcorpsenm: -1 };
+    projectAppearance(h.polymorph.appearance, root.youmonst, tables);
+    const order = punishmentOrders.findIndex(value => JSON.stringify(value) === JSON.stringify(p.displayOrder));
+    check(order >= 0, 'hero.punishment.displayOrder', 'invalid ball and chain order');
+    check(!order || punishmentTogether(root.u), 'hero.punishment.displayOrder', 'ordered pieces do not share a floor square');
+    Object.assign(root.u, { bc_felt: p.feltMask, bc_order: order,
+        bglyph: projectRememberedGlyph(p.ballUnderlyingGlyph, tables, symbols),
+        cglyph: projectRememberedGlyph(p.chainUnderlyingGlyph, tables, symbols) });
+    root.u.extensions = structuredClone(h.extensions);
+    return root;
+}
+
+export function captureHeroState(root, tables, entities, wallSet, travelActive) {
+    const { hero } = captureHeroScalars(root, heroRegistry(tables), tables.dungeons, travelActive);
+    const links = captureHeroLinks(root, entities.objects, entities.monsters, entities.parts);
+    for (const field of ['swallowing', 'riding', 'punishment'])
+        links[field] = { ...hero[field], ...links[field] };
+    Object.assign(hero, links);
+    hero.properties = captureHeroProperties(root.u, tables.registry);
+    hero.polymorph.appearance = captureAppearance(root.youmonst, tables);
+    // FIELDS 5: no pile order exists for absent, carried or loose pieces.
+    // unpunish leaves the old C integer behind, but it has no live meaning.
+    const order = punishmentTogether(root.u) ? root.u.bc_order ?? 0 : 0;
+    check(punishmentOrders[order], 'hero.punishment.displayOrder', 'unknown native ball and chain order');
+    // C zeroes struct you. Unset JS under-glyph fields therefore mean glyph 0,
+    // not NO_GLYPH. Both memories survive unpunish even without object refs.
+    Object.assign(hero.punishment, { feltMask: root.u.bc_felt ?? 0,
+        displayOrder: [...punishmentOrders[order]],
+        ballUnderlyingGlyph: capturePunishmentGlyph(root.u.bglyph, tables, wallSet),
+        chainUnderlyingGlyph: capturePunishmentGlyph(root.u.cglyph, tables, wallSet) });
+    hero.extensions = structuredClone(root.u.extensions || {});
+    return hero;
 }

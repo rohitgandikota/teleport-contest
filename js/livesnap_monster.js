@@ -46,7 +46,7 @@ function alignmentKey(value, tables) {
 }
 function room(value, bias = 3) { return Number(value.slice(5)) + bias; }
 
-function projectAppearance(r, m, tables) {
+export function projectAppearance(r, m, tables) {
     const kinds = ['self', 'map feature', 'object', 'monster'];
     m.m_ap_type = kinds.indexOf(r.kind) | (r.descriptionKnown ? 8 : 0);
     m.mappearance = r.kind === 'self' ? 0 : tables.index(r.kind === 'map feature' ? 'mapSymbol' : r.kind, r.value);
@@ -56,7 +56,7 @@ function projectAppearance(r, m, tables) {
     if (r.altarAlignment) detail = { unaligned: 0, chaotic: 1, neutral: 2, lawful: 4 }[r.altarAlignment];
     m.mcorpsenm = m.mextra.mcorpsenm = detail;
 }
-function captureAppearance(m, tables) {
+export function captureAppearance(m, tables) {
     const kind = ['self', 'map feature', 'object', 'monster'][n(m.m_ap_type) & 7];
     check(kind, 'monster.appearance', 'unknown native appearance');
     const value = kind === 'self' ? null : tables.key(kind === 'map feature' ? 'mapSymbol' : kind, m.mappearance);

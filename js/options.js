@@ -9,7 +9,7 @@ import { parse_status_hl1, clear_status_hilites, reset_status_hilites, status_in
 import { new_status_window } from './tty/wintty.js';
 import { notice_all_mons_flush } from './hack.js';
 import { display_file } from './pager.js';
-import { optmenu } from './dat_files.js';
+import { optmenu } from './dat_updates.js';
 import { status_version } from './version.js';
 import { reset_commands, bind_key, count_bind_keys, update_rest_on_space } from './cmd.js';
 import { set_vanq_order } from './insight.js';

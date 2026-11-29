@@ -1,0 +1,11 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "binarySha256": "7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919",
+  "recorderSha256": "446ee6cd92a2f4ec3b9f218d259a9be61b2c8d242dfdade205a37f34d605322d",
+  "gzipSha256": "53a7b39fcddd2001841f87d56a7efcb866bbcd0a9b2a17491b1962747b8673aa",
+  "rawSha256": "61dd0f0b08c598715bcae80e74258cb946d0582f1f67e0363b2fc59d5cd3b0cc",
+  "inputChange": "Original seed2200 wizard recipe with only an explicit configfile_path added, shared by C and JS. The original recording remains unchanged.",
+  "boundaries": 230,
+  "rngCalls": 3041,
+  "nfsArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/config-help-reference"
+}

@@ -68,6 +68,12 @@ are in `phase2/`.
    unchanged 366-boundary tour becomes exact, including 69,270 RNG calls.
    All 5,879 maintained C boundaries pass. The 44-recipe study reaches 40
    exact cases and matches every RNG slice, cursor and animation frame.
+   Embedded C data now uses a small generated update module over the original
+   unchanged assets. All 893,502 bytes across 18 files and the rumor-offset
+   table match the current C files and the previous published exports.
+   A separate explicit-path wizard help recording passes all 230 boundaries;
+   it changes only configfile_path and does not replace the original failing
+   recording. The maintained C corpus now contains 6,109 exact boundaries.
    Duplicate compound configuration diagnostics remain a known gap.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
@@ -220,11 +226,17 @@ Commit each verified checkpoint and push it immediately to `origin/main`.
 Check the committed delta with `phase2/score-diff.mjs` against the official
 anchor. Readability and a small, direct implementation are scoring criteria.
 Do not claim a leaderboard change until the official result scores that commit.
-No Phase Two score has been verified yet.
+The live Phase Two feed is `/leaderboard/phase2/data.json`. Its Nov 29
+21:14 UTC snapshot scores c5291390: 43.08 correctness and 29.71 total,
+third among three eligible scored teams. Component points are Base 21.72,
+Livesnap 8.34, Undo 0.58 and Extensions 12.44, each out of 25. Maintainability
+is 68.98%, including the provisional 25/50 readability assumption. Subsequent
+checkpoints, including 9a45cc01's undo implementation, await an official result.
 
 The latest official-site check confirms that Phase Two is open and the release
 branch still points to the integrated kit. The judge checks new default-branch
 revisions every eight hours. The final push deadline is 7pm Eastern on
-December 31, 2026. The ordinary leaderboard page still presents Phase One
-columns; the homepage explicitly declares that phase closed. Follow the
-current kit and homepage over the original May announcement's older schedule.
+December 31, 2026. The ordinary leaderboard page now presents Phase Two;
+the old `/leaderboard/data.json` still serves Phase One and must not be used
+to describe the current table. Follow the current kit and homepage over the
+original May announcement's older schedule.

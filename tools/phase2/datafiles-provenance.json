@@ -1,0 +1,107 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "baselineModuleSha256": "e448fad843ff31daf900dbe1e71eb4d595f48b4dfed996331bd81baf6990899f",
+  "files": {
+    "bogusmon": {
+      "encoding": "latin1",
+      "bytes": 7700,
+      "sha256": "889f9966974ad5d714d7bdd33619b4636bb751004459655d6d7c0a450b3e0681"
+    },
+    "cmdhelp": {
+      "encoding": "latin1",
+      "bytes": 7536,
+      "sha256": "30a591fc3ced71e5857b48894b1d57063334ce4acd1fc8b3cfaa7be0a3736144"
+    },
+    "data": {
+      "encoding": "latin1",
+      "bytes": 287177,
+      "sha256": "7e4b91b40dfbb87cca72db3c37b1d6908d1330c899a775952ad33367a11f3816"
+    },
+    "engrave": {
+      "encoding": "latin1",
+      "bytes": 2954,
+      "sha256": "997a0b2ecc90a46f58e8c9df0682710fa3aaaacbe3464f12d0300d234159849d"
+    },
+    "epitaph": {
+      "encoding": "latin1",
+      "bytes": 24135,
+      "sha256": "a5325ff6040e99103a245b90521dee0f47b0f64e4c628f75765e837ffcd56318"
+    },
+    "help": {
+      "encoding": "latin1",
+      "bytes": 11855,
+      "sha256": "3d4fb64efc31a3ad05c5ea850d74ee59094028dcab6ce234027c6d38c57bc836"
+    },
+    "hh": {
+      "encoding": "latin1",
+      "bytes": 9015,
+      "sha256": "17fdf371fdeba0eeadec3c97c860518b43c40b4f56aa91b3fc67e2ce4b297b9c"
+    },
+    "history": {
+      "encoding": "latin1",
+      "bytes": 21878,
+      "sha256": "b6e9e8ac60d34e5ad05847a61d5405c6bf3aeae61f76d71a0dd98647fd51a50b"
+    },
+    "keyhelp": {
+      "encoding": "latin1",
+      "bytes": 3177,
+      "sha256": "c0f649ecafc20859f6d54134b8f7b776060e960f4cd9ea47eb1bbbeebdf82038"
+    },
+    "license": {
+      "encoding": "latin1",
+      "bytes": 4875,
+      "sha256": "93a3ae2cb8dee482daddfaebe53bcffe5b114b603def19b4dca21621cbc5a747"
+    },
+    "opthelp": {
+      "encoding": "latin1",
+      "bytes": 25555,
+      "sha256": "7a3b869c0c4880a5ed67be470da21e431c043d614e29f91d4e16e35290d20bd9"
+    },
+    "optmenu": {
+      "encoding": "latin1",
+      "bytes": 2252,
+      "sha256": "5304773c5c9ccd827160a7d4bcf34420c280be2a19b3353785c2362290730e13"
+    },
+    "oracles": {
+      "encoding": "latin1",
+      "bytes": 6217,
+      "sha256": "18e87ce1f921617678027a34d52b3228e2d63312f4d37ca9bd8756add7b41891"
+    },
+    "rumors": {
+      "encoding": "latin1",
+      "bytes": 50795,
+      "sha256": "1e5958f52212d0792a5e62953f7a5f530dedd0f192bb4077d8faf2b848c94c30"
+    },
+    "symbols": {
+      "encoding": "utf8",
+      "bytes": 35552,
+      "sha256": "0255b2c7db0cf032f636d706b2165a4b2ecfb412418e539c9b441377bc48eb6d"
+    },
+    "tribute": {
+      "encoding": "latin1",
+      "bytes": 383638,
+      "sha256": "10c2c3c851c23ddc29293ee7ad7768b750ed32a8d1245f6d1457c02556d3eb5f"
+    },
+    "usagehlp": {
+      "encoding": "latin1",
+      "bytes": 6579,
+      "sha256": "8228338c4817f6b0661b2cc98e84e660a365ce24170a02a381fca04ebb1ad5b3"
+    },
+    "wizhelp": {
+      "encoding": "latin1",
+      "bytes": 2612,
+      "sha256": "31a106c909a1cdd8a74deb324f93ae26788116490e4e6fd3e2cae8b329068bde"
+    }
+  },
+  "rumorRanges": {
+    "true_count": 390,
+    "true_rumor_size": 24924,
+    "true_rumor_start": 109,
+    "true_rumor_end": 25033,
+    "false_count": 397,
+    "false_rumor_size": 25762,
+    "false_rumor_start": 25033,
+    "false_rumor_end": 50795,
+    "eof_offset": 50795
+  }
+}

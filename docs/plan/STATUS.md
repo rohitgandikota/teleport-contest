@@ -2,6 +2,38 @@
 
 ## Phase Two is now the ranking target
 
+The live page now reads `/leaderboard/phase2/data.json`. Its Nov 29 21:14 UTC
+snapshot scores c5291390, before the subsequent verified checkpoints. Our
+rank is third among three eligible scored teams: 29.71/100 total, from 43.08
+correctness times 68.98% provisional maintainability. Component points are
+Base 21.72/25, Livesnap 8.34/25, Undo 0.58/25 and Extensions 12.44/25.
+The leader has 84.81 correctness and 60.92 total. Undo, portable saves and
+extensions are the largest measured gaps. Readability is pending and uses
+the same assumed 25/50 for all scored teams.
+
+The previously checked `/leaderboard/data.json` is the old Phase One feed.
+Its missing scored revision and regressing timestamp do not describe the new
+Phase Two table. The new feed does identify c5291390. Checkpoint 9a45cc01 adds
+the verified undo implementation and gameplay corrections and has not yet
+appeared in the official score. Its local Delta Efficiency is 34.09/50, versus
+c5291390's official 43.98/50. Local 99.78% public-recipe screen matching does
+not estimate private Base, Livesnap, Undo or Extension scores.
+
+The data checkpoint replaces the 757,891-byte normalized asset diff with a
+1,375-byte generated module of explicit line replacements over the unchanged
+original data. All 18 exported files, 893,502 bytes and the rumor-offset table
+are identical to both the pinned C files and 9a45cc01's exports. Generation is
+reproducible. All 13 selected suites and 5,879 maintained C boundaries pass on
+restricted Node 25, including fresh imports and the 85-check undo route.
+Receipt: p2ref/dat-update-checks/dat-updates-current-result.json.
+
+A separate wizard help recording changes only configfile_path, supplying the
+same explicit path to C and JS. All 230 boundaries and 3,041 RNG calls match,
+bringing the maintained corpus to 6,109 boundaries. The original 44-recipe
+study and its 25 strict failures remain unchanged. Raw evidence and the two
+input hashes are in p2ref/config-help-reference/; composed verification is
+p2ref/dat-update-checks/config-help-composed-result.json.
+
 Undo and redo now retain complete command-boundary state, including inactive
 levels, timers, extension state, pending private transfers and exact display.
 History keeps the configured move window, preserves canceled extended prompts

@@ -12,7 +12,7 @@
 import { def_r_oc_syms } from './drawing.js';
 import { defsyms, def_oc_syms, def_monsyms, cmap_names } from './drawing_data.js';
 import { mungspaces, fuzzymatch } from './hacklib.js';
-import { symbols as symbols_file } from './dat_files.js';
+import { symbols as symbols_file } from './dat_updates.js';
 import { match_glyph, glyphrep_to_custom_map_entries, purge_custom_entries,
          apply_customizations, clear_all_glyphmap_colors, gs_sym_customizations } from './glyphs.js';
 import { free_all_glyphmap_u } from './utf8map.js';
@@ -870,7 +870,7 @@ export function parse_sym_line(line, which_set) {
 }
 
 // src/files.c:2631 read_sym_file() — read the chosen symset's entries out
-// of dat/symbols (embedded as js/dat_files.js `symbols`); returns 1 on
+// of dat/symbols (exported as js/dat_updates.js `symbols`); returns 1 on
 // success (the default set counts), 0 when the named set isn't there
 export function read_sym_file(which_set, resetSections = true) {
     const ss = (gs_symset[which_set] ||= { name: null, handling: H_UNK });

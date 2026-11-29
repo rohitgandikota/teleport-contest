@@ -76,8 +76,8 @@ import { observe_object } from './o_init.js';
 import { Blind, Hallucination, Invisible, Infravision, Unblind_telepat,
          Detect_monsters } from './youprop.js';
 import { pmatch, tabexpand, mungspaces, isok, strstri } from './hacklib.js';
-import { data as DATAFILE } from './dat_files.js';
-import * as DAT from './dat_files.js';
+import { data as DATAFILE } from './dat_updates.js';
+import * as DAT from './dat_updates.js';
 import { getpos, coord_desc, LOOK_QUICK, LOOK_ONCE, LOOK_VERBOSE } from './getpos.js';
 import { tty_yn_function } from './tty/topl.js';
 import { getlin, key2extcmddesc, key2txt } from './cmd.js';

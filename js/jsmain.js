@@ -15,7 +15,7 @@ import { MENU_FULL, AUTOUNLOCK_APPLY_KEY } from './const.js';
 import { initRng, enableRngLog, getRngLog } from './rng.js';
 import { pushKey, nhgetch } from './input.js';
 import { newgame, newgame_moveloop_preamble, moveloop_core,
-         maybe_do_tutorial } from './allmain.js';
+         maybe_do_tutorial, init_sound_disp_gamewindows } from './allmain.js';
 import { wd_message, restore_savefile_prompt } from './unixmain.js';
 import { parseNethackrc, optValue, fruitadd, set_menuobjsyms_flags, iflag_boolean_options } from './options.js';
 import { assign_graphics, init_symbols, clear_symsetentry, PRIMARYSET, ROGUESET,
@@ -24,14 +24,19 @@ import { assign_graphics, init_symbols, clear_symsetentry, PRIMARYSET, ROGUESET,
          SYM_OFF_X } from './symbols.js';
 import { apply_customizations } from './glyphs.js';
 import { do_custom_symbols, do_custom_colors } from './const.js';
-import { flush_screen, reglyph_darkroom } from './display.js';
+import { flush_screen, reglyph_darkroom, newsym } from './display.js';
 import { GameDisplay } from './game_display.js';
 import { reset_windows } from './tty/wintty.js';
 import { init_rect_globals } from './rect.js';
-import { reset_role_globals } from './role.js';
+import { reset_role_globals, reset_mons } from './role.js';
+import { reset_objects } from './o_init.js';
 import { reset_mkmaze } from './mkmaze.js';
 import { set_configfile_name } from './cfgfiles.js';
 import { prepareModules } from './extensions.js';
+import { installGameExtensions } from './extension-host.js';
+import { status_initialize } from './botl.js';
+import { init_vision_globals } from './vision.js';
+import { in_rooms } from './hack.js';
 
 // ── NethackGame ──
 // Wraps a single game session with replay infrastructure.
@@ -112,7 +117,9 @@ export class NethackGame {
         }
     }
 
-    async _start() {
+    // Shared process-local owners. This prefix neither seeds RNG nor parses
+    // configuration; ordinary startup keeps both at their original boundary.
+    _resetHost() {
         const g = resetGame();
         // Read static listings before options or character creation. Disabled
         // modules and the selector must never evaluate extension source code.
@@ -151,6 +158,40 @@ export class NethackGame {
         savedsym_free();
         // initoptions_init(): defaults precede each OPTIONS/BIND line.
         reset_commands(true);
+        return g;
+    }
+
+    // Phase2 FIELDS/derivations and API.md:444-452. The parent installs the
+    // saved world and RNG state afterward; no reader or gameplay starts here.
+    async bootstrapHost(enabledModules) {
+        const g = this._resetHost();
+        const selected = g.extensionChoices.filter(c => enabledModules.includes(c.id));
+        if (selected.length !== enabledModules.length
+            || selected.some((c, i) => c.id !== enabledModules[i]))
+            throw new TypeError('Enabled modules must be unique and in configured order');
+        for (const choice of g.extensionChoices)
+            choice.enabled = enabledModules.includes(choice.id);
+
+        this._display = this._pendingDisplay || this._display || new GameDisplay(null);
+        this._pendingDisplay = null;
+        g.nhDisplay = this._display;
+        g.storage = this._storage;
+        g.iflags.colorcount = 256;
+        status_initialize(false);
+        init_sound_disp_gamewindows();
+        init_vision_globals();
+        g.in_rooms = in_rooms;
+        g._newsym_ref = newsym;
+        enableRngLog();
+        this._installCaptureHook();
+        await installGameExtensions();
+        reset_mons();
+        reset_objects();
+        return g;
+    }
+
+    async _start() {
+        const g = this._resetHost();
         // src/options.c initoptions_init(): seed before reading the rc.
         initRng(this._seed);
         enableRngLog();

@@ -1,3 +1,4 @@
+import { extension_attack_monster } from './extension-combat.js';
 // mthrowu.js — monsters throwing and shooting.
 // C ref: src/mthrowu.c
 //
@@ -253,6 +254,15 @@ export async function ohitmon(mtmp, otmp, range, verbose) {
     const vis = cansee(game.bhitpos.x, game.bhitpos.y);
     if (vis)
         observe_object(otmp);
+
+    // API.md:1267. Refused missiles keep flying or drop at their last square.
+    if (!(await extension_attack_monster(mtmp, 'projectile'))) {
+        if (!range) {
+            await drop_throw(otmp, 0, mtmp.mx, mtmp.my);
+            return 1;
+        }
+        return 0;
+    }
 
     tmp = 5 + find_mac(mtmp) + omon_adj(mtmp, otmp, false);
     /* High level monsters will be more likely to hit, but only against

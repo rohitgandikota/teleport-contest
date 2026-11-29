@@ -134,14 +134,15 @@ export class PhaseTwoSession extends NethackGame {
     // The installer owns saved gameplay and private module state. It runs
     // only after the old command stack has unwound, before a new reader exists.
     async restoreCommandBoundary(install) {
+        const freshHost = this._hostReady && !this._driver;
         if (this._closed || this._terminal || this._error
-            || !this._input || this._inputKind !== 'command')
+            || (!freshHost && (!this._input || this._inputKind !== 'command')))
             throw new Error('Restore requires a waiting command boundary');
         if (typeof install !== 'function')
             throw new TypeError('A state installer is required');
         const input = this._input;
         this._input = null;
-        input.reject(closed);
+        input?.reject(closed);
         await this._driver;
         try {
             await install(this._display);
@@ -169,6 +170,26 @@ export class PhaseTwoSession extends NethackGame {
         game.extensionHost?.close?.();
         this._input = null;
         if (activeSession === this) activeSession = null;
+    }
+}
+
+// Prepare only host owners for a validated Livesnap. Saved module identities
+// and source equality are the caller's contract; the order is checked here.
+// The caller installs state through restoreCommandBoundary, then publishes
+// that observation. Merely creating this host never starts the game driver.
+export async function createEngineHost(config, context = {}, enabledModules = []) {
+    if (activeSession)
+        throw new Error('Close the active session before starting another');
+    resetInputState();
+    const session = new PhaseTwoSession(config, context);
+    activeSession = session;
+    try {
+        await session.bootstrapHost(enabledModules);
+        session._hostReady = true;
+        return session;
+    } catch (error) {
+        await session.close();
+        throw error;
     }
 }
 

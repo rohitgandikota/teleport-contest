@@ -1,3 +1,4 @@
+import { extension_attack_monster } from './extension-combat.js';
 // read.js — the 'r' command.
 // C ref: src/read.c
 //
@@ -1334,6 +1335,9 @@ async function seffect_scare_monster(sobj) {
         if (DEADMONSTER(mtmp))
             continue;
         if (cansee(mtmp.mx, mtmp.my)) {
+            if (otyp === ONAMES.SPE_CAUSE_FEAR
+                && !(await extension_attack_monster(mtmp, 'magic:fear')))
+                continue;
             if (confused || scursed) {
                 mtmp.mflee = mtmp.mfrozen = mtmp.msleeping = 0;
                 mtmp.mcanmove = 1;
@@ -1367,6 +1371,8 @@ async function seffect_create_monster(sobj) {
 }
 
 async function maybe_tame(mtmp, sobj) {
+    if (sobj.otyp === ONAMES.SPE_CHARM_MONSTER
+        && !(await extension_attack_monster(mtmp, 'magic:charm'))) return 0;
     const was_tame = mtmp.mtame | 0;
     const was_peaceful = !!mtmp.mpeaceful;
 

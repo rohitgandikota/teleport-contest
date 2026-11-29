@@ -1,3 +1,4 @@
+import { extension_attack_monster } from './extension-combat.js';
 // zap.js — wands, spells and the rays they throw.
 // C ref: src/zap.c
 //
@@ -3068,7 +3069,28 @@ export async function zapwrapup() {
 }
 
 // src/zap.c:160 bhitm(); immediate wand or spell effect on a monster
+// API.md:1308. These immediate effects share the native bhitm entrypoint.
+const immediateAttackKinds = new Map([
+    [ONAMES.WAN_STRIKING, 'striking'], [ONAMES.SPE_FORCE_BOLT, 'striking'],
+    [ONAMES.WAN_SLOW_MONSTER, 'slow'], [ONAMES.SPE_SLOW_MONSTER, 'slow'],
+    [ONAMES.WAN_SPEED_MONSTER, 'speed'],
+    [ONAMES.WAN_UNDEAD_TURNING, 'turn-undead'], [ONAMES.SPE_TURN_UNDEAD, 'turn-undead'],
+    [ONAMES.WAN_POLYMORPH, 'polymorph'], [ONAMES.SPE_POLYMORPH, 'polymorph'],
+    [ONAMES.POT_POLYMORPH, 'polymorph'],
+    [ONAMES.WAN_CANCELLATION, 'cancellation'], [ONAMES.SPE_CANCELLATION, 'cancellation'],
+    [ONAMES.WAN_TELEPORTATION, 'teleportation'], [ONAMES.SPE_TELEPORT_AWAY, 'teleportation'],
+    [ONAMES.WAN_MAKE_INVISIBLE, 'invisibility'],
+    [ONAMES.WAN_LOCKING, 'locking'], [ONAMES.SPE_WIZARD_LOCK, 'locking'],
+    [ONAMES.WAN_PROBING, 'probing'],
+    [ONAMES.WAN_OPENING, 'opening'], [ONAMES.SPE_KNOCK, 'opening'],
+    [ONAMES.SPE_HEALING, 'healing'], [ONAMES.SPE_EXTRA_HEALING, 'healing'],
+    [ONAMES.WAN_LIGHT, 'light'], [ONAMES.WAN_SLEEP, 'sleep'],
+    [ONAMES.SPE_STONE_TO_FLESH, 'stone-to-flesh'], [ONAMES.SPE_DRAIN_LIFE, 'drain-life'],
+]);
+
 export async function bhitm(mtmp, otmp) {
+    const kind = immediateAttackKinds.get(otmp.otyp);
+    if (kind && !(await extension_attack_monster(mtmp, `magic:${kind}`, true))) return 0;
     let ret = 0;
     let wake = true; /* Most 'zaps' should wake monster */
     let reveal_invis = false, learn_it = false;
@@ -5053,7 +5075,14 @@ export async function dobuzz(type,     /* 0..29 (by hero) or -39..-10 (by monste
 
     /* the C `goto buzzmonst` target: hit resolution against 'mon'; returns
        'break' when the C breaks out of the while loop */
-    const buzzmonst = async () => {
+    const buzzmonst = async (steed = false) => {
+        // API.md:1271,1304. Hero rays redirected to the steed bypass admission;
+        // a monster's ray still asks attack_monster for a module-owned steed.
+        const kind = ['magic-missile', 'fire', 'cold', 'sleep', 'death',
+                      'lightning', 'poison-gas', 'acid'][damgtype];
+        if ((!steed || type < 0)
+            && !(await extension_attack_monster(mon, `magic:${kind}`, type >= 0)))
+            return null; // neither hit nor miss; range is unchanged
         game.notonhead = (mon.mx !== game.bhitpos.x
                           || mon.my !== game.bhitpos.y);
         if (!forcemiss && zap_hit(find_mac(mon), spell_type)) {
@@ -5189,7 +5218,7 @@ export async function dobuzz(type,     /* 0..29 (by hero) or -39..-10 (by monste
                     nomul(0);
                     if (game.u.usteed && !rn2(3) && !(await mon_reflects(game.u.usteed, null))) {
                         mon = game.u.usteed;
-                        if (await buzzmonst() === 'break')
+                        if (await buzzmonst(true) === 'break')
                             break;
                     } else if (!forcemiss && zap_hit(game.u.uac, 0)) {
                         range -= 2;

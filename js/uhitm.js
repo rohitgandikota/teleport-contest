@@ -1,3 +1,4 @@
+import { extension_attack_monster } from './extension-combat.js';
 import { OBJ_FREE, DISMOUNT_KNOCKED, NON_PM, ismnum } from './const.js';
 import { NEUTRAL } from './const.js';
 import { A_CON, ERODE_ROT, TIMEOUT } from './const.js';
@@ -612,6 +613,9 @@ export async function do_attack(mtmp) {
             }
         }
     }
+
+    // API.md:1289. Safe-monster swaps above never ask attack admission.
+    if (!(await extension_attack_monster(mtmp, 'melee', true))) return true;
 
     /* possibly set in attack_checks; examined in known_hitum */
     game.override_confirmation = false;
@@ -2336,6 +2340,10 @@ export async function passive_obj(mon, obj, mattk = null) {
 //
 // hmon_hitmon (the damage itself), ghod_hitsu and angry_guards are recorded.
 export async function hmon(mon, obj, thrown, dieroll) {
+    // API.md:1295. The caller still resolves projectile aftermath.
+    if ((thrown === HMON_THROWN || thrown === HMON_KICKED)
+        && !(await extension_attack_monster(mon, 'projectile', true)))
+        return !DEADMONSTER(mon);
     const anger_guards = !!(mon.mpeaceful
                             && (mon.ispriest || mon.isshk
                                 || is_watch(game.mons[mon.mnum])));

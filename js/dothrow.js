@@ -1,3 +1,6 @@
+import { cutworm } from './worm.js';
+import { is_axe } from './mon.js';
+import { extension_attack_monster } from './extension-combat.js';
 import { DEADMONSTER } from './monst.js';
 import { M_AP_TYPE, CXN_PFX_THE, HAND, LARGEST_INT } from './const.js';
 import { TT_BURIEDBALL } from './const.js';
@@ -1185,7 +1188,15 @@ export async function thitmonst(mon, obj) {
 
         if (tmp >= dieroll) {
             const wasthrown = !!game.thrownobj;
-            await hmon(mon, obj, hmode, dieroll);
+            const chopper = is_axe(obj); // hmon may destroy the object
+            let survives = !DEADMONSTER(mon);
+            // API.md:1263. Applied polearms ask only attack_monster.
+            if (hmode !== HMON_APPLIED
+                || await extension_attack_monster(mon, 'projectile'))
+                survives = await hmon(mon, obj, hmode, dieroll);
+            // src/dothrow.c:2263. This aftermath also follows a refused hit.
+            if (survives && mon.wormno)
+                await cutworm(mon, game.bhitpos.x, game.bhitpos.y, chopper);
             exercise(A_DEX, true);
             if (wasthrown && !game.thrownobj)
                 return 1;
@@ -1219,6 +1230,7 @@ export async function thitmonst(mon, obj) {
         return 1;
     } else if (obj.oclass === OCLASSES.POTION_CLASS
                && (guaranteed_hit || dex > rnd(25))) {
+        if (!(await extension_attack_monster(mon, 'projectile'))) return 0;
         const { potionhit } = await import('./potion.js');
         await potionhit(mon, obj, POTHIT_HERO_THROW);
         return 1;

@@ -26,6 +26,9 @@ are in `phase2/`.
    traditional save-and-exit followed by restore in the same module graph.
    Public export now assembles validated native records. Fresh import remains
    explicitly unsupported until its host and derivation transaction is complete.
+   A separate host bootstrap now creates windows and module definitions without
+   gameplay, input reads, storage access or RNG. Eleven groups pass on Node 25;
+   four ordinary startup controls preserve their complete observations.
 3. Port updated C behavior in its existing owners, including generated data.
    Record new C cases on NFS and compare complete observations. Preserve old
    recordings as historical evidence; intentional upstream changes are not

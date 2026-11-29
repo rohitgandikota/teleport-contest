@@ -2,6 +2,18 @@
 
 ## Phase Two is now the ranking target
 
+Fresh hosts now initialize native windows, input owners and enabled module
+definitions without character creation, callbacks, storage access or RNG.
+Eleven groups pass, including four unchanged ordinary controls. Extension
+combat admission now covers melee, projectiles, immediate magic, rays, blasts,
+fear/charm spells and monster attack slots. Its 31 focused groups pass.
+All 21 selected suites, 3,658 maintained C boundaries and the seven-fixture
+timeout gate pass on restricted Node 25. Receipts:
+p2ref/js-checks/bootstrap-attacks-current-result.json and
+bootstrap-attacks-hang-current-result.json. Full import and undo still need
+the remaining derivation and session transaction. Attack-hook checks are
+constructed native cases, not new independent C recordings.
+
 The public session now exports complete validated records from native owners,
 including retained levels, history, tutorial suspension, presentation, module
 declarations and live module state. Six groups pass on restricted Node 25.

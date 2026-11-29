@@ -1,0 +1,170 @@
+{
+  "inputs": {
+    "host": {
+      "seed": 123,
+      "datetime": "20261129101500",
+      "tzOffset": -330,
+      "configfile_path": "/host/import/rc",
+      "unix_username": "visitor",
+      "nethackrc": "CHOOSE=one,two\n[one]\nOPTIONS=role:unknown,mods:disabled\n[two]\nOPTIONS=role:random\n"
+    },
+    "ordinary": [
+      {
+        "name": "specified-command-flow",
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n",
+        "keys": "2sF\u001bi\u001b\u0012#\u001b",
+        "expectedFirst": "Porter",
+        "expectedLastPhase": "command"
+      },
+      {
+        "name": "actual-name-entry",
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n",
+        "keys": "Host\n",
+        "expectedFirst": "Who are you\\?",
+        "expectedLastPhase": "command"
+      },
+      {
+        "name": "actual-character-cancellation",
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Valkyrie,race:human,gender:female,!legacy,!tutorial\n",
+        "keys": "q",
+        "expectedFirst": "\\[ynaq\\]",
+        "expectedLastPhase": "terminal"
+      },
+      {
+        "name": "choose-and-real-module-events",
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=mods:counter\nCHOOSE=chosen\n[chosen]\nOPTIONS=time\n",
+        "moduleCounter": true,
+        "keys": ".",
+        "expectedFirst": "Porter",
+        "expectedLastPhase": "command"
+      }
+    ]
+  },
+  "counterSource": "// A real extension. Only install runs during bootstrap. The other counters\n// change through registered engine events or the actual builder entry point.\nlet installs = 0;\nexport const content = {\n    namespace: 'counter',\n    objects: [{ id: 'counter:fruit', like: 'apple' }],\n    monsters: [{ id: 'counter:jackal', like: 'jackal', name: 'counter jackal' }],\n};\nexport const levels = {\n    oracle(api) { api.state.set('builders', api.state.get('builders') + 1); },\n};\nexport function install(api) {\n    api.state.set('installs', ++installs);\n    for (const key of ['commands', 'turns', 'travel', 'builders']) api.state.set(key, 0);\n    api.on('cmd_before', () => { api.state.set('commands', api.state.get('commands') + 1); });\n    api.on('end_turn', () => { api.state.set('turns', api.state.get('turns') + 1); });\n    api.on('level_travel', () => { api.state.set('travel', api.state.get('travel') + 1); });\n}\n",
+  "counterSha256": "304dc1afec9ab2d36c6ac77af5bf84249ed5359e02258a42b12b4493fb80b4fb",
+  "baseline": {
+    "ordinary": [
+      {
+        "name": "specified-command-flow",
+        "keys": 9,
+        "observations": 10,
+        "phases": [
+          "command",
+          "prompt",
+          "command",
+          "prompt",
+          "command",
+          "prompt",
+          "command",
+          "command",
+          "prompt",
+          "command"
+        ],
+        "rngCalls": 2404,
+        "frames": 0,
+        "wholeSha256": "19a010b476666f569d0fe340485946562760eb54458313a9c3f15cd74bdf7ad0",
+        "streams": {
+          "screen": "6e5e8189d76bf361744546ce17112b9863d2100ca531d7a488fdc139e3e3840e",
+          "cursor": "0b6e170c95ecfb794875310e5eecb6e04e9d9e6f80907d1ecd8d3cc5b040c033",
+          "rng": "2d50051e5383b6b9615d8a721c5b46167e72ce6bda8c674984c0f8d2c4352f82",
+          "boundaries": "38897ca09b0334c139cb1aacd4190517bf69db3bf81fcbb0108c37be72a18f06",
+          "frames": "4d417efac51835eb0795550275c95bc7001c6e50f0c37e7ff381af198cfb7a8a"
+        },
+        "moduleState": {}
+      },
+      {
+        "name": "actual-name-entry",
+        "keys": 5,
+        "observations": 6,
+        "phases": [
+          "prompt",
+          "prompt",
+          "prompt",
+          "prompt",
+          "prompt",
+          "command"
+        ],
+        "rngCalls": 2370,
+        "frames": 0,
+        "wholeSha256": "f6f4714ad2d3f6b1b61c2e0497fcfa9113358cd3909a68e62e4f13cd14d3904a",
+        "streams": {
+          "screen": "91d3c5c1898136ad73d57a2d883bc039b81b1af9d0044572984912c269ed47ce",
+          "cursor": "2ea1028c58bb791ae74cfd5f63bc2f97899a449dfe6060f01ef33358759a0ade",
+          "rng": "c27dead19d784a1dae9e95a6cad4add4062ed2f2c93053a614570fe608ae6436",
+          "boundaries": "444f8273ca047efcffdd64e940e5ceef94ab389ed38d7be6ea81a73e9feda6aa",
+          "frames": "2512cce3fee33a347bbb2519e16d29b883c5daadc74609224cb68215c50f3593"
+        },
+        "moduleState": {}
+      },
+      {
+        "name": "actual-character-cancellation",
+        "keys": 1,
+        "observations": 2,
+        "phases": [
+          "prompt",
+          "terminal"
+        ],
+        "rngCalls": 0,
+        "frames": 0,
+        "wholeSha256": "25fd089c804e4060a0d63f40591c9bcac7b6f1086f2dce3e373b6d771610e876",
+        "streams": {
+          "screen": "d88a8704f8732ab5c1f0647b3c63b3b9e7fe8abd4c15100d262eedac31515b57",
+          "cursor": "fd97bd12086fd0f0e3ed7e9c0e81d2f6784ce50b98daa108b31b16a747953c76",
+          "rng": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726",
+          "boundaries": "14e6423b27300a8e52e6f2048af2a3be87b817095b6ad8bb700fe94d80d53b43",
+          "frames": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726"
+        },
+        "moduleState": {}
+      },
+      {
+        "name": "choose-and-real-module-events",
+        "keys": 1,
+        "observations": 2,
+        "phases": [
+          "command",
+          "command"
+        ],
+        "rngCalls": 3013,
+        "frames": 0,
+        "wholeSha256": "ddc9aceb8115e6609c9627ed7b58dba7d183a9bfb692e71e86b76fa393a6505d",
+        "streams": {
+          "screen": "a205c0ed6238bdb42f81ee2e972bb548deffbb97bfa13d0d870b9872cbe2b9d4",
+          "cursor": "9072dbfe8b76df880e7456ed2dc414f81a3511957fddfab5c5283be23836fe01",
+          "rng": "43b8a4e713d47283fe7d4d619237e1d6563bce8ca9bb702f6916d6831134e247",
+          "boundaries": "5c4c7e256aeb476640961714a63d8f308a787053875cccc28b5fd5ecf245d938",
+          "frames": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726"
+        },
+        "moduleState": {
+          "counter": {
+            "__host_enabled": true,
+            "installs": 1,
+            "commands": 1,
+            "turns": 1,
+            "travel": 0,
+            "builders": 0
+          }
+        }
+      }
+    ]
+  },
+  "exampleSha256": "814040df3d3af46c74b6d5438ff8b96e7f30029f7d0f77c4e8e031f7535b685f",
+  "provenance": {
+    "baselineRuntimeMapSha256": "86044d346ffdb2a1ff2a5bf9581b9bdd362f2334fe8019eb06c432b47402a9ee",
+    "candidateRuntimeMapSha256": "1cf4a3c37204c31beb22769489fcc20a96f24cf411084456dc0dd658f8fcba03",
+    "fixedCandidateReportSha256": "6c2b5a86b130396599cd508fedc0053441a0ec3163800c985c4ef765458f02bc",
+    "dataOnlyPortableDerivation": true,
+    "history": "Invalid constructed jackal name and first baseline failure preserved in isolated packet. Corrected explicit name only. Baseline3 reused, failed baseline1 rerun, candidate11 first run passed."
+  }
+}

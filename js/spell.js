@@ -1,3 +1,4 @@
+import { extension_attack_monster } from './extension-combat.js';
 // spell.js — spellcasting.
 // C ref: src/spell.c
 
@@ -872,7 +873,7 @@ async function cast_chain_lightning() {
             /* damage any monster that was hit */
             const mon = m_at(zap.x, zap.y);
 
-            if (mon) {
+            if (mon && await extension_attack_monster(mon, 'magic:lightning')) {
                 const unused = { v: null }; /* AD_ELEC can't destroy armor */
 
                 game.notonhead = (mon.mx !== game.bhitpos.x

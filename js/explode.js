@@ -1,3 +1,4 @@
+import { extension_attack_monster } from './extension-combat.js';
 // explode.js, explosions.
 // C ref: src/explode.c
 import { game } from './gstate.js';
@@ -510,6 +511,10 @@ export async function explode(x, y, type, dam, olet, expltype) {
                     /* when swallowed, only the swallower gets affected */
                     continue;
                 }
+                // API.md:1274. Admission precedes floor effects, which still run.
+                const target = m_at(xx, yy) || (u_at(xx, yy) ? u.usteed : null);
+                const allowed = !target
+                    || await extension_attack_monster(target, 'magic:blast');
                 /* for inside_engulfer, only <u.ux,u.uy> is affected */
                 if (!(u.uswallow && !game.context?.mon_moving))
                     await zap_over_floor(xx, yy, type,
@@ -518,7 +523,7 @@ export async function explode(x, y, type, dam, olet, expltype) {
                 mtmp = m_at(xx, yy);
                 if (!mtmp && u_at(xx, yy))
                     mtmp = u.usteed;
-                if (!mtmp)
+                if (!mtmp || (!allowed && mtmp === target))
                     continue;
                 if (do_hallu) {
                     let tryct = 0;

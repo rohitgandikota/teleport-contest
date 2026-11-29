@@ -107,7 +107,7 @@ import { installGameExtensions } from './extension-host.js';
 import { NO_COLOR } from './terminal.js';
 
 // src/allmain.c:698 init_sound_disp_gamewindows(), before character selection.
-function init_sound_disp_gamewindows() {
+export function init_sound_disp_gamewindows() {
     tty_create_nhwindow(NHW_MESSAGE);
     /* src/options.c:7188 — the default heading style */
     adjust_menu_promptstyle(game.iflags?.menu_headings

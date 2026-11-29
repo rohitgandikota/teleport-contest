@@ -1,3 +1,4 @@
+import { extension_monster_attack_hero } from './extension-combat.js';
 // mhitu.js — a monster attacking the hero.
 // C ref: src/mhitu.c
 //
@@ -1113,6 +1114,13 @@ export async function mattacku(mtmp) {
             || (game.skipdrin && mattk[0] === A.AT_TENT
                 && mattk[1] === A.AD_DRIN))
             continue;
+
+        // API.md:1374. Only eligible non-empty slots ask after native setup.
+        if (mattk[0] !== A.AT_NONE) {
+            const allowed = await extension_monster_attack_hero(mtmp, i + 1);
+            if (DEADMONSTER(mtmp)) return 1;
+            if (!allowed) continue;
+        }
 
         let j;
         switch (mattk[0]) {

@@ -1,3 +1,4 @@
+import { extension_attack_monster } from './extension-combat.js';
 // muse.js — monsters using items.
 // C ref: src/muse.c
 //
@@ -2360,6 +2361,8 @@ export async function use_misc(mtmp) {
 
 // src/muse.c:1597 mbhitm(), a monster's wand hits a monster (or the hero).
 export async function mbhitm(mtmp, otmp) {
+    // API.md:1269. The hero is not a module-owned target.
+    if (!(await extension_attack_monster(mtmp, 'magic:wand'))) return 0;
     let tmp;
     let reveal_invis = false, learnit = false;
     const hits_you = (mtmp === game.youmonst);

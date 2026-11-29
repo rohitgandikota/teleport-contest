@@ -16,6 +16,8 @@ node tools/phase2-tutorial-state-test.mjs
 node tools/phase2-livesnap-worn-test.mjs
 node tools/phase2-presentation-test.mjs
 node tools/phase2-export-test.mjs
+node tools/phase2-host-bootstrap-test.mjs
+node tools/phase2-extension-attacks-test.mjs
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs

@@ -107,20 +107,34 @@ export function projectLevelMap(record, level, tables, symbols) {
         const i = y * width + x;
         for (const [key, values] of columns) r[key] = values[i];
         const loc = level.at(x, y), t = tables.lookup('terrain', r.terrain).cToken;
-        Object.assign(loc, projectTerrainFlags(r, tables), {
-            horizontal: t === 'FOUNTAIN' ? r.fountainBlessed : t === 'GRAVE' ? r.graveDisturbed : r.orientation === 'horizontal',
-            candig: t === 'SDOOR' ? r.arborealSecretDoor : r.digDownAllowed,
-            lit: r.lit, waslit: r.wasLit, seenv: r.seenDirections, edge: r.roomEdge,
-            roomno: r.room ? Number(r.room.slice(5)) + 3 : r.roomMembershipSearch === 'diagonal neighbors' ? 1
-                : r.roomMembershipSearch === 'all neighbors' ? 2 : 0,
-            lastseentyp: tables.index('terrain', m.lastSeenTerrain?.[i] ?? 'stone'),
-            remembered_glyph: projectRememberedGlyph(m.rememberedGlyph?.[i] ?? { kind: 'unexplored' }, tables, symbols),
-        });
+        const terrain = projectTerrainFlags(r, tables);
+        const roomno = r.room ? Number(r.room.slice(5)) + 3 : r.roomMembershipSearch === 'diagonal neighbors' ? 1
+            : r.roomMembershipSearch === 'all neighbors' ? 2 : 0;
+        const lastseentyp = tables.index('terrain', m.lastSeenTerrain?.[i] ?? 'stone');
+        const remembered_glyph = projectRememberedGlyph(m.rememberedGlyph?.[i] ?? { kind: 'unexplored' }, tables, symbols);
+        // Finish projection before writing this cell, including all glyph checks.
+        loc.typ = terrain.typ;
+        loc.flags = terrain.flags;
+        loc.doormask = terrain.doormask;
+        loc.wall_info = terrain.wall_info;
+        loc.drawbridgemask = terrain.drawbridgemask;
+        loc.looted = terrain.looted;
+        loc.altarmask = terrain.altarmask;
+        loc.ladder = terrain.ladder;
+        loc.icedpool = terrain.icedpool;
+        loc.emptygrave = terrain.emptygrave;
+        loc.horizontal = t === 'FOUNTAIN' ? r.fountainBlessed : t === 'GRAVE' ? r.graveDisturbed : r.orientation === 'horizontal';
+        loc.candig = t === 'SDOOR' ? r.arborealSecretDoor : r.digDownAllowed;
+        loc.lit = r.lit; loc.waslit = r.wasLit; loc.seenv = r.seenDirections; loc.edge = r.roomEdge;
+        loc.roomno = roomno;
+        loc.lastseentyp = lastseentyp;
+        loc.remembered_glyph = remembered_glyph;
         if (t === 'FOUNTAIN') loc.blessedftn = Number(r.fountainBlessed);
         if (t === 'GRAVE') loc.disturbed = Number(r.graveDisturbed);
         if (t === 'SDOOR') loc.arboreal_sdoor = Number(r.arborealSecretDoor);
         for (const [k, neutral] of decomposed)
-            check((m[k]?.[i] ?? neutral) === neutral, `map.memory.${k}[${i}]`, 'decomposed memory has no native owner');
+            if ((m[k]?.[i] ?? neutral) !== neutral)
+                check(false, `map.memory.${k}[${i}]`, 'decomposed memory has no native owner');
     }
     return level;
 }

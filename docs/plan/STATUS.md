@@ -15,8 +15,9 @@ The previously checked `/leaderboard/data.json` is the old Phase One feed.
 Its missing scored revision and regressing timestamp do not describe the new
 Phase Two table. The new feed does identify c5291390. Checkpoint 9a45cc01 adds
 the verified undo implementation and gameplay corrections and has not yet
-appeared in the official score. Its local Delta Efficiency is 34.09/50, versus
-c5291390's official 43.98/50. Local 99.78% public-recipe screen matching does
+appeared in the official score. The embedded-data correction in bb5ace50 brings
+local Delta Efficiency back to 43.54/50, versus c5291390's official 43.98/50.
+Local 99.78% public-recipe screen matching does
 not estimate private Base, Livesnap, Undo or Extension scores.
 
 The data checkpoint replaces the 757,891-byte normalized asset diff with a
@@ -54,11 +55,18 @@ match the final restricted Node 25 verification. Receipts:
 p2ref/js-checks/undo-release-result.json and undo-release-public-result.json;
 the preceding broad qualification is undo-composed-final-result.json.
 
-Full undo performance credit remains unproved. A separate Node 26 diagnostic
-measures actual counted restores at 15.9 ms for one level and 86.2 ms for 24
-levels, with complete observations and RNG preserved. Pure map projection is
-the next measured cost to reduce. Portable import without drawnGlyphs and the
-public pending-transfer representation remain explicit gaps.
+Map restoration now writes projected fields directly and builds validation
+paths only on failure. Paired Node 25 checks preserve 42,000 native cells,
+all 542 observations and RNG states, and the first error and partial writes
+for 29 invalid map controls. All nine selected integration suites pass,
+including the 85-check undo route and 139 observations after a fresh import.
+Across four profiled runs, pure 24-level map projection falls from 42.0–48.7 ms
+to 35.7–41.5 ms. Median whole undo falls from 103.2 to 96.9 ms and redo from
+110.0 to 97.8 ms on that route; one-level timings show no clear gain. These
+samples do not establish the 10 ms allowance or full performance credit.
+Source pins, paired timings and logs are in p2ref/map-projection-checks/
+result.json and timing-summary.json. Portable import without drawnGlyphs
+and the public pending-transfer representation remain explicit gaps.
 
 Medusa variant one's first jellyfish now uses the C script's water coordinate
 (3,2). The previous land coordinate forced an extra random relocation later.

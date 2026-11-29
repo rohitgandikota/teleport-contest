@@ -95,6 +95,9 @@ are in `phase2/`.
    Six independent C cases pass all 1,372 boundaries; the maintained corpus
    reaches 8,151. The composed update passes 26 restricted Node 25 checks,
    including native playback, binding/exclusion controls, fresh imports and undo.
+   A fixed Monk continuation adds 157 matching boundaries, including three pool
+   conversions and a repeated 64-boundary prefix. The corpus now contains 8,308
+   recorded boundaries, and all six quest import continuations pass.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.

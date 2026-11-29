@@ -1,0 +1,15 @@
+{
+  "version": 5,
+  "source": "c",
+  "name": "mon-loca-pool-continuation",
+  "description": "Unexecuted fixed continuation: three additional Monk locate loads and terrain views, after the exact existing two-load prefix.",
+  "segments": [
+    {
+      "seed": 6111,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:wizard,role:Monk,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": " #wizloaddes\nMon-loca\n#terrain\n\u001b#wizloaddes\nMon-loca\n#terrain\n\u001b#wizloaddes\nMon-loca\n#terrain\n\u001b#wizloaddes\nMon-loca\n#terrain\n\u001b#wizloaddes\nMon-loca\n#terrain\n\u001b",
+      "tzOffset": 0
+    }
+  ]
+}

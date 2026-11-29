@@ -8,6 +8,7 @@ const read = name => JSON.parse(readFileSync(new URL(`phase2/${name}-inputs.json
 const recipes = read('tourist-updates').segments.filter(({ name }) =>
     ['load-Tou-strt', 'load-Tou-fila', 'load-Tou-loca', 'quest-arrival'].includes(name));
 recipes.push({ ...read('monk-locate').segments[0], name: 'Monk locate' });
+recipes.push({ ...read('monk-pool').segments[0], name: 'Monk pool conversion' });
 
 // Reach the changed levels through the same keys as the independent C traces.
 // Then check a fresh import and continuation, including named NPCs and statues.

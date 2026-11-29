@@ -58,6 +58,16 @@ Receipts: p2ref/tourist-checks/quest-current-0.log, quest-retained-result.json
 and quest-suites-result.json. The quest readiness unit test now selects legacy
 without accidentally adding a duplicate RC option and its diagnostic prompt.
 
+The fixed Monk continuation now reaches pool conversion in three further
+loads. All 157 boundaries and 15,092 RNG calls match C, including the original
+64-boundary prefix. C consumes the expected 109, 104 and 104 replacement draws;
+visible pool cells and source-qualified traces support the branch attribution.
+The terrain menus are canceled, so this does not claim private C terrain-array
+inspection. The compact fixture brings the recorded corpus to 8,308 boundaries.
+All six quest save/import continuations pass on the published runtime.
+Receipt: p2ref/monk-pool-current/result.json; raw evidence remains in
+p2ref/mon-loca-pool-continuation/.
+
 Running all 18 previous fixtures in one process exposed a session-order bug:
 closing inside a jump targeting tip left the validator installed for the next
 game. It added 13 incorrect invalid-target messages in the vault case, also on

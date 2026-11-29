@@ -1,0 +1,39 @@
+{
+  "referenceCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "inputSha256": "43589ce4ef07f8e2a0cd2b8cc8445c1eacedd9098f46662c3c94fbbd491ea0b0",
+  "rawSha256": "288e03e9006ff5633b57b73ff24f31b2620bd2c053b712bee5ff78dcaef82ce1",
+  "gzipSha256": "35472e5a6a4b5b56f26c4455c5add2a551f351292d6204264e014ac7755549c0",
+  "boundaries": 157,
+  "rngCalls": 15092,
+  "animationFrames": 0,
+  "preservedOriginalPrefix": 64,
+  "formationIndices": [
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "poolChanceDraws": [
+    80,
+    99,
+    14,
+    11,
+    71
+  ],
+  "replacementDraws": [
+    0,
+    0,
+    109,
+    104,
+    104
+  ],
+  "nativeArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/mon-loca-pool-continuation",
+  "verificationArtifacts": "/share/NFS/u/rohit/research/contest/p2ref/monk-pool-current/result.json",
+  "limits": [
+    "The first 64 boundaries repeat the original Monk locate prefix.",
+    "The input description retains its original pre-execution wording.",
+    "The terrain menus were canceled. Conversion counts use the C trace and source; no private C terrain array was captured.",
+    "Pool cells are visible in C after loads three and four. After load five the pools are offscreen."
+  ]
+}

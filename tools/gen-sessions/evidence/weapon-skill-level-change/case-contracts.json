@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "name": "gain-to-four",
+    "caseSHA256": "557c9bf404244a1fca8c07fa11932e45c83fdf38754836bc8d7e93f6c565b57f",
+    "statesSHA256": "194840cb7bb01e6995b38b20d3835ec66f1a88608fa4f8fc26dd8bdc68386c89",
+    "hashes": {
+      "screens": "a82ecc1cff32cc949f4b11023e9a5912ff8de3f0a83cf83dbce3746ba966f0ea",
+      "cursors": "a70c4e393e1f7f49676f5fa8f4163383feabcf3f9d03a5baf4a70a2fd07ccb9f",
+      "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+      "slices": "cd35047018a889054d31f000b6831ab0dd118e6501f6147fdb452661ecab6c94",
+      "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+    },
+    "checks": 25,
+    "originalCaseSHA256": "2777d83c977b3a17852e97aa60e27431944b4de2601df919342c7ccb99fccbcb"
+  },
+  {
+    "index": 1,
+    "name": "lose-unused-to-two",
+    "caseSHA256": "36bc0ec704d7395bf09c8bbfdefcc48a6069758c48677d2e099d3d7c45cec5c3",
+    "statesSHA256": "6f06ad664a851aad7248747cb21f590d65a04e91b573b5a168ed9d2ae97d586e",
+    "hashes": {
+      "screens": "e5a354f18e9ef4da53dc0585d92cecdcb966e3cb7c190988df16c052d8861041",
+      "cursors": "142cbe9e8f74ad0cb2e1df5980573505034e509943f5b2c418d4327eb0e0c0cf",
+      "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+      "slices": "dcf700871d3fbc9ec7375c5a55c76ef92a2f3c7e1c757fc3a1c518ca05f14bb1",
+      "frames": "6e8d68bcfee411c2b1dae4eec270fa9e032da0eeceb13b87a38a7b038f045283"
+    },
+    "checks": 37,
+    "originalCaseSHA256": "fa643568c8459d591b79b0f25f5de0fb2b34fe6c6b5801848d4b3b3b5cd26a7d"
+  },
+  {
+    "index": 2,
+    "name": "same-level-control",
+    "caseSHA256": "f2bd4e130a6cafc460015bd6afa2399b110411dd96a64e79b160a7f27258f266",
+    "statesSHA256": "3e2b2df2d77d303cee53519c012964c8f970c71252ab9cbfb52e76b4bd6c3c69",
+    "hashes": {
+      "screens": "e9d047c159b204a5a1a5ac53ce5b252d363679e6baf5ebfacd70dddf9ff7b369",
+      "cursors": "bdf068a681548623ec6cf84edc93b47e234d4351597d09eae892eadac018e0a3",
+      "calls": "e6217f513926be2ca8e863c2fea5cd7038cdee34f6bf9d16e83cd2019deba42c",
+      "slices": "c1440449c18a6e9f394f2b6013e84148d2394c482b6125e10a4d914b054ad1be",
+      "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+    },
+    "checks": 26,
+    "originalCaseSHA256": "f2bd4e130a6cafc460015bd6afa2399b110411dd96a64e79b160a7f27258f266"
+  },
+  {
+    "index": 3,
+    "name": "refund-last-dagger-advance",
+    "caseSHA256": "96b131f7736b767d49b45bab220938b5116ef41c4c9e6cdac4f09359c14b07aa",
+    "statesSHA256": "b75980e8ee51c4e13140abf10e46eaf6b4093c6b3577e1634a95cdcd7c39f7d0",
+    "hashes": {
+      "screens": "6c7d5e8bb44eec86e9c851c2ede7b2cac7f7acc9dffe260ad35b5c28fc866c0f",
+      "cursors": "6de2263b55a52b7626fe6982af4fd9c25aa10278e5729b091edefb644c60a236",
+      "calls": "b5c458f156510886d2a8d31d6660a01b8046110c46529ddbeb3bf1751ada32c9",
+      "slices": "4604e24b0f73bf96446990c12577720a2d76c050372d7170677e29d914db1fbf",
+      "frames": "cb81333dec67419a548d09515cb3f26a2070acb1632a40d05c820fe607efbc79"
+    },
+    "checks": 63,
+    "originalCaseSHA256": "0769da8c60b7069f23c85d9369a083c6a1701ea6041332471bd16a647c2d448f"
+  }
+]

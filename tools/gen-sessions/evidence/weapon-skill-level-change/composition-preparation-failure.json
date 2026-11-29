@@ -1,0 +1,10 @@
+{
+  "status": "Preparation failed before runtime map, batch lock or gameplay",
+  "error": "FileExistsError while creating js/dat: runtime file parents had already created this directory",
+  "mainRuntimeEdits": 0,
+  "gameplayRuns": 0,
+  "CExecutions": 0,
+  "partialPacket": ".cache/restart-20261122/weapon-skill-level-change-composition-preparation-attempt1",
+  "preparerSHA256": "d7025f1d250752be03d0fafe62ac644aae53ed85e9c464cac68cf3a02240f3af",
+  "correction": "Only create the supplemental dat link when the runtime files did not already create dat."
+}

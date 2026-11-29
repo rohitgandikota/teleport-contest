@@ -1,0 +1,257 @@
+{
+  "passed": 126,
+  "total": 151,
+  "qualifiedCases": 4,
+  "cases": 4,
+  "producer": {
+    "passed": 68,
+    "total": 68
+  },
+  "source": {
+    "passed": 50,
+    "total": 75
+  },
+  "neutrality": {
+    "passed": 8,
+    "total": 8
+  },
+  "failures": [
+    {
+      "index": 0,
+      "group": "source",
+      "label": "01-level-4: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 0,
+      "group": "source",
+      "label": "02-menu: exact C slot title",
+      "passed": false
+    },
+    {
+      "index": 0,
+      "group": "source",
+      "label": "02-menu: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 1,
+      "group": "source",
+      "label": "01-level-4: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 1,
+      "group": "source",
+      "label": "02-menu: exact C slot title",
+      "passed": false
+    },
+    {
+      "index": 1,
+      "group": "source",
+      "label": "02-menu: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 1,
+      "group": "source",
+      "label": "03-level-2: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 1,
+      "group": "source",
+      "label": "04-menu: exact C slot title",
+      "passed": false
+    },
+    {
+      "index": 1,
+      "group": "source",
+      "label": "04-menu: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "01-level-2: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "02-menu: exact C slot title",
+      "passed": false
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "02-menu: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 2
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "03-advance: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 1
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "04-menu: exact C slot title",
+      "passed": false
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "04-menu: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": 1
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "05-advance: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": -1
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "06-menu: exact C slot title",
+      "passed": false
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "06-menu: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": -1
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "07-level-1: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": -1
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "07-level-1: C dagger skill, max and unchanged practice",
+      "passed": false,
+      "actual": {
+        "skill": 3,
+        "max": 4,
+        "advance": 0
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "07-level-1: C active advancement history",
+      "passed": false,
+      "actual": {
+        "count": 2,
+        "physicalRecord": {
+          "present": true,
+          "value": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "08-menu: exact C slot title",
+      "passed": false
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "08-menu: C unused slots",
+      "passed": false,
+      "actual": {
+        "present": true,
+        "value": -1
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "08-menu: C dagger skill, max and unchanged practice",
+      "passed": false,
+      "actual": {
+        "skill": 3,
+        "max": 4,
+        "advance": 0
+      }
+    },
+    {
+      "index": 3,
+      "group": "source",
+      "label": "08-menu: C active advancement history",
+      "passed": false,
+      "actual": {
+        "count": 2,
+        "physicalRecord": {
+          "present": true,
+          "value": [
+            1,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "nativeExecutions": 0
+}

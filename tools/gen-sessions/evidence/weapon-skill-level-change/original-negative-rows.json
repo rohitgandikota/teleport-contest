@@ -1,0 +1,1470 @@
+[
+  {
+    "index": 2,
+    "name": "same-level-control",
+    "producerQualified": true,
+    "firstUnmetProducer": null,
+    "checks": [
+      {
+        "group": "producer",
+        "label": "all keys consumed without error",
+        "passed": true
+      },
+      {
+        "group": "producer",
+        "label": "actual human Tourist wizard pauper setup",
+        "passed": true
+      },
+      {
+        "group": "producer",
+        "label": "initial compensation and unrestricted dagger",
+        "passed": true
+      },
+      {
+        "group": "producer",
+        "label": "commands cause no turns, movement or monster interference",
+        "passed": true
+      },
+      {
+        "group": "producer",
+        "label": "no unrelated intrinsic transition below Tourist level10",
+        "passed": true
+      },
+      {
+        "group": "producer",
+        "label": "00-menu: actual level",
+        "passed": true,
+        "actual": 1
+      },
+      {
+        "group": "producer",
+        "label": "00-menu: normal enhancement menu reached",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "label": "00-menu: exact C slot title",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "label": "00-menu: C unused slots",
+        "passed": true,
+        "actual": {
+          "present": true,
+          "value": 2
+        }
+      },
+      {
+        "group": "source",
+        "label": "00-menu: C dagger skill, max and unchanged practice",
+        "passed": true,
+        "actual": {
+          "skill": 1,
+          "max": 4,
+          "advance": 0
+        }
+      },
+      {
+        "group": "source",
+        "label": "00-menu: C active advancement history",
+        "passed": true,
+        "actual": {
+          "count": 0,
+          "physicalRecord": {
+            "present": false
+          }
+        }
+      },
+      {
+        "group": "producer",
+        "label": "01-level-1: actual level",
+        "passed": true,
+        "actual": 1
+      },
+      {
+        "group": "producer",
+        "label": "01-level-1: command prompt",
+        "passed": true
+      },
+      {
+        "group": "producer",
+        "label": "01-level-1: source level feedback",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "label": "01-level-1: C unused slots",
+        "passed": true,
+        "actual": {
+          "present": true,
+          "value": 2
+        }
+      },
+      {
+        "group": "source",
+        "label": "01-level-1: C dagger skill, max and unchanged practice",
+        "passed": true,
+        "actual": {
+          "skill": 1,
+          "max": 4,
+          "advance": 0
+        }
+      },
+      {
+        "group": "source",
+        "label": "01-level-1: C active advancement history",
+        "passed": true,
+        "actual": {
+          "count": 0,
+          "physicalRecord": {
+            "present": false
+          }
+        }
+      },
+      {
+        "group": "producer",
+        "label": "02-menu: actual level",
+        "passed": true,
+        "actual": 1
+      },
+      {
+        "group": "producer",
+        "label": "02-menu: normal enhancement menu reached",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "label": "02-menu: exact C slot title",
+        "passed": true
+      },
+      {
+        "group": "source",
+        "label": "02-menu: C unused slots",
+        "passed": true,
+        "actual": {
+          "present": true,
+          "value": 2
+        }
+      },
+      {
+        "group": "source",
+        "label": "02-menu: C dagger skill, max and unchanged practice",
+        "passed": true,
+        "actual": {
+          "skill": 1,
+          "max": 4,
+          "advance": 0
+        }
+      },
+      {
+        "group": "source",
+        "label": "02-menu: C active advancement history",
+        "passed": true,
+        "actual": {
+          "count": 0,
+          "physicalRecord": {
+            "present": false
+          }
+        }
+      },
+      {
+        "group": "source",
+        "label": "same-level control preserves complete skill storage",
+        "passed": true
+      },
+      {
+        "group": "neutrality",
+        "label": "observed equals plain five streams",
+        "passed": true
+      },
+      {
+        "group": "neutrality",
+        "label": "deferred EOF equals plain five streams",
+        "passed": true
+      }
+    ],
+    "passed": 26,
+    "total": 26,
+    "negative": true,
+    "statesSHA256": "3e2b2df2d77d303cee53519c012964c8f970c71252ab9cbfb52e76b4bd6c3c69",
+    "observedStates": 55,
+    "stateRuns": [
+      {
+        "first": 0,
+        "last": 54,
+        "value": {
+          "turn": 1,
+          "xy": [
+            52,
+            13
+          ],
+          "dungeon": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "level": 1,
+          "peak": 1,
+          "xp": 0,
+          "hp": 10,
+          "hpmax": 10,
+          "energy": 2,
+          "energymax": 2,
+          "form": 341,
+          "baseForm": 341,
+          "wizard": true,
+          "role": "Tourist",
+          "race": "human",
+          "roleplay": {
+            "pauper": true,
+            "nudist": true,
+            "blind": false,
+            "deaf": false
+          },
+          "slots": {
+            "present": true,
+            "value": 2
+          },
+          "advanced": {
+            "present": false
+          },
+          "record": {
+            "present": false
+          },
+          "skills": [
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            }
+          ],
+          "intrinsic": {
+            "HFire_resistance": 0,
+            "HCold_resistance": 0,
+            "HSleep_resistance": 0,
+            "HDisint_resistance": 0,
+            "HShock_resistance": 0,
+            "HPoison_resistance": 0,
+            "HAcid_resistance": 0,
+            "HStone_resistance": 0,
+            "HDrain_resistance": 0,
+            "HAntimagic": 0,
+            "HSick_resistance": 0,
+            "HStun": 0,
+            "HHalluc_resistance": 0,
+            "HSee_invisible": 0,
+            "HTelepat": 0,
+            "HInfravision": 0,
+            "HInvis": 0,
+            "HTeleportation": 0,
+            "HTeleport_control": 0,
+            "HLevitation": 0,
+            "HFlying": 0,
+            "HSwimming": 0,
+            "HPasses_walls": 0,
+            "HRegeneration": 0,
+            "HReflecting": 0,
+            "HBlinded": 0,
+            "HBlnd_resist": 0,
+            "HWarn_of_mon": 0
+          },
+          "extrinsic": {},
+          "blocked": {
+            "FLYING": 0,
+            "LEVITATION": 0,
+            "STEALTH": 0
+          },
+          "inventory": [],
+          "monsters": [
+            {
+              "id": 12,
+              "species": 322,
+              "xy": [
+                54,
+                14
+              ],
+              "hp": 2,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            },
+            {
+              "id": 6,
+              "species": 116,
+              "xy": [
+                14,
+                16
+              ],
+              "hp": 3,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            }
+          ],
+          "flags": {
+            "swallowed": false,
+            "buried": false,
+            "mounted": false,
+            "trapped": 0,
+            "multi": 0,
+            "gameover": false
+          }
+        }
+      }
+    ],
+    "hashes": {
+      "screens": "e9d047c159b204a5a1a5ac53ce5b252d363679e6baf5ebfacd70dddf9ff7b369",
+      "cursors": "bdf068a681548623ec6cf84edc93b47e234d4351597d09eae892eadac018e0a3",
+      "calls": "e6217f513926be2ca8e863c2fea5cd7038cdee34f6bf9d16e83cd2019deba42c",
+      "slices": "c1440449c18a6e9f394f2b6013e84148d2394c482b6125e10a4d914b054ad1be",
+      "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+    },
+    "plainHashes": {
+      "screens": "e9d047c159b204a5a1a5ac53ce5b252d363679e6baf5ebfacd70dddf9ff7b369",
+      "cursors": "bdf068a681548623ec6cf84edc93b47e234d4351597d09eae892eadac018e0a3",
+      "calls": "e6217f513926be2ca8e863c2fea5cd7038cdee34f6bf9d16e83cd2019deba42c",
+      "slices": "c1440449c18a6e9f394f2b6013e84148d2394c482b6125e10a4d914b054ad1be",
+      "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+    },
+    "deferredHashes": {
+      "screens": "e9d047c159b204a5a1a5ac53ce5b252d363679e6baf5ebfacd70dddf9ff7b369",
+      "cursors": "bdf068a681548623ec6cf84edc93b47e234d4351597d09eae892eadac018e0a3",
+      "calls": "e6217f513926be2ca8e863c2fea5cd7038cdee34f6bf9d16e83cd2019deba42c",
+      "slices": "c1440449c18a6e9f394f2b6013e84148d2394c482b6125e10a4d914b054ad1be",
+      "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+    },
+    "errors": {
+      "observed": null,
+      "plain": null,
+      "deferred": null
+    },
+    "boundaries": 55,
+    "calls": 2515,
+    "frames": 0,
+    "phaseStates": [
+      {
+        "name": "00-menu",
+        "step": 17,
+        "state": {
+          "step": 17,
+          "turn": 1,
+          "xy": [
+            52,
+            13
+          ],
+          "dungeon": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "level": 1,
+          "peak": 1,
+          "xp": 0,
+          "hp": 10,
+          "hpmax": 10,
+          "energy": 2,
+          "energymax": 2,
+          "form": 341,
+          "baseForm": 341,
+          "wizard": true,
+          "role": "Tourist",
+          "race": "human",
+          "roleplay": {
+            "pauper": true,
+            "nudist": true,
+            "blind": false,
+            "deaf": false
+          },
+          "slots": {
+            "present": true,
+            "value": 2
+          },
+          "advanced": {
+            "present": false
+          },
+          "record": {
+            "present": false
+          },
+          "skills": [
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            }
+          ],
+          "intrinsic": {
+            "HFire_resistance": 0,
+            "HCold_resistance": 0,
+            "HSleep_resistance": 0,
+            "HDisint_resistance": 0,
+            "HShock_resistance": 0,
+            "HPoison_resistance": 0,
+            "HAcid_resistance": 0,
+            "HStone_resistance": 0,
+            "HDrain_resistance": 0,
+            "HAntimagic": 0,
+            "HSick_resistance": 0,
+            "HStun": 0,
+            "HHalluc_resistance": 0,
+            "HSee_invisible": 0,
+            "HTelepat": 0,
+            "HInfravision": 0,
+            "HInvis": 0,
+            "HTeleportation": 0,
+            "HTeleport_control": 0,
+            "HLevitation": 0,
+            "HFlying": 0,
+            "HSwimming": 0,
+            "HPasses_walls": 0,
+            "HRegeneration": 0,
+            "HReflecting": 0,
+            "HBlinded": 0,
+            "HBlnd_resist": 0,
+            "HWarn_of_mon": 0
+          },
+          "extrinsic": {},
+          "blocked": {
+            "FLYING": 0,
+            "LEVITATION": 0,
+            "STEALTH": 0
+          },
+          "inventory": [],
+          "monsters": [
+            {
+              "id": 12,
+              "species": 322,
+              "xy": [
+                54,
+                14
+              ],
+              "hp": 2,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            },
+            {
+              "id": 6,
+              "species": 116,
+              "xy": [
+                14,
+                16
+              ],
+              "hp": 3,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            }
+          ],
+          "flags": {
+            "swallowed": false,
+            "buried": false,
+            "mounted": false,
+            "trapped": 0,
+            "multi": 0,
+            "gameover": false
+          }
+        }
+      },
+      {
+        "name": "01-level-1",
+        "step": 38,
+        "state": {
+          "step": 38,
+          "turn": 1,
+          "xy": [
+            52,
+            13
+          ],
+          "dungeon": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "level": 1,
+          "peak": 1,
+          "xp": 0,
+          "hp": 10,
+          "hpmax": 10,
+          "energy": 2,
+          "energymax": 2,
+          "form": 341,
+          "baseForm": 341,
+          "wizard": true,
+          "role": "Tourist",
+          "race": "human",
+          "roleplay": {
+            "pauper": true,
+            "nudist": true,
+            "blind": false,
+            "deaf": false
+          },
+          "slots": {
+            "present": true,
+            "value": 2
+          },
+          "advanced": {
+            "present": false
+          },
+          "record": {
+            "present": false
+          },
+          "skills": [
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            }
+          ],
+          "intrinsic": {
+            "HFire_resistance": 0,
+            "HCold_resistance": 0,
+            "HSleep_resistance": 0,
+            "HDisint_resistance": 0,
+            "HShock_resistance": 0,
+            "HPoison_resistance": 0,
+            "HAcid_resistance": 0,
+            "HStone_resistance": 0,
+            "HDrain_resistance": 0,
+            "HAntimagic": 0,
+            "HSick_resistance": 0,
+            "HStun": 0,
+            "HHalluc_resistance": 0,
+            "HSee_invisible": 0,
+            "HTelepat": 0,
+            "HInfravision": 0,
+            "HInvis": 0,
+            "HTeleportation": 0,
+            "HTeleport_control": 0,
+            "HLevitation": 0,
+            "HFlying": 0,
+            "HSwimming": 0,
+            "HPasses_walls": 0,
+            "HRegeneration": 0,
+            "HReflecting": 0,
+            "HBlinded": 0,
+            "HBlnd_resist": 0,
+            "HWarn_of_mon": 0
+          },
+          "extrinsic": {},
+          "blocked": {
+            "FLYING": 0,
+            "LEVITATION": 0,
+            "STEALTH": 0
+          },
+          "inventory": [],
+          "monsters": [
+            {
+              "id": 12,
+              "species": 322,
+              "xy": [
+                54,
+                14
+              ],
+              "hp": 2,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            },
+            {
+              "id": 6,
+              "species": 116,
+              "xy": [
+                14,
+                16
+              ],
+              "hp": 3,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            }
+          ],
+          "flags": {
+            "swallowed": false,
+            "buried": false,
+            "mounted": false,
+            "trapped": 0,
+            "multi": 0,
+            "gameover": false
+          }
+        }
+      },
+      {
+        "name": "02-menu",
+        "step": 54,
+        "state": {
+          "step": 54,
+          "turn": 1,
+          "xy": [
+            52,
+            13
+          ],
+          "dungeon": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "level": 1,
+          "peak": 1,
+          "xp": 0,
+          "hp": 10,
+          "hpmax": 10,
+          "energy": 2,
+          "energymax": 2,
+          "form": 341,
+          "baseForm": 341,
+          "wizard": true,
+          "role": "Tourist",
+          "race": "human",
+          "roleplay": {
+            "pauper": true,
+            "nudist": true,
+            "blind": false,
+            "deaf": false
+          },
+          "slots": {
+            "present": true,
+            "value": 2
+          },
+          "advanced": {
+            "present": false
+          },
+          "record": {
+            "present": false
+          },
+          "skills": [
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 4,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 0,
+              "max": 0,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 3,
+              "advance": 0
+            },
+            {
+              "skill": 1,
+              "max": 2,
+              "advance": 0
+            }
+          ],
+          "intrinsic": {
+            "HFire_resistance": 0,
+            "HCold_resistance": 0,
+            "HSleep_resistance": 0,
+            "HDisint_resistance": 0,
+            "HShock_resistance": 0,
+            "HPoison_resistance": 0,
+            "HAcid_resistance": 0,
+            "HStone_resistance": 0,
+            "HDrain_resistance": 0,
+            "HAntimagic": 0,
+            "HSick_resistance": 0,
+            "HStun": 0,
+            "HHalluc_resistance": 0,
+            "HSee_invisible": 0,
+            "HTelepat": 0,
+            "HInfravision": 0,
+            "HInvis": 0,
+            "HTeleportation": 0,
+            "HTeleport_control": 0,
+            "HLevitation": 0,
+            "HFlying": 0,
+            "HSwimming": 0,
+            "HPasses_walls": 0,
+            "HRegeneration": 0,
+            "HReflecting": 0,
+            "HBlinded": 0,
+            "HBlnd_resist": 0,
+            "HWarn_of_mon": 0
+          },
+          "extrinsic": {},
+          "blocked": {
+            "FLYING": 0,
+            "LEVITATION": 0,
+            "STEALTH": 0
+          },
+          "inventory": [],
+          "monsters": [
+            {
+              "id": 12,
+              "species": 322,
+              "xy": [
+                54,
+                14
+              ],
+              "hp": 2,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            },
+            {
+              "id": 6,
+              "species": 116,
+              "xy": [
+                14,
+                16
+              ],
+              "hp": 3,
+              "sleeping": 0,
+              "peaceful": false,
+              "tame": 0
+            }
+          ],
+          "flags": {
+            "swallowed": false,
+            "buried": false,
+            "mounted": false,
+            "trapped": 0,
+            "multi": 0,
+            "gameover": false
+          }
+        }
+      }
+    ],
+    "feedback": [
+      "Aloha wizard, welcome to NetHack!  You are a neutral male human Tourist.",
+      "Unknown command ' '.",
+      "#",
+      "# enhance",
+      "Advance skills without practice? [yn] (n)",
+      " Current skills:  (2 slots available)",
+      "# l",
+      "# levelchange",
+      "To what experience level do you want to be set?",
+      "To what experience level do you want to be set? 1",
+      "You are already that experienced."
+    ],
+    "slotTitles": [
+      "Current skills:  (2 slots available)"
+    ],
+    "nativeExecutions": 0
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "reason": "Parent static review found duplicate ordinary function/const binding in the added tail before any syntax check, batch lock or execution.",
+  "beforeBatchLock": true,
+  "beforeGameplay": true,
+  "syntaxFailureExecuted": false,
+  "beforeSHA256": "774304897dacec9b217560f7350ef29ab519b5519a75fe970bd0579fb1cd39e1",
+  "afterSHA256": "9beedcad5f466d6515fc7e1ff5c0d153b49a5cee1e78a584e087b6aed95b11e5",
+  "onlyChange": "Added tail local ordinary renamed to ordinaryReport in its declaration and three references.",
+  "originalBodyUnchanged": true,
+  "gameplayRuns": 0
+}

@@ -6064,6 +6064,42 @@
       "description": "Real Sunsword direction cancellation emits Never mind in every fixed phase, never hits the target and grants no photo XP. Complete ordinary and native control rows remain unchanged.",
       "minimumSessions": 1,
       "normalModeRequired": false
+    },
+    {
+      "group": "Weapon skill level changes",
+      "id": "weapon.skill-slots.level-gain",
+      "cFile": "src/attrib.c",
+      "cFunction": "adjabil",
+      "description": "Real level1-to4 debug gain adds three unused slots after ability changes; the normal enhancement menu prints five.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Weapon skill level changes",
+      "id": "weapon.skill-slots.level-loss-unused",
+      "cFile": "src/weapon.c",
+      "cFunction": "lose_weapon_skill",
+      "description": "Real level4-to2 loss consumes two unused skill slots; the normal enhancement menu prints three.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Weapon skill level changes",
+      "id": "weapon.skill-slots.same-level-control",
+      "cFile": "src/wizcmds.c",
+      "cFunction": "wiz_level_change",
+      "description": "The same-level request keeps the two-slot Unskilled menu and complete ordinary/native control output unchanged.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
+    },
+    {
+      "group": "Weapon skill level changes",
+      "id": "weapon.skill-slots.last-advance-refund",
+      "cFile": "src/weapon.c",
+      "cFunction": "lose_weapon_skill",
+      "description": "Two real wizard dagger advances consume three slots; subsequent level loss restores one slot and the visible dagger rank returns from Skilled to Basic.",
+      "minimumSessions": 1,
+      "normalModeRequired": false
     }
   ]
 }

@@ -1,0 +1,156 @@
+{
+  "allPassiveFieldsComparedWithoutNormalization": true,
+  "onlyActualDifferencesListed": true,
+  "cases": [
+    {
+      "index": 0,
+      "comparedStates": 55,
+      "differentStates": 23,
+      "paths": [
+        "slots.value"
+      ],
+      "ranges": [
+        {
+          "first": 32,
+          "last": 32,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": 2,
+              "after": 3
+            }
+          ]
+        },
+        {
+          "first": 33,
+          "last": 54,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": 2,
+              "after": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "comparedStates": 92,
+      "differentStates": 60,
+      "paths": [
+        "slots.value"
+      ],
+      "ranges": [
+        {
+          "first": 32,
+          "last": 32,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": 2,
+              "after": 3
+            }
+          ]
+        },
+        {
+          "first": 33,
+          "last": 68,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": 2,
+              "after": 5
+            }
+          ]
+        },
+        {
+          "first": 69,
+          "last": 91,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": 2,
+              "after": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "comparedStates": 55,
+      "differentStates": 0,
+      "paths": [],
+      "ranges": []
+    },
+    {
+      "index": 3,
+      "comparedStates": 158,
+      "differentStates": 126,
+      "paths": [
+        "advanced.value",
+        "skills.1.skill",
+        "slots.value"
+      ],
+      "ranges": [
+        {
+          "first": 32,
+          "last": 64,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": 2,
+              "after": 3
+            }
+          ]
+        },
+        {
+          "first": 65,
+          "last": 97,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": 1,
+              "after": 2
+            }
+          ]
+        },
+        {
+          "first": 98,
+          "last": 134,
+          "changes": [
+            {
+              "path": "slots.value",
+              "before": -1,
+              "after": 0
+            }
+          ]
+        },
+        {
+          "first": 135,
+          "last": 157,
+          "changes": [
+            {
+              "path": "advanced.value",
+              "before": 2,
+              "after": 1
+            },
+            {
+              "path": "skills.1.skill",
+              "before": 3,
+              "after": 2
+            },
+            {
+              "path": "slots.value",
+              "before": -1,
+              "after": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rawOrdinaryRngHashesUnchangedAllCases": true,
+  "wholeNativeControl2Equal": true
+}

@@ -1,0 +1,391 @@
+[
+  {
+    "index": 0,
+    "name": "gain-to-four",
+    "negative": false,
+    "keys": 54,
+    "phases": [
+      {
+        "name": "00-menu",
+        "kind": "menu",
+        "before": 1,
+        "menuStep": 11,
+        "after": 17,
+        "level": 1,
+        "slots": 2,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "01-level-4",
+        "kind": "level",
+        "before": 17,
+        "phrases": [
+          "Welcome to experience level 2.",
+          "Welcome to experience level 3.",
+          "Welcome to experience level 4."
+        ],
+        "after": 38,
+        "level": 4,
+        "slots": 5,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "02-menu",
+        "kind": "menu",
+        "before": 38,
+        "menuStep": 48,
+        "after": 54,
+        "level": 4,
+        "slots": 5,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      }
+    ],
+    "ordinaryReach": "unexecuted",
+    "nativeImpact": "unverified",
+    "practiceMode": "no advancement"
+  },
+  {
+    "index": 1,
+    "name": "lose-unused-to-two",
+    "negative": false,
+    "keys": 91,
+    "phases": [
+      {
+        "name": "00-menu",
+        "kind": "menu",
+        "before": 1,
+        "menuStep": 11,
+        "after": 17,
+        "level": 1,
+        "slots": 2,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "01-level-4",
+        "kind": "level",
+        "before": 17,
+        "phrases": [
+          "Welcome to experience level 2.",
+          "Welcome to experience level 3.",
+          "Welcome to experience level 4."
+        ],
+        "after": 38,
+        "level": 4,
+        "slots": 5,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "02-menu",
+        "kind": "menu",
+        "before": 38,
+        "menuStep": 48,
+        "after": 54,
+        "level": 4,
+        "slots": 5,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "03-level-2",
+        "kind": "level",
+        "before": 54,
+        "phrases": [
+          "Aloha level 4.",
+          "Aloha level 3."
+        ],
+        "after": 75,
+        "level": 2,
+        "slots": 3,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "04-menu",
+        "kind": "menu",
+        "before": 75,
+        "menuStep": 85,
+        "after": 91,
+        "level": 2,
+        "slots": 3,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      }
+    ],
+    "ordinaryReach": "unexecuted",
+    "nativeImpact": "unverified",
+    "practiceMode": "no advancement"
+  },
+  {
+    "index": 2,
+    "name": "same-level-control",
+    "negative": true,
+    "keys": 54,
+    "phases": [
+      {
+        "name": "00-menu",
+        "kind": "menu",
+        "before": 1,
+        "menuStep": 11,
+        "after": 17,
+        "level": 1,
+        "slots": 2,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "01-level-1",
+        "kind": "level",
+        "before": 17,
+        "phrases": [
+          "You are already that experienced."
+        ],
+        "after": 38,
+        "level": 1,
+        "slots": 2,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "02-menu",
+        "kind": "menu",
+        "before": 38,
+        "menuStep": 48,
+        "after": 54,
+        "level": 1,
+        "slots": 2,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      }
+    ],
+    "ordinaryReach": "unexecuted",
+    "nativeImpact": "unverified",
+    "practiceMode": "no advancement"
+  },
+  {
+    "index": 3,
+    "name": "refund-last-dagger-advance",
+    "negative": false,
+    "keys": 157,
+    "phases": [
+      {
+        "name": "00-menu",
+        "kind": "menu",
+        "before": 1,
+        "menuStep": 11,
+        "after": 17,
+        "level": 1,
+        "slots": 2,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "01-level-2",
+        "kind": "level",
+        "before": 17,
+        "phrases": [
+          "Welcome to experience level 2."
+        ],
+        "after": 38,
+        "level": 2,
+        "slots": 3,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "02-menu",
+        "kind": "menu",
+        "before": 38,
+        "menuStep": 48,
+        "after": 54,
+        "level": 2,
+        "slots": 3,
+        "dagger": 1,
+        "advanced": 0,
+        "fixedJSPredictionOnly": {
+          "slots": 2,
+          "dagger": 1,
+          "advanced": 0
+        }
+      },
+      {
+        "name": "03-advance",
+        "kind": "advance",
+        "before": 54,
+        "menuStep": 64,
+        "after": 71,
+        "level": 2,
+        "slots": 2,
+        "dagger": 2,
+        "advanced": 1,
+        "fixedJSPredictionOnly": {
+          "slots": 1,
+          "dagger": 2,
+          "advanced": 1
+        }
+      },
+      {
+        "name": "04-menu",
+        "kind": "menu",
+        "before": 71,
+        "menuStep": 81,
+        "after": 87,
+        "level": 2,
+        "slots": 2,
+        "dagger": 2,
+        "advanced": 1,
+        "fixedJSPredictionOnly": {
+          "slots": 1,
+          "dagger": 2,
+          "advanced": 1
+        }
+      },
+      {
+        "name": "05-advance",
+        "kind": "advance",
+        "before": 87,
+        "menuStep": 97,
+        "after": 104,
+        "level": 2,
+        "slots": 0,
+        "dagger": 3,
+        "advanced": 2,
+        "fixedJSPredictionOnly": {
+          "slots": -1,
+          "dagger": 3,
+          "advanced": 2
+        }
+      },
+      {
+        "name": "06-menu",
+        "kind": "menu",
+        "before": 104,
+        "menuStep": 114,
+        "after": 120,
+        "level": 2,
+        "slots": 0,
+        "dagger": 3,
+        "advanced": 2,
+        "fixedJSPredictionOnly": {
+          "slots": -1,
+          "dagger": 3,
+          "advanced": 2
+        }
+      },
+      {
+        "name": "07-level-1",
+        "kind": "level",
+        "before": 120,
+        "phrases": [
+          "Aloha level 2."
+        ],
+        "after": 141,
+        "level": 1,
+        "slots": 1,
+        "dagger": 2,
+        "advanced": 1,
+        "tail": [
+          1,
+          1
+        ],
+        "fixedJSPredictionOnly": {
+          "slots": -1,
+          "dagger": 3,
+          "advanced": 2
+        }
+      },
+      {
+        "name": "08-menu",
+        "kind": "menu",
+        "before": 141,
+        "menuStep": 151,
+        "after": 157,
+        "level": 1,
+        "slots": 1,
+        "dagger": 2,
+        "advanced": 1,
+        "tail": [
+          1,
+          1
+        ],
+        "fixedJSPredictionOnly": {
+          "slots": -1,
+          "dagger": 3,
+          "advanced": 2
+        }
+      }
+    ],
+    "ordinaryReach": "unexecuted",
+    "nativeImpact": "unverified",
+    "practiceMode": "wizard without practice"
+  }
+]

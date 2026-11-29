@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "source": [
+    151,
+    151
+  ],
+  "neutrality": [
+    8,
+    8
+  ],
+  "ordinaryControl": {
+    "wholeCaseByteEqual": true,
+    "wholeNegativeRowsByteEqual": true,
+    "negativeHashesByteEqual": true,
+    "hashes": 5,
+    "index": 2
+  },
+  "native": {
+    "baseline": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "candidate": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "wholeControlRowEqual": true,
+    "controlIndex": 2,
+    "ordinaryFreshNativeHashesEqualAllCases": true,
+    "boundaries": 360,
+    "calls": 10081,
+    "frames": 0
+  },
+  "runtimeUnchanged": true,
+  "runtimeSHA256": "d504581d73464c9a6dae9e1056db3440b927bc98ca447919847cae5899dfeb9d",
+  "nativeExecutions": 0
+}

@@ -1,6 +1,99 @@
 # STATUS — live handoff board
 
+## Phase Two is now the ranking target
+
+The official homepage now declares Phase One complete and lists rohitgandikota
+as a wildcard finalist. The frozen phase1-final data confirms overall11,
+with the same655 unmatched screens. The old feed still carries contestPhase
+open, but the published Phase Two rules explicitly freeze all Phase One scores.
+Further5.0 pushes cannot change that table. Do not attribute this to pending
+scoring cycles anymore. Evidence is in phase-two-home-20261129-085920.html,
+phase1-final-check-20261129-090130.json andphase2-reference-transition.json.
+
+Fetched upstream/phase2 at8b4efc1a38d411aae39e16c29313c9e4a0f45d87.
+Official Phase One checkpoint is e036e6c0350a61c5ee04d01756c0f50356e9f2e9,
+verified an ancestor of HEAD. Preserve it. The new C reference is
+f08b2abe387955a52602b0e2e9495f402bd9b703. The current C working tree remains
+16ff59115315917b93185d026aeefea06db9b0f4 until the active legacy checkpoint
+is published. New targets are updated base behavior, Livesnap export/import,
+undo/redo and a generic extension host. Add the required phase2-adapter.mjs
+and declare shipping sources in package.json. Read the complete kit contract,
+state/FIELDS.md, UNDO.md andextensions/API.md before implementing their parts.
+The four correctness components each carry25 points; the total is multiplied
+by the efficiency/readability factor. No Phase Two score is verified yet.
+
+Phase Two source assignments are active: Sartre reviews the updated C base
+and generated data, Euclid maps the complete Livesnap contract to engine state,
+and Leibniz reviews the generic extension host. Parent owns adapter/command
+boundaries and integration. Initial adapter findings are saved in
+phase2-adapter-source-review.json. A private compiler/reference build is
+launched on tokyo at /share/NFS/u/rohit/research/contest/p2ref, PID4141987.
+It uses only two CPUs and extracts compiler packages under that task directory;
+no shared system package is installed. Launch/script hashes are in
+phase2-reference-nfs-launch.json. Build success has not yet been verified.
+
+Finish and push the already-tested weapon checkpoint, then merge the official
+kit and move verification to its C reference. Existing5.0 recordings will
+intentionally diverge after upstream changes and must not block Phase Two
+updates. Active scrolltele/restore packets may finish their authorized sealed
+stage, but no further old-reference C recording/candidate is authorized yet.
+The four current C owners were compared across pins: adjabil and weapon skills
+are unchanged apart from headers; restore-ability and scrolltele owners are
+unchanged within files with separate updates. Their source findings remain
+relevant, but old recordings are not Phase Two parity evidence.
+
 ## Sunsword verified; level skills and recovery audits continue
+
+Current working state:581ec70d is published. Weapon candidate329 is sealed
+42994475d2fdca9c177d36a6a73ea4b22e725c070cd25f1a88dc2b2fb0bc978f.
+Its sole2.952s batch passes151/151 andnative4/4, versus126/151 andnative1/4.
+Parent composition327 is sealed87aa9a75a892af0cfbeee0e50d06e36c40388c548e5567dad0dc13324d9dbc23,
+runtimeb66dd83e5c82c593d224aac343daa96b96c7472d37c95858b30a6f6c1a84d2de.
+The2.964s combined batch preserves allfour complete case rows and the whole
+control/five hashes. Main now contains only the two verified attrib/weapon
+changes plus unchanged raw ae8505... as the maintained weapon-skill fixture.
+Full971 passes971/971 with994494 screens/cursors,21325635 calls and34521 frames.
+NFS checkpoint weapon-skill-level-change-full971-js-checkpoint01 has1262 fixed
+files,970 resolved links and292 uploads, all-files SHA
+33eda0a0c381df5978e144e9a2f360125898a68ef565b92471feac47eaad9bad.
+Exact compact verification SHA50ca7303e409368d85207e4ae78aa8fd18e6710203639527bfa95730e8fdaac5.
+Five retained gates, strict45 and static scope/import checks pass.
+Promotion84 is sealed75502329a359f1ece04c9ee774caa0d46e6ac6e050074fbbd8b970a5de28eccc.
+All42 payloads are installed; four rows bring registry4867 to4871, SHA
+39ec8c25c411726772140f4b3b48a4fdca5c9497a881a6905bf0e02f445f16ce.
+Coverage111 is unchanged. The first installed gate passes in2.255s and
+exactly reproduces151 checks andallfour C comparisons, report SHA
+108e7206584d33c947b4c4d6d43a87077678db46ebc649283f4445d4cd20d60c.
+Public parent proof SHA ccb42109433821585d354c66e02cbdaa6e52afc02284283ee09eda4a3100e540.
+All49 publication paths are prepared. Parent static review caught a duplicate local wrapper binding before
+syntax checking or gameplay. Parent composition preparation also tried to
+create an existing dat directory; the partial packet and original preparer are
+preserved separately. Neither preparation error ran gameplay or changed main.
+Scrolltele ordinary34 is sealed53d72cb09756194741fac928d7af74f56f7db5c22fee1a3f336c3d8b7021ae67.
+Its observer incorrectly spread the acurr object instead of acurr.a, so all
+three observed runs failed and zero producers qualify. The plain/deferred
+pairs match in all five streams. Parent reviewed the actual attribute source
+and authorized one separate observer-only correction with the same419 keys
+and unchanged predicates. Preserve the failed packet and all ten forensic
+control hashes. Corrected41 is now sealedea15b301eb1342a85399724c4e3e45cd55a52b5821d87ca0397c9a4a2f4a2782.
+Its1.806s batch qualifies3/3 producers andpasses56/60 unchanged checks;
+the four remaining failures are the predicted positive timer/sight behavior.
+Both controls pass20/20, neutrality6/6 andhistorical stream comparisons45/45.
+Native input metadata preparation is authorized; no C or candidate yet.
+Legacy native metadata24 is now sealedab5323084296838e90c447fe03406284a0910ffff55054b02aac9f47318a516f.
+All419 keys,60 assertions andten control hashes are unchanged. Its26 synthetic
+checks pass; no C or gameplay ran. Leave it frozen during the Phase Two move.
+Restore-ability source18 is sealed6c9d4eecbd4c66fea5f3667e95b64cf62c85022263fd32941bdf6bff09aeca1d.
+It pins41 source files andfive cases/2136 keys on754. Parent reviewed the
+complete effect/level owners and producer plan, then authorized one separately
+locked observed/plain/deferred batch. Legacy ordinary42 is now sealed
+d1fa5f0785041db24701ad51994801c36d67a9b21374f3e24aa11527a9a2d655.
+The2.734s batch retains233/243 and0/5 aggregate qualification: five wrong
+name predicates andone stale-game EOF metadata comparison failed, alongside
+four expected source differences. All50 raw-stream comparisons pass; fifteen
+hashes andthree complete controls remain exact. Individual observed facts show
+real learned self-drains and effects, but do not replace the failed qualification.
+No C or potion runtime change was made. Preserve the diagnosis for Phase Two.
 
 Camera cleanup is published in297abcf9c3bc9adfc447b2f9f3cceb7456344c96,
 with all1259 tested files verified against origin/main. Publication receipt SHA
@@ -92,8 +185,9 @@ historical MANIFEST.json and SEAL.json by basename. No payload, registry or
 gameplay write occurred. The current root-only exclusion verifies correctly.
 The failure overlapped final packaging, so the post-failure seal pin cannot
 identify the verifier bytes at subprocess entry. Both failure and that
-attribution limit are preserved. All59 reviewed paths are ready to commit and
-push immediately.
+attribution limit are preserved. All59 reviewed paths are published in
+581ec70d17e0a69e888ff25831e07c07dcc1ee12. All1261 tested files match origin/main;
+publication receipt SHA3d45d5c3e56d1fe22d658221c49c6ef268b78b63ef98fcd231b74730719bafbc.
 
 Source comparison also confirms omitted weapon-skill slot updates at the tail
 of adjabil: C grants slots on level gain and removes them on level loss; JS
@@ -116,6 +210,32 @@ are qualified;25 source failures match the missing gain/loss/refund logic.
 The same-level control's complete row andfive stream hashes are fixed. No
 candidate or C recording is authorized yet. Leibniz is sealing the result and
 preparing input-identical C metadata and physical menu windows for review.
+Ordinary32 is independently verified, seal
+023f4c6c01e5720ddfb3e4eda41b445b05e8adf5a75cb9eb0a0e60a9367a35f5.
+Native metadata10 is sealed3119294c4106640f80548c96fa0cf232ff0629edf1f021f98b9d8d0cdf10b043,
+primarySHA6a954beed384f1a8033180fa61de59d120f6e208e79a4e2b79ce6c9e53cccf93.
+Parent recorded C once: rawae8505c6844bc5e96a80df816b0e04b305709ced6389f77edacc5eef6cec8694,
+610449 bytes,356 keys/360 boundaries,10081 calls andzero frames. Allfour
+primary branches,24 status checks,14 menu windows andeight message windows
+pass. The1.711s JS baseline is native1/4, with cases0/1/3 first differing at
+screen48 andcase2 entirely exact. All calls/slices match, andallfour source
+hash sets reproduce. Baseline report SHA777b716e681d73dc464987adc3fa4123f2804171ecd5a523e4df22a7df428757.
+Leibniz is authorized an isolated two-owner candidate on fixedc3: canonical
+adjabil tail calls and complete deterministic lose_weapon_skill. Preserve all
+151 assertions, the whole control/five hashes and inactive history tail.
+No intrinsic-feedback repair, new C or main change belongs in that candidate.
+
+Scrolltele blindness source25 is sealed and independently verified, SHA
+3f21291233eccf4d1bdd7c09f19eee49e89c8b34d32afbc8e8300e0c0720fdfd.
+It pins38 source files/105 read ranges and all280 cleric2be8 runtime files.
+Three real Eyes/potion/known-scroll/cancel cases lock419 keys; both negative
+cases are still unmeasured. One observed/plain/deferred batch is authorized
+only after locking the passive probe and assertions. No C or candidate yet.
+
+Separate adjabil intrinsic feedback/source-bit differences remain source-only.
+The parent lead records a possible Knight level7 witness using temporary
+speed versus a permanent potion source. Monk already has level-one speed and
+is unsuitable. Do not fold this lead into the skill-slot repair.
 
 Another source-confirmed omission is the potion-only lost-level recovery loop
 in peffect_restore_ability. C restores one lost level for uncursed potions and
@@ -130,6 +250,12 @@ The receipt is leaderboard-nocache-check-20261129-081953.json in the restart
 cache, HTTP Age0. Public screens remain11405/11405 andheld-out12471/13126;
 the feed has no scored commit SHA. Do not attribute a rank change to these
 new checkpoints until the official data changes.
+
+After Sunsword publication, local du reports3.8G for the whole contest folder,
+including1.8G cache,1.4G maintained fixtures,373M Git and93M original C.
+No files were deleted in this check. A bounded45s NFS directory scan timed out
+without a size result; no NFS size is inferred. Full replay outputs stay on
+NFS and only compact verification reports were copied back.
 
 The preceding camera checkpoint is0316b5682c6c0f8cd40d8de193c949b9990e3b3d. All1258 tested
 files match its Git tree; publication receipt SHA

@@ -1,0 +1,112 @@
+{
+  "lockedAt": "2026-11-29T08:32:38.271011+00:00",
+  "beforeOriginalC": true,
+  "nativeRuns": 0,
+  "gameplayRuns": 0,
+  "sourceAuditSealSHA256": "6475a7bd14bf5f43a40c16d3ff0bdfbd0f7673de5c38bff8b4d6ebc0f753f75e",
+  "ordinarySealSHA256": "023f4c6c01e5720ddfb3e4eda41b445b05e8adf5a75cb9eb0a0e60a9367a35f5",
+  "originalRecipeSHA256": "2122e4641a942aae3c8e79fd7039fc3ca7ae397086c585e53f41fefe33f43754",
+  "originalInputLockSHA256": "c7fc935debe1fa8166e6a7cd0acbabafa845c53dd5a9f5fd4cc1ea5c73cd2206",
+  "originalPredictionsSHA256": "93cc56ead6700aafdb58819029b393068b2dbc7424abab941f7d67255ec146cf",
+  "originalAssertionsSHA256": "c62c1e489bb5fe0de2560f39d0674eedb565c5c8052ab4c3837da070dc83f222",
+  "initialCorrectionSHA256": "a16bef641b47ee307f8ccac5140c3b44f5a56c07f3469bb5de620345ee0c5222",
+  "primaryRecipeSHA256": "6a954beed384f1a8033180fa61de59d120f6e208e79a4e2b79ce6c9e53cccf93",
+  "windowPredicatesSHA256": "dfbad4e88a7800170a829120902c407b8e429aadff0026a74d24e7d874cd819f",
+  "onlyRootAdditions": [
+    "version",
+    "source",
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "keyCounts": [
+    54,
+    91,
+    54,
+    157
+  ],
+  "boundaryCounts": [
+    55,
+    92,
+    55,
+    158
+  ],
+  "negativeIndexes": [
+    2
+  ],
+  "negativeHashesSHA256": "a6e8b1b433451275d2669dcabd62cb9e823e316e71e70da1b9bb9408064db509",
+  "negativeRowsSHA256": "ba9ed15ebbed7af48c82d6f9784bdc60ef5b2d36679f2bd670536951e7aa0daf",
+  "runtimeSHA256": "c3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5",
+  "supportPins": {
+    "tools/gen-sessions/assertions.mjs": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc",
+    "tools/gen-sessions/screen-decode.mjs": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0"
+  },
+  "coverageRequirement": {
+    "group": "Identity and modes",
+    "id": "mode.debug",
+    "description": "Wizard-mode setup and debug command dispatch",
+    "minimumSessions": 3
+  },
+  "additionalReviewedSourceRanges": [
+    {
+      "path": "nethack-c/upstream/src/botl.c",
+      "first": 703,
+      "last": 728,
+      "scope": "status format table, level and HP fields",
+      "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+      "rangeSHA256": "1c7bd1e5e84e4b780de2045f13420cdad803b5db7ce6a42adef71642fb44b858"
+    },
+    {
+      "path": "nethack-c/upstream/src/botl.c",
+      "first": 1084,
+      "last": 1093,
+      "scope": "level and experience values supplied to status",
+      "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+      "rangeSHA256": "4df7829b0b3aa77c2941f5f92a3af74a5c61c3d00193e6492976d2946d8af920"
+    },
+    {
+      "path": "nethack-c/upstream/src/botl.c",
+      "first": 1619,
+      "last": 1640,
+      "scope": "showexp and human status selection conditions",
+      "fileSHA256": "765fe13d7ee604c606c6920bce9bcb2a8a82299dbd56073b2b90101409409360",
+      "rangeSHA256": "db333e82d90c6b2344bb19a9a23b56f2d750aef4f94aa85026de95200e10fe95"
+    },
+    {
+      "path": "nethack-c/upstream/win/tty/wintty.c",
+      "first": 896,
+      "last": 914,
+      "scope": "status window bottom-row placement",
+      "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+      "rangeSHA256": "83a31d8586f53ccb17d58e7b98082e8278e7dd377a465cbddd64679e837edc85"
+    }
+  ],
+  "expectedOrdinaryDiagnostic": {
+    "passed": 126,
+    "total": 151,
+    "failures": 25,
+    "producer": [
+      68,
+      68
+    ],
+    "source": [
+      50,
+      75
+    ],
+    "neutrality": [
+      8,
+      8
+    ]
+  },
+  "inputChanges": false,
+  "runtimeChanges": false,
+  "rawRecording": "pending parent; no raw hash or native parity claim"
+}

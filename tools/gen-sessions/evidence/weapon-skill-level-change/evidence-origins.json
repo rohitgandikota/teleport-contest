@@ -1,0 +1,162 @@
+{
+  "assertions.mjs": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/assertions.mjs",
+    "sha256": "c62c1e489bb5fe0de2560f39d0674eedb565c5c8052ab4c3837da070dc83f222",
+    "bytes": 7412
+  },
+  "original-recipe.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/recipe.json",
+    "sha256": "2122e4641a942aae3c8e79fd7039fc3ca7ae397086c585e53f41fefe33f43754",
+    "bytes": 2758
+  },
+  "predictions.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/predictions.json",
+    "sha256": "93cc56ead6700aafdb58819029b393068b2dbc7424abab941f7d67255ec146cf",
+    "bytes": 8036
+  },
+  "input-lock.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/input-lock.json",
+    "sha256": "c7fc935debe1fa8166e6a7cd0acbabafa845c53dd5a9f5fd4cc1ea5c73cd2206",
+    "bytes": 8338
+  },
+  "recipe-initial.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/recipe-initial.json",
+    "sha256": "821b09c0fce8893f7c0587031b05f6e8b621c53b2c3f2585e82d5f2fde3f3674",
+    "bytes": 2814
+  },
+  "predictions-initial.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/predictions-initial.json",
+    "sha256": "387fc2d22a0cf7dae5a3bf98e7f59fab186cae192475a47bf1d68a9e6cb6e8c1",
+    "bytes": 8212
+  },
+  "input-lock-initial.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/input-lock-initial.json",
+    "sha256": "45d8a8594f20dcaecd6d5df19e3588d72f3d0d8a4afedb5f485a6b475bad5bdd",
+    "bytes": 8394
+  },
+  "proposal-correction.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/proposal-correction.json",
+    "sha256": "a16bef641b47ee307f8ccac5140c3b44f5a56c07f3469bb5de620345ee0c5222",
+    "bytes": 2427
+  },
+  "source-packaging-initial.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/packaging-initial.json",
+    "sha256": "1cfb8263c3ecb7c56017b118bbb0f980514a524b759d553db1e28c74ea6dc898",
+    "bytes": 361
+  },
+  "SOURCE-REVIEW.md": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/SOURCE-REVIEW.md",
+    "sha256": "aed23ed79648898f13ef79cf7fa76367def6e5e3f990c7b77fddc105eb268919",
+    "bytes": 6919
+  },
+  "source-ranges.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-source-audit/source-ranges.json",
+    "sha256": "8b6b2552846ae0d774ccadcd30c6fcf5837aeb5b0ce4b90759dce9401ad29b34",
+    "bytes": 20461
+  },
+  "baseline-checks.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-ordinary-source/checks.json",
+    "sha256": "4224dcae38f8a1185603f9619999619f154003b5cb44d99afcb582aa61ef1354",
+    "bytes": 4938
+  },
+  "original-negative-rows.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-ordinary-source/negative-rows.json",
+    "sha256": "ba9ed15ebbed7af48c82d6f9784bdc60ef5b2d36679f2bd670536951e7aa0daf",
+    "bytes": 34131
+  },
+  "original-negative-hashes.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-ordinary-source/negative-hashes.json",
+    "sha256": "a6e8b1b433451275d2669dcabd62cb9e823e316e71e70da1b9bb9408064db509",
+    "bytes": 504
+  },
+  "original-case-hashes.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-ordinary-source/case-hashes.json",
+    "sha256": "718c77440cac9e00755e30e54d17532dd92cd57d84907d9386ab967d437bfcdf",
+    "bytes": 2361
+  },
+  "ordinary-run-receipt.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-ordinary-source/run-receipt.json",
+    "sha256": "0db05e75706b65d487b7cf6c57dff535e9bb0d0a71e4eee68a2b1c843018bbed",
+    "bytes": 394
+  },
+  "metadata-derivation.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-native-input-lock/derivation-lock.json",
+    "sha256": "bac78f0378af149390ab61a3d598b766a9b4dbe467feb0cf9f791be32900aafe",
+    "bytes": 3803
+  },
+  "window-predicates.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-native-input-lock/window-predicates.json",
+    "sha256": "dfbad4e88a7800170a829120902c407b8e429aadff0026a74d24e7d874cd819f",
+    "bytes": 8470
+  },
+  "baseline-native.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-native-baseline.json",
+    "sha256": "777b716e681d73dc464987adc3fa4123f2804171ecd5a523e4df22a7df428757",
+    "bytes": 17098
+  },
+  "parent-recording.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-parent-native-recording.json",
+    "sha256": "03004d01470a16260d9ef51c895974f1b4dd25d8943da8a77fde6dacc8254aa4",
+    "bytes": 1716
+  },
+  "parent-recording.log": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-parent-native-recording.log",
+    "sha256": "019f607ff5c7b0ace8e5ebbc1d6afcf24305cfc38939fa30f0b9817b36db86ad",
+    "bytes": 248
+  },
+  "parent-native-preflight.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-parent-native-preflight.json",
+    "sha256": "43663b70a546bd2c5f3f24c36f14f90ccb1dae2004d8fbdc3e34fafab6106980",
+    "bytes": 3499
+  },
+  "candidate-checks.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-candidate/checks.json",
+    "sha256": "d6b90ff178f9fb1e8160af5869b40d9bc8b852ead749b2f476876609c9806087",
+    "bytes": 279
+  },
+  "candidate-run-receipt.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-candidate/run-receipt.json",
+    "sha256": "7ad838442416356152dc45a920b61ded53555e7e6e565b0606c6fe5ff2931696",
+    "bytes": 546
+  },
+  "candidate-comparisons.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-candidate/comparisons.json",
+    "sha256": "d43a9020036f185bc08d82568b7e0b132bf4df1c83d61c24424442a4203473d0",
+    "bytes": 737
+  },
+  "wrapper-correction.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-candidate/wrapper-correction.json",
+    "sha256": "ae83af7f761823a3c505b3783e05caa30db98f1a800ceb3812820f546bd01a5b",
+    "bytes": 579
+  },
+  "state-differences.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-candidate/state-differences.json",
+    "sha256": "807d1dde286af9e045db009b64e126716d8a78fc711ff2a4b9eb96f6754150b7",
+    "bytes": 3071
+  },
+  "composition-lock.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-parent-composed/composition-lock.json",
+    "sha256": "4da79b5182a392c7b1e49b7a9d42639b5aa297634ee6fa48b8d88926902cc282",
+    "bytes": 2460
+  },
+  "composition-run-receipt.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-parent-composed/run-receipt.json",
+    "sha256": "730fd6d68987c75c11d047a6f3171d94292b61df55cfab530d4abde5de8bfe33",
+    "bytes": 546
+  },
+  "composition-comparisons.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-parent-composed/comparisons.json",
+    "sha256": "0f8b3ae0a7ac4e2ed8956fa67e5da17c501312853c2ff0ef60d26819f9e700b8",
+    "bytes": 737
+  },
+  "composition-native.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-parent-composed/native.json",
+    "sha256": "f3cd9b39fa22b6bff9c091c1144098d9cd1f95efe16976c3f3dcbe67d123ae42",
+    "bytes": 10535
+  },
+  "composition-preparation-failure.json": {
+    "source": ".cache/restart-20261122/weapon-skill-level-change-composition-preparation-failure.json",
+    "sha256": "5237d37a5f32e882037c5e7d359ef11d187300fa57d6d188bfe1fc356de06678",
+    "bytes": 556
+  }
+}

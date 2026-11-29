@@ -1,0 +1,34 @@
+{
+  "name": "weapon-skill-level-change-source",
+  "description": "Unexecuted fixed keyboard proposal for level skill-slot calls and deterministic refund. No C recording or candidate.",
+  "segments": [
+    {
+      "name": "gain-to-four",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r4\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "lose-unused-to-two",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r4\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r2\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "same-level-control",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r1\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "refund-last-dagger-advance",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r2\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#enhance\ryd\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#enhance\ryd\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r1\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    }
+  ]
+}

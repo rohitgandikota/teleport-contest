@@ -1,0 +1,20 @@
+{
+  "exitCode": 0,
+  "timedOut": false,
+  "seconds": 2.964,
+  "runtimeUnchanged": true,
+  "runtimeSHA256": "b66dd83e5c82c593d224aac343daa96b96c7472d37c95858b30a6f6c1a84d2de",
+  "batchLockSHA256": "5ebb9591182a38f20ed8b7b7bc059708b8094e092745d1b1f2502a89f2aee1a5",
+  "logSHA256": "7fadd0268ff129a053649fc8bc238a8118be8867869a9580806e223f15cbb3cd",
+  "completedCases": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "nativeReportWritten": true,
+  "gameplayBatches": 1,
+  "ordinaryPassesPlanned": 12,
+  "nativeComparisonsPlanned": 4,
+  "nativeExecutions": 0
+}

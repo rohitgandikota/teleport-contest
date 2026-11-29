@@ -1,0 +1,57 @@
+{
+  "beforeGameplay": true,
+  "baseSealSHA256": "28ff6b039f02e4724a291e85f684b5bcfe1dad0c7bec4463f641c2694b6389ba",
+  "isolatedSealSHA256": "42994475d2fdca9c177d36a6a73ea4b22e725c070cd25f1a88dc2b2fb0bc978f",
+  "baseRuntimeSHA256": "75410019ef3f012a7c67385871bd3d4620a8a10f2d1ba3a27cd4b89d6e398959",
+  "isolatedRuntimeSHA256": "d504581d73464c9a6dae9e1056db3440b927bc98ca447919847cae5899dfeb9d",
+  "runtimeSHA256": "b66dd83e5c82c593d224aac343daa96b96c7472d37c95858b30a6f6c1a84d2de",
+  "owners": [
+    "js/attrib.js",
+    "js/weapon.js"
+  ],
+  "expectedWholeByteEqual": [
+    "case-0.json",
+    "case-1.json",
+    "case-2.json",
+    "case-3.json",
+    "checks.json",
+    "negative-rows.json",
+    "negative-hashes.json",
+    "case-hashes.json"
+  ],
+  "permittedMetadataDifferences": {
+    "preflight.json": [
+      "candidateRuntimeSHA256"
+    ],
+    "native.json": [
+      "runtimeSHA256"
+    ],
+    "comparisons.json": [
+      "runtimeSHA256"
+    ]
+  },
+  "isolatedReports": {
+    "case-0.json": "557c9bf404244a1fca8c07fa11932e45c83fdf38754836bc8d7e93f6c565b57f",
+    "case-1.json": "36bc0ec704d7395bf09c8bbfdefcc48a6069758c48677d2e099d3d7c45cec5c3",
+    "case-2.json": "f2bd4e130a6cafc460015bd6afa2399b110411dd96a64e79b160a7f27258f266",
+    "case-3.json": "96b131f7736b767d49b45bab220938b5116ef41c4c9e6cdac4f09359c14b07aa",
+    "checks.json": "d6b90ff178f9fb1e8160af5869b40d9bc8b852ead749b2f476876609c9806087",
+    "negative-rows.json": "ba9ed15ebbed7af48c82d6f9784bdc60ef5b2d36679f2bd670536951e7aa0daf",
+    "negative-hashes.json": "a6e8b1b433451275d2669dcabd62cb9e823e316e71e70da1b9bb9408064db509",
+    "case-hashes.json": "58417850799953d12f7baeeea9f1bb0511dd332887f37ee666c058dc614e2d8f",
+    "preflight.json": "54d416324dc1332016abe02dcb94b7869e9f2adc3e5927a12accddf5c8a16486",
+    "native.json": "cf85ca8ff20ff9377468e9f5ddaa7fc2577358192b803e4def9648969bca6b46",
+    "comparisons.json": "d43a9020036f185bc08d82568b7e0b132bf4df1c83d61c24424442a4203473d0"
+  },
+  "batchAdaptation": {
+    "old": "assert.equal(sha('runtime.json'), editLock.expectedCandidateRuntimeSHA256);",
+    "new": "assert.equal(sha('runtime.json'), read('composition-lock.json').runtimeSHA256);"
+  },
+  "sourceAssertionsSHA256": "c62c1e489bb5fe0de2560f39d0674eedb565c5c8052ab4c3837da070dc83f222",
+  "originalNativeSHA256": "ae8505c6844bc5e96a80df816b0e04b305709ced6389f77edacc5eef6cec8694",
+  "changedFromBase": [
+    "js/attrib.js",
+    "js/weapon.js"
+  ],
+  "nativeExecutions": 0
+}

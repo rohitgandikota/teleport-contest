@@ -1,0 +1,362 @@
+{
+  "beforeOriginalC": true,
+  "nativeObserved": false,
+  "statusRows": [
+    22,
+    23
+  ],
+  "statusRule": "Physical status rows must show the predicted Xp level and positive HP/HPmax. Exact HP rolls and XP totals are not newly predicted.",
+  "menuRule": "At the original fixed menuStep, require the actual title and dagger row rank/practice. Speedy menus must offer dagger with selector d.",
+  "privateStateNotObserved": [
+    "weapon_slots storage apart from its printed title",
+    "skills_advanced",
+    "skill_record and inactive history tail",
+    "max skill rank",
+    "turn and monster state not printed by this RC"
+  ],
+  "cases": [
+    {
+      "segment": 0,
+      "name": "gain-to-four",
+      "branch": "weapon.skill-slots.level-gain",
+      "negative": false,
+      "statusChecks": [
+        {
+          "step": 1,
+          "level": 1
+        },
+        {
+          "step": 17,
+          "level": 1
+        },
+        {
+          "step": 38,
+          "level": 4
+        },
+        {
+          "step": 54,
+          "level": 4
+        }
+      ],
+      "menuWindows": [
+        {
+          "phase": "00-menu",
+          "step": 11,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 2,
+          "title": "Current skills:  (2 slots available)"
+        },
+        {
+          "phase": "02-menu",
+          "step": 48,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 5,
+          "title": "Current skills:  (5 slots available)"
+        }
+      ],
+      "messageWindows": [
+        {
+          "phase": "01-level-4",
+          "from": 17,
+          "through": 38,
+          "includes": [
+            "To what experience level do you want to be set?",
+            "Welcome to experience level 2."
+          ]
+        }
+      ]
+    },
+    {
+      "segment": 1,
+      "name": "lose-unused-to-two",
+      "branch": "weapon.skill-slots.level-loss-unused",
+      "negative": false,
+      "statusChecks": [
+        {
+          "step": 1,
+          "level": 1
+        },
+        {
+          "step": 17,
+          "level": 1
+        },
+        {
+          "step": 38,
+          "level": 4
+        },
+        {
+          "step": 54,
+          "level": 4
+        },
+        {
+          "step": 75,
+          "level": 2
+        },
+        {
+          "step": 91,
+          "level": 2
+        }
+      ],
+      "menuWindows": [
+        {
+          "phase": "00-menu",
+          "step": 11,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 2,
+          "title": "Current skills:  (2 slots available)"
+        },
+        {
+          "phase": "02-menu",
+          "step": 48,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 5,
+          "title": "Current skills:  (5 slots available)"
+        },
+        {
+          "phase": "04-menu",
+          "step": 85,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 3,
+          "title": "Current skills:  (3 slots available)"
+        }
+      ],
+      "messageWindows": [
+        {
+          "phase": "01-level-4",
+          "from": 17,
+          "through": 38,
+          "includes": [
+            "To what experience level do you want to be set?",
+            "Welcome to experience level 2."
+          ]
+        },
+        {
+          "phase": "03-level-2",
+          "from": 54,
+          "through": 75,
+          "includes": [
+            "To what experience level do you want to be set?",
+            "Aloha level 4.",
+            "Aloha level 3."
+          ]
+        }
+      ]
+    },
+    {
+      "segment": 2,
+      "name": "same-level-control",
+      "branch": "weapon.skill-slots.same-level-control",
+      "negative": true,
+      "statusChecks": [
+        {
+          "step": 1,
+          "level": 1
+        },
+        {
+          "step": 17,
+          "level": 1
+        },
+        {
+          "step": 38,
+          "level": 1
+        },
+        {
+          "step": 54,
+          "level": 1
+        }
+      ],
+      "menuWindows": [
+        {
+          "phase": "00-menu",
+          "step": 11,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 2,
+          "title": "Current skills:  (2 slots available)"
+        },
+        {
+          "phase": "02-menu",
+          "step": 48,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 2,
+          "title": "Current skills:  (2 slots available)"
+        }
+      ],
+      "messageWindows": [
+        {
+          "phase": "01-level-1",
+          "from": 17,
+          "through": 38,
+          "includes": [
+            "To what experience level do you want to be set?",
+            "You are already that experienced."
+          ]
+        }
+      ]
+    },
+    {
+      "segment": 3,
+      "name": "refund-last-dagger-advance",
+      "branch": "weapon.skill-slots.last-advance-refund",
+      "negative": false,
+      "statusChecks": [
+        {
+          "step": 1,
+          "level": 1
+        },
+        {
+          "step": 17,
+          "level": 1
+        },
+        {
+          "step": 38,
+          "level": 2
+        },
+        {
+          "step": 54,
+          "level": 2
+        },
+        {
+          "step": 71,
+          "level": 2
+        },
+        {
+          "step": 87,
+          "level": 2
+        },
+        {
+          "step": 104,
+          "level": 2
+        },
+        {
+          "step": 120,
+          "level": 2
+        },
+        {
+          "step": 141,
+          "level": 1
+        },
+        {
+          "step": 157,
+          "level": 1
+        }
+      ],
+      "menuWindows": [
+        {
+          "phase": "00-menu",
+          "step": 11,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 2,
+          "title": "Current skills:  (2 slots available)"
+        },
+        {
+          "phase": "02-menu",
+          "step": 48,
+          "kind": "menu",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "slots": 3,
+          "title": "Current skills:  (3 slots available)"
+        },
+        {
+          "phase": "03-advance",
+          "step": 64,
+          "kind": "advance",
+          "daggerRank": "Unskilled",
+          "practice": 0,
+          "selector": "d",
+          "title": "Pick a skill to advance:"
+        },
+        {
+          "phase": "04-menu",
+          "step": 81,
+          "kind": "menu",
+          "daggerRank": "Basic",
+          "practice": 0,
+          "slots": 2,
+          "title": "Current skills:  (2 slots available)"
+        },
+        {
+          "phase": "05-advance",
+          "step": 97,
+          "kind": "advance",
+          "daggerRank": "Basic",
+          "practice": 0,
+          "selector": "d",
+          "title": "Pick a skill to advance:"
+        },
+        {
+          "phase": "06-menu",
+          "step": 114,
+          "kind": "menu",
+          "daggerRank": "Skilled",
+          "practice": 0,
+          "slots": 0,
+          "title": "Current skills:  (0 slots available)"
+        },
+        {
+          "phase": "08-menu",
+          "step": 151,
+          "kind": "menu",
+          "daggerRank": "Basic",
+          "practice": 0,
+          "slots": 1,
+          "title": "Current skills:  (1 slot available)"
+        }
+      ],
+      "messageWindows": [
+        {
+          "phase": "01-level-2",
+          "from": 17,
+          "through": 38,
+          "includes": [
+            "To what experience level do you want to be set?",
+            "Welcome to experience level 2."
+          ]
+        },
+        {
+          "phase": "03-advance",
+          "from": 54,
+          "through": 71,
+          "includes": [
+            "Advance skills without practice?",
+            "You are now more skilled in dagger."
+          ]
+        },
+        {
+          "phase": "05-advance",
+          "from": 87,
+          "through": 104,
+          "includes": [
+            "Advance skills without practice?",
+            "You are now more skilled in dagger."
+          ]
+        },
+        {
+          "phase": "07-level-1",
+          "from": 120,
+          "through": 141,
+          "includes": [
+            "To what experience level do you want to be set?",
+            "Aloha level 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

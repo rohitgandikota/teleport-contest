@@ -1,0 +1,95 @@
+{
+  "name": "weapon-skill-level-change-source",
+  "description": "Unexecuted fixed keyboard proposal for level skill-slot calls and deterministic refund. No C recording or candidate.",
+  "segments": [
+    {
+      "name": "gain-to-four",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r4\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "lose-unused-to-two",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r4\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r2\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "same-level-control",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r1\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    },
+    {
+      "name": "refund-last-dagger-advance",
+      "seed": 102200,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Sorter,role:Tourist,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\nOPTIONS=showexp\n",
+      "moves": " #enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r2\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#enhance\ryd\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#enhance\ryd\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b#levelchange\r1\r\u001b\u001b\u001b\u001b\u001b\u001b#enhance\rn\u001b\u001b\u001b\u001b\u001b\u001b"
+    }
+  ],
+  "version": 5,
+  "source": "c",
+  "coverage": [
+    "mode.debug"
+  ],
+  "branches": [
+    "weapon.skill-slots.level-gain",
+    "weapon.skill-slots.level-loss-unused",
+    "weapon.skill-slots.same-level-control",
+    "weapon.skill-slots.last-advance-refund"
+  ],
+  "requireBranchAssertions": true,
+  "branchAssertions": [
+    {
+      "branch": "weapon.skill-slots.level-gain",
+      "segment": 0,
+      "screenIncludes": [
+        "Current skills:  (2 slots available)",
+        "Current skills:  (5 slots available)",
+        "Welcome to experience level 2."
+      ]
+    },
+    {
+      "branch": "weapon.skill-slots.level-loss-unused",
+      "segment": 1,
+      "screenIncludes": [
+        "Current skills:  (2 slots available)",
+        "Current skills:  (5 slots available)",
+        "Current skills:  (3 slots available)",
+        "Welcome to experience level 2.",
+        "Aloha level 4.",
+        "Aloha level 3."
+      ]
+    },
+    {
+      "branch": "weapon.skill-slots.same-level-control",
+      "segment": 2,
+      "screenIncludes": [
+        "Current skills:  (2 slots available)",
+        "You are already that experienced."
+      ],
+      "screenExcludes": [
+        "Welcome to experience level",
+        "Aloha level",
+        "You are now more skilled in dagger."
+      ]
+    },
+    {
+      "branch": "weapon.skill-slots.last-advance-refund",
+      "segment": 3,
+      "screenIncludes": [
+        "Current skills:  (2 slots available)",
+        "Current skills:  (3 slots available)",
+        "Current skills:  (0 slots available)",
+        "Current skills:  (1 slot available)",
+        "Welcome to experience level 2.",
+        "Aloha level 2.",
+        "You are now more skilled in dagger."
+      ]
+    }
+  ]
+}

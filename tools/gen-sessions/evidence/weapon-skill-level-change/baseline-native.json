@@ -1,0 +1,588 @@
+{
+  "mode": "baseline",
+  "runtimeSHA256": "c3a2e7b3729c50c023a2cb9f22dd76a71fc433ac34117047ee870e45b99824b5",
+  "exact": [
+    false,
+    false,
+    true,
+    false
+  ],
+  "results": [
+    {
+      "segment": 0,
+      "name": "gain-to-four",
+      "boundaries": {
+        "expected": 55,
+        "actual": 55
+      },
+      "frozenScreens": 54,
+      "fullStyleScreens": 54,
+      "matchingStyleCells": 105599,
+      "totalCells": 105600,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 1,
+      "screenDifferences": [
+        {
+          "step": 48,
+          "frozenEqual": false,
+          "fullStyleEqual": false,
+          "totalCells": 1920,
+          "matchingStyleCells": 1919,
+          "blankStyleMismatches": 0,
+          "nonblankStyleMismatches": 0,
+          "glyphMismatches": 1,
+          "firstFullStyleDifference": {
+            "x": 19,
+            "y": 0,
+            "c": {
+              "ch": "5",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          },
+          "firstFrozenDifference": {
+            "x": 19,
+            "y": 0,
+            "kind": "ch",
+            "c": {
+              "ch": "5",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          }
+        }
+      ],
+      "cursors": {
+        "expected": 55,
+        "actual": 55,
+        "matched": 55,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 2524,
+        "rawActual": 2524,
+        "discardedEntries": 0,
+        "expected": 2524,
+        "actual": 2524,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 55,
+        "actual": 55,
+        "matched": 55,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 55,
+        "actualSlices": 55,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "b2a78afe873317aa219d43bfb1e60045aba43f818123934aca0f2b9088cc9477",
+          "cursors": "a70c4e393e1f7f49676f5fa8f4163383feabcf3f9d03a5baf4a70a2fd07ccb9f",
+          "calls": "b719ddb15f0627060a3c386d67258e3d9ee0e19469740b350d9b4e2372a70507",
+          "slices": "f17a188be7cf1de91a8ae70b5d626e65640a5f7da7e4910a3f6b64e97faa24f9",
+          "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+        },
+        "js": {
+          "screens": "45456e8ee61000150df0d3a17c6a41e126edec5e6a33c8691a9cc2f1fef5c7b3",
+          "cursors": "a70c4e393e1f7f49676f5fa8f4163383feabcf3f9d03a5baf4a70a2fd07ccb9f",
+          "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+          "slices": "cd35047018a889054d31f000b6831ab0dd118e6501f6147fdb452661ecab6c94",
+          "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+          "slices": "cd35047018a889054d31f000b6831ab0dd118e6501f6147fdb452661ecab6c94"
+        },
+        "js": {
+          "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+          "slices": "cd35047018a889054d31f000b6831ab0dd118e6501f6147fdb452661ecab6c94"
+        }
+      },
+      "frozenScreenCursorExact": false,
+      "fullRngExact": true,
+      "fullStyleExact": false,
+      "animationExact": true
+    },
+    {
+      "segment": 1,
+      "name": "lose-unused-to-two",
+      "boundaries": {
+        "expected": 92,
+        "actual": 92
+      },
+      "frozenScreens": 90,
+      "fullStyleScreens": 90,
+      "matchingStyleCells": 176638,
+      "totalCells": 176640,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 2,
+      "screenDifferences": [
+        {
+          "step": 48,
+          "frozenEqual": false,
+          "fullStyleEqual": false,
+          "totalCells": 1920,
+          "matchingStyleCells": 1919,
+          "blankStyleMismatches": 0,
+          "nonblankStyleMismatches": 0,
+          "glyphMismatches": 1,
+          "firstFullStyleDifference": {
+            "x": 19,
+            "y": 0,
+            "c": {
+              "ch": "5",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          },
+          "firstFrozenDifference": {
+            "x": 19,
+            "y": 0,
+            "kind": "ch",
+            "c": {
+              "ch": "5",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          }
+        },
+        {
+          "step": 85,
+          "frozenEqual": false,
+          "fullStyleEqual": false,
+          "totalCells": 1920,
+          "matchingStyleCells": 1919,
+          "blankStyleMismatches": 0,
+          "nonblankStyleMismatches": 0,
+          "glyphMismatches": 1,
+          "firstFullStyleDifference": {
+            "x": 19,
+            "y": 0,
+            "c": {
+              "ch": "3",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          },
+          "firstFrozenDifference": {
+            "x": 19,
+            "y": 0,
+            "kind": "ch",
+            "c": {
+              "ch": "3",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          }
+        }
+      ],
+      "cursors": {
+        "expected": 92,
+        "actual": 92,
+        "matched": 92,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 2524,
+        "rawActual": 2524,
+        "discardedEntries": 0,
+        "expected": 2524,
+        "actual": 2524,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 92,
+        "actual": 92,
+        "matched": 92,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 92,
+        "actualSlices": 92,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "774a450b6c8b5b67e6f552e8b74564621812e5519afd495c4a5664f3e3bdcf71",
+          "cursors": "142cbe9e8f74ad0cb2e1df5980573505034e509943f5b2c418d4327eb0e0c0cf",
+          "calls": "b719ddb15f0627060a3c386d67258e3d9ee0e19469740b350d9b4e2372a70507",
+          "slices": "3fda4befa994372766d43de650101f44ecccd4d3d3b6b0aae8b2c66b58a0b97a",
+          "frames": "6e8d68bcfee411c2b1dae4eec270fa9e032da0eeceb13b87a38a7b038f045283"
+        },
+        "js": {
+          "screens": "5ae4df4a7d369923758837a9271d65b05b278d51aca2c3d185d1693a04c8ada9",
+          "cursors": "142cbe9e8f74ad0cb2e1df5980573505034e509943f5b2c418d4327eb0e0c0cf",
+          "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+          "slices": "dcf700871d3fbc9ec7375c5a55c76ef92a2f3c7e1c757fc3a1c518ca05f14bb1",
+          "frames": "6e8d68bcfee411c2b1dae4eec270fa9e032da0eeceb13b87a38a7b038f045283"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+          "slices": "dcf700871d3fbc9ec7375c5a55c76ef92a2f3c7e1c757fc3a1c518ca05f14bb1"
+        },
+        "js": {
+          "calls": "d6e9324107b0a28e7074cd20f86a116e255836be137ce92352dd363cba9e9198",
+          "slices": "dcf700871d3fbc9ec7375c5a55c76ef92a2f3c7e1c757fc3a1c518ca05f14bb1"
+        }
+      },
+      "frozenScreenCursorExact": false,
+      "fullRngExact": true,
+      "fullStyleExact": false,
+      "animationExact": true
+    },
+    {
+      "segment": 2,
+      "name": "same-level-control",
+      "boundaries": {
+        "expected": 55,
+        "actual": 55
+      },
+      "frozenScreens": 55,
+      "fullStyleScreens": 55,
+      "matchingStyleCells": 105600,
+      "totalCells": 105600,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 0,
+      "screenDifferences": [],
+      "cursors": {
+        "expected": 55,
+        "actual": 55,
+        "matched": 55,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 2515,
+        "rawActual": 2515,
+        "discardedEntries": 0,
+        "expected": 2515,
+        "actual": 2515,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 55,
+        "actual": 55,
+        "matched": 55,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 55,
+        "actualSlices": 55,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "e6e49bb98850090fe8a945b5eba1e34d50e528a9c3ed8be46b9d9558f6070d4f",
+          "cursors": "bdf068a681548623ec6cf84edc93b47e234d4351597d09eae892eadac018e0a3",
+          "calls": "aa2db6ba1351557e629068f366b8fc11b6fc597202b9efbc5e7772be163c80e9",
+          "slices": "18226690d3cf9435615ad326c70e9945d1d005bbb0d737a12cc621673677ceb0",
+          "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+        },
+        "js": {
+          "screens": "e9d047c159b204a5a1a5ac53ce5b252d363679e6baf5ebfacd70dddf9ff7b369",
+          "cursors": "bdf068a681548623ec6cf84edc93b47e234d4351597d09eae892eadac018e0a3",
+          "calls": "e6217f513926be2ca8e863c2fea5cd7038cdee34f6bf9d16e83cd2019deba42c",
+          "slices": "c1440449c18a6e9f394f2b6013e84148d2394c482b6125e10a4d914b054ad1be",
+          "frames": "15fcb526193a83bb2e31bb4ef61874172a1bba7ded5d510678eb02e07bd59ebb"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "e6217f513926be2ca8e863c2fea5cd7038cdee34f6bf9d16e83cd2019deba42c",
+          "slices": "c1440449c18a6e9f394f2b6013e84148d2394c482b6125e10a4d914b054ad1be"
+        },
+        "js": {
+          "calls": "e6217f513926be2ca8e863c2fea5cd7038cdee34f6bf9d16e83cd2019deba42c",
+          "slices": "c1440449c18a6e9f394f2b6013e84148d2394c482b6125e10a4d914b054ad1be"
+        }
+      },
+      "frozenScreenCursorExact": true,
+      "fullRngExact": true,
+      "fullStyleExact": true,
+      "animationExact": true
+    },
+    {
+      "segment": 3,
+      "name": "refund-last-dagger-advance",
+      "boundaries": {
+        "expected": 158,
+        "actual": 158
+      },
+      "frozenScreens": 154,
+      "fullStyleScreens": 154,
+      "matchingStyleCells": 303301,
+      "totalCells": 303360,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 59,
+      "screenDifferences": [
+        {
+          "step": 48,
+          "frozenEqual": false,
+          "fullStyleEqual": false,
+          "totalCells": 1920,
+          "matchingStyleCells": 1919,
+          "blankStyleMismatches": 0,
+          "nonblankStyleMismatches": 0,
+          "glyphMismatches": 1,
+          "firstFullStyleDifference": {
+            "x": 19,
+            "y": 0,
+            "c": {
+              "ch": "3",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          },
+          "firstFrozenDifference": {
+            "x": 19,
+            "y": 0,
+            "kind": "ch",
+            "c": {
+              "ch": "3",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            }
+          }
+        },
+        {
+          "step": 81,
+          "frozenEqual": false,
+          "fullStyleEqual": false,
+          "totalCells": 1920,
+          "matchingStyleCells": 1907,
+          "blankStyleMismatches": 0,
+          "nonblankStyleMismatches": 0,
+          "glyphMismatches": 13,
+          "firstFullStyleDifference": {
+            "x": 19,
+            "y": 0,
+            "c": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "1",
+              "color": 8,
+              "attr": 1
+            }
+          },
+          "firstFrozenDifference": {
+            "x": 19,
+            "y": 0,
+            "kind": "ch",
+            "c": {
+              "ch": "2",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "1",
+              "color": 8,
+              "attr": 1
+            }
+          }
+        },
+        {
+          "step": 114,
+          "frozenEqual": false,
+          "fullStyleEqual": false,
+          "totalCells": 1920,
+          "matchingStyleCells": 1901,
+          "blankStyleMismatches": 0,
+          "nonblankStyleMismatches": 0,
+          "glyphMismatches": 19,
+          "firstFullStyleDifference": {
+            "x": 19,
+            "y": 0,
+            "c": {
+              "ch": "0",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "-",
+              "color": 8,
+              "attr": 1
+            }
+          },
+          "firstFrozenDifference": {
+            "x": 19,
+            "y": 0,
+            "kind": "ch",
+            "c": {
+              "ch": "0",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "-",
+              "color": 8,
+              "attr": 1
+            }
+          }
+        },
+        {
+          "step": 151,
+          "frozenEqual": false,
+          "fullStyleEqual": false,
+          "totalCells": 1920,
+          "matchingStyleCells": 1894,
+          "blankStyleMismatches": 0,
+          "nonblankStyleMismatches": 0,
+          "glyphMismatches": 26,
+          "firstFullStyleDifference": {
+            "x": 19,
+            "y": 0,
+            "c": {
+              "ch": "1",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "-",
+              "color": 8,
+              "attr": 1
+            }
+          },
+          "firstFrozenDifference": {
+            "x": 19,
+            "y": 0,
+            "kind": "ch",
+            "c": {
+              "ch": "1",
+              "color": 8,
+              "attr": 1
+            },
+            "js": {
+              "ch": "-",
+              "color": 8,
+              "attr": 1
+            }
+          }
+        }
+      ],
+      "cursors": {
+        "expected": 158,
+        "actual": 158,
+        "matched": 158,
+        "firstDifference": null
+      },
+      "calls": {
+        "rawExpected": 2518,
+        "rawActual": 2518,
+        "discardedEntries": 0,
+        "expected": 2518,
+        "actual": 2518,
+        "firstDifference": null
+      },
+      "slices": {
+        "expected": 158,
+        "actual": 158,
+        "matched": 158,
+        "differences": []
+      },
+      "frames": {
+        "expected": 0,
+        "actual": 0,
+        "expectedSlices": 158,
+        "actualSlices": 158,
+        "countMismatches": [],
+        "fullStyleMatches": 0,
+        "cursorMatches": 0
+      },
+      "rawHashes": {
+        "c": {
+          "screens": "e491f34f154a96310239ae0d8811c5dd4da8a827aa93fd20fe8cc300cfca726d",
+          "cursors": "6de2263b55a52b7626fe6982af4fd9c25aa10278e5729b091edefb644c60a236",
+          "calls": "f566385f5f3f4ad94566ef2756a708e93068645dffb0d19ec5e680442e9a40a3",
+          "slices": "a4d5aa8473a5aaa5cb7a28070387ec86f3399f1a815fa996f1b44c84978a386f",
+          "frames": "cb81333dec67419a548d09515cb3f26a2070acb1632a40d05c820fe607efbc79"
+        },
+        "js": {
+          "screens": "185483010a187fe548d7960096d02be23d7a95df5321263ce4f0b32d13def099",
+          "cursors": "6de2263b55a52b7626fe6982af4fd9c25aa10278e5729b091edefb644c60a236",
+          "calls": "b5c458f156510886d2a8d31d6660a01b8046110c46529ddbeb3bf1751ada32c9",
+          "slices": "4604e24b0f73bf96446990c12577720a2d76c050372d7170677e29d914db1fbf",
+          "frames": "cb81333dec67419a548d09515cb3f26a2070acb1632a40d05c820fe607efbc79"
+        }
+      },
+      "normalizedHashes": {
+        "c": {
+          "calls": "b5c458f156510886d2a8d31d6660a01b8046110c46529ddbeb3bf1751ada32c9",
+          "slices": "4604e24b0f73bf96446990c12577720a2d76c050372d7170677e29d914db1fbf"
+        },
+        "js": {
+          "calls": "b5c458f156510886d2a8d31d6660a01b8046110c46529ddbeb3bf1751ada32c9",
+          "slices": "4604e24b0f73bf96446990c12577720a2d76c050372d7170677e29d914db1fbf"
+        }
+      },
+      "frozenScreenCursorExact": false,
+      "fullRngExact": true,
+      "fullStyleExact": false,
+      "animationExact": true
+    }
+  ]
+}

@@ -10,6 +10,17 @@ Ground rules are in `/CLAUDE.md`. Read that first if you have not.
 
 ---
 
+## Phase Two transition
+
+The official site has closed Phase One and selected this entry as a wildcard
+finalist. Its final score is frozen. The next ranking requires the Phase Two
+adapter, updated C behavior, portable Livesnap saves, undo/redo and extension
+support. The kit is fetched as upstream/phase2. Preserve the official
+checkpoint e036e6c0350a61c5ee04d01756c0f50356e9f2e9 in Git ancestry.
+Finish the active weapon-skill checkpoint, then merge the kit and use its new
+C reference and specifications. See STATUS for the verified sources and exact
+transition state. Old5.0 regression parity is no longer the scoring target.
+
 ## Current focus, 2026-11-29
 
 Hat tipping now follows C's worn-helmet command path, curse check, direction
@@ -57,8 +68,14 @@ with all1,260 tested files verified. Original C also confirms that Sunsword flas
 photograph credit. The isolated fix and composition pass403 checks and all
 three C cases. All970 recordings, six related gates and45 strict workers pass.
 The fresh installed gate reproduces all403 checks and every native comparison.
-Its59 reviewed paths are ready for publication. Four real keyboard cases now
-qualify the missing weapon-skill slot updates; original C confirmation is next.
+Commit `581ec70d` is pushed, with all1,261 tested files verified. Four real keyboard cases now
+qualify the missing weapon-skill slot updates. Original C confirms all four;
+the unchanged JS baseline matches one. The isolated two-owner fix and its
+composition now pass151 checks and allfour C cases. Full971 passes on NFS,
+along with five related gates and45 strict workers. The fresh installed gate
+reproduces151 checks and allfour native comparisons. The49-path publication is
+ready. Scrolltele's legacy metadata is sealed; restore-ability's legacy batch
+preserves its failed name/EOF predicates. Further work now targets Phase Two.
 See STATUS for exact evidence and limits.
 
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the

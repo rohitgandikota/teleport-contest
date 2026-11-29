@@ -1,0 +1,299 @@
+{
+  "runtimeSHA256": "b66dd83e5c82c593d224aac343daa96b96c7472d37c95858b30a6f6c1a84d2de",
+  "candidateSealSHA256": "42994475d2fdca9c177d36a6a73ea4b22e725c070cd25f1a88dc2b2fb0bc978f",
+  "compositionSealSHA256": "87aa9a75a892af0cfbeee0e50d06e36c40388c548e5567dad0dc13324d9dbc23",
+  "promotionSealSHA256": "75502329a359f1ece04c9ee774caa0d46e6ac6e050074fbbd8b970a5de28eccc",
+  "nativeSHA256": "ae8505c6844bc5e96a80df816b0e04b305709ced6389f77edacc5eef6cec8694",
+  "nativeBytesUnchanged": true,
+  "installedGate": {
+    "command": [
+      "node",
+      "--max-old-space-size=512",
+      "tools/weapon-skill-level-change-gate.mjs",
+      ".cache/restart-20261122/weapon-skill-level-change-main-report.json"
+    ],
+    "exit": 0,
+    "timedOut": false,
+    "seconds": 2.255,
+    "logSHA256": "9b9b488b666714539209bce9b9b8c5648861ffb715cfa3ab43be42242cbabb73",
+    "reportSHA256": "108e7206584d33c947b4c4d6d43a87077678db46ebc649283f4445d4cd20d60c",
+    "inheritedExpectedReportBytesExact": true,
+    "firstFreshPortableGate": true
+  },
+  "focused": {
+    "checks": "151/151",
+    "native": "4/4",
+    "producerQualified": 4,
+    "neutrality": "8/8",
+    "allFourWholeCaseRowsExact": true,
+    "wholeControlsUnchanged": [
+      2
+    ],
+    "negativeHashesUnchanged": 5
+  },
+  "originalDiagnostics": {
+    "source": "126/151",
+    "producer": "68/68",
+    "native": "1/4",
+    "sourceFailuresPreserved": 25,
+    "preexecutionInputCorrection": "Removed rejected startup option; all356 keys unchanged.",
+    "preexecutionWrapperCorrection": "Renamed only an added local before any syntax check or gameplay."
+  },
+  "expectedReportProvenance": {
+    "executedPortableGate": false,
+    "freshPreinstallGameplay": 0,
+    "source": "sealed parent composition only",
+    "compositionSealSHA256": "87aa9a75a892af0cfbeee0e50d06e36c40388c548e5567dad0dc13324d9dbc23",
+    "compositionRuntimeSHA256": "b66dd83e5c82c593d224aac343daa96b96c7472d37c95858b30a6f6c1a84d2de",
+    "inputs": {
+      "case-0.json": "557c9bf404244a1fca8c07fa11932e45c83fdf38754836bc8d7e93f6c565b57f",
+      "case-1.json": "36bc0ec704d7395bf09c8bbfdefcc48a6069758c48677d2e099d3d7c45cec5c3",
+      "case-2.json": "f2bd4e130a6cafc460015bd6afa2399b110411dd96a64e79b160a7f27258f266",
+      "case-3.json": "96b131f7736b767d49b45bab220938b5116ef41c4c9e6cdac4f09359c14b07aa",
+      "checks.json": "d6b90ff178f9fb1e8160af5869b40d9bc8b852ead749b2f476876609c9806087",
+      "native.json": "f3cd9b39fa22b6bff9c091c1144098d9cd1f95efe16976c3f3dcbe67d123ae42"
+    },
+    "expectedReportSHA256": "108e7206584d33c947b4c4d6d43a87077678db46ebc649283f4445d4cd20d60c",
+    "mapping": "checks copied exactly; compact cases preserve whole-case file SHA, full states SHA and five hashes; nativeResults copied exactly. Counts/control flags derive from the verified composition. No synthetic gameplay result."
+  },
+  "parentCompositionPreparationFailure": {
+    "status": "Preparation failed before runtime map, batch lock or gameplay",
+    "error": "FileExistsError while creating js/dat: runtime file parents had already created this directory",
+    "mainRuntimeEdits": 0,
+    "gameplayRuns": 0,
+    "CExecutions": 0,
+    "partialPacket": ".cache/restart-20261122/weapon-skill-level-change-composition-preparation-attempt1",
+    "preparerSHA256": "d7025f1d250752be03d0fafe62ac644aae53ed85e9c464cac68cf3a02240f3af",
+    "correction": "Only create the supplemental dat link when the runtime files did not already create dat."
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T09:07:37.406246+00:00",
+    "sessions": 971,
+    "passed": 971,
+    "failures": [],
+    "totals": {
+      "screens": 994494,
+      "cursors": 994494,
+      "rngCalls": 21325635,
+      "animFrames": 34521
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 971,
+    "allFilesFixed": 1262,
+    "allFilesSHA256": "33eda0a0c381df5978e144e9a2f360125898a68ef565b92471feac47eaad9bad",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T08:56:38.082201+00:00",
+      "workers": 2,
+      "pid": 4132290,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.318359375,
+        1.20849609375,
+        1.47607421875
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "33eda0a0c381df5978e144e9a2f360125898a68ef565b92471feac47eaad9bad"
+    },
+    "logs": {
+      "shard-0.log": "d4b0910dbd2f6b9a6a2175540ef69a56829546b15f573d1c38b0d0bf0c7fbaf5",
+      "shard-1.log": "a644abcbf763530f271a9cca7103b983c9cf2a0589e158a5acad5ff004840b4f"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "50ca7303e409368d85207e4ae78aa8fd18e6710203639527bfa95730e8fdaac5",
+  "retained": [
+    {
+      "name": "crowning-log-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/crowning-log-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.763,
+      "log": ".cache/restart-20261122/weapon-skill-level-change-retained-crowning-log-input-gate.log",
+      "sha256": "21093fff52c7756a90c45475984f0284b8d803e4ec7d9322f709ac3eaf4ee992"
+    },
+    {
+      "name": "dofiretrap-human-hp-mongen-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dofiretrap-human-hp-mongen-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.561,
+      "log": ".cache/restart-20261122/weapon-skill-level-change-retained-dofiretrap-human-hp-mongen-gate.log",
+      "sha256": "7690598551dcc3c36a86e1e21e208d217088fb1faf66933486a3db0f948b3ff6"
+    },
+    {
+      "name": "potion-ability-vapor-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/potion-ability-vapor-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.632,
+      "log": ".cache/restart-20261122/weapon-skill-level-change-retained-potion-ability-vapor-state-gate.log",
+      "sha256": "886580d68a3090edbafb2d2eaf438526dfcb0d73a91a39efa274ca587af97af4"
+    },
+    {
+      "name": "cleric-blindness-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/cleric-blindness-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 3.613,
+      "log": ".cache/restart-20261122/weapon-skill-level-change-retained-cleric-blindness-gate.log",
+      "sha256": "6671153770dd3d9cf52caa0387dfeb78cebdec4c178fa3182bf3c4e40bceb41d"
+    },
+    {
+      "name": "sunsword-photo-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/sunsword-photo-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.606,
+      "log": ".cache/restart-20261122/weapon-skill-level-change-retained-sunsword-photo-gate.log",
+      "sha256": "74346c9f55b896f3b7b27c537853245d0a931de2a6a6b436e808648333cac3cc"
+    }
+  ],
+  "strictPublic": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/weapon-skill-level-change.session.json"
+    ],
+    "exit": 0,
+    "seconds": 31.163,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/weapon-skill-level-change-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAudit": {
+    "exit": 0,
+    "seconds": 1.546,
+    "findings": [],
+    "logSHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "scope": "Scope/import audit; not a whole-code semantic proof"
+  },
+  "installation": {
+    "payloads": 42,
+    "manifestSHA256": "b9a6794ae012b811000ea482bf41228b492c835f60949149b0e699a96145afa5",
+    "promotionSealSHA256": "75502329a359f1ece04c9ee774caa0d46e6ac6e050074fbbd8b970a5de28eccc",
+    "registryBeforeSHA256": "be09a3a0baa31c0e76cf6161ebc3a37267ec3a8ff268251eaa042b79f3eb9cb4",
+    "registryAfterSHA256": "39ec8c25c411726772140f4b3b48a4fdca5c9497a881a6905bf0e02f445f16ce",
+    "registryRowsBefore": 4867,
+    "registryRowsAfter": 4871,
+    "coverageSHA256": "97a15d6cb89c81a5c5d8ebf38d9efabe6b5adb3ddccf1221640a86ffc23f2197",
+    "rawSHA256": "ae8505c6844bc5e96a80df816b0e04b305709ced6389f77edacc5eef6cec8694"
+  },
+  "phaseTwoTransition": {
+    "kitCommit": "8b4efc1a38d411aae39e16c29313c9e4a0f45d87",
+    "phase1Checkpoint": "e036e6c0350a61c5ee04d01756c0f50356e9f2e9",
+    "phase1CheckpointIsAncestor": true,
+    "phase1ScoringFrozen": true,
+    "qualification": "Wildcard, official homepage and phase2/FINALISTS.md",
+    "newCCommit": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+    "oldCCommit": "16ff59115315917b93185d026aeefea06db9b0f4",
+    "initialWorkingCUnchanged": true,
+    "targets": [
+      "updated base game",
+      "Livesnap export and import",
+      "undo and redo",
+      "generic extension host"
+    ],
+    "score": "Four25-point correctness components times (delta efficiency plus diff readability)/100",
+    "runtimeSourceManifestRequiredForThisFork": [
+      "js"
+    ],
+    "fullLegacyCheckpointStillInProgress": "weapon-skill-level-change-full971",
+    "sourceInspection": {
+      "attrib.c": "Only header differs, adjabil unchanged",
+      "weapon.c": "Only header differs, add/lose skill unchanged",
+      "potion.c": "make_glib boolean correction plus header; peffect_restore_ability unchanged",
+      "teleport.c": "level_tele named-level resolution plus header; scrolltele unchanged"
+    },
+    "limits": [
+      "No Phase Two correctness or current rank claimed",
+      "No participant private contact details collected or published",
+      "Keep official checkpoint in Git ancestry"
+    ]
+  },
+  "limits": [
+    "Scored corpus parity is not literal serialized-byte or whole-port proof.",
+    "The focused family uses real wizard level changes and speedy enhancement with zero practice.",
+    "Natural practice, newly available advancement feedback and panic paths are not certified here.",
+    "Private C slot history is source-inferred; menu ranks, slot counts and output are recorded.",
+    "Original Phase One C recordings are legacy regression evidence, not Phase Two parity evidence.",
+    "The new C checkpoint retains these skill owners unchanged apart from file headers.",
+    "No official held-out or Phase Two score improvement is inferred."
+  ]
+}

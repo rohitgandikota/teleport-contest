@@ -1,0 +1,32 @@
+{
+  "originalAssertionsSHA256": "c62c1e489bb5fe0de2560f39d0674eedb565c5c8052ab4c3837da070dc83f222",
+  "blocks": {
+    "NATIVE PREFLIGHT": {
+      "sha256": "d329a48e519cbfa177b09cf7aace0faafc8da886bfba6a52450ea762d69be3c9",
+      "bytes": 3114
+    },
+    "NATIVE COMPARATOR": {
+      "sha256": "c2594f3b2edef67e870332e16184edb09a0449541752feb75b8bfc94dbc1f960",
+      "bytes": 5309
+    },
+    "OBSERVATION HELPERS": {
+      "sha256": "4fd59f025781c99555379ce2fecbd0221e0bc6d42e0d0fef25e320979140a7b4",
+      "bytes": 1342
+    },
+    "CASE EXECUTION": {
+      "sha256": "9055ee711e8dd587a48350ceb8e359bd05a70d1b3854d3e7ddb2f763cd8c99f9",
+      "bytes": 1507
+    }
+  },
+  "sourceBatchSHA256": "bd1833f5740427576e30eb6d9cd143aeca9c10a6450007672094e90e5c807ad4",
+  "sourcePreflightSHA256": "c382700327be8eda856763bf912ded73e5294368d926fa02da6da016c4ecd6aa",
+  "sourceComparatorSHA256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+  "changes": [
+    "Repository-relative imports and canonical evidence/preflight paths only.",
+    "Original snapshot/analyze module is byte-identical. Observation helpers and case execution/row construction blocks are byte-identical.",
+    "Report writes are optional wx; per-case file writes and progress logging are omitted.",
+    "The native comparator removes only its export declaration and imports; its unchanged function body is scoped inline.",
+    "Fresh plain outputs serve native comparisons without extra replays."
+  ],
+  "gameplayValidation": "Not executed during promotion. Parent owns one fresh installed gate."
+}

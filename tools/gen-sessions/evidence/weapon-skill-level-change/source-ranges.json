@@ -1,0 +1,560 @@
+[
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/attrib.c",
+    "first": 1005,
+    "last": 1075,
+    "scope": "complete adjabil",
+    "fileSHA256": "4dfbf91f63855512406571d431e59ce1395a73bb5dc0050ca3710bf5c740ba79",
+    "rangeSHA256": "04d3d3a6fe621fa2e2e7c950176b91721b180f8f8fb46f2a54390284ea1349df"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/attrib.c",
+    "first": 780,
+    "last": 815,
+    "scope": "complete postadjabil and role_abil",
+    "fileSHA256": "4dfbf91f63855512406571d431e59ce1395a73bb5dc0050ca3710bf5c740ba79",
+    "rangeSHA256": "af5392e4a68b9a5a3a649ea05b1e6e6143951f840f8a7534d610904798452141"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/attrib.c",
+    "first": 77,
+    "last": 79,
+    "scope": "Tourist innate table",
+    "fileSHA256": "4dfbf91f63855512406571d431e59ce1395a73bb5dc0050ca3710bf5c740ba79",
+    "rangeSHA256": "d81f4bef06eded5e9eaac4aab5134c809a14848f1329071fe95c4104c6fe7977"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/weapon.c",
+    "first": 22,
+    "last": 85,
+    "scope": "complete naming data, P_NAME macro and confidence helper",
+    "fileSHA256": "75769f6a3113224ea20414f75fc8b1159b6712bc7154905443e4fc1a4912bc2d",
+    "rangeSHA256": "93600c1f8f10a7e50bb26f75325dc60a2e156af12ac012dc5bf3897206688527"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/weapon.c",
+    "first": 1090,
+    "last": 1474,
+    "scope": "complete skill rank/name, costs, availability, advancement, menus, unrestrict/use/add/lose owners",
+    "fileSHA256": "75769f6a3113224ea20414f75fc8b1159b6712bc7154905443e4fc1a4912bc2d",
+    "rangeSHA256": "a8d500aa98170621d1dedb37b760cb7be0a25ef38e726e4ef1b6aed135aa21a6"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/weapon.c",
+    "first": 1475,
+    "last": 1514,
+    "scope": "complete amnesia drain owner, distinct contract",
+    "fileSHA256": "75769f6a3113224ea20414f75fc8b1159b6712bc7154905443e4fc1a4912bc2d",
+    "rangeSHA256": "1b2e8b9252f03d755d292664f06a45e442c12dbdd6ba0e23e30f4a2ef881c6f0"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/weapon.c",
+    "first": 1733,
+    "last": 1811,
+    "scope": "complete skill_init",
+    "fileSHA256": "75769f6a3113224ea20414f75fc8b1159b6712bc7154905443e4fc1a4912bc2d",
+    "rangeSHA256": "37b7964e9d94a8d09fc2576a40aadab6d4ce000ad796ad2a931a784a7b1aa7b2"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/exper.c",
+    "first": 205,
+    "last": 292,
+    "scope": "complete losexp",
+    "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+    "rangeSHA256": "4feb111b959ddf31c741e355f252b85f42f856ed12bb041b8972d7e941d18220"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/exper.c",
+    "first": 299,
+    "last": 376,
+    "scope": "complete newexplevel and pluslvl",
+    "fileSHA256": "b2348ce804db130fb84d832c60d3c454eb8e52c5e6debe9e173ef3d3ec226a12",
+    "rangeSHA256": "de68ae6af1f9bd89dc7948c5c5a3b05c1b7eca7af892912a3c17036965804061"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/polyself.c",
+    "first": 335,
+    "last": 466,
+    "scope": "complete newman",
+    "fileSHA256": "2f2f3dc74c2cbdd122f7a1401bd3e4e77efbc37ff6c499371cb8e57c9e39a5c8",
+    "rangeSHA256": "894579e25cc8cf0342fdb4547d9458384abee6db3d7544daee1d4d946ce5cf4d"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/wizcmds.c",
+    "first": 444,
+    "last": 491,
+    "scope": "complete wiz_level_change",
+    "fileSHA256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f",
+    "rangeSHA256": "f7d49bbeda6d7486c659639ccec9abd6d4192077499bf6d1ba1faced29b1bf82"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/u_init.c",
+    "first": 490,
+    "last": 524,
+    "scope": "complete Tourist skill maximum table",
+    "fileSHA256": "64a85cf484189ef817da3f3e913e2f9a4c4a6e2f31588632387c43d45ab2ec71",
+    "rangeSHA256": "ceb9129575b7b20b7bd5f9f023b07bb23a2c5ea0480e94d09383b1ba95457a66"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/u_init.c",
+    "first": 865,
+    "last": 925,
+    "scope": "complete pauper_reinit",
+    "fileSHA256": "64a85cf484189ef817da3f3e913e2f9a4c4a6e2f31588632387c43d45ab2ec71",
+    "rangeSHA256": "1506e9f6717682905afd38d893114b0a92c5751ea5c7b90d6f87e7c582fe1c90"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/u_init.c",
+    "first": 946,
+    "last": 1001,
+    "scope": "initial u zeroing and adjabil caller boundary",
+    "fileSHA256": "64a85cf484189ef817da3f3e913e2f9a4c4a6e2f31588632387c43d45ab2ec71",
+    "rangeSHA256": "b13ef1691e4f2566e2cbe39843dd7b97b71dbfd450804197016fed8a1068ad2f"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/u_init.c",
+    "first": 1396,
+    "last": 1417,
+    "scope": "complete u_init_skills_discoveries",
+    "fileSHA256": "64a85cf484189ef817da3f3e913e2f9a4c4a6e2f31588632387c43d45ab2ec71",
+    "rangeSHA256": "f444550b29ac5f1b691a91a53ffa6f01a11032919fee185b5ac0e99cd1a9eb19"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/skills.h",
+    "first": 14,
+    "last": 125,
+    "scope": "skill types/ranks, practice, storage macros and limits",
+    "fileSHA256": "d67ac10770b8aff667c163e93020b8974e53f12eede903f10bf026d351b2c238",
+    "rangeSHA256": "255eb0998856f3d22ad44660adf3755c45fb0b1d26f49bd4e12b0572319503c1"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/you.h",
+    "first": 499,
+    "last": 502,
+    "scope": "skill storage fields",
+    "fileSHA256": "d19cfa0233582f1ad550b9dfc788f26166f3ff21225e3d8a0cd43b6de2094289",
+    "rangeSHA256": "209898424e05840611e4085e6a5c3dba56492d612f66f4e49e081c2b878ccd28"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/hack.h",
+    "first": 1456,
+    "last": 1460,
+    "scope": "command return bits",
+    "fileSHA256": "2840a9bd41fb0c09384839fafdbd427a5d8705ad8d3eb5e2a0308cccea36813b",
+    "rangeSHA256": "6c8934109fcc93fccf1ec49fac51878e6f488b71f1292dc8629c619d467a1811"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/cmd.c",
+    "first": 1716,
+    "last": 1717,
+    "scope": "enhancement command binding",
+    "fileSHA256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce",
+    "rangeSHA256": "795c608fe6397c20324f5803d139b1233d433ba0bdd9d019de98501aa58e8b0b"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/cmd.c",
+    "first": 1754,
+    "last": 1756,
+    "scope": "level-change command binding",
+    "fileSHA256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce",
+    "rangeSHA256": "2a9d2380d1f5d85889cbffcffd44e5c39f64cfb77afd13c8b3bb75e51c71d13e"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/role.c",
+    "first": 2142,
+    "last": 2157,
+    "scope": "complete Goodbye",
+    "fileSHA256": "d6f9341da2a6dff5197442f78cb322c8b22437c95646c44350810fbc058f25a8",
+    "rangeSHA256": "d5d94ed3eac48cebe92484b9a20d4b90675fafea11513c3d371b24bb2bbc6a3b"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/win/tty/wintty.c",
+    "first": 2559,
+    "last": 2818,
+    "scope": "complete add/end/select menu owners and reverse helper",
+    "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+    "rangeSHA256": "230723862b6c18e4a0b94d025103843188f009dc020b656931f7ed1fdb14b889"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/win/tty/wintty.c",
+    "first": 1604,
+    "last": 1620,
+    "scope": "menu cancellation dispatch arm",
+    "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+    "rangeSHA256": "c4471946fc9bc7e8ff6efaa6cfd287c8ce4613c1db6f3872e0a7c8656de2ce57"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/win/tty/wintty.c",
+    "first": 1733,
+    "last": 1765,
+    "scope": "explicit menu choice dispatch arm",
+    "fileSHA256": "43381180f9dfe41111b0dd34ba2ea0eb02f852b25e696810161c83e8c63745d5",
+    "rangeSHA256": "36178e586e23d13052525f324b742f4e42da99f6f47d36d03d30630d6441fda3"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/save.c",
+    "first": 275,
+    "last": 290,
+    "scope": "u save boundary only, not full save audit",
+    "fileSHA256": "fb55bb137c931bbb2a91fb4daff28bd6944113d158c05e51cbfb64e3579a62f5",
+    "rangeSHA256": "96831b88e36b9d8e84005ae6242ce9ef6465883ee7dbf0ebaa3d981bb12b9664"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/attrib.js",
+    "first": 13,
+    "last": 48,
+    "scope": "module import dependencies",
+    "fileSHA256": "19ecb2637552c3989be3bb6d2669dff78102650c55de5ae3bf1d1feb20b1eaa2",
+    "rangeSHA256": "11bb145065ecfae1d64743dbfd932ae658e3a6fe850ef3a407b446739200b413"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/attrib.js",
+    "first": 520,
+    "last": 568,
+    "scope": "complete adjabil",
+    "fileSHA256": "19ecb2637552c3989be3bb6d2669dff78102650c55de5ae3bf1d1feb20b1eaa2",
+    "rangeSHA256": "9faa0d741b942f133041c64f2f20c5b7d4bd6f1aa871db4f249fd616dccca7b4"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/weapon.js",
+    "first": 9,
+    "last": 69,
+    "scope": "module dependencies and practice formula",
+    "fileSHA256": "8226421888125313fb577be0f1dc6e24ac12bd76ef4164beef9284f317c6ba86",
+    "rangeSHA256": "12f31a6cb2597b8011752574a06b38db7402fe2dab85e790793bd762c0bed4f5"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/weapon.js",
+    "first": 91,
+    "last": 162,
+    "scope": "complete skill_init and unrestrict helper",
+    "fileSHA256": "8226421888125313fb577be0f1dc6e24ac12bd76ef4164beef9284f317c6ba86",
+    "rangeSHA256": "5c0c9be9869c225a77a4f0da65595f6bede46d2de9b2559f4252bf3e95c809ef"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/weapon.js",
+    "first": 472,
+    "last": 520,
+    "scope": "complete skill name data/P_NAME and accessors",
+    "fileSHA256": "8226421888125313fb577be0f1dc6e24ac12bd76ef4164beef9284f317c6ba86",
+    "rangeSHA256": "75796c603f797a3f527cdaee1ad51a75fc0c1f2c6185006d0d3ebf215f39ff77"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/weapon.js",
+    "first": 613,
+    "last": 656,
+    "scope": "complete rank/name/cost/can_advance owners",
+    "fileSHA256": "8226421888125313fb577be0f1dc6e24ac12bd76ef4164beef9284f317c6ba86",
+    "rangeSHA256": "395153e48dda1111a5a7eb176c4f842ea045a9ef256dce46055ebcc3d00fae58"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/weapon.js",
+    "first": 1293,
+    "last": 1539,
+    "scope": "complete confidence/use/add/availability/advancement/menu/drain owners; absent lose owner",
+    "fileSHA256": "8226421888125313fb577be0f1dc6e24ac12bd76ef4164beef9284f317c6ba86",
+    "rangeSHA256": "36a08971c0937d2927d07cb061928baca9946f75b948a10db8c39751ec58b172"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/exper.js",
+    "first": 190,
+    "last": 272,
+    "scope": "complete losexp",
+    "fileSHA256": "e67d7be66c4584ca0a587d23f7f357da4056082a509627fffd47e501c85f1db6",
+    "rangeSHA256": "e690275848fff6319c4d193a096e6b34e7071ed25f8d801b9e41f1c3a4ada8b2"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/exper.js",
+    "first": 308,
+    "last": 374,
+    "scope": "complete pluslvl",
+    "fileSHA256": "e67d7be66c4584ca0a587d23f7f357da4056082a509627fffd47e501c85f1db6",
+    "rangeSHA256": "6df39e7eb15c6bdbb36188492563b3fe907c83b5b395c71592285c85cbdbd717"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/polyself.js",
+    "first": 642,
+    "last": 752,
+    "scope": "complete newman",
+    "fileSHA256": "47c7cf889b2ae7c2ed56301d2c07f02f1a334a50dc669074ce70197befea326f",
+    "rangeSHA256": "47f38fcead097167e2699cecabe861fceb2c02b05bb5a34c5a04fdb2ad51c745"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/wizcmds.js",
+    "first": 340,
+    "last": 390,
+    "scope": "complete wiz_level_change",
+    "fileSHA256": "da98e20cc43514857ef7182eac987ab1e9b4e6cc49a404b3c16387f2f3de76ee",
+    "rangeSHA256": "8e0f5189ab195e2d4b3bbce0369fe587dd3f037bb788c681f1818efeea5b6aac"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/u_init.js",
+    "first": 685,
+    "last": 737,
+    "scope": "complete pauper_reinit and skill-discovery caller",
+    "fileSHA256": "25804ca237af985a116aa94932393029a12c2179d8c148dc7d579d25386b8625",
+    "rangeSHA256": "225c5d32715abdcae3a21f6f802eed8ab150f5834fed4f097be50702c9587cfb"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/skills_data.js",
+    "first": 300,
+    "last": 335,
+    "scope": "complete generated Tourist skill table",
+    "fileSHA256": "42cb698cbac400b9f1dbd4695079ae1a8194bede7364a8f640ba2b9147931a47",
+    "rangeSHA256": "0007aea89a7526a89716ea91815e913c525d33fc47c09e33e8047ad070fd6da6"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/role_data.js",
+    "first": 1863,
+    "last": 1876,
+    "scope": "Tourist innate table",
+    "fileSHA256": "c371cb85c785942cc8339fd34f29cad0a60293dc402fe04af721ef5ca2e18e9d",
+    "rangeSHA256": "c98068243ca54efa18491949b12ac8c932f3aa44a87b7ca4ead21b8d713eb3ee"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/role_data.js",
+    "first": 1958,
+    "last": 1984,
+    "scope": "role/race ability lookup",
+    "fileSHA256": "c371cb85c785942cc8339fd34f29cad0a60293dc402fe04af721ef5ca2e18e9d",
+    "rangeSHA256": "3c086c6d1cc4123b785a3687d227f135887d975e33948d19eba226f02c9d80f9"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/role.js",
+    "first": 632,
+    "last": 642,
+    "scope": "complete Goodbye",
+    "fileSHA256": "2a23dacd8cd6c1b351b4c9faeba42ac68dca08ad62dc6b9a2915b5f43c87b9ea",
+    "rangeSHA256": "db463e722a0d0e915e8fe89260acc2c538991bca47da5dd0698e9dad26caaf7f"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/allmain.js",
+    "first": 444,
+    "last": 457,
+    "scope": "initial ability caller and human vision boundary",
+    "fileSHA256": "98ee0100fb3d6330c33228f9ba75d149ef4d4c3dd0cab14ed1031126b670f394",
+    "rangeSHA256": "65b69ea68a31861c1607ac50a371ffeef94c3c12d594cfc512dc2e532a2fac83"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/tty/wintty.js",
+    "first": 259,
+    "last": 374,
+    "scope": "complete add_menu/end_menu",
+    "fileSHA256": "11f1c136bf94edb311f1d504cd8e832212992c44769e70d99f49ede3c6f96d0b",
+    "rangeSHA256": "8b77f192bc2d351286a6c1a45e384f1ea2721c8a66c2206f7fbbb5b73760c258"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/tty/wintty.js",
+    "first": 888,
+    "last": 1137,
+    "scope": "complete select_menu",
+    "fileSHA256": "11f1c136bf94edb311f1d504cd8e832212992c44769e70d99f49ede3c6f96d0b",
+    "rangeSHA256": "32be47b406f4c86f0991e9d7c83cdacf5b682ab7254352b66b1111054dfb703c"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/extcmd_data.js",
+    "first": 51,
+    "last": 51,
+    "scope": "enhancement binding",
+    "fileSHA256": "2e9355a55243f1708e2513ee48d6ae0d92af9a939defd2bba756421aa906bdc0",
+    "rangeSHA256": "ca518e3607c438187e1d7459aa998e20a986c2580e0739831605cfb90a20775d"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/extcmd_data.js",
+    "first": 68,
+    "last": 68,
+    "scope": "level-change binding",
+    "fileSHA256": "2e9355a55243f1708e2513ee48d6ae0d92af9a939defd2bba756421aa906bdc0",
+    "rangeSHA256": "5f5b877dc113ae690bbe1b64610f679b24f5323d0d3114edf1cfaba84da6c1d2"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/cmd.js",
+    "first": 2493,
+    "last": 2534,
+    "scope": "dispatcher command return/time contract",
+    "fileSHA256": "bb486a6d082e5a7602923d97450b50ba24ecbe1aa0f0176a06666f14bde777f7",
+    "rangeSHA256": "0411add174211a80689582c854925abbecab54acbc32e5776ceecda2f20a71ce"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/jsmain.js",
+    "first": 300,
+    "last": 338,
+    "scope": "existing passive input observer, no new hooks",
+    "fileSHA256": "dda1d824fbd7ea022418b8191aae9bee0adce9ef31b78c1e2a25bc89f2d19f59",
+    "rangeSHA256": "1a83a7d58cdfae265abc5b4c7aebd67baad484086b4ee86d01f669c0bd1087fe"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/save.js",
+    "first": 82,
+    "last": 126,
+    "scope": "complete structural encoder",
+    "fileSHA256": "4b1cd98839bff33c50f7e70a49c59d7392d16626b829cd1f5a588250b5394336",
+    "rangeSHA256": "7e8a4ddeb6e7037f735a752e651dafcf9bef5bb4db45ea2e02ef86c5305afc5b"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/save.js",
+    "first": 344,
+    "last": 373,
+    "scope": "complete savegamestate owner",
+    "fileSHA256": "4b1cd98839bff33c50f7e70a49c59d7392d16626b829cd1f5a588250b5394336",
+    "rangeSHA256": "21a62330cd753cd343fa5e11743367cc4e5382b5e498a9541173aa502d78857c"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/restore.js",
+    "first": 165,
+    "last": 200,
+    "scope": "u restore boundary only",
+    "fileSHA256": "fbe62b5bc08b5415560887a53f72b9abd6252f1ed97dace699de25562a6a3eec",
+    "rangeSHA256": "0223205d99b9246d53d9b7bf22216785d77e507e32feadaeb82b849f85abfffc"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/gstate.js",
+    "first": 1,
+    "last": 25,
+    "scope": "complete resetGame, fresh raw game state",
+    "fileSHA256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d",
+    "rangeSHA256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/include/optlist.h",
+    "first": 275,
+    "last": 283,
+    "scope": "debug option descriptors",
+    "fileSHA256": "23dafb109132dd63bbfe704b39fac8cccaaeee31a0dbd895c7ba928bd92af9b8",
+    "rangeSHA256": "cbe2f0efcbb8e9b6a32859beaef41d11bc48da6da890bbe48c45109a985f90e6"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/src/options.c",
+    "first": 5190,
+    "last": 5213,
+    "scope": "boolean handler entry and startup rejection guard only",
+    "fileSHA256": "494772974500aa9b42df179b4e090def15fd0bc8148f09a9c392bbadd05dd940",
+    "rangeSHA256": "987a55fa8f51ade6bc61e4a79f8b105d2caf415ffdfb9cdb413bafc50dc56b15"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/optlist.js",
+    "first": 55,
+    "last": 57,
+    "scope": "matching debug option descriptors",
+    "fileSHA256": "020b6956437701c5b21759838f525629af7123be20cea907320d5436afe9fe49",
+    "rangeSHA256": "3ae6b6fc5423f30d6f98cfd73d954a8a15131114ed5a5f1bcd5c9f2aa5b508cd"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/options.js",
+    "first": 204,
+    "last": 245,
+    "scope": "parse startup recursion/negation boundary",
+    "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+    "rangeSHA256": "6ee4083669b831b5ca7331995cc3b54aaafc4fcb6d0f8fa275bbb55f157631e8"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/options.js",
+    "first": 330,
+    "last": 362,
+    "scope": "boolean startup rejection before value assignment",
+    "fileSHA256": "b3de18f3f5cafb7ecf7e2ceef40a34fc231b08470d0cf5f77be8f5b398b6b548",
+    "rangeSHA256": "660776ce950311de55b350ffa89ef628b77e5bf4453f8e51674a9fe413345217"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/win/tty/topl.c",
+    "first": 121,
+    "last": 142,
+    "scope": "complete redotoplin",
+    "fileSHA256": "7abe4855c351b90048261752bab6bcc329f6fa236da1cca0cc48e362b6ff5d6d",
+    "rangeSHA256": "23822dc5601a6ec5b677eee92bf50e2764202d93b351afe0a013e50207535bb5"
+  },
+  {
+    "origin": "repository",
+    "path": "nethack-c/upstream/win/tty/topl.c",
+    "first": 205,
+    "last": 303,
+    "scope": "complete more and update_topl",
+    "fileSHA256": "7abe4855c351b90048261752bab6bcc329f6fa236da1cca0cc48e362b6ff5d6d",
+    "rangeSHA256": "c3bb0307e2da86f9262e0b4c72af7cd56c15189d776a01d88887af0daed2e1c8"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/tty/topl.js",
+    "first": 54,
+    "last": 125,
+    "scope": "complete update_topl",
+    "fileSHA256": "a49c7dc1eee29a55486bc270a19ff62d78bce729629b0a29c9800008c85b6905",
+    "rangeSHA256": "e44d151d42a4237ec982001917586b9f12bdee401948b3be7c7bec6f52112035"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/tty/topl.js",
+    "first": 212,
+    "last": 234,
+    "scope": "complete redotoplin",
+    "fileSHA256": "a49c7dc1eee29a55486bc270a19ff62d78bce729629b0a29c9800008c85b6905",
+    "rangeSHA256": "dab7c90220980d344006d3521de463587f3507cb711a1e80315b36578432c505"
+  },
+  {
+    "origin": "baseline",
+    "path": "js/display.js",
+    "first": 2741,
+    "last": 2806,
+    "scope": "complete more",
+    "fileSHA256": "73e729a52bcf54094f1b0bf74da9abcb102239f4908bd6771ead2b61371bb6e8",
+    "rangeSHA256": "44a01fe6d9edc054fc8a35b5fee9b40ce3263919c14e7d71a98e9928cfb4c5e7"
+  }
+]

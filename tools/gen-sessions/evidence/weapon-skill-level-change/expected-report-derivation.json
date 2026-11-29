@@ -1,0 +1,17 @@
+{
+  "executedPortableGate": false,
+  "freshPreinstallGameplay": 0,
+  "source": "sealed parent composition only",
+  "compositionSealSHA256": "87aa9a75a892af0cfbeee0e50d06e36c40388c548e5567dad0dc13324d9dbc23",
+  "compositionRuntimeSHA256": "b66dd83e5c82c593d224aac343daa96b96c7472d37c95858b30a6f6c1a84d2de",
+  "inputs": {
+    "case-0.json": "557c9bf404244a1fca8c07fa11932e45c83fdf38754836bc8d7e93f6c565b57f",
+    "case-1.json": "36bc0ec704d7395bf09c8bbfdefcc48a6069758c48677d2e099d3d7c45cec5c3",
+    "case-2.json": "f2bd4e130a6cafc460015bd6afa2399b110411dd96a64e79b160a7f27258f266",
+    "case-3.json": "96b131f7736b767d49b45bab220938b5116ef41c4c9e6cdac4f09359c14b07aa",
+    "checks.json": "d6b90ff178f9fb1e8160af5869b40d9bc8b852ead749b2f476876609c9806087",
+    "native.json": "f3cd9b39fa22b6bff9c091c1144098d9cd1f95efe16976c3f3dcbe67d123ae42"
+  },
+  "expectedReportSHA256": "108e7206584d33c947b4c4d6d43a87077678db46ebc649283f4445d4cd20d60c",
+  "mapping": "checks copied exactly; compact cases preserve whole-case file SHA, full states SHA and five hashes; nativeResults copied exactly. Counts/control flags derive from the verified composition. No synthetic gameplay result."
+}

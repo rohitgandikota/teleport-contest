@@ -1,0 +1,9 @@
+{
+  "operation": "Build source-range pins after locking proposal inputs",
+  "failure": "AssertionError: ('js/u_init.js', 685, 738, 737)",
+  "cause": "The requested range ended one line beyond the fixed file",
+  "correction": "Pin the complete owner through its actual last line737",
+  "gameplayImports": 0,
+  "gameplayRuns": 0,
+  "inputOrAssertionChanges": 0
+}

@@ -1,0 +1,51 @@
+{
+  "authorized": "Parent source review before any execution",
+  "scope": "Data-only proposal correction; four RC values and two visible-feedback predicates change, all keyboard bytes and assertion function bodies unchanged.",
+  "initial": {
+    "recipe.json": "821b09c0fce8893f7c0587031b05f6e8b621c53b2c3f2585e82d5f2fde3f3674",
+    "predictions.json": "387fc2d22a0cf7dae5a3bf98e7f59fab186cae192475a47bf1d68a9e6cb6e8c1",
+    "input-lock.json": "45d8a8594f20dcaecd6d5df19e3588d72f3d0d8a4afedb5f485a6b475bad5bdd",
+    "assertions.mjs": "c62c1e489bb5fe0de2560f39d0674eedb565c5c8052ab4c3837da070dc83f222",
+    "PROPOSAL.md": "b5a9f0dbcf5bc7df3be3280f0bd42e17484ae1c9c13e5484c7ede5433417f369"
+  },
+  "revised": {
+    "recipe.json": "2122e4641a942aae3c8e79fd7039fc3ca7ae397086c585e53f41fefe33f43754",
+    "predictions.json": "93cc56ead6700aafdb58819029b393068b2dbc7424abab941f7d67255ec146cf",
+    "input-lock.json": "c7fc935debe1fa8166e6a7cd0acbabafa845c53dd5a9f5fd4cc1ea5c73cd2206",
+    "assertions.mjs": "c62c1e489bb5fe0de2560f39d0674eedb565c5c8052ab4c3837da070dc83f222"
+  },
+  "rcRemoval": ",!debug_mongen",
+  "rejection": "C options.c5211 / fixed JS options.js336 reject tinitial with set_wiznofuz regardless of negated value. No claim of generation suppression follows from startup RC.",
+  "feedbackChanges": [
+    {
+      "path": "/0/phases/1/phrases",
+      "initial": [
+        "Welcome to experience level 2.",
+        "Welcome to experience level 3.",
+        "Welcome to experience level 4."
+      ],
+      "revised": [
+        "Welcome to experience level 2."
+      ],
+      "reason": "C more ESC sets WIN_STOP; later welcome text can be buffered without painting. Actual final level remains separately required."
+    },
+    {
+      "path": "/1/phases/1/phrases",
+      "initial": [
+        "Welcome to experience level 2.",
+        "Welcome to experience level 3.",
+        "Welcome to experience level 4."
+      ],
+      "revised": [
+        "Welcome to experience level 2."
+      ],
+      "reason": "C more ESC sets WIN_STOP; later welcome text can be buffered without painting. Actual final level remains separately required."
+    }
+  ],
+  "levelLossAndSlotPredictionsUnchanged": true,
+  "hpPredicateUnchanged": "Initial and every observed state require hp>0 independently of exact HP values and slot assertions.",
+  "gameplayRuns": 0,
+  "nativeRuns": 0,
+  "keysUnchanged": true,
+  "assertionBodiesByteEqual": true
+}

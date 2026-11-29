@@ -1,0 +1,67 @@
+[
+  {
+    "name": "wizard-equipment",
+    "config": {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+    },
+    "actions": [
+      {
+        "label": "wait",
+        "keys": "."
+      },
+      {
+        "label": "drop-primary",
+        "keys": "da"
+      },
+      {
+        "label": "pickup-primary",
+        "keys": ","
+      },
+      {
+        "label": "wield-primary",
+        "keys": "wa"
+      }
+    ]
+  },
+  {
+    "name": "tourist-initial-money",
+    "config": {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:Porter,role:Tourist,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\n"
+    },
+    "actions": [
+      {
+        "label": "wait",
+        "keys": "."
+      },
+      {
+        "label": "inventory",
+        "keys": "i\u001b"
+      }
+    ]
+  },
+  {
+    "name": "wizard-level-and-vampire",
+    "config": {
+      "seed": 1,
+      "datetime": "20000110090000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:Porter,role:Wizard,race:human,gender:male,align:neutral,!legacy,!tutorial,disclose:none\nOPTIONS=playmode:debug\n"
+    },
+    "actions": [
+      {
+        "label": "level-three",
+        "keys": "#levelchange\n3\n  "
+      },
+      {
+        "label": "vampire",
+        "keys": "#polyself\nvampire\n  "
+      }
+    ]
+  }
+]

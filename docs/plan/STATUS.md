@@ -152,6 +152,18 @@ the previous state intact. NFS receipt: p2ref/js-checks/bubbles-current-result.j
 This is one native owner, not a complete game import. The corrected hero
 component now has actual engine capture evidence; extension registration,
 native type construction and core operations are also ready for parent review.
+The plane-state checkpoint is pushed as `a908ec01`.
+
+The native hero component now passes all 13 groups on Node 25.6.0. It captures
+actual engine owners as well as the two official external records. Three games
+use 46 fixed keys and 22 neutral captures at 14 distinct command boundaries;
+equipment transfers, starting money, level gains, rank history and vampire
+polymorph qualify the fields. Review corrected lazy C-zero expansion and
+youmonst.cham ownership. The original capture failed all 22 real-root calls.
+Properties, appearance, punishment glyphs and complete entity/level allocation
+remain unfinished; this is not a full Livesnap import. The corrected source
+hash is a3128d18e20d9bd3db30229c62af01280f9266fa554ce418e7edbb6378a3dc08.
+NFS evidence is in p2ref/js-checks/hero-registration-current-result.json.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

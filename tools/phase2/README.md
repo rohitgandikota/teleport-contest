@@ -196,3 +196,27 @@ This checkpoint does not provide the native state projector or all authority
 cross-checks. It is not wired as a functioning adapter import/export. Native
 owner installation, pure presentation restoration and imported gameplay
 continuations remain required.
+
+```sh
+node tools/phase2-hero-test.mjs
+node tools/phase2-hero-live-test.mjs
+```
+
+`livesnap_hero.js` projects and captures native hero scalars and identity links.
+It preserves active and parked polymorph attributes, all 30 gain slots, signed
+rank history, skills, spells, historical room slots and equipment aliases.
+Birthday belongs to `game.ubirthday`; live chameleon state belongs to
+`game.youmonst.cham`. Sparse or absent fields that C zero-initializes are
+expanded on capture without writing them into the live game.
+
+All 13 groups pass on Node 25.6.0. Nine use the two official external records
+and focused field controls. Four cover three real games and a separate owner
+check: 46 fixed keys, 14 command boundaries and 22 capture calls preserve
+gameplay state, screens and RNG. Actual producers include equipment transfers,
+Tourist starting money, level gains, rank history and vampire polymorph.
+The first reviewed capture failed all 22 live calls; that correction is why
+the maintained suite includes live owners as well as external records.
+
+This is a partial hero component. Properties, appearance, punishment glyphs,
+hero extension state, full entity/level allocation and presentation still need
+integration. Native int64 values beyond exact Number precision reject explicitly.

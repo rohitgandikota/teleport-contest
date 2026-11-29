@@ -144,8 +144,9 @@ are in `phase2/`.
    Owned monster `take`, `anger` and `flee` now reuse native inventory and
    attitude/flight owners. Twenty-one focused cases and three ordinary controls
    pass. Remembered landmark cleanup repairs 11 Quendor combat screens; the
-   full continuation reaches 80/85 exact screens and 1,163/1,163 RNG calls.
-   Five color differences remain explicit in the strict reference diagnostic.
+   full continuation reaches 85/85 exact screens and 1,163/1,163 RNG calls
+   after resolving reflected glyph colors at the destination. Eighteen focused
+   color controls and the unchanged strict C continuation pass.
    Rectangle permutation now passes 26 controls, including all six refusal
    reasons and coordinate-owner identity checks. Floor-object movement, monster
    shoves, hero hurtling and floating landings pass 24 controls under restricted

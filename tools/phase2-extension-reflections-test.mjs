@@ -49,12 +49,12 @@ let invisible, object;
 await check('hero overlay is immediate, uses target attributes and leaves memory/RNG',async()=>{
     background();const before=digest(memory()),rng=structuredClone(game.coreCtx);
     assert.equal(await api.map.reflect(game.u.ux,game.u.uy,34,10),true);
-    assert.equal(cell().disp_ch,'@');assert.equal(cell().disp_color,3);assert.equal(cell().disp_attr,1);
+    assert.equal(cell().disp_ch,'@');assert.equal(cell().disp_color,15);assert.equal(cell().disp_attr,1);
     assert.equal(digest(memory()),before);assert.deepEqual(game.coreCtx,rng);
 });
 await check('every target redraw reapplies overlay over its new native background',()=>{
     show_glyph_cell(34,10,'#',11,false,2,{kind:'cmap',cmap:CM.S_corr});
-    assert.equal(cell().disp_ch,'@');assert.equal(cell().disp_color,11);assert.equal(cell().disp_attr,2);
+    assert.equal(cell().disp_ch,'@');assert.equal(cell().disp_color,15);assert.equal(cell().disp_attr,2);
     assert.equal(host.reflections.get('34,10').base[4].cmap,CM.S_corr);
 });
 await check('flush clears a departed source without newsym of target',async()=>{

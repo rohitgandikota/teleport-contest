@@ -1187,7 +1187,6 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
         else if (glyph?.kind === 'unexplored')
             glyphnum = GLYPH_UNEXPLORED_OFF;
     }
-    const targetMap = glyphnum === undefined ? null : glyphmap()[glyphnum];
     const reflected = reflection ? reflection_glyph(reflection.sx, reflection.sy) : null;
     if (reflection) reflection.present = !!reflected;
     if (reflected) {
@@ -1197,7 +1196,34 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
         glyphnum = glyph.glyphnum;
     }
     const gm = glyphnum === undefined ? null : glyphmap()[glyphnum];
-    const colorMap = reflected ? targetMap : gm;
+    if (reflected) {
+        // src/display.c:2635 map_glyphinfo(): resolve the selected glyph at
+        // the destination, not the displaced terrain's color metadata.
+        color = gm.sym.color;
+        if (use_color() && glyph.kind === 'mon') {
+            if (x === game.u.ux && y === game.u.uy) {
+                const female = Upolyd(game.u) ? game.u.mfemale : game.flags.female;
+                const hero_glyph = (Upolyd(game.u) || !game.flags.showrace
+                    ? game.u.umonnum : game.urace.mnum)
+                    + (female ? GLYPH_MON_FEM_OFF : GLYPH_MON_MALE_OFF);
+                if (!Upolyd(game.u) && glyphnum === hero_glyph) {
+                    if (gc_currentgraphics.set === ROGUESET
+                        && gs_symset[ROGUESET].handling === H_IBM
+                        && !gs_symset[ROGUESET].nocolor)
+                        color = CLR_YELLOW;
+                    else if (game.flags.showrace)
+                        color = CLR_WHITE;
+                }
+            } else if (!Hallucination() && !Is_rogue_level(game.u.uz)) {
+                // API.md:639: a module color override belongs to the
+                // monster at the destination, not the reflected source.
+                const mon = m_at(x, y);
+                const type = mon && game.extensionHost.types.monsters[monsndx(mon.data) - NUMMONS];
+                if (type?.color != null && type.like === glyph.mnum)
+                    color = type.color;
+            }
+        }
+    }
     // Unresolved descriptors retain their existing tame hint until their
     // producer supplies an identity. Capture it here, never during repaint.
     const glyphflags = gm?.glyphflags ?? (glyph?.mon?.mtame ? MG_PET : 0);
@@ -1213,7 +1239,7 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
     if (glyphnum === undefined || old.disp_glyphnum !== glyphnum
         || old.disp_ch !== ch || old.disp_color !== color
         || old.disp_decgfx !== !!decgfx || old.disp_attr !== (attr | 0)
-        || old.disp_customcolor !== (colorMap?.customcolor ?? 0)
+        || old.disp_customcolor !== (gm?.customcolor ?? 0)
         || old.disp_glyphflags !== glyphflags
         || old.disp_tileidx !== (gm?.tileidx ?? 0)
         || game.iflags?.use_background_glyph) {
@@ -1225,10 +1251,10 @@ export function show_glyph_cell(x, y, ch, color = NO_COLOR, decgfx = false, attr
             disp_attr: attr | 0,
             disp_glyph: glyph,
             disp_glyphnum: glyphnum,
-            disp_customcolor: colorMap?.customcolor ?? 0,
+            disp_customcolor: gm?.customcolor ?? 0,
             disp_glyphflags: glyphflags,
             disp_tileidx: gm?.tileidx ?? 0,
-            disp_color256idx: colorMap?.color256idx ?? 0,
+            disp_color256idx: gm?.color256idx ?? 0,
             disp_u: gm?.u ?? null,
             gnew: 1,
         };

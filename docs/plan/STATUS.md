@@ -2,6 +2,17 @@
 
 ## Phase Two is now the ranking target
 
+Reflected glyphs now use their own native color at the destination, including
+custom glyph metadata and positional module/hero overrides. The unchanged
+Quendor continuation now matches all 85 C screens, 54 animation frames and
+1,163 RNG calls through both native and fresh-import paths. Eighteen focused
+color controls pass. Two older constructed expectations are corrected from
+floor colors to the native Wizard glyph's white; independent reference screens
+are unchanged. All 13 selected suites and 3,658 maintained C boundaries pass
+on restricted Node 25. The seven-fixture timeout gate and actual 843-boundary
+worker also pass. Receipts: p2ref/reflection-checks/reflection-current-result.json
+and reflection-hang-current-result.json.
+
 Remembered landmark painting now uses the shared style when combat cleanup
 restores a square. The unchanged Quendor continuation improves from 69/85 to
 80/85 matching screens; all 1,163 RNG calls remain exact. Five color differences

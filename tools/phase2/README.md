@@ -22,6 +22,7 @@ node tools/phase2-host-bootstrap-test.mjs
 node tools/phase2-extension-attacks-test.mjs
 node tools/phase2-extension-monster-actions-test.mjs
 node tools/phase2-landmark-paint-test.mjs
+node tools/phase2-reflection-color-test.mjs
 node tools/phase2-menu-count-test.mjs
 node tools/phase2-wizard-intrinsic-test.mjs
 node tools/phase2-world-test.mjs
@@ -58,12 +59,14 @@ disabled code and large host sequence counters. Forty fresh imports preserve
 134 observations. The supplied base continuation matches its four reference
 screens and 62 calls. The supplied Quendor continuation matches all 1,163
 reference calls and the native port's 31 observations and 54 animation frames.
-Remembered-landmark cleanup now repairs all 11 disappearing-landmark screens,
-raising the full continuation from 69/85 to 80/85 exact screens. Five color-only
-differences remain, shared by native and imported play. Run
-`node tools/phase2-landmark-paint-test.mjs --reference` for the strict diagnostic;
-it currently exits unsuccessfully on those five screens without exclusions.
-The default landmark suite checks 15 focused native image and memory cases. The vision suite covers
+Remembered-landmark cleanup and native reflected-glyph colors now make all
+85 continuation screens exact, including its 54 animation frames. Run
+`node tools/phase2-landmark-paint-test.mjs --reference` for the strict comparison;
+no cells or colors are excluded. The default landmark suite checks 15 focused
+native image and memory cases. The reflection-color suite adds 18 checks for
+native/custom colors, destination overrides and unchanged memory/RNG. Two old
+constructed expectations incorrectly used the displaced floor's color; they now
+use the native Wizard glyph's white, as the pinned glyph owner requires. The vision suite covers
 21 cache derivation groups without drawing or changing remembered state.
 
 The monster-actions suite checks module-owned `take`, `anger` and `flee`

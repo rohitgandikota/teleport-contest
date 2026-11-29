@@ -7,6 +7,7 @@ node tools/phase2-reference-check.mjs tools/phase2/terminal-colors.session.json.
 node tools/phase2-reference-check.mjs tools/phase2/version.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
 node tools/phase2-meat-fill-test.mjs
+node tools/phase2-adapter-test.mjs
 node tools/phase2-session-test.mjs
 node tools/phase2-calendar-test.mjs
 node tools/phase2-config-path-test.mjs
@@ -16,6 +17,19 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The checker and driver suite load the public `phase2-adapter.mjs` entry point.
+Under Node 25.6.0 it preserves all 233 maintained C boundaries and six animation
+frames, plus 285 bulk-driver observations and nine frames. The adapter check
+also exercises traditional save-and-exit, restoration from the supplied store,
+closed-session rejection and a fresh launch in the same module graph. The 362
+resume observations and 31 disk-save path checks remain unchanged.
+Portable checkpoint methods still reject explicitly; native Livesnap, undo and
+enabled-module gameplay remain incomplete.
+The unchanged official worked example loads the adapter in its declared source
+sandbox, then stops at the first export with `Native Livesnap export is not
+implemented`. It does not pass. The NFS receipt is
+`p2ref/js-checks/adapter-current-result.json`.
 
 The compressed fixture holds ten C cases, 42 boundaries and six animation
 frames. It covers black inventory coloring, HP highlighting, a dropped camera,

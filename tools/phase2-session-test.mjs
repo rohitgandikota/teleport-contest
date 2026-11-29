@@ -1,7 +1,7 @@
 // Incremental driving must preserve the existing engine's complete key stream.
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { createEngineSession } from '../js/phase2_session.js';
+import { createSession as createEngineSession } from '../phase2-adapter.mjs';
 import { runSegment } from '../js/jsmain.js';
 import { game } from '../js/gstate.js';
 import { decodeScreen } from '../frozen/screen-decode.mjs';

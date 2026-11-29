@@ -11,16 +11,18 @@ recorder patches. The normative contracts are in `phase2/`.
 1. Integrate the official kit and declare `js` as the shipping source directory.
    Check supplied files against upstream, JavaScript and shell syntax, JSON,
    the source manifest and preserved anchor ancestry. This changes the reference
-   and tooling, not gameplay. The required adapter is still to be implemented.
+   and tooling, not gameplay. The required root adapter now exposes base play.
 2. Drive one running game through the root `phase2-adapter.mjs`. Mark actual
    command boundaries in the command reader. Return structured terminal cells,
    cursor, core RNG calls and every animation frame. Test prefixes, counts,
    prompts, terminal transitions and sequential sessions in one module graph.
-   The internal driver in `js/phase2_session.js` now passes 285 observations
+   The public adapter and its driver in `js/phase2_session.js` pass 285 observations
    and nine complete animation frames against the existing bulk driver, both
    locally and under Node 25.6.0 on NFS, published as `c8494c9f`. Its command/count/prefix markers are
-   explicit in the input reader. The root adapter and Livesnap wiring remain
-   unfinished; these checks establish driving consistency, not updated-C parity.
+   explicit in the input reader. The root adapter also preserves all 233
+   maintained new-C boundaries, including six animation frames, and supports
+   traditional save-and-exit followed by restore in the same module graph.
+   Portable checkpoints reject explicitly until native import/export is complete.
 3. Port updated C behavior in its existing owners, including generated data.
    Record new C cases on NFS and compare complete observations. Preserve old
    recordings as historical evidence; intentional upstream changes are not

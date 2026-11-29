@@ -90,7 +90,10 @@ export class PhaseTwoSession extends NethackGame {
             this._terminal = true;
             this._publish('terminal');
         } catch (error) {
-            if (error !== closed) {
+            if (error?.__nh_gameover) {
+                this._terminal = true;
+                this._publish('terminal');
+            } else if (error !== closed) {
                 this._error = error;
                 this._result.reject(error);
             }
@@ -110,6 +113,13 @@ export class PhaseTwoSession extends NethackGame {
         this._input = null;
         input.resolve(key.codePointAt(0));
         return this._result.promise;
+    }
+
+    async exportLivesnap() {
+        if (this._closed || this._terminal || this._error
+            || !this._input || this._inputKind !== 'command')
+            throw new Error('Livesnap export requires a waiting command boundary');
+        throw new Error('Native Livesnap export is not implemented');
     }
 
     // The installer owns saved gameplay and private module state. It runs

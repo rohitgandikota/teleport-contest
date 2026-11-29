@@ -2,6 +2,17 @@
 
 ## Phase Two is now the ranking target
 
+The public `phase2-adapter.mjs` now exposes the incremental base-game driver.
+Its Node 25.6.0 checks pass all 233 maintained C boundaries and six animation
+frames, 285 bulk-driver observations/nine frames, 362 resume observations and
+31 disk-save path checks. A separate public-entry check verifies traditional
+save-and-exit, reopening from shared storage and sequential fresh launches.
+The driver handles the native game-over exception as a terminal observation.
+The unchanged official worked example loads in its declared source sandbox,
+then fails at the first portable export with an explicit unsupported error.
+Full native Livesnap import/export, undo and enabled-module gameplay remain
+unfinished. NFS receipt: p2ref/js-checks/adapter-current-result.json.
+
 Kit integration is pushed as `725f500f`. The official delta calculator reports
 8,042 added normalized bytes and full 50/50 size credit against the Phase One
 anchor. This is not an overall correctness or leaderboard score.

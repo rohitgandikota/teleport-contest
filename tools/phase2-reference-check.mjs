@@ -2,7 +2,7 @@
 import { readFile } from 'node:fs/promises';
 import { gunzipSync } from 'node:zlib';
 import { isDeepStrictEqual as equal } from 'node:util';
-import { createEngineSession } from '../js/phase2_session.js';
+import { createSession } from '../phase2-adapter.mjs';
 import { DEC_TO_UNICODE } from '../js/terminal.js';
 
 // The legacy decoder uses 8 for both default and ANSI bright black. Keep the
@@ -56,7 +56,7 @@ for (const path of process.argv.slice(2)) {
         for (const key of ['seed', 'datetime', 'tzOffset', 'nethackrc', 'jsModules',
             'unix_username', 'configfile_path', 'historyLimit'])
             if (Object.hasOwn(segment, key)) config[key] = segment[key];
-        const { session, observation } = await createEngineSession(config);
+        const { session, observation } = await createSession(config);
         let current = observation;
         const report = { name: segment.name, boundaries: segment.steps.length,
             screens: 0, cursors: 0, rng: 0, animationBatches: 0, animationFrames: 0,

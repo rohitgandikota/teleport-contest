@@ -64,8 +64,11 @@ recorder patches. The normative contracts are in `phase2/`.
    observations. Script callbacks and process readiness now pass eight groups
    under restricted Node 25, including actual native consumers and disk reload.
    Fresh core initialization resets tutorial gates; continuous restoration
-   retains them. Remaining context, tutorial state and retained-level paging
-   still need native projection.
+   retains them. Command context now passes ten groups under restricted Node 25,
+   with actual lock, engraving, meal and repeat consumers. Five reinstalls
+   preserve 18 following observations and all RNG contexts. Pending extension
+   transfer representation, tutorial state and retained-level paging still need
+   completion before full installation.
    Ordinary level restoration now preserves native chain order, timestamps,
    pet hunger and shop residency. Ten groups pass on restricted Node 25,
    including three real cases with all 15 pre-change stream hashes retained,

@@ -20,6 +20,7 @@ node tools/phase2-progress-test.mjs
 node tools/phase2-identity-test.mjs
 node tools/phase2-knowledge-test.mjs
 node tools/phase2-script-test.mjs
+node tools/phase2-context-test.mjs
 node tools/phase2-extension-travel-test.mjs
 node tools/phase2-engraving-test.mjs
 node tools/phase2-quest-test.mjs
@@ -34,6 +35,15 @@ The reference checker compares every cell, cursor, core RNG call and complete
 animation frame. It distinguishes ANSI bright black (8) from the terminal
 default, which the legacy screen decoder represents with the same number.
 It does not normalize version banners or skip differing cells.
+
+The context suite checks both complete external records, 40 lock combinations,
+all five run modes, actual box/door and engraving continuation, meal warnings,
+repeat-queue producers, shared references and historical C-load resets. Five
+ordinary reinstalls preserve 18 following observations and all RNG contexts.
+All ten groups and nine selected suites pass under restricted Node 25, including
+all 1,296 C boundaries. Receipt: `p2ref/js-checks/context-current-result.json`.
+See [native owner coverage and limits](context-owners.md). Pending extension
+transfer export remains explicitly unsupported; this is not a complete importer.
 
 The travel suite covers exact/random teleport, buried punishment equipment,
 trap and terrain effects, exclusions, fallback placement, deferred transfers,

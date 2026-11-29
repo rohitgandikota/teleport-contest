@@ -2,6 +2,17 @@
 
 ## Phase Two is now the ranking target
 
+Command context now stages native interrupted-operation pointers, repeat queues,
+travel memory, warning gates and the same-move monster-alignment cache. Both
+complete external records match. Ten groups pass on restricted Node 25,
+including 40 lock combinations, actual box/door continuation, finger engraving,
+deferred meal feedback and five ordinary reinstalls preserving 18 observations.
+All nine selected suites pass, including all 1,296 C boundaries. Receipt:
+p2ref/js-checks/context-current-result.json. Owner coverage and limits are in
+tools/phase2/context-owners.md. Pending extension transfers reject explicitly
+until their portable representation is resolved. Tutorial suspension, retained
+level paging and complete installation still block full Livesnap and undo.
+
 Extension teleport and deferred transfer now use native location selection,
 trap and ball handling, level save/reload, pets and arrival callbacks. Requested
 landings occur after arrival listeners without a second trap or pickup pass.

@@ -177,6 +177,35 @@ remain unfinished.
 ## Portable save documents
 
 ```sh
+node tools/phase2-history-test.mjs
+```
+
+The message owner retains each ordinary line's starting move, keeps that move
+when messages join, and records null for prompt and quest-summary lines. It
+captures chronological history without flushing the pending message. Pure
+installation preserves ring rotation, recall distance and a checkpoint copy
+at the next-write slot without painting or consuming RNG.
+
+The actual official base game now matches its supplied history at the first
+save boundary, as well as all seven preceding screens. This check exposed
+discarded quest summaries, a missing history commit before yes/no prompts and
+the absent deity-gender initialization. The fixes also follow the updated C
+guard against appending to an empty logical line after a no-history prompt.
+
+All 11 groups pass on Node 25.6.0, including three additional role startups,
+both external history components, full-ring overwrite and failed-install
+neutrality. Reinstalling at 38 real command boundaries preserves 92 observations
+in all four recall modes. The 233 maintained C boundaries, 285 driver
+observations, 362 command-resume observations, adapter and disk-save checks,
+and 28 extension-core checks also pass. NFS receipt:
+`p2ref/js-checks/history-current-result.json`.
+
+This is a history component, not complete import. Installation explicitly
+rejects empty committed entries and a recall cursor aliasing the next-write
+slot, which the native ring cannot represent. The insurance-copy branch is
+checked directly; automatic level-change checkpoint wiring remains separate.
+
+```sh
 node tools/phase2-bubbles-test.mjs
 ```
 

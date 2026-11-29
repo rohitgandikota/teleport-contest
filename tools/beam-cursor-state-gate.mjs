@@ -16,6 +16,7 @@ import {ONAMES} from '../js/objects_data.js';
 import {ATTKS} from '../js/monst_data.js';
 import {cmap_names} from '../js/drawing_data.js';
 import {update_topl,show_topl_nohistory} from '../js/tty/topl.js';
+import {pushKeys} from '../js/input.js';
 
 const input=JSON.parse(readFileSync(new URL('gen-sessions/recipes/class-glyph-startup.json',import.meta.url)));
 const source=readFileSync(new URL('../js/zap.js',import.meta.url),'utf8');
@@ -60,11 +61,13 @@ test('joined message advances past both messages and two spaces',async()=>{
     assert.deepEqual(cursor(),['First.  Second.'.length,0]);
 });
 
-test('no-history prefix remains part of the physical joined message',async()=>{
+test('no-history prefix is acknowledged before the next message',async()=>{
     await setup();
-    show_topl_nohistory('Prefix: ');
+    await show_topl_nohistory('Prefix: ');
+    pushKeys(' ');
     await update_topl('A message.');
-    assert.deepEqual(cursor(),['Prefix:   A message.'.length,0]);
+    assert.deepEqual(cursor(),['A message.'.length,0]);
+    assert.equal(game._toplines,'A message.');
 });
 
 test('suppressed message changes neither the cursor nor physical cells',async()=>{

@@ -756,6 +756,7 @@ export async function hooked_tty_getlin(query, hook, suppress_history = false) {
         /* Strcat(strcat(strcpy(gt.toplines, query), " "), obufp): the
            prompt and the answer so far are what ^P recalls */
         game._toplines = `${query} ${buf}`;
+        game._topline_move = null; // FIELDS.md: prompt lines have no origin move.
         const c = String.fromCharCode(await nhgetch());
 
         if (c === '\x1b' || c === '\xff') {

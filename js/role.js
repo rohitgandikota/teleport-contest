@@ -459,6 +459,12 @@ export function role_init(initrole, initalign) {
         }
     }
 
+    // src/role.c:2084-2085: deity gender follows the chosen pantheon and
+    // starting alignment. A leading underscore marks a goddess.
+    const pantheon = urole.lgod ? urole : roles[game.pantheon];
+    const deity = [pantheon.lgod, pantheon.ngod, pantheon.cgod][initalign];
+    game.quest_godgend = deity?.startsWith('_') ? 1 : 0;
+
     if (pmIndex(urole.mnum) === PMNAMES.PM_CLERIC) {
         game.objects[ONAMES.SPE_LIGHT].oc_skill = SKILLS.P_CLERIC_SPELL;
         game.objects[ONAMES.SPE_LIGHT].oc_subtyp = SKILLS.P_CLERIC_SPELL;

@@ -64,7 +64,9 @@ export const SAVE_SKIP_KEYS = new Set([
     /* transient topline machinery: C never saves the message window's
        state, and restoring a mid-'Saving...' pending line replayed a
        stale --More-- on the welcome-back boot */
-    '_pending_message', '_toplin', '_toplines', '_topl_cury',
+    '_pending_message', '_toplin', '_toplines', '_topl_cury', '_topline_move',
+    // Traditional C history stores strings only, so restored moves are null.
+    '_msg_history_moves',
 ]);
 
 /* keys whose values are static tables rebuilt from data files; saving them
@@ -260,6 +262,7 @@ function save_checkpoint() {
         remember(engraving);
     remember(game.light_sources); // discard_flashes splices this array.
     remember(game._msg_history); // Dormant held/hiding feedback can append.
+    remember(game._msg_history_moves);
     for (const rng of [game.coreCtx, game.dispCtx]) {
         remember(rng);
         remember(rng?.r);

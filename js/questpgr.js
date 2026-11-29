@@ -40,6 +40,7 @@ import { OBJ_MINVENT } from './obj.js';
 import { OBJ_MIGRATING } from './obj.js';
 import { OBJ_BURIED } from './obj.js';
 import { DEADMONSTER } from './monst.js';
+import { putmsghistory } from './tty/topl.js';
 
 const Moloch = 'Moloch';
 
@@ -377,7 +378,7 @@ export async function com_pager_core(section, msgid, showerror) {
     }
 
     /* the synopsis goes to putmsghistory(), which never reaches the screen */
-    if (synopsis) convert_line(synopsis);
+    if (synopsis) putmsghistory(convert_line(synopsis));
     return true;
 }
 

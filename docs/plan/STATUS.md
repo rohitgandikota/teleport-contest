@@ -23,6 +23,23 @@ water-vault control. That control selects a paper escape item, so it proves
 regression neutrality, not ordinary glass-chest reach or opening behavior.
 Candidate source SHA is 3de49e1f2a97106879dfc2c552b81a2323afb373ea37048f5ac47582c9488ff3.
 NFS receipt: p2ref/js-checks/water-vault-current-result.json.
+The chest correction is pushed as `7669f08c`.
+
+Native message history now retains nullable origin moves and has pure capture
+and installation functions in tty/topl. The actual official base example's
+first save history matches exactly, with all seven screens unchanged. This
+test exposed three missing producers: quest synopses were discarded, yes/no
+prompts replaced the prior logical line without banking it, and role_init
+never initialized the deity's gender. Those are fixed along with f08's guard
+against appending to an empty logical line after a no-history prompt.
+Node 25 passes all 11 focused groups, including 38 owner reinstalls across
+92 observations in four recall modes. All 233 maintained C boundaries,
+285 driver observations, 362 resume observations, adapter/disk-save checks
+and 28 extension-core checks remain exact. The existing 18 beam/cursor groups
+and refused-storage-write control pass locally. NFS evidence is
+p2ref/js-checks/history-current-result.json. Full import is still incomplete;
+the ring owner rejects non-native empty entries and aliased recall cursors,
+and automatic level-change insurance history still needs its caller.
 
 Kit integration is pushed as `725f500f`. The official delta calculator reports
 8,042 added normalized bytes and full 50/50 size credit against the Phase One

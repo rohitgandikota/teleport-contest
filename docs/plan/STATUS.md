@@ -129,6 +129,18 @@ parity. Current receipts are in p2ref/js-checks/meat-current-result.json.
 The maintained native fixture is 291,144 bytes compressed; raw data stays
 on NFS. Native Livesnap ownership and gameplay extension integration remain
 the main adapter blockers.
+The Meat checkpoint is pushed as `236e265e`.
+
+Returning-weapon and elemental-siege cooldowns now live on the game root,
+with zero values for new sessions and explicit exclusion from traditional
+disk saves. A Node 25 reproduction confirmed the prior private siege gate
+leaked into the next game. Nineteen source controls now pass, including a real
+aklys return, strict 500/200-move boundaries, restored values, sequential
+games and RNG suppression. All 233 maintained C boundaries, 362 resume
+observations and 31 save/path checks also pass. NFS receipts are in
+p2ref/js-checks/cooldown-current-result.json. Native hero review additionally
+requires capture from actual live JS owners, beyond round-tripping projected
+records; that integration review is still in progress.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

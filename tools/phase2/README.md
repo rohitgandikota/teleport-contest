@@ -140,6 +140,21 @@ remain unfinished.
 ## Portable save documents
 
 ```sh
+node tools/phase2-cooldown-test.mjs
+```
+
+Returning-weapon and elemental-siege message cooldowns now belong to each game.
+They can be captured for continuous restoration and start at zero for a new
+game. Traditional C disk saves still omit them. On the prior Node 25 runtime,
+two identical constructed siege setups in successive games produced different
+messages because a private cooldown survived the first game. Both now agree.
+All 19 focused checks pass, including actual tethered-weapon return, the exact
+500/200-move suppression boundaries, restored gate values and the siege chance
+draw. The 233 maintained C boundaries, 362 resume observations and 31 disk-save
+path checks also pass on Node 25.6.0. These are owner checks, not complete
+Livesnap or undo integration.
+
+```sh
 node --max-old-space-size=512 tools/phase2-livesnap-test.mjs
 ```
 

@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "index": 0,
+      "exit": 0,
+      "logSHA256": "7e85059ec56ebf1e4430ccd174f1873269ef61ad5d8f0e754da14be14d0e5f9f"
+    },
+    {
+      "index": 1,
+      "exit": 0,
+      "logSHA256": "5871bf2742304859ea8f2afc4c1420f8d85da96d8110cf0bb91c6b773186965b"
+    }
+  ],
+  "seconds": 4.065,
+  "batches": 1
+}

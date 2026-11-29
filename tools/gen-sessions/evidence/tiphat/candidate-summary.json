@@ -1,0 +1,14 @@
+{
+  "cases": 7,
+  "producers": 7,
+  "passed": 36,
+  "total": 36,
+  "neutrality": 14,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0,
+  "negativeIndexes": [
+    5,
+    6
+  ],
+  "failures": []
+}

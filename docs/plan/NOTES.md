@@ -11,6 +11,16 @@ Newest first within each section.
 
 ---
 
+## Tipping a hat can use a turn even when cancelled
+
+C tiphat saves the hat's old bknown value before checking its curse or asking
+for a direction. Cancelling with an unknown hat can therefore consume a turn.
+A cursed hat reports its curse before any direction prompt. dotip must route
+the actually worn helmet to tiphat; an unworn hat and another selected item
+keep the ordinary fallback. Seven native cases confirm these paths. Horizontal
+monster responses and the steed branches are source-reviewed but not covered
+by this initial family.
+
 ## Fire damage can drain a human level at the HP floor
 
 In dofiretrap, C saves the old maximum before the second damage roll. If the

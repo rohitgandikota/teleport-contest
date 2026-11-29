@@ -1,0 +1,70 @@
+{
+  "beforeC": true,
+  "allInputKeysRequired": true,
+  "sourceOnlyPredictions": true,
+  "windows": [
+    {
+      "index": 0,
+      "start": 27,
+      "end": 31,
+      "screenIncludes": [
+        "The lout here doesn't acknowledge you..."
+      ],
+      "wearBefore": true
+    },
+    {
+      "index": 1,
+      "start": 27,
+      "end": 31,
+      "screenIncludes": [
+        "There's no one up there."
+      ],
+      "wearBefore": true
+    },
+    {
+      "index": 2,
+      "start": 27,
+      "end": 31,
+      "screenIncludes": [
+        "There's no one down there."
+      ],
+      "wearBefore": true
+    },
+    {
+      "index": 3,
+      "start": 27,
+      "end": 31,
+      "screenIncludes": [
+        "At whom? (in what direction)"
+      ],
+      "wearBefore": true
+    },
+    {
+      "index": 4,
+      "start": 25,
+      "end": 28,
+      "screenIncludes": [
+        "You can't.  It is cursed."
+      ],
+      "wearBefore": true
+    },
+    {
+      "index": 5,
+      "start": 25,
+      "end": 28,
+      "screenIncludes": [
+        "Nothing happens."
+      ],
+      "wearBefore": false
+    },
+    {
+      "index": 6,
+      "start": 45,
+      "end": 48,
+      "screenIncludes": [
+        "Nothing happens."
+      ],
+      "wearBefore": true
+    }
+  ]
+}

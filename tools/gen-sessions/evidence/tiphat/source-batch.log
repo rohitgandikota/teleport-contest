@@ -1,0 +1,7 @@
+{"index":0,"name":"worn-self","producer":true,"passed":4,"total":5,"failed":["C command response"]}
+{"index":1,"name":"worn-up","producer":true,"passed":4,"total":5,"failed":["C command response"]}
+{"index":2,"name":"worn-down","producer":true,"passed":4,"total":5,"failed":["C command response"]}
+{"index":3,"name":"worn-cancel","producer":true,"passed":4,"total":5,"failed":["C command response"]}
+{"index":4,"name":"worn-cursed","producer":true,"passed":4,"total":5,"failed":["C command response"]}
+{"index":5,"name":"unworn-negative","producer":true,"passed":5,"total":5,"failed":[]}
+{"index":6,"name":"other-item-negative","producer":true,"passed":6,"total":6,"failed":[]}

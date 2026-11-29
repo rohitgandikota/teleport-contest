@@ -1,0 +1,184 @@
+{
+  "runtimeSHA256": "15294e63136f87f1e2e3b4806ea20982da201db5cf64cb9e5cc008ff08c65283",
+  "candidateSealSHA256": "914d6aa4603eb11731c787cdde728b2276d6f2f17a54f7f8a3142da91abcc064",
+  "promotionSealSHA256": "a37928b2fbde61d87dbadc5853f422988265fe41a935f38979667ea712612ef8",
+  "nativeSHA256": "bb560f2ab00e585855228d94145542284942dcde6fd2bef6c09955abdba678cb",
+  "installedGateReportSHA256": "6339c9ccafe2633a104989afd3859c19748e2483ad0af97819ee2810d2554fa3",
+  "installedWholeReportEqualsPromotion": true,
+  "focused": {
+    "sourceChecks": "36/36",
+    "nativeCases": "7/7",
+    "neutrality": 14,
+    "completeNegativeCases": 2,
+    "negativeHashes": 10
+  },
+  "originalDiagnostics": {
+    "sourceChecks": "31/36",
+    "nativeCases": "2/7",
+    "retainedUnchanged": true
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T05:04:58.464626+00:00",
+    "sessions": 961,
+    "passed": 961,
+    "failures": [],
+    "totals": {
+      "screens": 975566,
+      "cursors": 975566,
+      "rngCalls": 20942974,
+      "animFrames": 33380
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 961,
+    "allFilesFixed": 1252,
+    "allFilesSHA256": "cb6a0bd0b0438d6f39566a190dfd6fae73ba08cac80dab502e5c48aafa21ecb8",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T04:53:57.349408+00:00",
+      "workers": 2,
+      "pid": 4040977,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.556640625,
+        1.1826171875,
+        1.0703125
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "cb6a0bd0b0438d6f39566a190dfd6fae73ba08cac80dab502e5c48aafa21ecb8"
+    },
+    "logs": {
+      "shard-0.log": "6b6b10a3489a60676ae681e2ea4d6a6bf97486d3ac6b957b9226f0f0f519ecdb",
+      "shard-1.log": "b30d8d692fd7e26632e2a0f6f1c26d584eb33469b7ec2a96bea63ad35a0cc383"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "8c2b976f7dac47f9683fc0358ec7377e235860f8e85b4bb44cbb59580ba689bc",
+  "retained": [
+    {
+      "name": "chat-speech-guards-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/chat-speech-guards-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.47,
+      "log": ".cache/restart-20261122/tiphat-retained-chat-speech-guards-input-gate.log",
+      "sha256": "2f61e2adc30eb36e6ab64290da657d80513471b9f1b1a8a2d5a070bdeb69f140"
+    },
+    {
+      "name": "dochat-direction-targets-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/dochat-direction-targets-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 4.581,
+      "log": ".cache/restart-20261122/tiphat-retained-dochat-direction-targets-input-gate.log",
+      "sha256": "8504bd8de529573e7c5a7d52ea99ecd6c418ed983c46234f5ff9a802327b57f1"
+    },
+    {
+      "name": "container-tipping-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/container-tipping-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 10.178,
+      "log": ".cache/restart-20261122/tiphat-retained-container-tipping-state-gate.log",
+      "sha256": "3dc97869ddd73dd8ea11bb8fa66246ada23135743d28baedb7e11d91a2fa14b0"
+    },
+    {
+      "name": "peaceful-minion-chat-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/peaceful-minion-chat-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.451,
+      "log": ".cache/restart-20261122/tiphat-retained-peaceful-minion-chat-input-gate.log",
+      "sha256": "5a8f5f44740a64d4cdd9961f142e1cd9677bc8aa4f880234ce4cce843546f9a2"
+    }
+  ],
+  "strict": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/tiphat.session.json"
+    ],
+    "exit": 0,
+    "seconds": 30.399,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/tiphat-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAuditFindings": [],
+  "limits": [
+    "The initial seven cases do not exercise horizontal monster responses, a steed, Deaf, invisibility, hallucination or known-curse cancellation.",
+    "Regression corpus parity does not establish held-out parity or complete port coverage."
+  ]
+}

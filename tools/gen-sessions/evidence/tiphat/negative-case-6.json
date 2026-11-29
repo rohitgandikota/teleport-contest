@@ -1,0 +1,3490 @@
+{
+  "index": 6,
+  "name": "other-item-negative",
+  "hashes": {
+    "screens": "c5497e341b41fa33b4786eee6ed5eaefebdcf488aff9464980a2de9f4006c72a",
+    "cursors": "5b0dcdc0d7ccad3ebd4716f19ef221872cc9ba8c37381a7172be816f3d81685e",
+    "calls": "56d8dcd6dbfc596038cf1a302bf8ec404a7c408b61952229071c995d15918420",
+    "slices": "8f7a3985c33f4fa7178412ee43cc49174eb8f7364e81ed7024b7c388b280d5c6",
+    "frames": "e9c0fffcf333ef825cf4383dade7fc993aaeb757765281c4f6035fbf1d51d533"
+  },
+  "producer": true,
+  "checks": [
+    {
+      "kind": "producer",
+      "name": "all keys captured",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "actual wished fedora in slot a",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "actual wear and curse state",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "healthy before command",
+      "pass": true
+    },
+    {
+      "kind": "behavior",
+      "name": "C command response",
+      "pass": true
+    },
+    {
+      "kind": "producer",
+      "name": "different selected item is an apple",
+      "pass": true
+    }
+  ],
+  "before": {
+    "step": 40,
+    "turn": 2,
+    "xy": [
+      60,
+      15
+    ],
+    "hp": 12,
+    "hpmax": 12,
+    "mortality": 0,
+    "multi": 0,
+    "direction": [
+      0,
+      0,
+      0
+    ],
+    "helmet": {
+      "o_id": 34,
+      "otyp": 92,
+      "invlet": "a",
+      "quan": 1,
+      "owornmask": 4,
+      "cursed": 0,
+      "bknown": 0,
+      "where": 3
+    },
+    "inventory": [
+      {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      {
+        "o_id": 35,
+        "otyp": 277,
+        "invlet": "b",
+        "quan": 1,
+        "owornmask": null,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      }
+    ],
+    "topline": "b - an apple.",
+    "monsters": [
+      {
+        "id": 15,
+        "species": 12,
+        "xy": [
+          73,
+          5
+        ]
+      },
+      {
+        "id": 12,
+        "species": 70,
+        "xy": [
+          62,
+          11
+        ]
+      },
+      {
+        "id": 7,
+        "species": 12,
+        "xy": [
+          49,
+          5
+        ]
+      },
+      {
+        "id": 4,
+        "species": 322,
+        "xy": [
+          37,
+          17
+        ]
+      }
+    ]
+  },
+  "states": [
+    {
+      "step": 0,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "Hello wizard, welcome to NetHack!  You are a neutral male human Wizard.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? ",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? u",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? un",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? unc",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncu",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncur",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncurs",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncurse",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed ",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed f",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed fe",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed fed",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed fedo",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed fedor",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [],
+      "topline": "For what do you wish? uncursed fedora",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "a - a fedora.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "turn": 1,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": null,
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "a - a fedora.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "You are now wearing a fedora.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "You are now wearing a fedora.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "You are now wearing a fedora.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? ",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? u",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? un",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? unc",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncu",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncur",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncurs",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncurse",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 31,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncursed",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 32,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncursed ",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 33,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncursed a",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 34,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncursed ap",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 35,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncursed app",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 36,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncursed appl",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 37,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "For what do you wish? uncursed apple",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 38,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "b - an apple.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 39,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "b - an apple.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 40,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "b - an apple.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 41,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "# ",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 42,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "# t",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 43,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "# ti",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 44,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "# tip",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 45,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 46,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "Nothing happens.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 47,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "Nothing happens.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "step": 48,
+      "turn": 2,
+      "xy": [
+        60,
+        15
+      ],
+      "hp": 12,
+      "hpmax": 12,
+      "mortality": 0,
+      "multi": 0,
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "helmet": {
+        "o_id": 34,
+        "otyp": 92,
+        "invlet": "a",
+        "quan": 1,
+        "owornmask": 4,
+        "cursed": 0,
+        "bknown": 0,
+        "where": 3
+      },
+      "inventory": [
+        {
+          "o_id": 34,
+          "otyp": 92,
+          "invlet": "a",
+          "quan": 1,
+          "owornmask": 4,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        },
+        {
+          "o_id": 35,
+          "otyp": 277,
+          "invlet": "b",
+          "quan": 1,
+          "owornmask": null,
+          "cursed": 0,
+          "bknown": 0,
+          "where": 3
+        }
+      ],
+      "topline": "Nothing happens.",
+      "monsters": [
+        {
+          "id": 15,
+          "species": 12,
+          "xy": [
+            73,
+            5
+          ]
+        },
+        {
+          "id": 12,
+          "species": 70,
+          "xy": [
+            62,
+            11
+          ]
+        },
+        {
+          "id": 7,
+          "species": 12,
+          "xy": [
+            49,
+            5
+          ]
+        },
+        {
+          "id": 4,
+          "species": 322,
+          "xy": [
+            37,
+            17
+          ]
+        }
+      ]
+    }
+  ],
+  "observedPlainEqual": true,
+  "observedDeferredEqual": true
+}

@@ -5955,6 +5955,13 @@
       "description": "Real minotaur fire dispatch keeps the human maximum and level unchanged.",
       "minimumSessions": 1,
       "normalModeRequired": false
-    }
+    },
+    {"group":"Tipping worn headgear","id":"sounds.tiphat.worn-self","cFile":"src/sounds.c","cFunction":"tiphat","description":"An actually worn uncursed fedora tipped toward self gives the lout response.","minimumSessions":1,"normalModeRequired":false},
+    {"group":"Tipping worn headgear","id":"sounds.tiphat.worn-up","cFile":"src/sounds.c","cFunction":"tiphat","description":"An actually worn uncursed fedora tipped upward reports nobody above.","minimumSessions":1,"normalModeRequired":false},
+    {"group":"Tipping worn headgear","id":"sounds.tiphat.worn-down","cFile":"src/sounds.c","cFunction":"tiphat","description":"An actually worn uncursed fedora tipped downward reports nobody below.","minimumSessions":1,"normalModeRequired":false},
+    {"group":"Tipping worn headgear","id":"sounds.tiphat.worn-cancel","cFile":"src/sounds.c","cFunction":"tiphat","description":"An actual worn fedora reaches the direction prompt and Escape cancellation.","minimumSessions":1,"normalModeRequired":false},
+    {"group":"Tipping worn headgear","id":"sounds.tiphat.worn-cursed","cFile":"src/sounds.c","cFunction":"tiphat","description":"An actual worn cursed fedora reports the curse before a direction request.","minimumSessions":1,"normalModeRequired":false},
+    {"group":"Tipping worn headgear","id":"sounds.tiphat.unworn-negative","cFile":"src/pickup.c","cFunction":"dotip","description":"Selecting an unworn fedora stays in dotip fallback and reports Nothing happens.","minimumSessions":1,"normalModeRequired":false},
+    {"group":"Tipping worn headgear","id":"sounds.tiphat.other-item-negative","cFile":"src/pickup.c","cFunction":"dotip","description":"Selecting an apple while a fedora is worn stays in dotip fallback and reports Nothing happens.","minimumSessions":1,"normalModeRequired":false}
   ]
 }

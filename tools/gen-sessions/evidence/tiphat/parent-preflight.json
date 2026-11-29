@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "sourceSealSHA256": "6ed7006d96bd51562a37aa9b936d916a2d07e6c7625197d4df1c8ecc57893322",
+  "rawSHA256": "bb560f2ab00e585855228d94145542284942dcde6fd2bef6c09955abdba678cb",
+  "exactTuples": true,
+  "exactKeys": true,
+  "integrity": true,
+  "allSevenPredicates": true,
+  "checks": [
+    {
+      "index": 0,
+      "keys": 31,
+      "boundaries": 32,
+      "requiredWindows": true
+    },
+    {
+      "index": 1,
+      "keys": 31,
+      "boundaries": 32,
+      "requiredWindows": true
+    },
+    {
+      "index": 2,
+      "keys": 31,
+      "boundaries": 32,
+      "requiredWindows": true
+    },
+    {
+      "index": 3,
+      "keys": 31,
+      "boundaries": 32,
+      "requiredWindows": true
+    },
+    {
+      "index": 4,
+      "keys": 28,
+      "boundaries": 29,
+      "requiredWindows": true
+    },
+    {
+      "index": 5,
+      "keys": 28,
+      "boundaries": 29,
+      "requiredWindows": true
+    },
+    {
+      "index": 6,
+      "keys": 48,
+      "boundaries": 49,
+      "requiredWindows": true
+    }
+  ]
+}

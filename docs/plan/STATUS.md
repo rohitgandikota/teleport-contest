@@ -1,5 +1,144 @@
 # STATUS — live handoff board
 
+## Hat checkpoint ready to publish
+
+Full961 passed961/961:975566 screens/cursors,20942974 random calls and33380
+frames. All1252 files stayed fixed; verification SHA
+8c2b976f7dac47f9683fc0358ec7377e235860f8e85b4bb44cbb59580ba689bc.
+Tiphat promotion54 verified and32 payloads installed. Seven rows appended
+4830 to4837, coverage111 unchanged. Fresh installed gate is running or
+complete; compare its entire report to promotion/fresh-report.json, then
+write parent proof and stage only tiphat paths. Full962's turn-burden raw is
+already present but must not enter the hat commit. Main runtime remains15294e63.
+
+Burden candidate18 is sealed87e51ec2633cc0a012abd361ca5e13645ca949de12a6677e33a82b211e057712.
+It passes184/184 andnative4/4 in4.092s, with both complete ordinary/native
+negative cases and all10 hashes unchanged. Full962 is now running on NFS at
+artifacts/2026-11-22/turn-burden-full962-js-checkpoint01, PID4050414, twoCPU,
+default45s/no retries,1253 files, all-files
+ede067babaf0cb6e49bcb9a367876125e1d557ba3984fc0cc5499c80358cf96d.
+Leibniz now owns isolated burden promotion, four rows after4837. Install its
+runtime only after the hat checkpoint is committed and pushed.
+
+Wizard prerequisite candidate now passes23/23 andnative3/3 in13.981s, retaining
+original64 diagnostic59/64. It confirms actual numeric0 mind flayer130 and
+booleanfalse targets, plus venom389 aimed at eyeless ochre jelly347. Exact
+first target order remains unobserved. Euclid is sealing its complete proof;
+parent must compose all four changed owners against the newer runtime.
+
+Rogue corrected observer33 is sealed86d66bb26175e6963886107152767f201c575af298b43dfb3ef979f1f1208263,
+69/70. All3 creations and modes now pass, but its first Rogue choice was
+lowercase ochre jelly then yellow dragon, a permitted C retry. Preserve that
+miss. Sartre owns a separately locked four-creations-per-case proposal on
+the same seed/date/RC and entry prefix. No adaptive input or seed search.
+
+## Hat tipping regression; burden confirmed; Wizard prerequisites
+
+Published main is still a7fa4713. Main now has the unpublished two-file tiphat
+candidate in sounds.js/pickup.js and its canonical C fixture. Runtime map:
+15294e63136f87f1e2e3b4806ea20982da201db5cf64cb9e5cc008ff08c65283.
+Do not overwrite it when composing another candidate. Source tiphat7 qualified
+all seven setups, initially31/36; C baseline2/7. Candidate36/36 and native7/7
+pass in one4.065s batch. Both complete negative rows5/6 and all10 hashes are
+byte-identical;14 observer/plain/deferred checks pass. Candidate seal:
+914d6aa4603eb11731c787cdde728b2276d6f2f17a54f7f8a3142da91abcc064.
+Original raw SHA: bb560f2ab00e585855228d94145542284942dcde6fd2bef6c09955abdba678cb.
+The raw contains228 keys,235 boundaries,15565 calls and no frames. Complete
+owner and caller are ported; horizontal monster responses, steed, Deaf,
+invisibility, hallucination and known-curse cancellation remain untested.
+
+Four retained chat/container gates and45 strict workers pass. Static audit is
+empty. Full961 runs on NFS at artifacts/2026-11-22/tiphat-full961-js-checkpoint01,
+PID4040977, twoCPU workers, default45s, no retries. It links960 old fixtures
+and pins1252 files; all-files SHA:
+cb6a0bd0b0438d6f39566a190dfd6fae73ba08cac80dab502e5c48aafa21ecb8.
+Latest poll: both shards running. Leibniz owns isolated tiphat-promotion,
+preserving36 assertion bodies,7 native cases and two full negatives. Parent
+must verify/install that gate and seven registry rows, collect full961,
+commit/push immediately, and verify all tested blobs. No C rerecording.
+
+Burden source30 is verified:148/148 producers,23/28 HP checks,8/8 neutrality;
+seal8c61a2f39334143790bf7e2eaa3838fe91a28c4bcdaa06feb9e1cf383f4904af.
+Metadata9 seal0000fccd15afa933b7323ece121cc71712fc39b486e273c5599a80b7a51df12f.
+Original C4 completed once and all exact input/status-window checks pass.
+Raw cd285dfdfdc7d235a86023ebe983deb4177b8437dc1e4f3d3c6f9643fe06132c,
+1296 keys/1300 boundaries/9338 calls/0 frames. Native baseline2/4 only differs
+in positive HP status, first317 and274; complete calls/slices already exact.
+Both negative cases match. Parent prepared turn-burden-candidate on the hat
+runtime, changing only allmain/hack; map306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019.
+One source/native candidate batch is running or completed; inspect receipt
+before any further work. Original probe184 bodies unchanged. Awaiting exercise
+is needed because its non-async wrapper returns encumber_msg's Promise.
+Prayer, changing capacity, natural Pw, polymorph and fainting remain untested.
+
+Wizard intervention candidate fixes the first interventions but still has
+native1/3, required19/23 and original diagnostic59/64. Preserve that packet.
+Euclid owns a separately locked prerequisite candidate after reading complete
+owners: mind_blast peacefulness compares booleans against numeric one-bit
+fields, and ohitmon uses a target-insensitive blindness helper. First remaining
+RNG differences1848 and1813. Full original3 native cases must match before
+promotion. Exact peaceful monster pair/target rejection cause is unproved;
+do not manufacture evidence or weaken original predicates. No main edits.
+
+Sartre's first Rogue pick_nasty source batch failed51/70 because its observer
+retained a stale destructured game object across resetGame. This is a probe
+failure, not an established gameplay exception. Original plain/deferred runs
+match in all3 cases, kitten23/23. Failed29 seal:
+64c7cfd2b041492e2673d92a5d13983716c5f505779d630c62260dc6717b433c.
+A separate corrected-observer batch is authorized on the same exact3 inputs,
+fixedc88, no adaptive seed/input change. Preserve original failures and all
+available negative hashes. If qualified, prepare metadata for parent C only.
+
+Parent's heuristic message-literal-leads.py inspected2914 literal occurrences
+and found114 absent fragments. These are leads, not branch/completeness counts.
+It located missing tiphat; all six dig.c hits were inside disabled #if0.
+The old buried-turn caller lead therefore needs reachability review. No bulk
+artifact copies were introduced. NFS remains the full-regression location.
+
+## 2026-11-29: human HP pushed; Wizard C preflight passes
+
+Human HP-floor handling is pushed as
+`a7fa471325912d7b091d852281c5ae04ad98d50e`. Remote main matches and all 1,251
+tested Git blobs match the full960 snapshot. Publication receipt SHA:
+bc9019b802fe850b813de10a129cca2d5200c1e58e3741c3e82390f6d20e8274.
+Main has no unpublished runtime changes. Current runtime remains c88fe4b.
+
+Wizard metadata lock is sealed and verified:
+4f4f4a2d8b4eae151b093198e3a99b50ad4dcf1c20b038fbeaa3685e5859b29d.
+It preserves the same three original tuples (2,973/2,987/2,948 keys), adding
+only primary metadata. Recipe SHA:
+aaf215a206d3581770b92547283fa613f7719d8950447cac5a8a5511a723fd18.
+Native window SHA: bef0da3f4e4bfd08428c44261333767e282c152c50867c552469c5dd4aea3782.
+C rn1 expands to an annotated rn2(250) call plus 50; no result or intervention
+arm is predetermined. The sole original C recording completed and its exact
+input, metadata, integrity and original producer-window checks pass. Raw SHA:
+711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a.
+It contains 8,908 keys, 8,911 boundaries, 264,604 random calls and 761 frames.
+Both positives initialize the timer at step 517 with the expected annotated
+rn2(250) call; the negative does not. The prayer force/light window passes.
+All input keys were recorded, which does not establish survival or 350 actual
+C turns. Parent preflight log SHA:
+ce1032e522668d86d140897334cbcc2a056782173ac61fbfad85772b81d82053.
+Never rerecord. Euclid owns one bounded native baseline on fixed369, then a
+conditional isolated intervene/timer candidate if divergence qualifies and
+the complete negative matches. Preserve the original 56/64 source result,
+failed shield predicate and prayer-text predicate. No main edits yet.
+
+Leibniz's burden source26 is verified, seal
+8fc84eb9f70ce1e0e418d1a20ca00259205c02cde678e7caab2a2643624205eb.
+One newly locked four-case source batch is authorized on fixedc88: heavy and
+strenuous movement, stationary strenuous and moving stressed controls.
+Exact proposal inputs must remain unchanged. Actual loadstones, power gloves,
+weights, movement and world-turn cadence must qualify before HP attribution.
+No mutating capacity helper in the observer. No C/candidate/main authorization
+yet; prayer, polymorph and faint branches remain separate limitations.
+
+Sartre audits the Rogue-level pick_nasty condition, source-only. Parent's
+broader allmain review also found absent see_nearby_monsters and the buried
+under_ground(0) caller. Those are source findings only, with no producer or
+candidate yet. The close-up helper also uses sensemon where C uses
+Blind_telepat. Preserve these leads without claiming tested coverage.
+
 ## 2026-11-29: human HP checkpoint ready to publish
 
 Promotion245 is verified and installed: 67 payloads including the unchanged

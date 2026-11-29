@@ -1,0 +1,10 @@
+{
+  "tools/gen-sessions/recipes/chat-speech-guards.json": "afb8fd2ed61a293321d79d283b129738d637d4d8b43a60980a8dda8f963ec48c",
+  "nethack-c/upstream/src/sounds.c": "d67ce86f95b8d2180f6e676ebe5532aa63561e1a208fcd158c7fdc0b164c85e8",
+  "nethack-c/upstream/src/pickup.c": "915da0f8fce16461cc42a0035f7ef3e9847fc8f8ee3708a7f017ad6587383134",
+  "nethack-c/upstream/src/do_wear.c": "cf33ad9f5b18bcdfffd09d4e99867590802735a9ae2d34b9eb2b64880fa459c7",
+  "nethack-c/upstream/src/objnam.c": "445d0b8697ceeb93f1249599b16caffb101a832ee425d76f9eb3fd65088f1dd3",
+  "nethack-c/upstream/include/extern.h": "f7e0008bf1d5d5d7a3b7b14ea04a6e14f78ce054444a2d53f06da31802ce6cbe",
+  "js/sounds.js": "9eea8e62aecfb144556a504d6973b5836a53ade908a418c58766f7ace399c3a5",
+  "js/pickup.js": "a5fec458919aff2173fd97e4a742eefd7b337f76986ab56ec686e5dcd2614927"
+}

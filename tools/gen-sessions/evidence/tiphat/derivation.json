@@ -1,0 +1,49 @@
+{
+  "start": "const {runSegment}",
+  "end": "\nfor (const [name, digest] of Object.entries(runtime))",
+  "originalBodySHA256": "ff83c6857c272876a08b52770cbc22ebdf92568d0bd6263ce0e50b8b955820f4",
+  "portableBodySHA256": "2f8237069e5a9a05db2ab8fbd64182857d6a122c94e2a4cef20bfe87f4e4b246",
+  "replacements": [
+    [
+      "import('./js/",
+      "import('../js/"
+    ],
+    [
+      "import('./tools/half-damage-reader-observe.mjs')",
+      "import('./half-damage-reader-observe.mjs')"
+    ],
+    [
+      "import('./frozen/screen-decode.mjs')",
+      "import('../frozen/screen-decode.mjs')"
+    ],
+    [
+      "    const out = outputs(run), digest = hashes(out);",
+      "    const out = outputs(run), digest = hashes(out);\n    nativeResults.push(compareSegment(index, native.segments[index], out));"
+    ],
+    [
+      "    save(`case-${index}.json`, result);\n",
+      ""
+    ],
+    [
+      "    console.log(JSON.stringify({index,name:part.name,producer:result.producer,\n        passed:checks.filter(c=>c.pass).length,total:checks.length,\n        failed:checks.filter(c=>!c.pass).map(c=>c.name)}));\n",
+      ""
+    ]
+  ],
+  "onlyRootAdditions": [
+    "coverage",
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "all36CheckBodiesUnchanged": true,
+  "all14NeutralityAssertionsUnchanged": true,
+  "nativeComparator": {
+    "originalSHA256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+    "inlineSHA256": "c2594f3b2edef67e870332e16184edb09a0449541752feb75b8bfc94dbc1f960",
+    "changes": [
+      "Imports use the existing gate imports",
+      "Remove export from inline compareSegment only"
+    ]
+  },
+  "bookkeeping": "Relocate imports, omit per-case writes/logs, and compare the observed output to C in memory before plain/deferred passes. No assertion, observation or input changes."
+}

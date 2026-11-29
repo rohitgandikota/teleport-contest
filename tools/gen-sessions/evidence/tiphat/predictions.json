@@ -1,0 +1,72 @@
+[
+  {
+    "index": 0,
+    "name": "worn-self",
+    "before": 22,
+    "queryEnd": 27,
+    "negative": false,
+    "helmetWorn": true,
+    "cursed": false,
+    "message": "The lout here doesn't acknowledge you..."
+  },
+  {
+    "index": 1,
+    "name": "worn-up",
+    "before": 22,
+    "queryEnd": 27,
+    "negative": false,
+    "helmetWorn": true,
+    "cursed": false,
+    "message": "There's no one up there."
+  },
+  {
+    "index": 2,
+    "name": "worn-down",
+    "before": 22,
+    "queryEnd": 27,
+    "negative": false,
+    "helmetWorn": true,
+    "cursed": false,
+    "message": "There's no one down there."
+  },
+  {
+    "index": 3,
+    "name": "worn-cancel",
+    "before": 22,
+    "queryEnd": 27,
+    "negative": false,
+    "helmetWorn": true,
+    "cursed": false,
+    "message": "At whom? (in what direction)"
+  },
+  {
+    "index": 4,
+    "name": "worn-cursed",
+    "before": 20,
+    "queryEnd": 25,
+    "negative": false,
+    "helmetWorn": true,
+    "cursed": true,
+    "message": "You can't.  It is cursed."
+  },
+  {
+    "index": 5,
+    "name": "unworn-negative",
+    "before": 20,
+    "queryEnd": 25,
+    "negative": true,
+    "helmetWorn": false,
+    "cursed": false,
+    "message": "Nothing happens."
+  },
+  {
+    "index": 6,
+    "name": "other-item-negative",
+    "before": 40,
+    "queryEnd": 45,
+    "negative": true,
+    "helmetWorn": true,
+    "cursed": false,
+    "message": "Nothing happens."
+  }
+]

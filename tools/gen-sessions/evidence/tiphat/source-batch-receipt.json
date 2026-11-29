@@ -1,0 +1,14 @@
+{
+  "command": [
+    "node",
+    "--max-old-space-size=512",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    ".cache/restart-20261122/tiphat-source/probe.mjs"
+  ],
+  "exit": 1,
+  "seconds": 2.888,
+  "timeoutSeconds": 55,
+  "logSHA256": "8e0640ce31ae64fa98baeff77626b04cf6cbc7882b9380f2fbf8180f07962a0c",
+  "runs": 1
+}

@@ -1,0 +1,414 @@
+{
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "tuples": [
+    {
+      "name": {
+        "present": true,
+        "value": "worn-self"
+      },
+      "seed": {
+        "present": true,
+        "value": 31
+      },
+      "datetime": {
+        "present": true,
+        "value": "20000112093000"
+      },
+      "nethackrc": {
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      "moves": {
+        "present": true,
+        "value": " \u0017uncursed fedora\rWa\u001b\u001b#tip\ra.\u001b\u001b"
+      }
+    },
+    {
+      "name": {
+        "present": true,
+        "value": "worn-up"
+      },
+      "seed": {
+        "present": true,
+        "value": 31
+      },
+      "datetime": {
+        "present": true,
+        "value": "20000112093000"
+      },
+      "nethackrc": {
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      "moves": {
+        "present": true,
+        "value": " \u0017uncursed fedora\rWa\u001b\u001b#tip\ra<\u001b\u001b"
+      }
+    },
+    {
+      "name": {
+        "present": true,
+        "value": "worn-down"
+      },
+      "seed": {
+        "present": true,
+        "value": 31
+      },
+      "datetime": {
+        "present": true,
+        "value": "20000112093000"
+      },
+      "nethackrc": {
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      "moves": {
+        "present": true,
+        "value": " \u0017uncursed fedora\rWa\u001b\u001b#tip\ra>\u001b\u001b"
+      }
+    },
+    {
+      "name": {
+        "present": true,
+        "value": "worn-cancel"
+      },
+      "seed": {
+        "present": true,
+        "value": 31
+      },
+      "datetime": {
+        "present": true,
+        "value": "20000112093000"
+      },
+      "nethackrc": {
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      "moves": {
+        "present": true,
+        "value": " \u0017uncursed fedora\rWa\u001b\u001b#tip\ra\u001b\u001b\u001b"
+      }
+    },
+    {
+      "name": {
+        "present": true,
+        "value": "worn-cursed"
+      },
+      "seed": {
+        "present": true,
+        "value": 31
+      },
+      "datetime": {
+        "present": true,
+        "value": "20000112093000"
+      },
+      "nethackrc": {
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      "moves": {
+        "present": true,
+        "value": " \u0017cursed fedora\rWa\u001b\u001b#tip\ra\u001b\u001b"
+      }
+    },
+    {
+      "name": {
+        "present": true,
+        "value": "unworn-negative"
+      },
+      "seed": {
+        "present": true,
+        "value": 31
+      },
+      "datetime": {
+        "present": true,
+        "value": "20000112093000"
+      },
+      "nethackrc": {
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      "moves": {
+        "present": true,
+        "value": " \u0017uncursed fedora\r\u001b\u001b#tip\ra\u001b\u001b"
+      }
+    },
+    {
+      "name": {
+        "present": true,
+        "value": "other-item-negative"
+      },
+      "seed": {
+        "present": true,
+        "value": 31
+      },
+      "datetime": {
+        "present": true,
+        "value": "20000112093000"
+      },
+      "nethackrc": {
+        "present": true,
+        "value": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n"
+      },
+      "moves": {
+        "present": true,
+        "value": " \u0017uncursed fedora\rWa\u001b\u001b\u0017uncursed apple\r\u001b\u001b#tip\rb\u001b\u001b"
+      }
+    }
+  ],
+  "keys": [
+    [
+      32,
+      23,
+      117,
+      110,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      102,
+      101,
+      100,
+      111,
+      114,
+      97,
+      13,
+      87,
+      97,
+      27,
+      27,
+      35,
+      116,
+      105,
+      112,
+      13,
+      97,
+      46,
+      27,
+      27
+    ],
+    [
+      32,
+      23,
+      117,
+      110,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      102,
+      101,
+      100,
+      111,
+      114,
+      97,
+      13,
+      87,
+      97,
+      27,
+      27,
+      35,
+      116,
+      105,
+      112,
+      13,
+      97,
+      60,
+      27,
+      27
+    ],
+    [
+      32,
+      23,
+      117,
+      110,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      102,
+      101,
+      100,
+      111,
+      114,
+      97,
+      13,
+      87,
+      97,
+      27,
+      27,
+      35,
+      116,
+      105,
+      112,
+      13,
+      97,
+      62,
+      27,
+      27
+    ],
+    [
+      32,
+      23,
+      117,
+      110,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      102,
+      101,
+      100,
+      111,
+      114,
+      97,
+      13,
+      87,
+      97,
+      27,
+      27,
+      35,
+      116,
+      105,
+      112,
+      13,
+      97,
+      27,
+      27,
+      27
+    ],
+    [
+      32,
+      23,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      102,
+      101,
+      100,
+      111,
+      114,
+      97,
+      13,
+      87,
+      97,
+      27,
+      27,
+      35,
+      116,
+      105,
+      112,
+      13,
+      97,
+      27,
+      27
+    ],
+    [
+      32,
+      23,
+      117,
+      110,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      102,
+      101,
+      100,
+      111,
+      114,
+      97,
+      13,
+      27,
+      27,
+      35,
+      116,
+      105,
+      112,
+      13,
+      97,
+      27,
+      27
+    ],
+    [
+      32,
+      23,
+      117,
+      110,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      102,
+      101,
+      100,
+      111,
+      114,
+      97,
+      13,
+      87,
+      97,
+      27,
+      27,
+      23,
+      117,
+      110,
+      99,
+      117,
+      114,
+      115,
+      101,
+      100,
+      32,
+      97,
+      112,
+      112,
+      108,
+      101,
+      13,
+      27,
+      27,
+      35,
+      116,
+      105,
+      112,
+      13,
+      98,
+      27,
+      27
+    ]
+  ],
+  "negativeIndexes": [
+    5,
+    6
+  ],
+  "beforeAnyGameplay": true
+}

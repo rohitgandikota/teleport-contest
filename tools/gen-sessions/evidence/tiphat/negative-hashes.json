@@ -1,0 +1,24 @@
+[
+  {
+    "index": 5,
+    "name": "unworn-negative",
+    "hashes": {
+      "screens": "74ccd77b8b032d0b88f360cdf4d82e4b34eb985080429bde288adde3d19be078",
+      "cursors": "85458ea9949a89146c000949f429969eb8ade14adb8f7317f6f4630831b814a3",
+      "calls": "0328ec89b50d768a2beee357f9e576460b7426f2558d59c081fa9b2a77c4c01d",
+      "slices": "6f101f35731d394284b32b9c3a4f5a20b552838d20ae9c58e65788000e450a04",
+      "frames": "a192576ca9cc796f35fbdb87b401dac2e91bf67a1d38e0cbf04a1d322c1c4c34"
+    }
+  },
+  {
+    "index": 6,
+    "name": "other-item-negative",
+    "hashes": {
+      "screens": "c5497e341b41fa33b4786eee6ed5eaefebdcf488aff9464980a2de9f4006c72a",
+      "cursors": "5b0dcdc0d7ccad3ebd4716f19ef221872cc9ba8c37381a7172be816f3d81685e",
+      "calls": "56d8dcd6dbfc596038cf1a302bf8ec404a7c408b61952229071c995d15918420",
+      "slices": "8f7a3985c33f4fa7178412ee43cc49174eb8f7364e81ed7024b7c388b280d5c6",
+      "frames": "e9c0fffcf333ef825cf4383dade7fc993aaeb757765281c4f6035fbf1d51d533"
+    }
+  }
+]

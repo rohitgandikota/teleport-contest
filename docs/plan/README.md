@@ -12,6 +12,19 @@ Ground rules are in `/CLAUDE.md`. Read that first if you have not.
 
 ## Current focus, 2026-11-29
 
+Hat tipping now follows C's worn-helmet command path, curse check, direction
+request and turn cost. All seven native cases pass, versus two before. All
+961 maintained recordings, four retained gates and45 strict workers pass.
+The portable gate preserves36 source checks,14 neutrality checks and both
+complete negative cases. Publication is the next step.
+
+The burden candidate passes all four C cases and184 focused checks; full962
+is running on NFS. The Wizard intervention candidate now matches all three
+original C recordings after fixing peacefulness comparison and target-aware
+blinding. Its current-runtime composition remains pending. The Rogue summon
+audit retains its missed uppercase branch and expands to a fixed cohort of
+four actual creations per case. See STATUS for exact evidence and limits.
+
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the
 Master Key's nearby-trap warnings, following C location counts, equipment
 conditions and turn order. All 12 native cases pass, versus six before. All
@@ -25,7 +38,8 @@ already match; the isolated and combined candidates now pass all five C cases
 and 1,193 focused checks. All 960 recordings and ten retained fire gates pass.
 Two initial public-worker timeouts are preserved; a bounded comparison on both
 published and candidate code finishes each in under 0.75s with exact output.
-The installed HP gate also passes all 1,193 checks before publication. Its
+The HP fix is pushed as `a7fa4713`, with all 1,251 tested Git files verified.
+The installed HP gate passes all 1,193 checks. Its
 gameplay report equals the isolated result; only the recorded runtime hash
 differs, as expected after composition. Separate source audits cover Wizard
 intervention, burden/exhaustion and Rogue-level summon selection. The latest official

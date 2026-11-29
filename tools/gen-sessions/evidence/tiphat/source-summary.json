@@ -1,0 +1,45 @@
+{
+  "cases": 7,
+  "producers": 7,
+  "passed": 31,
+  "total": 36,
+  "neutrality": 14,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0,
+  "negativeIndexes": [
+    5,
+    6
+  ],
+  "failures": [
+    {
+      "index": 0,
+      "kind": "behavior",
+      "name": "C command response",
+      "pass": false
+    },
+    {
+      "index": 1,
+      "kind": "behavior",
+      "name": "C command response",
+      "pass": false
+    },
+    {
+      "index": 2,
+      "kind": "behavior",
+      "name": "C command response",
+      "pass": false
+    },
+    {
+      "index": 3,
+      "kind": "behavior",
+      "name": "C command response",
+      "pass": false
+    },
+    {
+      "index": 4,
+      "kind": "behavior",
+      "name": "C command response",
+      "pass": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+# Phase Two implementation
+
+Phase One is closed. The official anchor is
+`e036e6c0350a61c5ee04d01756c0f50356e9f2e9`; keep it in Git ancestry.
+The supplied kit is `8b4efc1a38d411aae39e16c29313c9e4a0f45d87`, and the
+C reference is `f08b2abe387955a52602b0e2e9495f402bd9b703` with its nine
+recorder patches. The normative contracts are in `phase2/`.
+
+## Implementation order and checks
+
+1. Integrate the official kit and declare `js` as the shipping source directory.
+   Check supplied files against upstream, JavaScript and shell syntax, JSON,
+   the source manifest and preserved anchor ancestry. This changes the reference
+   and tooling, not gameplay. The required adapter is still to be implemented.
+2. Drive one running game through the root `phase2-adapter.mjs`. Mark actual
+   command boundaries in the command reader. Return structured terminal cells,
+   cursor, core RNG calls and every animation frame. Test prefixes, counts,
+   prompts, terminal transitions and sequential sessions in one module graph.
+3. Port updated C behavior in its existing owners, including generated data.
+   Record new C cases on NFS and compare complete observations. Preserve old
+   recordings as historical evidence; intentional upstream changes are not
+   regressions against Phase Two.
+4. Implement complete portable Livesnap export and import using `FIELDS.md`,
+   its schema, authority rules and RNG-free derivation order. Check external
+   reference imports as well as round trips. Input replay is not a save format.
+5. Capture command-boundary state for undo and redo. Share state ownership with
+   Livesnap, retain exactly the configured window and test counts, canceled
+   extended commands, disabled undo, branches and conduct. Restores must use no
+   gameplay or RNG. Measure capture cost, restore cost and retained memory.
+6. Load configured extension sources dynamically in memory. Implement the
+   generic API and lifecycle, then validate Quendor through that API. Test
+   module identity, saved state and undo; do not hardcode its puzzles.
+
+Run the worked example and additional source-derived cases under the declared
+runtime filesystem sandbox. Use Node 25.6.0 for judge-equivalent verification.
+The example is unscored and cannot establish complete correctness. Track the
+four scoring components separately and report observed limitations.
+
+## Reference build and storage
+
+The new C recorder is built on tokyo under
+`/share/NFS/u/rohit/research/contest/p2ref`. Its executable is
+`kit/nethack-c/recorder/install/games/lib/nethackdir/nethack`, SHA-256
+`7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919`.
+The private toolchain uses extracted packages, no system installation, and
+the build uses two CPUs. Build success is verified; gameplay is not yet checked.
+Compact receipts are in `.cache/restart-20261122/phase2-reference-nfs/`.
+Keep reference builds and large recording jobs on NFS. Copy only compact
+results and maintained fixtures needed for an active check.
+
+## Publication
+
+Commit each verified checkpoint and push it immediately to `origin/main`.
+Check the committed delta with `phase2/score-diff.mjs` against the official
+anchor. Readability and a small, direct implementation are scoring criteria.
+Do not claim a leaderboard change until the official result scores that commit.
+No Phase Two score has been verified yet.

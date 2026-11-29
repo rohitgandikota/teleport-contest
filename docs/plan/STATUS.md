@@ -13,9 +13,9 @@ phase1-final-check-20261129-090130.json andphase2-reference-transition.json.
 Fetched upstream/phase2 at8b4efc1a38d411aae39e16c29313c9e4a0f45d87.
 Official Phase One checkpoint is e036e6c0350a61c5ee04d01756c0f50356e9f2e9,
 verified an ancestor of HEAD. Preserve it. The new C reference is
-f08b2abe387955a52602b0e2e9495f402bd9b703. The current C working tree remains
-16ff59115315917b93185d026aeefea06db9b0f4 until the active legacy checkpoint
-is published. New targets are updated base behavior, Livesnap export/import,
+f08b2abe387955a52602b0e2e9495f402bd9b703. The C working tree is now clean at
+that pin. The official kit is integrated, with its three conflicting recorder
+files resolved to exact upstream bytes. New targets are updated base behavior, Livesnap export/import,
 undo/redo and a generic extension host. Add the required phase2-adapter.mjs
 and declare shipping sources in package.json. Read the complete kit contract,
 state/FIELDS.md, UNDO.md andextensions/API.md before implementing their parts.
@@ -26,14 +26,19 @@ Phase Two source assignments are active: Sartre reviews the updated C base
 and generated data, Euclid maps the complete Livesnap contract to engine state,
 and Leibniz reviews the generic extension host. Parent owns adapter/command
 boundaries and integration. Initial adapter findings are saved in
-phase2-adapter-source-review.json. A private compiler/reference build is
-launched on tokyo at /share/NFS/u/rohit/research/contest/p2ref, PID4141987.
+phase2-adapter-source-review.json. The private compiler/reference build
+finished on tokyo at /share/NFS/u/rohit/research/contest/p2ref, PID4141987.
 It uses only two CPUs and extracts compiler packages under that task directory;
 no shared system package is installed. Launch/script hashes are in
-phase2-reference-nfs-launch.json. Build success has not yet been verified.
+phase2-reference-nfs-launch.json. Build success is verified, binary SHA
+7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919.
+Compact receipts are in phase2-reference-nfs/. No new C gameplay has run yet.
+Kit checks verify all 43 supplied files, 26 JavaScript syntax checks, 10 JSON
+files, shell syntax and preserved ancestry. package.json selects js, and the
+adapter remains unimplemented. See phase2.md for the implementation sequence.
 
-Finish and push the already-tested weapon checkpoint, then merge the official
-kit and move verification to its C reference. Existing5.0 recordings will
+The verified weapon checkpoint is pushed as f1876573. Publish the kit
+integration, then implement the adapter and move verification to its C reference. Existing5.0 recordings will
 intentionally diverge after upstream changes and must not block Phase Two
 updates. Active scrolltele/restore packets may finish their authorized sealed
 stage, but no further old-reference C recording/candidate is authorized yet.
@@ -44,7 +49,7 @@ relevant, but old recordings are not Phase Two parity evidence.
 
 ## Sunsword verified; level skills and recovery audits continue
 
-Current working state:581ec70d is published. Weapon candidate329 is sealed
+Current working state: f1876573 is published. Weapon candidate329 is sealed
 42994475d2fdca9c177d36a6a73ea4b22e725c070cd25f1a88dc2b2fb0bc978f.
 Its sole2.952s batch passes151/151 andnative4/4, versus126/151 andnative1/4.
 Parent composition327 is sealed87aa9a75a892af0cfbeee0e50d06e36c40388c548e5567dad0dc13324d9dbc23,
@@ -65,7 +70,10 @@ Coverage111 is unchanged. The first installed gate passes in2.255s and
 exactly reproduces151 checks andallfour C comparisons, report SHA
 108e7206584d33c947b4c4d6d43a87077678db46ebc649283f4445d4cd20d60c.
 Public parent proof SHA ccb42109433821585d354c66e02cbdaa6e52afc02284283ee09eda4a3100e540.
-All49 publication paths are prepared. Parent static review caught a duplicate local wrapper binding before
+All 49 publication paths are pushed, with all 1,262 tested files verified
+against the published tree. Publication receipt SHA
+544805bb43c146faa79c486ea17293e30d5efeda8a9b6e62b4ca1bd7df80afa1.
+Parent static review caught a duplicate local wrapper binding before
 syntax checking or gameplay. Parent composition preparation also tried to
 create an existing dat directory; the partial packet and original preparer are
 preserved separately. Neither preparation error ran gameplay or changed main.

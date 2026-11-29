@@ -14,7 +14,10 @@
 //   NETHACK_BINARY     path to recorder/install/games/lib/nethackdir/nethack
 //                      (defaults to nethack-c/recorder/install/...)
 //   NETHACK_INSTALL    install dir (HACKDIR / NETHACKDIR)
-//   RERECORD_TZ        timezone for the C process (default America/New_York)
+//   RERECORD_TZ        timezone for a segment with no tzOffset (default
+//                      America/New_York).  A segment with tzOffset (minutes
+//                      west of UTC, as Phase II recordings carry) is recorded
+//                      in that fixed offset, so it reproduces in any season.
 //
 // The recorder binary must be built from the patched submodule.
 // See nethack-c/build-recorder.sh.
@@ -344,40 +347,18 @@ async function ensureScorefiles(installDir) {
     }
 }
 
-// Between segments we must NOT wipe state (a save/restore pair needs the save
-// file to survive), but an abandoned in-progress game still leaves its lock and
-// level files behind, and the next segment then opens on "There is already a
-// game in progress under your name. Destroy old game? [yn]" instead of the
-// recorded first frame.
-//
-// This happens whenever a segment's `moves` run out mid-death-sequence: the
-// driver SIGTERMs the recorder before NetHack reaches the cleanup that unlinks
-// its lock. It bites hardest in debug mode, where NetHack forces the player
-// name to "wizard" regardless of the rc `name:`, so every debug segment shares
-// one lock file (<uid>wizard.0) no matter what the characters are called.
-//
-// An empty save/ directory means the previous segment did not save, so nothing
-// downstream wants those files and clearing them is safe. Bones (bon*), the
-// scoreboard, and the logs are always preserved — a bones pair depends on them.
+// A segment that ended without saving (the recording stops mid-game) leaves
+// its lock and level files (<uid><name>.0, .1, ...) behind, and the next
+// segment would be asked "There is already a game in progress".  Remove them
+// between segments, keeping save files (save/) and bones (bon*), which a
+// later segment may restore or find.
 async function clearAbandonedGame(installDir) {
-    const saveDir = path.join(installDir, 'save');
-    try {
-        const saves = await fs.readdir(saveDir);
-        if (saves.length) return; // a real save/restore pair; leave everything
-    } catch { /* no save dir at all — nothing was saved */ }
-
     let entries = [];
     try { entries = await fs.readdir(installDir); } catch {}
     for (const name of entries) {
-        if (name.endsWith('.lua')) continue;
-        if (name.toLowerCase().startsWith('bon')) continue; // bones must survive
-        // Lock and per-level files: "<lockname>.<n>", e.g. 501wizard.0, alock.3
-        if (!/\.\d+$/.test(name)) continue;
+        if (name.toLowerCase().startsWith('bon') || !/\.\d+$/.test(name)) continue;
         const full = path.join(installDir, name);
-        try {
-            if (!(await fs.stat(full)).isFile()) continue;
-        } catch { continue; }
-        await fs.unlink(full).catch(() => {});
+        try { if ((await fs.stat(full)).isFile()) await fs.unlink(full); } catch {}
     }
 }
 
@@ -419,7 +400,14 @@ async function recordSegment({
     homeDir,
     tz,
 }) {
-    // Write nethackrc into homeDir
+    // Write nethackrc into the home directory.  A segment that names where
+    // its config file was (configfile_path) is played with it there, since
+    // the path appears on screen (the "Overwrite config file" prompt, a
+    // count of config-file errors).
+    if (typeof seg.configfile_path === 'string' && path.isAbsolute(seg.configfile_path)
+        && path.basename(seg.configfile_path) === '.nethackrc') {
+        homeDir = path.dirname(seg.configfile_path);
+    }
     await fs.mkdir(homeDir, { recursive: true });
     await fs.writeFile(path.join(homeDir, '.nethackrc'), seg.nethackrc || '');
     // Reset rng log
@@ -440,6 +428,7 @@ async function recordSegment({
         NETHACKDIR: installDir,
         HACKDIR: installDir,
         HOME: homeDir,
+        ...(typeof seg.unix_username === 'string' ? { USER: seg.unix_username, LOGNAME: seg.unix_username } : {}),
         TERM: 'xterm-256color',
         TZ: tz,
         NETHACK_NO_DELAY: '1',
@@ -484,25 +473,6 @@ async function recordSegment({
         env,
         stdio: ['pipe', 'pipe', 'inherit'],
     });
-    let childClosed = false;
-    let killTimeout = null;
-    const closed = new Promise(resolve => child.once('close', () => {
-        childClosed = true;
-        if (timeoutHandle) clearTimeout(timeoutHandle);
-        if (killTimeout) clearTimeout(killTimeout);
-        resolve();
-    }));
-    const stopChild = () => {
-        if (childClosed || killTimeout || !child.pid) return;
-        try { child.kill('SIGTERM'); } catch {}
-        // A sent signal does not mean the child has closed its output streams.
-        killTimeout = setTimeout(() => {
-            if (!childClosed) {
-                try { child.kill('SIGKILL'); } catch {}
-            }
-        }, 1000);
-        killTimeout.unref();
-    };
     child.stdin.on('error', () => {});
 
     armTimeout(20000, 'first marker');
@@ -529,25 +499,18 @@ async function recordSegment({
     const finish = (reason) => {
         parser.stop();
         if (timeoutHandle) clearTimeout(timeoutHandle);
-        stopChild();
+        try { child.kill('SIGTERM'); } catch {}
+        // Force close in case it ignores SIGTERM.
+        setTimeout(() => { try { child.kill('SIGKILL'); } catch {} }, 1000).unref();
         resolveDone(reason);
     };
 
     // Buffer of 'anim' markers received between consecutive 'input'
     // markers.  When the next input marker closes a step, the buffered
     // anim screens are attached to that step as `animation_frames`,
-    // preserving order and step-attribution without any in-stream events.
+    // preserving order and step-attribution without extra stream markers.
     let pendingAnimFrames = [];
     const onMarker = async (m) => {
-        if (!Number.isInteger(m.cx) || m.cx < 0 || m.cx >= 80
-            || !Number.isInteger(m.cy) || m.cy < 0 || m.cy >= 24) {
-            rejectDone(new Error(`invalid recorder cursor [${m.cx},${m.cy}] at sequence ${m.seq}`));
-            return;
-        }
-        if (m.payload.includes('\x1b]7777;')) {
-            rejectDone(new Error(`recorder marker leaked into screen at sequence ${m.seq}`));
-            return;
-        }
         if (m.kind === 'anim') {
             pendingAnimFrames.push({
                 screen: encodeScreenAnsiRle(payloadToLines(m.payload)),
@@ -577,7 +540,6 @@ async function recordSegment({
                 finish('expected steps reached');
                 return;
             }
-            if (settled || childClosed) return;
             if (nextKeyIdx < moves.length) {
                 let k = moves[nextKeyIdx++];
                 // The canonical sessions were captured under tmux, whose pty
@@ -587,8 +549,10 @@ async function recordSegment({
                 // way out.  (DEL / 0x7f is fine to send verbatim because the
                 // patched gettty seeds erase_char with '\177'.)
                 if (k === '\r') k = '\n';
-                // Session keys are single bytes, including meta keys above
-                // 0x7f. UTF-8 would send one meta key as two tty inputs.
+                // A session key is a code point in the 8-bit input domain
+                // (a meta key such as M-e is the single char U+00E5), not
+                // Unicode text: write one byte per key, as the tty reads it.
+                // UTF-8 would send a key above U+007F as two or more bytes.
                 child.stdin.write(Buffer.from(k, 'latin1'));
                 armTimeout(20000, `after key ${nextKeyIdx}/${moves.length}`);
             } else if (!child.stdin.writableEnded) {
@@ -614,11 +578,9 @@ async function recordSegment({
     });
     child.stdout.on('error', (err) => rejectDone(err));
     child.on('error', (err) => rejectDone(err));
-    child.on('close', async (code, signal) => {
-        parser.stop();
-        // stdout is closed, but its last marker may still be reading RNG.
-        await chain;
+    child.on('close', (code, signal) => {
         if (timeoutHandle) clearTimeout(timeoutHandle);
+        parser.stop();
         if (signal === 'SIGTERM' || signal === 'SIGKILL') {
             // Killed by us after collecting expected steps.
             resolveDone(0);
@@ -631,19 +593,7 @@ async function recordSegment({
         resolveDone(code ?? 0);
     });
 
-    try {
-        await done;
-    } finally {
-        parser.stop();
-        if (timeoutHandle) clearTimeout(timeoutHandle);
-        stopChild();
-        // Cleanup and the next segment must wait for both the child and any
-        // final marker still reading RNG. onMarker must not await this promise.
-        await closed;
-        await chain;
-        if (timeoutHandle) clearTimeout(timeoutHandle);
-        if (killTimeout) clearTimeout(killTimeout);
-    }
+    await done;
     return steps.slice(0, expectedSteps);
 }
 
@@ -654,6 +604,16 @@ async function recordSegment({
 async function exists(p) {
     try { await fs.access(p, fsConstants.F_OK); return true; }
     catch { return false; }
+}
+
+// The zone a segment was recorded in: its tzOffset (minutes west of UTC) as a
+// fixed-offset zone, so the game's local time does not follow daylight saving
+// on the recording day, or the default zone for an older recording with none.
+function segmentTimezone(seg, fallback) {
+    if (!Number.isInteger(seg.tzOffset)) return fallback;
+    if (seg.tzOffset % 60 !== 0) throw new Error(`tzOffset ${seg.tzOffset} is not a whole number of hours`);
+    const hours = seg.tzOffset / 60;
+    return hours === 0 ? 'Etc/UTC' : `Etc/GMT${hours > 0 ? '+' : '-'}${Math.abs(hours)}`;
 }
 
 async function main() {
@@ -693,7 +653,7 @@ async function main() {
                 installDir,
                 rngLogPath,
                 homeDir,
-                tz,
+                tz: segmentTimezone(seg, tz),
             });
             const out = {
                 seed: seg.seed,

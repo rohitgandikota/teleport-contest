@@ -15,11 +15,12 @@ Ground rules are in `/CLAUDE.md`. Read that first if you have not.
 The official site has closed Phase One and selected this entry as a wildcard
 finalist. Its final score is frozen. The next ranking requires the Phase Two
 adapter, updated C behavior, portable Livesnap saves, undo/redo and extension
-support. The kit is fetched as upstream/phase2. Preserve the official
+support. The kit is integrated from upstream/phase2. Preserve the official
 checkpoint e036e6c0350a61c5ee04d01756c0f50356e9f2e9 in Git ancestry.
-Finish the active weapon-skill checkpoint, then merge the kit and use its new
-C reference and specifications. See STATUS for the verified sources and exact
-transition state. Old5.0 regression parity is no longer the scoring target.
+The weapon-skill checkpoint is pushed as `f1876573`. Follow
+[phase2.md](phase2.md) for implementation order and checks against the new C
+reference and specifications. See STATUS for the verified transition state.
+Old 5.0 regression parity is no longer the scoring target.
 
 ## Current focus, 2026-11-29
 
@@ -73,8 +74,8 @@ qualify the missing weapon-skill slot updates. Original C confirms all four;
 the unchanged JS baseline matches one. The isolated two-owner fix and its
 composition now pass151 checks and allfour C cases. Full971 passes on NFS,
 along with five related gates and45 strict workers. The fresh installed gate
-reproduces151 checks and allfour native comparisons. The49-path publication is
-ready. Scrolltele's legacy metadata is sealed; restore-ability's legacy batch
+reproduces151 checks and allfour native comparisons. Commit `f1876573` is
+pushed, with all 1,262 tested files verified. Scrolltele's legacy metadata is sealed; restore-ability's legacy batch
 preserves its failed name/EOF predicates. Further work now targets Phase Two.
 See STATUS for exact evidence and limits.
 

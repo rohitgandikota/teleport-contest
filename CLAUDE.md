@@ -4,6 +4,28 @@ This fork is an entry in the **Teleport Coding Challenge**: port NetHack 5.0
 (250k lines of C, plus Lua) to plain JavaScript so that its terminal output is
 byte-identical to the C original.
 
+## Current target: Phase Two
+
+Phase One scoring is frozen. This entry qualified as a wildcard. Read
+`phase2/README.md` and the relevant `state/FIELDS.md`, `UNDO.md` or
+`extensions/API.md` before implementing the new contracts. The C reference
+is `f08b2abe387955a52602b0e2e9495f402bd9b703`, with the official recorder
+patches. Preserve the Phase One checkpoint
+`e036e6c0350a61c5ee04d01756c0f50356e9f2e9` in Git ancestry.
+
+The legacy 5.0 recordings below remain historical regression evidence.
+They are expected to diverge where the updated C changes behavior and must
+not block faithful Phase Two updates. Validate new gameplay against the new
+C reference and validate saves, undo and extensions against the supplied
+contracts. The worked example is a check, not a target to hardcode.
+
+Keep gameplay in its matching C owner. The new adapter, portable state,
+undo history and extension host follow the Phase Two specifications where
+there is no C counterpart. Keep those interfaces small and readable.
+`package.json` declares the shipping `js` directory; the adapter and supplied
+kit are included automatically. Runtime code must work in the judge's
+filesystem sandbox and in the browser without child processes or file writes.
+
 **Read `docs/plan/STATUS.md` first, before anything else.** It is the live
 handoff state: what the last agent was doing, what they left unfinished, where
 the plan has already been corrected, and the exact next action. Then
@@ -45,9 +67,10 @@ memory looks right, reviews clean, and diverges on the first RNG draw. Read the 
 `docs/plan/game-domain-primer.md` has the known 5.0 delta list.
 
 **4. Architecture is scored.**
-Phase 2 divides parity by `git diff phase1-tag HEAD -- 'js/**'`. A port that
-mirrors the C file-for-file and function-for-function absorbs the 5.1 change with
-a small diff. A tangled one does not. See `docs/plan/00-strategy.md`.
+Phase Two multiplies correctness by its delta-efficiency and diff-readability
+factor. It measures declared shipping sources and the adapter against the
+official Phase One anchor. Use `phase2/score-diff.mjs` for the current formula.
+Keep C owners recognizable and new state interfaces direct and readable.
 
 ---
 

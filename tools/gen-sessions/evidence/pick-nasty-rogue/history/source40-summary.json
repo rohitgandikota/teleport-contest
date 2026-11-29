@@ -1,0 +1,199 @@
+{
+  "cases": 3,
+  "keys": 427,
+  "runtimeMapSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "producerQualified": 3,
+  "allModesNeutral": true,
+  "passed": 126,
+  "total": 127,
+  "failures": [
+    {
+      "case": 0,
+      "category": "C-contract",
+      "name": "observed owner roll counts equal the complete C retry condition",
+      "pass": false,
+      "error": "creation1 owner invocation at RNG index 3034\n\n2 !== 1\n"
+    }
+  ],
+  "casesSummary": [
+    {
+      "index": 0,
+      "boundaries": 154,
+      "calls": 3132,
+      "frames": 0,
+      "ownerWindows": [
+        {
+          "creation": 0,
+          "step": 49,
+          "targetId": 52,
+          "start": 2985,
+          "end": 2986,
+          "first": {
+            "index": 16,
+            "name": "PM_OCHRE_JELLY",
+            "mnum": 58,
+            "symbol": "j"
+          },
+          "uppercaseFirst": false,
+          "actualRogue": true,
+          "observedOwnerRolls": 2,
+          "cExpectedOwnerRolls": 2
+        },
+        {
+          "creation": 1,
+          "step": 82,
+          "targetId": 53,
+          "start": 3031,
+          "end": 3032,
+          "first": {
+            "index": 43,
+            "name": "PM_BARBED_DEVIL",
+            "mnum": 293,
+            "symbol": "&"
+          },
+          "uppercaseFirst": false,
+          "actualRogue": true,
+          "observedOwnerRolls": 2,
+          "cExpectedOwnerRolls": 2
+        },
+        {
+          "creation": 1,
+          "step": 82,
+          "targetId": 53,
+          "start": 3034,
+          "end": 3035,
+          "first": {
+            "index": 1,
+            "name": "PM_ETTIN",
+            "mnum": 174,
+            "symbol": "H"
+          },
+          "uppercaseFirst": true,
+          "actualRogue": true,
+          "observedOwnerRolls": 2,
+          "cExpectedOwnerRolls": 1
+        },
+        {
+          "creation": 2,
+          "step": 115,
+          "targetId": 54,
+          "start": 3079,
+          "end": 3080,
+          "first": {
+            "index": 29,
+            "name": "PM_ELF_NOBLE",
+            "mnum": 268,
+            "symbol": "@"
+          },
+          "uppercaseFirst": false,
+          "actualRogue": true,
+          "observedOwnerRolls": 2,
+          "cExpectedOwnerRolls": 2
+        },
+        {
+          "creation": 2,
+          "step": 115,
+          "targetId": 54,
+          "start": 3082,
+          "end": 3083,
+          "first": {
+            "index": 4,
+            "name": "PM_OWLBEAR",
+            "mnum": 235,
+            "symbol": "Y"
+          },
+          "uppercaseFirst": true,
+          "actualRogue": true,
+          "observedOwnerRolls": 2,
+          "cExpectedOwnerRolls": 1
+        },
+        {
+          "creation": 3,
+          "step": 148,
+          "targetId": 56,
+          "start": 3128,
+          "end": 3129,
+          "first": {
+            "index": 14,
+            "name": "PM_JABBERWOCK",
+            "mnum": 178,
+            "symbol": "J"
+          },
+          "uppercaseFirst": true,
+          "actualRogue": true,
+          "observedOwnerRolls": 2,
+          "cExpectedOwnerRolls": 1
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "boundaries": 134,
+      "calls": 2796,
+      "frames": 0,
+      "ownerWindows": [
+        {
+          "creation": 0,
+          "step": 29,
+          "targetId": 44,
+          "start": 2637,
+          "end": 2637,
+          "first": {
+            "index": 31,
+            "name": "PM_OGRE_TYRANT",
+            "mnum": 205,
+            "symbol": "O"
+          },
+          "uppercaseFirst": true,
+          "actualRogue": false,
+          "observedOwnerRolls": 1,
+          "cExpectedOwnerRolls": 1
+        },
+        {
+          "creation": 1,
+          "step": 62,
+          "targetId": 46,
+          "start": 2689,
+          "end": 2689,
+          "first": {
+            "index": 7,
+            "name": "PM_UMBER_HULK",
+            "mnum": 225,
+            "symbol": "U"
+          },
+          "uppercaseFirst": true,
+          "actualRogue": false,
+          "observedOwnerRolls": 1,
+          "cExpectedOwnerRolls": 1
+        },
+        {
+          "creation": 2,
+          "step": 95,
+          "targetId": 48,
+          "start": 2741,
+          "end": 2741,
+          "first": {
+            "index": 19,
+            "name": "PM_GENETIC_ENGINEER",
+            "mnum": 211,
+            "symbol": "Q"
+          },
+          "uppercaseFirst": true,
+          "actualRogue": false,
+          "observedOwnerRolls": 1,
+          "cExpectedOwnerRolls": 1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "boundaries": 142,
+      "calls": 3119,
+      "frames": 0,
+      "ownerWindows": []
+    }
+  ],
+  "sourceOnly": true,
+  "nativeRecording": false,
+  "candidate": false
+}

@@ -1,0 +1,203 @@
+{
+  "runtimeSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "compositionSealSHA256": "dc1a5c4fac8b59c27325bbcd5b53e783af2805f9c26395960878c69b013f7305",
+  "candidateSealSHA256": "1b865638e47cc3672a1b3dabfc8d9dc23e1176a46f94cc0a1026797ea5e085d9",
+  "promotionSealSHA256": "732dad6ed4c1094c9998039f9aa279d103d6307a281210dce31ef6bdd7a99fd0",
+  "nativeSHA256": "f1d00ec3d0923086565eedbb535392079086ded1766d0b4d3a200503718273b4",
+  "installedGateReportSHA256": "eb3ce6080bd3e02751539e593baa257523945a27354df68f5c1306569d376470",
+  "installedWholeReportEqualsPromotion": true,
+  "focused": {
+    "required": "127/127",
+    "nativeCases": "3/3",
+    "completeNegativeCases": 2,
+    "negativeStreamHashes": 10,
+    "actualSiteLineDifferences": [
+      7,
+      3,
+      0
+    ],
+    "otherPhysicalStateAndStreamsUnchanged": true
+  },
+  "originalDiagnostics": {
+    "sourceChecks": "126/127",
+    "baselineNative": "2/3",
+    "failedObserver": "51/70",
+    "missedPositive": "69/70",
+    "retainedUnchanged": true
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T06:01:18.513570+00:00",
+    "sessions": 964,
+    "passed": 964,
+    "failures": [],
+    "totals": {
+      "screens": 986207,
+      "cursors": 986207,
+      "rngCalls": 21225958,
+      "animFrames": 34141
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 964,
+    "allFilesFixed": 1255,
+    "allFilesSHA256": "ec101b6609265c9cc434c357ce0cb0310c3a846c675c9a41f06c253c706b6ceb",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T05:50:25.107543+00:00",
+      "workers": 2,
+      "pid": 4069124,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.09912109375,
+        1.3798828125,
+        1.96630859375
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "ec101b6609265c9cc434c357ce0cb0310c3a846c675c9a41f06c253c706b6ceb"
+    },
+    "logs": {
+      "shard-0.log": "d99091d7eac04ba4734ba3b74a7303dda48fda9a11c496e82ddac3f50f45fc42",
+      "shard-1.log": "05b8a8f5b813ddb04048f19ed17d2ab425aa485d55238a27ba5dc8d7c75aed55"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "1f45452f70cb2d508099773247746e9c9073b216b33c398bf1c10407aec1ca4f",
+  "retained": [
+    {
+      "name": "wizard-intervention-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-intervention-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 12.346,
+      "log": ".cache/restart-20261122/pick-nasty-rogue-retained-wizard-intervention-gate.log",
+      "sha256": "d351f23b50a0865a332e7ea4c70ec1ddf19dfba086c1a93bf86b04a4deec051f"
+    },
+    {
+      "name": "wizard-create-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-create-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.302,
+      "log": ".cache/restart-20261122/pick-nasty-rogue-retained-wizard-create-state-gate.log",
+      "sha256": "6185f251d4d63eec1c8eabc634687b1da5b7f8b7dafdc5e11d010aacc212db66"
+    },
+    {
+      "name": "covetous-goal-attack-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/covetous-goal-attack-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.219,
+      "log": ".cache/restart-20261122/pick-nasty-rogue-retained-covetous-goal-attack-input-gate.log",
+      "sha256": "8aa305ceb7fc9fe3ab50b552c1d6a40eebbbd920b3415ff2321ac3c0ad7c5027"
+    },
+    {
+      "name": "turn-burden-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/turn-burden-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.724,
+      "log": ".cache/restart-20261122/pick-nasty-rogue-retained-turn-burden-gate.log",
+      "sha256": "e45f83fc04a929c5f135e5542e6bbf5901979f157291a56d04e02a71b77543cc"
+    }
+  ],
+  "strictPublic": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/pick-nasty-rogue.session.json"
+    ],
+    "exit": 0,
+    "seconds": 32.772,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/pick-nasty-rogue-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAudit": [],
+  "installation": {
+    "manifestSHA256": "9ca992d0ca029740f94869f68056ccf85c9f66f84a8c0327b81bd0da6724dd1a",
+    "payloads": 39,
+    "registryBefore": "f5d3fed226fab6fb1e52e0c801d5af07f1fb54399697e27b1eaf66eef8fbdab9",
+    "registryAfter": "73b5ab658464254f0a8333ded205c0651e42633a13d076a29dd3dc2dddad1e38",
+    "rowsBefore": 4844,
+    "rowsAfter": 4847,
+    "coverageSHA256": "97a15d6cb89c81a5c5d8ebf38d9efabe6b5adb3ddccf1221640a86ffc23f2197"
+  },
+  "limits": [
+    "Initial sandestin selection family, not complete Wizard gameplay coverage.",
+    "Native output does not expose IDs or sleeping/peaceful flags; those use separate C source and passive JS evidence.",
+    "Actual pick_nasty trace positions are derived from current owner text; only declared line metadata may differ.",
+    "Maintained-corpus parity does not establish held-out results or rank."
+  ]
+}

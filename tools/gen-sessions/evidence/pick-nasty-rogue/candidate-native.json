@@ -1,0 +1,227 @@
+[
+  {
+    "segment": 0,
+    "name": "rogue-sandestin-cohort-four",
+    "boundaries": {
+      "expected": 154,
+      "actual": 154
+    },
+    "frozenScreens": 154,
+    "fullStyleScreens": 154,
+    "matchingStyleCells": 295680,
+    "totalCells": 295680,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 154,
+      "actual": 154,
+      "matched": 154,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 3127,
+      "rawActual": 3127,
+      "discardedEntries": 0,
+      "expected": 3127,
+      "actual": 3127,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 154,
+      "actual": 154,
+      "matched": 154,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 154,
+      "actualSlices": 154,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "140c676cc24dffa8e3e5dbbe5e36ac50e49b4f6397d5b8816b70dc0fd10cc1d2",
+        "cursors": "c21ff3edb80e6b15ea706c5f60ab99eb00799604650e7f9d6396e0b5b75cacf9",
+        "calls": "3b5eb8244068d53cedd7a196b0d4af60627f6a822e161a6a0f33e209e045a032",
+        "slices": "d908096bb63b12e2245e93be24be78e3e7d6252da69ac5cd323fdbbd59b66cb7",
+        "frames": "d741aba3aa90c31dcc41a0cc3474d6a9dd05a4102006c9c05ce48db22a4ec723"
+      },
+      "js": {
+        "screens": "a4fe49968c34da8d7e60edbdcefcb91e7cfd28558f39781f6c3c2f47a01eca63",
+        "cursors": "c21ff3edb80e6b15ea706c5f60ab99eb00799604650e7f9d6396e0b5b75cacf9",
+        "calls": "d026fe2c941f1425fd1f573e5b7ae83af51efc1c18e3317004ae1fb5300684e0",
+        "slices": "da04d66d42a2d55cbfea0d69766f6cd7d9f6337a0f3e37f5c2130d7b2bc3c714",
+        "frames": "d741aba3aa90c31dcc41a0cc3474d6a9dd05a4102006c9c05ce48db22a4ec723"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "d026fe2c941f1425fd1f573e5b7ae83af51efc1c18e3317004ae1fb5300684e0",
+        "slices": "da04d66d42a2d55cbfea0d69766f6cd7d9f6337a0f3e37f5c2130d7b2bc3c714"
+      },
+      "js": {
+        "calls": "d026fe2c941f1425fd1f573e5b7ae83af51efc1c18e3317004ae1fb5300684e0",
+        "slices": "da04d66d42a2d55cbfea0d69766f6cd7d9f6337a0f3e37f5c2130d7b2bc3c714"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 1,
+    "name": "ordinary-sandestin-cohort-four",
+    "boundaries": {
+      "expected": 134,
+      "actual": 134
+    },
+    "frozenScreens": 134,
+    "fullStyleScreens": 134,
+    "matchingStyleCells": 257280,
+    "totalCells": 257280,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 134,
+      "actual": 134,
+      "matched": 134,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 2796,
+      "rawActual": 2796,
+      "discardedEntries": 0,
+      "expected": 2796,
+      "actual": 2796,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 134,
+      "actual": 134,
+      "matched": 134,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 134,
+      "actualSlices": 134,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "a11300184ef470494d71423948b137d0b622d7a7aae617868f7435ea1cd82086",
+        "cursors": "3199e7910b1426e8adbb47e52c23c407067b2c7979e62b8bd3bda96ba73a9cb2",
+        "calls": "e859b7442191337e8f80833c9f6edfebfe5babb70defe0e80faa20c95630971d",
+        "slices": "c3062076d0f03c338d4fdeaf8212ac03e4fa8532f95b13ee92fb990e57a08e0e",
+        "frames": "f8a821a10327f2b502a6088480d1630852c962510038beec253f5b5e6452113c"
+      },
+      "js": {
+        "screens": "747d9ba88dd25bb612dd9a2253b219077eae443e01caa7a09fede9140f06c9c5",
+        "cursors": "3199e7910b1426e8adbb47e52c23c407067b2c7979e62b8bd3bda96ba73a9cb2",
+        "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+        "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4",
+        "frames": "f8a821a10327f2b502a6088480d1630852c962510038beec253f5b5e6452113c"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+        "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4"
+      },
+      "js": {
+        "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+        "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 2,
+    "name": "rogue-kitten-cohort-four",
+    "boundaries": {
+      "expected": 142,
+      "actual": 142
+    },
+    "frozenScreens": 142,
+    "fullStyleScreens": 142,
+    "matchingStyleCells": 272640,
+    "totalCells": 272640,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 142,
+      "actual": 142,
+      "matched": 142,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 3119,
+      "rawActual": 3119,
+      "discardedEntries": 0,
+      "expected": 3119,
+      "actual": 3119,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 142,
+      "actual": 142,
+      "matched": 142,
+      "differences": []
+    },
+    "frames": {
+      "expected": 0,
+      "actual": 0,
+      "expectedSlices": 142,
+      "actualSlices": 142,
+      "countMismatches": [],
+      "fullStyleMatches": 0,
+      "cursorMatches": 0
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "cee08c54538f86ecd03ba400ccde2d1b14980dcee5aa15f2843fae7ee6118740",
+        "cursors": "c04da289c6c14ab0b1772f0a4edd0b3a9b531d09b17ecd2af493d065967c3537",
+        "calls": "a9c620106894ddf447cdef7afec976ddc85b11a42265d1f6e84bc56c875054ec",
+        "slices": "216781df98c75e2040750cb2a26a553d277b50778765311c0c75bdcfd593a70e",
+        "frames": "92fe7f0daa3bc01c46a890290dad684b29157534753b9623d16edf56e94575a2"
+      },
+      "js": {
+        "screens": "aca5a85c106b788df4cbbaf5eff36ff46aa069a041a03d0dea2abeab31cf03de",
+        "cursors": "c04da289c6c14ab0b1772f0a4edd0b3a9b531d09b17ecd2af493d065967c3537",
+        "calls": "8bd37b1ca12024e529a556fd69f2abfa95902b3bcc6100b110f4eaea38bc7978",
+        "slices": "57dd845033daa4258aa155bd8cc793f5b732670b2f906f64506a3a62c281cf59",
+        "frames": "92fe7f0daa3bc01c46a890290dad684b29157534753b9623d16edf56e94575a2"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "8bd37b1ca12024e529a556fd69f2abfa95902b3bcc6100b110f4eaea38bc7978",
+        "slices": "57dd845033daa4258aa155bd8cc793f5b732670b2f906f64506a3a62c281cf59"
+      },
+      "js": {
+        "calls": "8bd37b1ca12024e529a556fd69f2abfa95902b3bcc6100b110f4eaea38bc7978",
+        "slices": "57dd845033daa4258aa155bd8cc793f5b732670b2f906f64506a3a62c281cf59"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  }
+]

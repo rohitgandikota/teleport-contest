@@ -1,0 +1,71 @@
+{
+  "kind": "data-only comparison, no replay",
+  "cases": [
+    {
+      "index": 0,
+      "name": "rogue-sandestin-proposed",
+      "allFiveHashes": {
+        "observed": true,
+        "plain": true,
+        "deferred": true
+      },
+      "oldCaseSHA256": "afe865da4bea90757819cb3bae2415ef98db7e1a14b7d160e82c84d19521a7cb",
+      "newCaseSHA256": "d8bba524e8bce50e9a45f1798e77d63eba83c53b3b4c9e1369a2c622a6ef414f",
+      "newProducerQualified": false,
+      "newNeutral": true
+    },
+    {
+      "index": 1,
+      "name": "ordinary-sandestin-negative-proposed",
+      "allFiveHashes": {
+        "observed": true,
+        "plain": true,
+        "deferred": true
+      },
+      "oldCaseSHA256": "7da73e485c5f82d158174278f6d9d89491a4f27eb229ed8abe0e1dd73a677fa3",
+      "newCaseSHA256": "eb30681a536c83cd8437e4352843cf8c31a59c0cd9c9fe5afc6cf374d41d0d4a",
+      "newProducerQualified": true,
+      "newNeutral": true
+    },
+    {
+      "index": 2,
+      "name": "rogue-kitten-negative-proposed",
+      "allFiveHashes": {
+        "observed": true,
+        "plain": true,
+        "deferred": true
+      },
+      "oldCaseSHA256": "17135646e465d8383d2e00c9cf688eeb5820c8bb6347da8581837fddb0b10e32",
+      "newCaseSHA256": "17135646e465d8383d2e00c9cf688eeb5820c8bb6347da8581837fddb0b10e32",
+      "newProducerQualified": true,
+      "newNeutral": true
+    }
+  ],
+  "completeKittenRowByteIdentical": true,
+  "negativeHashesCompared": 10,
+  "negativeControls": [
+    {
+      "index": 1,
+      "hashes": {
+        "screens": "5e0ac37803e535fc28ce073b0bb53fd47f11b1d2740944c8d47f4385d942f2cd",
+        "cursors": "cd4df11de1c580c8a3a69f76cc90e4336b27158cbaf7a1a926a0eddfa619fa8c",
+        "calls": "66d55d7b4acd73522015506b1a1a75d284af5ff476c58809d1cc774533a231f1",
+        "slices": "f4c65450a2e836c2635d00417326031f6fd99bee280d0ba9daf0581f57163bdf",
+        "frames": "89d2001be71c9ed2b7a38ea178329280ad4ad5637170558bf764244822adbbcb"
+      },
+      "allThreeModesMatchOriginalFiveHashes": true
+    },
+    {
+      "index": 2,
+      "hashes": {
+        "screens": "8db963d6a08330d76fc22d147dc9b90061b18e1cbd84733b48ec93c6e362618d",
+        "cursors": "6d2e35c72c4babb55605c738da47cd037e81197055612c00e1a233522b17ab14",
+        "calls": "99cb6d120f8fbd0d1ef2a49bdcd966a2046e8d48487d1c42ca067ecb319b0a83",
+        "slices": "8181ce7973072c450080f266b54f1025cf98b2fbe4e57be85a6a4b2d14636e37",
+        "frames": "fbe834c0b4f316033b2a2c03cc76018cc6d88b54f91079ea347c02f630fdc438"
+      },
+      "allThreeModesMatchOriginalFiveHashes": true
+    }
+  ],
+  "allHistoricalOutputHashesPreserved": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "Pre-execution fixed four-creation source cohort",
+  "recipeSHA256": "74f6c7b1129d3982d43826245fa5683c87ef619e400503991b9b448cfd94e652",
+  "fiveFieldPresenceTupleSHA256": "df18e33d4de98470fe1471f5fd6881330eaf838a15e03b0be239c8735e734146",
+  "tupleEncoding": "UTF-8 compact JSON ordered {field,present,value}, name/seed/datetime/nethackrc/moves",
+  "cases": 3,
+  "keys": 427,
+  "expectedInputBoundaries": 430,
+  "caseKeyCounts": [
+    153,
+    133,
+    141
+  ],
+  "allKeysSHA256": [
+    "58c56f8376d943e221e219baf284dd31115e62f9e05cc6d9f5e1ec6d84746061",
+    "85ea78bb14afec024a16f48f263c9e98e1ed56ea028489fea0e4bc9b4925d8aa",
+    "54a1b55503bd5de99884c75eeae5aee9f197537e294ca0e607a2903a69f97e7d"
+  ],
+  "negativeIndices": [
+    1,
+    2
+  ],
+  "negativeOutputHashes": null,
+  "negativeOutputStatus": "Unmeasured until sole batch, no reused old full-cohort output expectations. Earlier single-creation negatives retained by sealed links.",
+  "originalRecipeSHA256": "ecd60719de54e21695c2aebc8a3bb8a635027933d332e2e519a80bbae83e1865",
+  "derivationSHA256": "da9295a1f832b2dda34ae29de19bf46cc5424c59e2a95c2a0d5dc6a7282bad18"
+}

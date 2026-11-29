@@ -1,0 +1,29 @@
+{
+  "name": "pick-nasty-rogue-proposal",
+  "source": "proposal",
+  "execution": "UNEXECUTED, no gameplay authorization",
+  "description": "Real named Rogue entry plus ordinary initial sandestin shape selection; branch reach unproved.",
+  "segments": [
+    {
+      "name": "rogue-sandestin-proposed",
+      "seed": 9771,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:DECgraphics,!safe_wait\n",
+      "moves": " \u0016the rogue level\r   \u0007sleeping peaceful sandestin\r   :"
+    },
+    {
+      "name": "ordinary-sandestin-negative-proposed",
+      "seed": 9771,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:DECgraphics,!safe_wait\n",
+      "moves": " \u0007sleeping peaceful sandestin\r   :"
+    },
+    {
+      "name": "rogue-kitten-negative-proposed",
+      "seed": 9771,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:DECgraphics,!safe_wait\n",
+      "moves": " \u0016the rogue level\r   \u0007sleeping peaceful kitten\r   :"
+    }
+  ]
+}

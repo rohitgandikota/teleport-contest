@@ -1,0 +1,74 @@
+{
+  "cases": 3,
+  "keys": 139,
+  "runtimeMapSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "producerQualified": 2,
+  "allModesNeutral": true,
+  "passed": 69,
+  "total": 70,
+  "failures": [
+    {
+      "case": 0,
+      "category": "attribution",
+      "name": "Rogue initial uppercase selection reached",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(row.ownerWindows.some(w => w.actualRogue && w.uppercaseFirst))\n"
+    }
+  ],
+  "casesSummary": [
+    {
+      "index": 0,
+      "boundaries": 55,
+      "calls": 2989,
+      "frames": 0,
+      "ownerWindows": [
+        {
+          "start": 2985,
+          "end": 2986,
+          "first": {
+            "index": 16,
+            "name": "PM_OCHRE_JELLY",
+            "mnum": 58,
+            "symbol": "j"
+          },
+          "uppercaseFirst": false,
+          "actualRogue": true,
+          "observedOwnerRolls": 2,
+          "cExpectedOwnerRolls": 2
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "boundaries": 35,
+      "calls": 2640,
+      "frames": 0,
+      "ownerWindows": [
+        {
+          "start": 2637,
+          "end": 2637,
+          "first": {
+            "index": 31,
+            "name": "PM_OGRE_TYRANT",
+            "mnum": 205,
+            "symbol": "O"
+          },
+          "uppercaseFirst": true,
+          "actualRogue": false,
+          "observedOwnerRolls": 1,
+          "cExpectedOwnerRolls": 1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "boundaries": 52,
+      "calls": 2987,
+      "frames": 0,
+      "ownerWindows": []
+    }
+  ],
+  "sourceOnly": true,
+  "nativeRecording": false,
+  "candidate": false
+}

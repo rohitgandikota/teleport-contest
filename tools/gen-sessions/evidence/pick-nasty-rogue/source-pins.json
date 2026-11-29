@@ -1,0 +1,768 @@
+{
+  "runtimeMapSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "runtimeFiles": 280,
+  "sourceFiles": [
+    {
+      "path": "nethack-c/upstream/src/wizard.c",
+      "sha256": "65f20a287adad40f033be2b93bad8fa98abd56fb6330225547864988db993845",
+      "ranges": [
+        {
+          "start": 31,
+          "end": 50,
+          "scope": "nasties table",
+          "sha256": "04f1bb9ceb676de8f70973f90eb8c0e09cd19d7f1a78863df46ab8f85eeba5c5"
+        },
+        {
+          "start": 538,
+          "end": 581,
+          "scope": "complete pick_nasty",
+          "sha256": "cb5fcf0c39bb6e7f40da794d1c50b8da5c220f738fadc4175752f80671b03bd8"
+        },
+        {
+          "start": 591,
+          "end": 711,
+          "scope": "complete immediate nasty caller",
+          "sha256": "37dcd7ae1bd26a4f09cb53b7a790b8988be61b8d97c2ae5f6a19ed0729ca81de"
+        },
+        {
+          "start": 804,
+          "end": 804,
+          "scope": "intervene callsite only, separate owner excluded",
+          "sha256": "5a514bad75581e1f3d3576928c299ccc8f1879d0b7d4de06ea8f3e41b7069ab5"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/mon.c",
+      "sha256": "0ab56f908ac2147a5e57970250b99f90d47f2ec32fbdfb1a6fab04c33167bd01",
+      "ranges": [
+        {
+          "start": 535,
+          "end": 546,
+          "scope": "complete pm_to_cham",
+          "sha256": "756f8faa017d8b71c768debac9db811b34a6cc62479b138a194a42ada9994825"
+        },
+        {
+          "start": 5157,
+          "end": 5225,
+          "scope": "complete select_newcham_form",
+          "sha256": "4b654a7cc3fdf38e424ece146c135fbfa43e159af657bc39191a284887afadaa"
+        },
+        {
+          "start": 5228,
+          "end": 5252,
+          "scope": "complete accept_newcham_form",
+          "sha256": "ecd09cbef39cb1ff547956b1bd5b4ed6b10a63760250817771f0999e4cc70749"
+        },
+        {
+          "start": 5255,
+          "end": 5272,
+          "scope": "complete mgender_from_permonst",
+          "sha256": "b7382f46bf5654e4288bf6765404385b1ba66268b5afb3abba8664b909382f1c"
+        },
+        {
+          "start": 5278,
+          "end": 5535,
+          "scope": "complete newcham",
+          "sha256": "74f4f757536c149059d0e7eb8bdb71dea5cfdaf5c3f239b6c00e3755f0e4c443"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/mondata.c",
+      "sha256": "c7a19d003c169fed7dde555ecad9069627f059309142b7d8104314572f90a685",
+      "ranges": [
+        {
+          "start": 1228,
+          "end": 1300,
+          "scope": "complete growth table including excluded block",
+          "sha256": "bfa5b419100f8af7c675e63cc3a46f181b22384893ec419f2d99793bfb755dd1"
+        },
+        {
+          "start": 1316,
+          "end": 1326,
+          "scope": "complete big_to_little",
+          "sha256": "5d4f2852a973e3bd309f0837f0ffd08113f00019cabd142b47025000fe3b8c64"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/read.c",
+      "sha256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+      "ranges": [
+        {
+          "start": 3137,
+          "end": 3249,
+          "scope": "complete create_particular_parse",
+          "sha256": "ffa0b37e9a7cd75797812aba05693e3abec61f1dc208964ec614b940f7836cd8"
+        },
+        {
+          "start": 3252,
+          "end": 3357,
+          "scope": "complete create_particular_creation",
+          "sha256": "b24984abf1f24ac21674fa4fc664eb070c47610ba8cfd11a98e692005ccc404b"
+        },
+        {
+          "start": 3372,
+          "end": 3408,
+          "scope": "complete create_particular",
+          "sha256": "abdca6ab8b2e194512500ed858f5d569552509400df8080bf476d1dda7a21354"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/makemon.c",
+      "sha256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3",
+      "ranges": [
+        {
+          "start": 1280,
+          "end": 1400,
+          "scope": "creation placement, shape and inventory ordering contract slice",
+          "sha256": "e16998a6e4c43898524e0835fb63b6d54cc97c835b9c5eeb9c0c36116c087298"
+        },
+        {
+          "start": 1147,
+          "end": 1242,
+          "scope": "specified creation, placement and genocide entry contract slice",
+          "sha256": "e8c49abe25c24dfa97a4a9872bc63623b938373aaed7f7c968950870517d006a"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/wizcmds.c",
+      "sha256": "4611d620caedc59dc270f5d6b6f9a2497831dc88325edc90f3770e75afd9b71f",
+      "ranges": [
+        {
+          "start": 203,
+          "end": 214,
+          "scope": "complete wiz_genesis",
+          "sha256": "0505ff793c9bf7c69948f29019d0ddebeabc044c331280a661d1535cae3b25be"
+        },
+        {
+          "start": 399,
+          "end": 406,
+          "scope": "complete wiz_level_tele",
+          "sha256": "2b2093a1e4028a02aa014d6d62bb6df0a8c487e8c470abf3cc80887f591faaf5"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/mcastu.c",
+      "sha256": "6ef69cb8689415d14488be1f78b93e593d2c2b128eda62733613533c5edeb285",
+      "ranges": [
+        {
+          "start": 421,
+          "end": 447,
+          "scope": "complete mcast_summon_mons",
+          "sha256": "7cfe935f4417d84070f5b738e19e647c7031e3983ad9976a720c2db2a114f730"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/teleport.c",
+      "sha256": "e1d9d4255ac148caa4618dc4f275ddf5417d2a2830beca738c3821cf7678e5c8",
+      "ranges": [
+        {
+          "start": 1165,
+          "end": 1441,
+          "scope": "complete level_tele",
+          "sha256": "98f89bf5a7bd6dabf24ad62405b57313164682ffc72460152ca1e105b7c3c343"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/dungeon.c",
+      "sha256": "4b3e7b2a8afa70fc442a99fd79551982836def70864f738085926f3f326906e9",
+      "ranges": [
+        {
+          "start": 710,
+          "end": 737,
+          "scope": "named-level table",
+          "sha256": "1c2d8f8387c62a9a930bf9f121cd2d33d4f922ae0359328fa8477cd9157091f1"
+        },
+        {
+          "start": 1120,
+          "end": 1160,
+          "scope": "named-level location assignment contract",
+          "sha256": "620dbeae55d8d27f6141bfa444ad72eefeda90527b35ac868e00b8b4a4d74df3"
+        },
+        {
+          "start": 1439,
+          "end": 1443,
+          "scope": "complete on_level",
+          "sha256": "126b8e8e29cc15cfeb5a32788156681c7061150477e73e8da8f2911435ee4810"
+        },
+        {
+          "start": 2098,
+          "end": 2170,
+          "scope": "complete lev_by_name",
+          "sha256": "ad4a098d51737b6c39c0cc1b71e705838de3c6e538562d74d26f1e3c2547ef1e"
+        },
+        {
+          "start": 1942,
+          "end": 1945,
+          "scope": "complete In_hell",
+          "sha256": "5c3840d64cbcdf7df47a2fe049c7beb9a8a944bb2b1efc2b494760652a830b24"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/drawing.c",
+      "sha256": "959357d4c9652eeae51b19d826ec961163679b9961ef8df1df94d674b6ded4a4",
+      "ranges": [
+        {
+          "start": 31,
+          "end": 37,
+          "scope": "default symbol table expansion",
+          "sha256": "b1a494fa5caddf9637195ea52191688b435538c03ca627c28f6562a522a2c66b"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/defsym.h",
+      "sha256": "009ae2e8921fa4c376fe0ae3b4a42407421274fc15d1a8834c6ae519dad82f87",
+      "ranges": [
+        {
+          "start": 261,
+          "end": 366,
+          "scope": "default monster symbols",
+          "sha256": "5a8fa56b5336c6ef5f00214fabea5ba0435c1b77504246e588d05649894f3f0e"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/mondata.h",
+      "sha256": "6f1ca3db69a5cfbe425859fe1c7decfa1da1fdac45af9d8a84be5f0f8c9c21f2",
+      "ranges": [
+        {
+          "start": 93,
+          "end": 94,
+          "scope": "polyok and shapeshifter",
+          "sha256": "ed26df37cebc523dfc71a896ac684e8dfa9202f2ab24d0b852d6f0beef25a8a2"
+        },
+        {
+          "start": 267,
+          "end": 267,
+          "scope": "monsym",
+          "sha256": "95c4ac6b4ecdfb3defe1fd0c96716389af134f2e670df926e48295a9952afbd4"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/dungeon.h",
+      "sha256": "e48eaafdb22fc82121de702086c40c3245d6aeb9fe5556712ee1e2f18744a308",
+      "ranges": [
+        {
+          "start": 110,
+          "end": 141,
+          "scope": "Lcheck and Rogue/Inhell predicates",
+          "sha256": "3356a109672a4ddb769432c37c005853225122064d9cceee88f24a0f6bfa116c"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/monflag.h",
+      "sha256": "89e4ef1dc1cd46fa8d81ff833351934c666420abdf902286bdacdca0bb171d88",
+      "ranges": [
+        {
+          "start": 193,
+          "end": 211,
+          "scope": "generation and vital flags",
+          "sha256": "18a3ad61ffbb8927edb52c79a938bed31252ed286603184d28766d6e6d88a7f5"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/youprop.h",
+      "sha256": "9c4e25bc385c405226085ae3526dc165bd9397ce922b8a18a46f67de21683a2f",
+      "ranges": [
+        {
+          "start": 355,
+          "end": 360,
+          "scope": "shape protection",
+          "sha256": "a2e50c06a6fe97fcfa14ffac67fd359c0d984cd2477759b9e895519ef49d0407"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/hack.h",
+      "sha256": "2840a9bd41fb0c09384839fafdbd427a5d8705ad8d3eb5e2a0308cccea36813b",
+      "ranges": [
+        {
+          "start": 1493,
+          "end": 1493,
+          "scope": "ROLL_FROM",
+          "sha256": "471a7cf83db2a8e22dd5fa62462445b07ef0d9865308d48c2f92a002f5d12bf2"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/include/monsters.h",
+      "sha256": "c63db922770c96a9956d221f364ba4368a9f81f81c8d64ed28251a0506d4a906",
+      "ranges": [
+        {
+          "start": 2688,
+          "end": 2697,
+          "scope": "doppelganger producer",
+          "sha256": "ef078924ac86a44a83ee2bb8cc2ee4896a4dd159878473dd0e012d5341e0b63f"
+        },
+        {
+          "start": 3033,
+          "end": 3042,
+          "scope": "sandestin producer",
+          "sha256": "d4330ccae82fe49be47848ee26c01f7646966245fd0b2a06e480bc69f48bda3b"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/src/cmd.c",
+      "sha256": "a14c0fc8706bd9957f8f4aab7f9e2abbd30eb5f4e43166b90a8bfeb25094a7ce",
+      "ranges": [
+        {
+          "start": 1961,
+          "end": 1971,
+          "scope": "actual Ctrl-G and Ctrl-V dispatch",
+          "sha256": "c290ec800eb437dc991f0fd69c6d2475635b4b73b31a5aed0f8d8eb8f9356b3b"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/wizard.js",
+      "sha256": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f",
+      "ranges": [
+        {
+          "start": 617,
+          "end": 634,
+          "scope": "ordered nasties",
+          "sha256": "8fd5722c00e7e52db0bc50f40dd1ffad02f50218f4402e20c5e480e209c5e874"
+        },
+        {
+          "start": 636,
+          "end": 642,
+          "scope": "complete big_to_little",
+          "sha256": "ff129abdde25d74469ceffc7b6dbd3cc020edb5903d3de711c101ecee9a81ffe"
+        },
+        {
+          "start": 645,
+          "end": 686,
+          "scope": "In_hell and complete pick_nasty",
+          "sha256": "cd77ded5972f3aecf4bd62162b3fcf147f9a27792339da8cebd268c785d18ce0"
+        },
+        {
+          "start": 691,
+          "end": 797,
+          "scope": "complete immediate nasty caller",
+          "sha256": "ef1e21bf9d52b695e2356a152e9d1ea52c9cc9b97cdf4b9e9fbe202e296ae69c"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/mon.js",
+      "sha256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+      "ranges": [
+        {
+          "start": 4216,
+          "end": 4281,
+          "scope": "complete select_newcham_form",
+          "sha256": "36b72575f13f127f9ea9f8e46f43d8102cf552be8c12f17458ea619f4e081e87"
+        },
+        {
+          "start": 4284,
+          "end": 4305,
+          "scope": "complete accept_newcham_form",
+          "sha256": "dd8fa5126bfdd2957f257e768a06e29c84fde901dd79969eb4c580c3f3f94867"
+        },
+        {
+          "start": 4308,
+          "end": 4319,
+          "scope": "complete gender helper",
+          "sha256": "c89bc664522609fe60e3501c9d3695b3229d70760e674b05cbcbe9a99f7debc4"
+        },
+        {
+          "start": 4490,
+          "end": 4734,
+          "scope": "complete newcham",
+          "sha256": "b215b30901303787d49dcd91256aac9b1dc1f8b29f95e68bf545051e39c57b12"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/makemon.js",
+      "sha256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379",
+      "ranges": [
+        {
+          "start": 2355,
+          "end": 2470,
+          "scope": "creation placement/shape/inventory ordering contract slice",
+          "sha256": "0fb0cc3d15cec79db655d89ea7b392ab1c493bba2c37248093d0c89cf900e557"
+        },
+        {
+          "start": 2208,
+          "end": 2298,
+          "scope": "specified creation, placement and genocide entry contract slice",
+          "sha256": "66d8eb29b1615fa052a7b29e9b2f9fe239f817bff765391c19f556d22f3a89cc"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/read.js",
+      "sha256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f",
+      "ranges": [
+        {
+          "start": 2861,
+          "end": 2956,
+          "scope": "complete parse_create_particular",
+          "sha256": "1ac562712491ef73cec7c80477aea04f9744c89de2727c89aedd63dc35903013"
+        },
+        {
+          "start": 2958,
+          "end": 3054,
+          "scope": "complete create_particular_creation",
+          "sha256": "883c057f2e23e4c1ed0897843bea24432ab4b84b72505a0ab14982d8533e8709"
+        },
+        {
+          "start": 3057,
+          "end": 3087,
+          "scope": "complete create_particular",
+          "sha256": "beada560012d4eea74cc587304ec9e93cdf37771cb2dea21ebad403a4fc735c1"
+        },
+        {
+          "start": 3089,
+          "end": 3100,
+          "scope": "complete wiz_genesis",
+          "sha256": "9086e60364bd271f287f86806f580610fa0f47763ad03e30583824b92309b975"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/mcastu.js",
+      "sha256": "c85a5ddafe8cf0cee6be97c086cd471ec91445af95f72a7d7a022c6e0ed0c72b",
+      "ranges": [
+        {
+          "start": 348,
+          "end": 372,
+          "scope": "complete mcast_summon_mons",
+          "sha256": "c17904adba0ea0d202dfa7dee62ac92215d7cba67b3b1c1275ace83fd71281bf"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/teleport.js",
+      "sha256": "2cd2957bea4ef6cfb985932c0ed2df8f4032094309e1f87e7c124987e285a1d7",
+      "ranges": [
+        {
+          "start": 290,
+          "end": 550,
+          "scope": "complete level_tele",
+          "sha256": "4ac8e3395518e7c556fe3b7ad2d6bbaccdf6ef6fe2e97cf820e9a4f732411084"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/dungeon.js",
+      "sha256": "c728fd3ca42c1a782936186d32b25c29a519727cb9b5cc6b16f4dbcb54cb7473",
+      "ranges": [
+        {
+          "start": 618,
+          "end": 633,
+          "scope": "named-level property producer",
+          "sha256": "6e174ebf834458e2c5e81ad656f9343b0aadb90cad68e52f77a6a8aa263954a6"
+        },
+        {
+          "start": 688,
+          "end": 717,
+          "scope": "LEVEL_MAP and find_level",
+          "sha256": "226755b46933381d053e1fb8e6e3b09de87d9024304c97f1f79c3a749ba502e9"
+        },
+        {
+          "start": 721,
+          "end": 771,
+          "scope": "complete lev_by_name",
+          "sha256": "c5ad7badd59fabce0981e1a6db09e46520c311b5f061ea80aaa8d9a9ff21d4ea"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/wizcmds.js",
+      "sha256": "da98e20cc43514857ef7182eac987ab1e9b4e6cc49a404b3c16387f2f3de76ee",
+      "ranges": [
+        {
+          "start": 755,
+          "end": 761,
+          "scope": "complete wiz_level_tele",
+          "sha256": "5183ea39e4aae3852cc3cbc2597ead13e6d14034a6d04c7e3c80ab9a245577d2"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/cmd.js",
+      "sha256": "bb486a6d082e5a7602923d97450b50ba24ecbe1aa0f0176a06666f14bde777f7",
+      "ranges": [
+        {
+          "start": 1390,
+          "end": 1394,
+          "scope": "dispatch bindings",
+          "sha256": "7661cb74f84c82ab6862e85f851c65e4a59059e88207a2c2a691c6310ac864fd"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/extcmd_data.js",
+      "sha256": "2e9355a55243f1708e2513ee48d6ae0d92af9a939defd2bba756421aa906bdc0",
+      "ranges": [
+        {
+          "start": 150,
+          "end": 154,
+          "scope": "Ctrl-G and Ctrl-V data",
+          "sha256": "3332741e770c20c2528328fcb33c64c14e454aa084cd71959c21ae227c6ea19f"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/const.js",
+      "sha256": "5dace7ce5a0a917226ff8b762c7de8fb953dc50867e0cfce9ad2f9bf84b52061",
+      "ranges": [
+        {
+          "start": 3132,
+          "end": 3138,
+          "scope": "Is_rogue_level",
+          "sha256": "c0bb7140bd549d51df4a6dd5b3f5f2e665a101c4a552de9ddb8f94155b8f06ce"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/drawing_data.js",
+      "sha256": "166ffe97bcfb4d03bbf69337cb7bd3449aa404e2bae5727f8ac13102f30c3982",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 10,
+          "scope": "default symbol table",
+          "sha256": "e1b16fed4c43a00a551f5ba444ab8633baad72629db785e05ce76d8730a5ddfd"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/monst_data.js",
+      "sha256": "2a18e823fd86a01ac176380ef657be535d555ec6ee7bde6f52f81c5895a9d7cd",
+      "ranges": [
+        {
+          "start": 1,
+          "end": 16,
+          "scope": "generated data provenance",
+          "sha256": "d366b55d7c6fc1b1bddece9595ca5154d525f2c697893ef55aa87966686ad28f"
+        },
+        {
+          "start": 25392,
+          "end": 25393,
+          "scope": "growth table; data-only extraction of other exports",
+          "sha256": "7f3324fc5517b7fce80c8d22a9109eb793f089f1e4664db6b98bc45e1dbc14aa"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/youprop.js",
+      "sha256": "2aebddf3e996e3af726fee291eb6aa0aaac907dcfd4fa549e9c60e3299c9a454",
+      "ranges": [
+        {
+          "start": 232,
+          "end": 236,
+          "scope": "shape protection reader",
+          "sha256": "5057505a45995f89d1fbaf215a857343ee133a2b29a7d1595e6ae717d0af089c"
+        }
+      ]
+    },
+    {
+      "path": ".cache/restart-20261122/pick-nasty-rogue-source-audit/baseline/js/rng.js",
+      "sha256": "76cbf33ea6450231ddf7b65dd6dc3da7d16e0aa3e7c68b5b79a306fd6644575b",
+      "ranges": [
+        {
+          "start": 25,
+          "end": 35,
+          "scope": "log access and core draw",
+          "sha256": "33cd23df698f82527b322616519a9312f64fdd247ee9da83f2591cecb114cdc6"
+        },
+        {
+          "start": 64,
+          "end": 90,
+          "scope": "rn2 and callsite tracing semantics",
+          "sha256": "2cd1f08cbdc7f8aa78f936e1eda9de88ca5377dfde5d1d5755a4307402ff759c"
+        }
+      ]
+    },
+    {
+      "path": "nethack-c/upstream/dat/dungeon.lua",
+      "sha256": "5bbc7d7a1882b6ee0809c40efbdc7b01fd149fcebe574a49e05df4ccb6053830",
+      "ranges": [
+        {
+          "start": 53,
+          "end": 59,
+          "scope": "Rogue special-level placement data",
+          "sha256": "ccc832f212a03bb9ffe2686b6b805317b06f69b219d10ac88fe5721123a8288d"
+        }
+      ]
+    }
+  ],
+  "maintainedEvidence": [
+    {
+      "path": "tools/gen-sessions/recipes/rogue-symbol-sets.json",
+      "sha256": "761af5ed0b38c3a29b2a375e2196afd3832b703ac91f647e10123faf967e7633",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/rogue-symbol-sets.session.json",
+      "sha256": "4bc670e4142eb70d74c9881276d274bc6f6cf97bfbc8deebd2ac2483d36a17c9",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/rogue-mimic-wall.json",
+      "sha256": "13af7a2485353e500dd5570a7f7023326fb7eb6c86c4d79b75f863b56abfbca4",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/rogue-mimic-wall.session.json",
+      "sha256": "4f44eccdfac62b3ef3f4966033478916731dbcfe79145e69dfe7933b9c6e22c3",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/monster-initial-shape-control.json",
+      "sha256": "179edcc137204d99f531885d7c1f32cadaccd339dbe867b47f209d49051163f6",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/monster-initial-shape-control.session.json",
+      "sha256": "163e7ce0f7890c3b255b14688bf4620691ebdbf0cbe0d2b82989c90b9bd67e2b",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/monster-scripted-shape-creation.json",
+      "sha256": "b2bdf5f3a74f636a225bae0bc700e46e658f67d29bed572760d694d9e75ce868",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/monster-scripted-shape-creation.session.json",
+      "sha256": "c2bf29dc105f5fbc662591c50660d685eba5b57e68441f8aa0b592e8d6499dcc",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/vampire-shape-selection.json",
+      "sha256": "3a71d9e1c1b9b81ebce03ab81186038fe9924ad1cb8b664207e7670e1361ce10",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/vampire-shape-selection.session.json",
+      "sha256": "7ac325eb1a9c6d37bab13873fdd03a4de8c0eab1003e09ed07a5db459a35c71f",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/ring-shape-protection.json",
+      "sha256": "387da3b2665e50b8f52a1cb75a4d2443b3e6bb6cbffe25f6d0fbbf479a46d490",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/ring-shape-protection.session.json",
+      "sha256": "6b8adc72eea966b054b006344139c3f31ca08c78b442fd032d15419638d74f95",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/demon-summon.json",
+      "sha256": "8cbc47e1609b7ba5b7f11718a701415019c7b372aac2985394cb684337452bed",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/demon-summon.session.json",
+      "sha256": "2c203dbc2149ea3edca8d20363c6aeb0eb85fe84dfeafed577cf354c134a1315",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/were-summon-wolf.json",
+      "sha256": "917727d231153606149abc1603204b9a92e2ffd14e326ae25f48a68a23d6544b",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/were-summon-wolf.session.json",
+      "sha256": "8da845c7e097f442aa87204fbbb69251d94c5b139eb54519316776e6a9519e6c",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/were-summon-jackal.json",
+      "sha256": "478ba5736ecdf6520609f42bcb923d0a8d26732e9beb8cef8c5e1b180413ab89",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/were-summon-jackal.session.json",
+      "sha256": "41f7e4ed15adef8f99f184ff446c71f4d00406eb94e6df821daf87aa150a02c5",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/quantum-cat-observation.json",
+      "sha256": "0de35cbb5d54624586bcd0cd9d7dbfa3c0a63ecc7e1f2a461e19c2395d1d0d7b",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/quantum-cat-observation.session.json",
+      "sha256": "7c571368a6cc100b94659fe5ba18b3e824e72120eaf10d43bc251bb8c365f8e4",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/hero-engulf-digestion.json",
+      "sha256": "1edb0cacb3077b127a26d502bc0f11ef17409bb6d7b0d844f185cc4f71b2f3d3",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/hero-engulf-digestion.session.json",
+      "sha256": "d3a9b84420feba2dcaf7a7333896e48ac242b64466194653bfb43ba0692a2aba",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/vault-dead-croesus-response.json",
+      "sha256": "45d9ab5a46e27d4701b4197c468e04e899c3112ac029d23403157a872c7bc044",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/vault-dead-croesus-response.session.json",
+      "sha256": "3af6cdad42040a889919296776e961f44a7557859a2c3412dc583b419a951738",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/recipes/vamp-stone-reversion.json",
+      "sha256": "0bed03d579af1293ead83796e7b3b6a4bb1ac22e54f6753189c742eb9684b988",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/gen-sessions/generated/vamp-stone-reversion.session.json",
+      "sha256": "95ad73f1bf5ebb39d100c3e01396b48f7635c3ad64600105a89bce07b85c6732",
+      "purpose": "bounded maintained recipe/native trace census"
+    },
+    {
+      "path": "tools/monster-initial-shape-input-gate.mjs",
+      "sha256": "51c52bf3bec1a1118d8feb82bedc6680037f9fe0e02234aed9430e11058c2abb",
+      "purpose": "existing gate source review; not executed"
+    },
+    {
+      "path": "tools/monster-shape-selection-state-gate.mjs",
+      "sha256": "ad99ddd9b32023680b1e8f0d6efec1ed0df3cfde9e8cee722142d5780adf0a72",
+      "purpose": "existing gate source review; not executed"
+    },
+    {
+      "path": "tools/monster-polymorph-selector-state-gate.mjs",
+      "sha256": "1145f60baf119ab2d690f6efd6a9396d86a3790d89d895ee60d3a80fd798fdef",
+      "purpose": "existing gate source review; not executed"
+    },
+    {
+      "path": "tools/rogue-mimic-input-gate.mjs",
+      "sha256": "f346779fc54e7af6ac3801b563905b4e06764cf5e9e5dd5c6c5f5edb360a84f8",
+      "purpose": "existing gate source review; not executed"
+    },
+    {
+      "path": "tools/rogue-mimic-state-gate.mjs",
+      "sha256": "b7ca6338ada169fc36a67cde7b60275c12c2135dbfd459c048c4727b88db0537",
+      "purpose": "existing gate source review; not executed"
+    },
+    {
+      "path": "tools/wizard-create-state-gate.mjs",
+      "sha256": "b2b18671c634d183db23d22d0982efd4a4371bc03b730455df8bea17469ac104",
+      "purpose": "existing gate source review; not executed"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "index": 1,
+  "name": "ordinary-sandestin-negative-proposed",
+  "checks": [
+    {
+      "category": "neutrality",
+      "name": "observer descriptors restored",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "observed output exists",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(output)\n"
+    },
+    {
+      "category": "completion",
+      "name": "observed all input boundaries captured",
+      "pass": false,
+      "error": "screens\n\nundefined !== 35\n"
+    },
+    {
+      "category": "completion",
+      "name": "observed complete RNG slices",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "plain output exists",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "plain all input boundaries captured",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "plain complete RNG slices",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "deferred output exists",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "deferred all input boundaries captured",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "deferred complete RNG slices",
+      "pass": true
+    },
+    {
+      "category": "neutrality",
+      "name": "observed equals plain in all five streams",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(observed && plain)\n"
+    },
+    {
+      "category": "neutrality",
+      "name": "observed equals deferred in all five streams",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(observed && delayed)\n"
+    },
+    {
+      "category": "completion",
+      "name": "deferred consumes all keys then reaches EOF",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "observer saw every input boundary",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n\n30 !== 35\n"
+    },
+    {
+      "category": "producer",
+      "name": "actual level predicate before command",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "wizard true, protection and monster control false",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "real create-monster prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "new requested base monster exists after creation",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(target)\n"
+    },
+    {
+      "category": "producer",
+      "name": "created monster is sleeping and peaceful",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- true\n"
+    },
+    {
+      "category": "producer",
+      "name": "creation completed without an unfinished shape prompt",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(after)\n"
+    },
+    {
+      "category": "attribution",
+      "name": "all owner calls use exact locked sites and creation chain",
+      "pass": true
+    },
+    {
+      "category": "attribution",
+      "name": "sandestin actually enters pick_nasty",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(groups.length > 0)\n"
+    },
+    {
+      "category": "C-contract",
+      "name": "observed owner roll counts equal the complete C retry condition",
+      "pass": true
+    }
+  ],
+  "modes": {
+    "observed": {
+      "error": "TypeError: Cannot read properties of undefined (reading '205')\n    at Object.cb (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/probe.mjs:102:54)\n    at rn2 (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/rng.js:75:35)\n    at pick_nasty (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/wizard.js:653:23)\n    at select_newcham_form (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4221:20)\n    at selectForm (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4529:28)\n    at newcham (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4729:16)\n    at makemon (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/makemon.js:2425:23)\n    at create_particular_creation (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3013:28)\n    at create_particular (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3070:20)\n    at async wiz_genesis (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3094:9)"
+    },
+    "plain": {
+      "hashes": {
+        "screens": "5e0ac37803e535fc28ce073b0bb53fd47f11b1d2740944c8d47f4385d942f2cd",
+        "cursors": "cd4df11de1c580c8a3a69f76cc90e4336b27158cbaf7a1a926a0eddfa619fa8c",
+        "calls": "66d55d7b4acd73522015506b1a1a75d284af5ff476c58809d1cc774533a231f1",
+        "slices": "f4c65450a2e836c2635d00417326031f6fd99bee280d0ba9daf0581f57163bdf",
+        "frames": "89d2001be71c9ed2b7a38ea178329280ad4ad5637170558bf764244822adbbcb"
+      }
+    },
+    "deferred": {
+      "hashes": {
+        "screens": "5e0ac37803e535fc28ce073b0bb53fd47f11b1d2740944c8d47f4385d942f2cd",
+        "cursors": "cd4df11de1c580c8a3a69f76cc90e4336b27158cbaf7a1a926a0eddfa619fa8c",
+        "calls": "66d55d7b4acd73522015506b1a1a75d284af5ff476c58809d1cc774533a231f1",
+        "slices": "f4c65450a2e836c2635d00417326031f6fd99bee280d0ba9daf0581f57163bdf",
+        "frames": "89d2001be71c9ed2b7a38ea178329280ad4ad5637170558bf764244822adbbcb"
+      },
+      "exhaustedAllKeys": true
+    }
+  },
+  "traces": [
+    {
+      "step": 29,
+      "logIndex": 2636,
+      "entry": "rn2(7)=2",
+      "owner": "select_newcham_form",
+      "line": 4220,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "rogue": false,
+      "wizard": false,
+      "protection": false,
+      "control": false,
+      "selected": null
+    }
+  ],
+  "checkpoints": {
+    "beforeCommand": {
+      "step": 1,
+      "turn": 1,
+      "topline": "",
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "monsters": [
+        {
+          "id": 15,
+          "mnum": 12,
+          "cham": -1,
+          "x": 73,
+          "y": 13,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 12,
+          "mnum": 12,
+          "cham": -1,
+          "x": 56,
+          "y": 17,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 8,
+          "mnum": 322,
+          "cham": -1,
+          "x": 26,
+          "y": 5,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 2,
+          "mnum": 322,
+          "cham": -1,
+          "x": 6,
+          "y": 14,
+          "sleeping": false,
+          "peaceful": false
+        }
+      ],
+      "gameover": false,
+      "rngCount": 2588
+    },
+    "createPrompt": {
+      "step": 2,
+      "turn": 1,
+      "topline": "Create what kind of monster? ",
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "monsters": [
+        {
+          "id": 15,
+          "mnum": 12,
+          "cham": -1,
+          "x": 73,
+          "y": 13,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 12,
+          "mnum": 12,
+          "cham": -1,
+          "x": 56,
+          "y": 17,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 8,
+          "mnum": 322,
+          "cham": -1,
+          "x": 26,
+          "y": 5,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 2,
+          "mnum": 322,
+          "cham": -1,
+          "x": 6,
+          "y": 14,
+          "sleeping": false,
+          "peaceful": false
+        }
+      ],
+      "gameover": false,
+      "rngCount": 2588
+    },
+    "beforeEnter": {
+      "step": 29,
+      "turn": 1,
+      "topline": "Create what kind of monster? sleeping peaceful sandestin",
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "monsters": [
+        {
+          "id": 15,
+          "mnum": 12,
+          "cham": -1,
+          "x": 73,
+          "y": 13,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 12,
+          "mnum": 12,
+          "cham": -1,
+          "x": 56,
+          "y": 17,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 8,
+          "mnum": 322,
+          "cham": -1,
+          "x": 26,
+          "y": 5,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 2,
+          "mnum": 322,
+          "cham": -1,
+          "x": 6,
+          "y": 14,
+          "sleeping": false,
+          "peaceful": false
+        }
+      ],
+      "gameover": false,
+      "rngCount": 2588
+    },
+    "final": {
+      "step": 29,
+      "turn": 1,
+      "topline": "Create what kind of monster? sleeping peaceful sandestin",
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "monsters": [
+        {
+          "id": 15,
+          "mnum": 12,
+          "cham": -1,
+          "x": 73,
+          "y": 13,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 12,
+          "mnum": 12,
+          "cham": -1,
+          "x": 56,
+          "y": 17,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 8,
+          "mnum": 322,
+          "cham": -1,
+          "x": 26,
+          "y": 5,
+          "sleeping": false,
+          "peaceful": false
+        },
+        {
+          "id": 2,
+          "mnum": 322,
+          "cham": -1,
+          "x": 6,
+          "y": 14,
+          "sleeping": false,
+          "peaceful": false
+        }
+      ],
+      "gameover": false,
+      "rngCount": 2588
+    }
+  },
+  "stateTraceSHA256": "76b488f4244733be27234dbfe752a245f709082f3885d8b35bf4b8a3f51d2d20",
+  "inputWindow": {
+    "command": 1,
+    "enter": 29,
+    "after": 30
+  },
+  "ownerWindows": [],
+  "producerQualified": false,
+  "neutral": false
+}

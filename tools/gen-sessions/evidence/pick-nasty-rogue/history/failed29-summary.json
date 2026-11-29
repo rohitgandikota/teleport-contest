@@ -1,0 +1,164 @@
+{
+  "cases": 3,
+  "keys": 139,
+  "runtimeMapSHA256": "c88fe4b75110eabbdfd76436f2fae521d5f21f66b945f922e7492b477f97d6ad",
+  "producerQualified": 1,
+  "allModesNeutral": false,
+  "passed": 51,
+  "total": 70,
+  "failures": [
+    {
+      "case": 0,
+      "category": "completion",
+      "name": "observed output exists",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(output)\n"
+    },
+    {
+      "case": 0,
+      "category": "completion",
+      "name": "observed all input boundaries captured",
+      "pass": false,
+      "error": "screens\n\nundefined !== 55\n"
+    },
+    {
+      "case": 0,
+      "category": "neutrality",
+      "name": "observed equals plain in all five streams",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(observed && plain)\n"
+    },
+    {
+      "case": 0,
+      "category": "neutrality",
+      "name": "observed equals deferred in all five streams",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(observed && delayed)\n"
+    },
+    {
+      "case": 0,
+      "category": "completion",
+      "name": "observer saw every input boundary",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n\n50 !== 55\n"
+    },
+    {
+      "case": 0,
+      "category": "producer",
+      "name": "new requested base monster exists after creation",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(target)\n"
+    },
+    {
+      "case": 0,
+      "category": "producer",
+      "name": "created monster is sleeping and peaceful",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- true\n"
+    },
+    {
+      "case": 0,
+      "category": "producer",
+      "name": "creation completed without an unfinished shape prompt",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(after)\n"
+    },
+    {
+      "case": 0,
+      "category": "attribution",
+      "name": "sandestin actually enters pick_nasty",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(groups.length > 0)\n"
+    },
+    {
+      "case": 0,
+      "category": "attribution",
+      "name": "Rogue initial uppercase selection reached",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(row.ownerWindows.some(w => w.actualRogue && w.uppercaseFirst))\n"
+    },
+    {
+      "case": 1,
+      "category": "completion",
+      "name": "observed output exists",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(output)\n"
+    },
+    {
+      "case": 1,
+      "category": "completion",
+      "name": "observed all input boundaries captured",
+      "pass": false,
+      "error": "screens\n\nundefined !== 35\n"
+    },
+    {
+      "case": 1,
+      "category": "neutrality",
+      "name": "observed equals plain in all five streams",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(observed && plain)\n"
+    },
+    {
+      "case": 1,
+      "category": "neutrality",
+      "name": "observed equals deferred in all five streams",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(observed && delayed)\n"
+    },
+    {
+      "case": 1,
+      "category": "completion",
+      "name": "observer saw every input boundary",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n\n30 !== 35\n"
+    },
+    {
+      "case": 1,
+      "category": "producer",
+      "name": "new requested base monster exists after creation",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(target)\n"
+    },
+    {
+      "case": 1,
+      "category": "producer",
+      "name": "created monster is sleeping and peaceful",
+      "pass": false,
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- true\n"
+    },
+    {
+      "case": 1,
+      "category": "producer",
+      "name": "creation completed without an unfinished shape prompt",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(after)\n"
+    },
+    {
+      "case": 1,
+      "category": "attribution",
+      "name": "sandestin actually enters pick_nasty",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(groups.length > 0)\n"
+    }
+  ],
+  "casesSummary": [
+    {
+      "index": 0,
+      "ownerWindows": []
+    },
+    {
+      "index": 1,
+      "ownerWindows": []
+    },
+    {
+      "index": 2,
+      "boundaries": 52,
+      "calls": 2987,
+      "frames": 0,
+      "ownerWindows": []
+    }
+  ],
+  "sourceOnly": true,
+  "nativeRecording": false,
+  "candidate": false
+}

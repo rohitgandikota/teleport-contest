@@ -1,0 +1,2553 @@
+{
+  "index": 1,
+  "name": "ordinary-sandestin-cohort-four",
+  "checks": [
+    {
+      "category": "neutrality",
+      "name": "observer descriptors restored",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "observed output exists",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "observed all input boundaries captured",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "observed complete RNG slices",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "plain output exists",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "plain all input boundaries captured",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "plain complete RNG slices",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "deferred output exists",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "deferred all input boundaries captured",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "deferred complete RNG slices",
+      "pass": true
+    },
+    {
+      "category": "neutrality",
+      "name": "observed equals plain in all five streams",
+      "pass": true
+    },
+    {
+      "category": "neutrality",
+      "name": "observed equals deferred in all five streams",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "deferred consumes all keys then reaches EOF",
+      "pass": true
+    },
+    {
+      "category": "completion",
+      "name": "observer saw every input boundary",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation0 actual level predicate",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation0 wizard and no shape protection/control",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation0 real create-monster prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation0 exactly one new requested monster",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation0 sleeping and peaceful",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation0 completed without pending creation/shape prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation1 actual level predicate",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation1 wizard and no shape protection/control",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation1 real create-monster prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation1 exactly one new requested monster",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation1 sleeping and peaceful",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation1 completed without pending creation/shape prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation2 actual level predicate",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation2 wizard and no shape protection/control",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation2 real create-monster prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation2 exactly one new requested monster",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation2 sleeping and peaceful",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation2 completed without pending creation/shape prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation3 actual level predicate",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation3 wizard and no shape protection/control",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation3 real create-monster prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation3 exactly one new requested monster",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation3 sleeping and peaceful",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "creation3 completed without pending creation/shape prompt",
+      "pass": true
+    },
+    {
+      "category": "producer",
+      "name": "all four distinct creations remain sleeping and peaceful at EOF",
+      "pass": true
+    },
+    {
+      "category": "attribution",
+      "name": "all traced owner/gate calls belong to each new real monster",
+      "pass": true
+    },
+    {
+      "category": "attribution",
+      "name": "cohort actually enters pick_nasty",
+      "pass": true
+    },
+    {
+      "category": "C-contract",
+      "name": "observed owner roll counts equal the complete C retry condition",
+      "pass": true
+    }
+  ],
+  "modes": {
+    "observed": {
+      "hashes": {
+        "screens": "747d9ba88dd25bb612dd9a2253b219077eae443e01caa7a09fede9140f06c9c5",
+        "cursors": "3199e7910b1426e8adbb47e52c23c407067b2c7979e62b8bd3bda96ba73a9cb2",
+        "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+        "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4",
+        "frames": "f8a821a10327f2b502a6088480d1630852c962510038beec253f5b5e6452113c"
+      }
+    },
+    "plain": {
+      "hashes": {
+        "screens": "747d9ba88dd25bb612dd9a2253b219077eae443e01caa7a09fede9140f06c9c5",
+        "cursors": "3199e7910b1426e8adbb47e52c23c407067b2c7979e62b8bd3bda96ba73a9cb2",
+        "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+        "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4",
+        "frames": "f8a821a10327f2b502a6088480d1630852c962510038beec253f5b5e6452113c"
+      }
+    },
+    "deferred": {
+      "hashes": {
+        "screens": "747d9ba88dd25bb612dd9a2253b219077eae443e01caa7a09fede9140f06c9c5",
+        "cursors": "3199e7910b1426e8adbb47e52c23c407067b2c7979e62b8bd3bda96ba73a9cb2",
+        "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+        "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4",
+        "frames": "f8a821a10327f2b502a6088480d1630852c962510038beec253f5b5e6452113c"
+      },
+      "exhaustedAllKeys": true
+    }
+  },
+  "traces": [
+    {
+      "creation": 0,
+      "step": 29,
+      "logIndex": 2636,
+      "entry": "rn2(7)=2",
+      "owner": "select_newcham_form",
+      "line": 4220,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "target": {
+        "id": 44,
+        "mnum": 301,
+        "cham": 301,
+        "x": 32,
+        "y": 15,
+        "sleeping": false,
+        "peaceful": false
+      },
+      "selected": null
+    },
+    {
+      "creation": 0,
+      "step": 29,
+      "logIndex": 2637,
+      "entry": "rn2(44)=31",
+      "owner": "pick_nasty",
+      "line": 653,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "target": {
+        "id": 44,
+        "mnum": 301,
+        "cham": 301,
+        "x": 32,
+        "y": 15,
+        "sleeping": false,
+        "peaceful": false
+      },
+      "selected": {
+        "index": 31,
+        "name": "PM_OGRE_TYRANT",
+        "mnum": 205,
+        "symbol": "O"
+      }
+    },
+    {
+      "creation": 1,
+      "step": 62,
+      "logIndex": 2688,
+      "entry": "rn2(7)=6",
+      "owner": "select_newcham_form",
+      "line": 4220,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "target": {
+        "id": 46,
+        "mnum": 301,
+        "cham": 301,
+        "x": 30,
+        "y": 16,
+        "sleeping": false,
+        "peaceful": false
+      },
+      "selected": null
+    },
+    {
+      "creation": 1,
+      "step": 62,
+      "logIndex": 2689,
+      "entry": "rn2(44)=7",
+      "owner": "pick_nasty",
+      "line": 653,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "target": {
+        "id": 46,
+        "mnum": 301,
+        "cham": 301,
+        "x": 30,
+        "y": 16,
+        "sleeping": false,
+        "peaceful": false
+      },
+      "selected": {
+        "index": 7,
+        "name": "PM_UMBER_HULK",
+        "mnum": 225,
+        "symbol": "U"
+      }
+    },
+    {
+      "creation": 2,
+      "step": 95,
+      "logIndex": 2740,
+      "entry": "rn2(7)=4",
+      "owner": "select_newcham_form",
+      "line": 4220,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "target": {
+        "id": 48,
+        "mnum": 301,
+        "cham": 301,
+        "x": 32,
+        "y": 14,
+        "sleeping": false,
+        "peaceful": false
+      },
+      "selected": null
+    },
+    {
+      "creation": 2,
+      "step": 95,
+      "logIndex": 2741,
+      "entry": "rn2(44)=19",
+      "owner": "pick_nasty",
+      "line": 653,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "target": {
+        "id": 48,
+        "mnum": 301,
+        "cham": 301,
+        "x": 32,
+        "y": 14,
+        "sleeping": false,
+        "peaceful": false
+      },
+      "selected": {
+        "index": 19,
+        "name": "PM_GENETIC_ENGINEER",
+        "mnum": 211,
+        "symbol": "Q"
+      }
+    },
+    {
+      "creation": 3,
+      "step": 128,
+      "logIndex": 2792,
+      "entry": "rn2(7)=0",
+      "owner": "select_newcham_form",
+      "line": 4220,
+      "callChain": [
+        "select_newcham_form",
+        "newcham",
+        "makemon",
+        "create_particular_creation"
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "rogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "rogue": false,
+      "wizard": true,
+      "protection": false,
+      "control": false,
+      "target": {
+        "id": 49,
+        "mnum": 301,
+        "cham": 301,
+        "x": 31,
+        "y": 16,
+        "sleeping": false,
+        "peaceful": false
+      },
+      "selected": null
+    }
+  ],
+  "creations": [
+    {
+      "creation": 0,
+      "inputWindow": {
+        "creation": 0,
+        "commandIndex": 1,
+        "nameEnterIndex": 29,
+        "firstBoundaryAfterEnter": 30,
+        "lastBoundary": 34
+      },
+      "created": {
+        "id": 44,
+        "mnum": 205,
+        "cham": 301,
+        "x": 32,
+        "y": 15,
+        "sleeping": true,
+        "peaceful": true
+      },
+      "checkpoints": {
+        "beforeCommand": {
+          "step": 1,
+          "turn": 1,
+          "topline": "",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2588
+        },
+        "createPrompt": {
+          "step": 2,
+          "turn": 1,
+          "topline": "Create what kind of monster? ",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2588
+        },
+        "beforeEnter": {
+          "step": 29,
+          "turn": 1,
+          "topline": "Create what kind of monster? sleeping peaceful sandestin",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2588
+        },
+        "afterEnter": {
+          "step": 30,
+          "turn": 1,
+          "topline": "An ogre queen appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2640
+        },
+        "afterCreation": {
+          "step": 30,
+          "turn": 1,
+          "topline": "An ogre queen appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2640
+        },
+        "endOfSuffix": {
+          "step": 34,
+          "turn": 1,
+          "topline": "There is a staircase up out of the dungeon here.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2640
+        }
+      }
+    },
+    {
+      "creation": 1,
+      "inputWindow": {
+        "creation": 1,
+        "commandIndex": 34,
+        "nameEnterIndex": 62,
+        "firstBoundaryAfterEnter": 63,
+        "lastBoundary": 67
+      },
+      "created": {
+        "id": 46,
+        "mnum": 225,
+        "cham": 301,
+        "x": 30,
+        "y": 16,
+        "sleeping": true,
+        "peaceful": true
+      },
+      "checkpoints": {
+        "beforeCommand": {
+          "step": 34,
+          "turn": 1,
+          "topline": "There is a staircase up out of the dungeon here.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2640
+        },
+        "createPrompt": {
+          "step": 35,
+          "turn": 1,
+          "topline": "Create what kind of monster? ",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2640
+        },
+        "beforeEnter": {
+          "step": 62,
+          "turn": 1,
+          "topline": "Create what kind of monster? sleeping peaceful sandestin",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2640
+        },
+        "afterEnter": {
+          "step": 63,
+          "turn": 1,
+          "topline": "An umber hulk appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2692
+        },
+        "afterCreation": {
+          "step": 63,
+          "turn": 1,
+          "topline": "An umber hulk appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2692
+        },
+        "endOfSuffix": {
+          "step": 67,
+          "turn": 1,
+          "topline": "There is a staircase up out of the dungeon here.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2692
+        }
+      }
+    },
+    {
+      "creation": 2,
+      "inputWindow": {
+        "creation": 2,
+        "commandIndex": 67,
+        "nameEnterIndex": 95,
+        "firstBoundaryAfterEnter": 96,
+        "lastBoundary": 100
+      },
+      "created": {
+        "id": 48,
+        "mnum": 211,
+        "cham": 301,
+        "x": 32,
+        "y": 14,
+        "sleeping": true,
+        "peaceful": true
+      },
+      "checkpoints": {
+        "beforeCommand": {
+          "step": 67,
+          "turn": 1,
+          "topline": "There is a staircase up out of the dungeon here.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2692
+        },
+        "createPrompt": {
+          "step": 68,
+          "turn": 1,
+          "topline": "Create what kind of monster? ",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2692
+        },
+        "beforeEnter": {
+          "step": 95,
+          "turn": 1,
+          "topline": "Create what kind of monster? sleeping peaceful sandestin",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2692
+        },
+        "afterEnter": {
+          "step": 96,
+          "turn": 1,
+          "topline": "A genetic engineer appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2744
+        },
+        "afterCreation": {
+          "step": 96,
+          "turn": 1,
+          "topline": "A genetic engineer appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2744
+        },
+        "endOfSuffix": {
+          "step": 100,
+          "turn": 1,
+          "topline": "There is a staircase up out of the dungeon here.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2744
+        }
+      }
+    },
+    {
+      "creation": 3,
+      "inputWindow": {
+        "creation": 3,
+        "commandIndex": 100,
+        "nameEnterIndex": 128,
+        "firstBoundaryAfterEnter": 129,
+        "lastBoundary": 133
+      },
+      "created": {
+        "id": 49,
+        "mnum": 145,
+        "cham": 301,
+        "x": 31,
+        "y": 16,
+        "sleeping": true,
+        "peaceful": true
+      },
+      "checkpoints": {
+        "beforeCommand": {
+          "step": 100,
+          "turn": 1,
+          "topline": "There is a staircase up out of the dungeon here.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2744
+        },
+        "createPrompt": {
+          "step": 101,
+          "turn": 1,
+          "topline": "Create what kind of monster? ",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2744
+        },
+        "beforeEnter": {
+          "step": 128,
+          "turn": 1,
+          "topline": "Create what kind of monster? sleeping peaceful sandestin",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2744
+        },
+        "afterEnter": {
+          "step": 129,
+          "turn": 1,
+          "topline": "A silver dragon appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 49,
+              "mnum": 145,
+              "cham": 301,
+              "x": 31,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2796
+        },
+        "afterCreation": {
+          "step": 129,
+          "turn": 1,
+          "topline": "A silver dragon appears next to you.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 49,
+              "mnum": 145,
+              "cham": 301,
+              "x": 31,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2796
+        },
+        "endOfSuffix": {
+          "step": 133,
+          "turn": 1,
+          "topline": "There is a staircase up out of the dungeon here.",
+          "uz": {
+            "dnum": 0,
+            "dlevel": 1
+          },
+          "rogueLevel": {
+            "dnum": 0,
+            "dlevel": 18
+          },
+          "rogue": false,
+          "wizard": true,
+          "protection": false,
+          "control": false,
+          "monsters": [
+            {
+              "id": 49,
+              "mnum": 145,
+              "cham": 301,
+              "x": 31,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 48,
+              "mnum": 211,
+              "cham": 301,
+              "x": 32,
+              "y": 14,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 46,
+              "mnum": 225,
+              "cham": 301,
+              "x": 30,
+              "y": 16,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 44,
+              "mnum": 205,
+              "cham": 301,
+              "x": 32,
+              "y": 15,
+              "sleeping": true,
+              "peaceful": true
+            },
+            {
+              "id": 15,
+              "mnum": 12,
+              "cham": -1,
+              "x": 73,
+              "y": 13,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 12,
+              "mnum": 12,
+              "cham": -1,
+              "x": 56,
+              "y": 17,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 8,
+              "mnum": 322,
+              "cham": -1,
+              "x": 26,
+              "y": 5,
+              "sleeping": false,
+              "peaceful": false
+            },
+            {
+              "id": 2,
+              "mnum": 322,
+              "cham": -1,
+              "x": 6,
+              "y": 14,
+              "sleeping": false,
+              "peaceful": false
+            }
+          ],
+          "gameover": false,
+          "rngCount": 2796
+        }
+      }
+    }
+  ],
+  "final": {
+    "step": 133,
+    "turn": 1,
+    "topline": "There is a staircase up out of the dungeon here.",
+    "uz": {
+      "dnum": 0,
+      "dlevel": 1
+    },
+    "rogueLevel": {
+      "dnum": 0,
+      "dlevel": 18
+    },
+    "rogue": false,
+    "wizard": true,
+    "protection": false,
+    "control": false,
+    "monsters": [
+      {
+        "id": 49,
+        "mnum": 145,
+        "cham": 301,
+        "x": 31,
+        "y": 16,
+        "sleeping": true,
+        "peaceful": true
+      },
+      {
+        "id": 48,
+        "mnum": 211,
+        "cham": 301,
+        "x": 32,
+        "y": 14,
+        "sleeping": true,
+        "peaceful": true
+      },
+      {
+        "id": 46,
+        "mnum": 225,
+        "cham": 301,
+        "x": 30,
+        "y": 16,
+        "sleeping": true,
+        "peaceful": true
+      },
+      {
+        "id": 44,
+        "mnum": 205,
+        "cham": 301,
+        "x": 32,
+        "y": 15,
+        "sleeping": true,
+        "peaceful": true
+      },
+      {
+        "id": 15,
+        "mnum": 12,
+        "cham": -1,
+        "x": 73,
+        "y": 13,
+        "sleeping": false,
+        "peaceful": false
+      },
+      {
+        "id": 12,
+        "mnum": 12,
+        "cham": -1,
+        "x": 56,
+        "y": 17,
+        "sleeping": false,
+        "peaceful": false
+      },
+      {
+        "id": 8,
+        "mnum": 322,
+        "cham": -1,
+        "x": 26,
+        "y": 5,
+        "sleeping": false,
+        "peaceful": false
+      },
+      {
+        "id": 2,
+        "mnum": 322,
+        "cham": -1,
+        "x": 6,
+        "y": 14,
+        "sleeping": false,
+        "peaceful": false
+      }
+    ],
+    "gameover": false,
+    "rngCount": 2796
+  },
+  "stateTraceSHA256": "95a524406fa9bad68b3b0f00c2f09f4f52e2eb132a71cf66db08c2c5f8a97461",
+  "ownerWindows": [
+    {
+      "creation": 0,
+      "step": 29,
+      "targetId": 44,
+      "start": 2637,
+      "end": 2637,
+      "first": {
+        "index": 31,
+        "name": "PM_OGRE_TYRANT",
+        "mnum": 205,
+        "symbol": "O"
+      },
+      "uppercaseFirst": true,
+      "actualRogue": false,
+      "observedOwnerRolls": 1,
+      "cExpectedOwnerRolls": 1
+    },
+    {
+      "creation": 1,
+      "step": 62,
+      "targetId": 46,
+      "start": 2689,
+      "end": 2689,
+      "first": {
+        "index": 7,
+        "name": "PM_UMBER_HULK",
+        "mnum": 225,
+        "symbol": "U"
+      },
+      "uppercaseFirst": true,
+      "actualRogue": false,
+      "observedOwnerRolls": 1,
+      "cExpectedOwnerRolls": 1
+    },
+    {
+      "creation": 2,
+      "step": 95,
+      "targetId": 48,
+      "start": 2741,
+      "end": 2741,
+      "first": {
+        "index": 19,
+        "name": "PM_GENETIC_ENGINEER",
+        "mnum": 211,
+        "symbol": "Q"
+      },
+      "uppercaseFirst": true,
+      "actualRogue": false,
+      "observedOwnerRolls": 1,
+      "cExpectedOwnerRolls": 1
+    }
+  ],
+  "producerQualified": true,
+  "neutral": true,
+  "boundaries": 134,
+  "calls": 2796,
+  "frames": 0
+}

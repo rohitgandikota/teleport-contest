@@ -1,0 +1,76 @@
+{
+  "version": 5,
+  "source": "c",
+  "recorded_with": {
+    "tool": "scripts/record-session.mjs",
+    "spec": "pick-nasty-rogue-four-cohort.json"
+  },
+  "coverage": [
+    "forms.polymorph"
+  ],
+  "branches": [
+    "monster.pick-nasty.rogue-uppercase-initial-four",
+    "monster.pick-nasty.ordinary-sandestin-four-negative",
+    "monster.pick-nasty.rogue-kitten-four-negative"
+  ],
+  "branchAssertions": [
+    {
+      "branch": "monster.pick-nasty.rogue-uppercase-initial-four",
+      "segment": 0,
+      "screenIncludes": [
+        "Create what kind of monster? sleeping peaceful sandestin",
+        "appears next to you."
+      ],
+      "rngIncludes": [
+        "pick_nasty(wizard.c:541)",
+        "pick_nasty(wizard.c:551)"
+      ]
+    },
+    {
+      "branch": "monster.pick-nasty.ordinary-sandestin-four-negative",
+      "segment": 1,
+      "screenIncludes": [
+        "Create what kind of monster? sleeping peaceful sandestin",
+        "appears next to you."
+      ],
+      "rngIncludes": [
+        "pick_nasty(wizard.c:541)"
+      ]
+    },
+    {
+      "branch": "monster.pick-nasty.rogue-kitten-four-negative",
+      "segment": 2,
+      "screenIncludes": [
+        "Create what kind of monster? sleeping peaceful kitten",
+        "A kitten appears next to you."
+      ]
+    }
+  ],
+  "requireBranchAssertions": true,
+  "segments": [
+    {
+      "name": "rogue-sandestin-cohort-four",
+      "seed": 9771,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:DECgraphics,!safe_wait\n",
+      "moves": " \u0016the rogue level\r   \u0007sleeping peaceful sandestin\r   :\u0007sleeping peaceful sandestin\r   :\u0007sleeping peaceful sandestin\r   :\u0007sleeping peaceful sandestin\r   :",
+      "steps": []
+    },
+    {
+      "name": "ordinary-sandestin-cohort-four",
+      "seed": 9771,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:DECgraphics,!safe_wait\n",
+      "moves": " \u0007sleeping peaceful sandestin\r   :\u0007sleeping peaceful sandestin\r   :\u0007sleeping peaceful sandestin\r   :\u0007sleeping peaceful sandestin\r   :",
+      "steps": []
+    },
+    {
+      "name": "rogue-kitten-cohort-four",
+      "seed": 9771,
+      "datetime": "20000112093000",
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=!eight_bit_tty\nOPTIONS=symset:DECgraphics,!safe_wait\n",
+      "moves": " \u0016the rogue level\r   \u0007sleeping peaceful kitten\r   :\u0007sleeping peaceful kitten\r   :\u0007sleeping peaceful kitten\r   :\u0007sleeping peaceful kitten\r   :",
+      "steps": []
+    }
+  ]
+}

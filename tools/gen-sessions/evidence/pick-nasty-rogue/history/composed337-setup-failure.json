@@ -1,0 +1,22 @@
+{
+  "phase": "before gameplay / before batch lock",
+  "failures": [
+    {
+      "command": "pre-execution lock construction",
+      "type": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '.cache/restart-20261122/pick-nasty-rogue-parent-composed/expected-negative/case-2.json'"
+    },
+    {
+      "command": "python3 .cache/restart-20261122/pick-nasty-rogue-parent-composed/run_once.py",
+      "type": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '/Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-parent-composed/batch-lock.json'",
+      "location": "run_once.py:12 loading batch-lock before exclusive launch claim and Node"
+    }
+  ],
+  "oldLinkTarget": "../../ordinary/review/case-2.json",
+  "correctedLinkTarget": "../ordinary/review/case-2.json",
+  "launchReceiptAbsent": true,
+  "NodeStarted": false,
+  "gameplayExecutions": 0,
+  "correction": "Only link path within this unsealed packet, no input/runtime/report changes"
+}

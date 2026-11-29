@@ -11,6 +11,16 @@ Newest first within each section.
 
 ---
 
+## Rogue summon retries use the initial default symbol
+
+C retries pick_nasty once on Rogue levels only when the initial monster's
+default symbol is outside A through Z. The check precedes difficulty, genocide
+and Gehennom substitutions. The JS def_monsyms table stores characters directly.
+A fixed cohort of four sandestin creations exposes uppercase first choices
+that a single creation missed. Passive RNG trace line numbers move when code
+above the owner changes; derive the actual sites and record every difference.
+Keep physical state and all five output streams exact.
+
 ## Wizard interventions expose later combat differences
 
 C decrements the demigod timer only outside protected prayer, calls intervene

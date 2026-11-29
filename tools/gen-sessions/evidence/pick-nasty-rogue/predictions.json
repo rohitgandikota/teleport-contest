@@ -1,0 +1,134 @@
+[
+  {
+    "case": 0,
+    "name": "rogue-sandestin-cohort-four",
+    "windows": [
+      {
+        "creation": 0,
+        "commandIndex": 21,
+        "nameEnterIndex": 49,
+        "firstBoundaryAfterEnter": 50,
+        "lastBoundary": 54
+      },
+      {
+        "creation": 1,
+        "commandIndex": 54,
+        "nameEnterIndex": 82,
+        "firstBoundaryAfterEnter": 83,
+        "lastBoundary": 87
+      },
+      {
+        "creation": 2,
+        "commandIndex": 87,
+        "nameEnterIndex": 115,
+        "firstBoundaryAfterEnter": 116,
+        "lastBoundary": 120
+      },
+      {
+        "creation": 3,
+        "commandIndex": 120,
+        "nameEnterIndex": 148,
+        "firstBoundaryAfterEnter": 149,
+        "lastBoundary": 153
+      }
+    ],
+    "actualRogue": true,
+    "base": "PM_SANDESTIN",
+    "createdRequired": 4,
+    "allSleepingPeacefulRequired": true,
+    "requiresOwnerEntry": true,
+    "requiresUppercaseFirstOnRogue": true,
+    "negative": false,
+    "CContract": "one first draw; one additional retry only for Rogue with nonuppercase first default symbol",
+    "prediction": "source counterexample only if an uppercase-first Rogue owner actually occurs",
+    "limits": "Four commands fixed before execution. No guaranteed uppercase outcome or particular final form. All groups retained, including lowercases and fallback gates."
+  },
+  {
+    "case": 1,
+    "name": "ordinary-sandestin-cohort-four",
+    "windows": [
+      {
+        "creation": 0,
+        "commandIndex": 1,
+        "nameEnterIndex": 29,
+        "firstBoundaryAfterEnter": 30,
+        "lastBoundary": 34
+      },
+      {
+        "creation": 1,
+        "commandIndex": 34,
+        "nameEnterIndex": 62,
+        "firstBoundaryAfterEnter": 63,
+        "lastBoundary": 67
+      },
+      {
+        "creation": 2,
+        "commandIndex": 67,
+        "nameEnterIndex": 95,
+        "firstBoundaryAfterEnter": 96,
+        "lastBoundary": 100
+      },
+      {
+        "creation": 3,
+        "commandIndex": 100,
+        "nameEnterIndex": 128,
+        "firstBoundaryAfterEnter": 129,
+        "lastBoundary": 133
+      }
+    ],
+    "actualRogue": false,
+    "base": "PM_SANDESTIN",
+    "createdRequired": 4,
+    "allSleepingPeacefulRequired": true,
+    "requiresOwnerEntry": true,
+    "requiresUppercaseFirstOnRogue": false,
+    "negative": true,
+    "CContract": "one first draw; one additional retry only for Rogue with nonuppercase first default symbol",
+    "prediction": "unchanged owner retry condition",
+    "limits": "Four commands fixed before execution. No guaranteed uppercase outcome or particular final form. All groups retained, including lowercases and fallback gates."
+  },
+  {
+    "case": 2,
+    "name": "rogue-kitten-cohort-four",
+    "windows": [
+      {
+        "creation": 0,
+        "commandIndex": 21,
+        "nameEnterIndex": 46,
+        "firstBoundaryAfterEnter": 47,
+        "lastBoundary": 51
+      },
+      {
+        "creation": 1,
+        "commandIndex": 51,
+        "nameEnterIndex": 76,
+        "firstBoundaryAfterEnter": 77,
+        "lastBoundary": 81
+      },
+      {
+        "creation": 2,
+        "commandIndex": 81,
+        "nameEnterIndex": 106,
+        "firstBoundaryAfterEnter": 107,
+        "lastBoundary": 111
+      },
+      {
+        "creation": 3,
+        "commandIndex": 111,
+        "nameEnterIndex": 136,
+        "firstBoundaryAfterEnter": 137,
+        "lastBoundary": 141
+      }
+    ],
+    "actualRogue": true,
+    "base": "PM_KITTEN",
+    "createdRequired": 4,
+    "allSleepingPeacefulRequired": true,
+    "requiresOwnerEntry": false,
+    "requiresUppercaseFirstOnRogue": false,
+    "negative": true,
+    "CContract": "one first draw; one additional retry only for Rogue with nonuppercase first default symbol",
+    "prediction": "unchanged owner retry condition",
+    "limits": "Four commands fixed before execution. No guaranteed uppercase outcome or particular final form. All groups retained, including lowercases and fallback gates."
+  }
+]

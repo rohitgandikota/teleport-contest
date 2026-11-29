@@ -1,0 +1,22 @@
+{
+  "ordinary-sandestin-cohort-four": {
+    "qualified": true,
+    "hashes": {
+      "screens": "747d9ba88dd25bb612dd9a2253b219077eae443e01caa7a09fede9140f06c9c5",
+      "cursors": "3199e7910b1426e8adbb47e52c23c407067b2c7979e62b8bd3bda96ba73a9cb2",
+      "calls": "bdb6af60d847dbfc61217eb423436a4b0e6ca7601225688588dc94b605a8b46b",
+      "slices": "76e4d28c1b03f12dea7a17dac700e91a06f789d6995ea5d1e2ab38e93cf1a7d4",
+      "frames": "f8a821a10327f2b502a6088480d1630852c962510038beec253f5b5e6452113c"
+    }
+  },
+  "rogue-kitten-cohort-four": {
+    "qualified": true,
+    "hashes": {
+      "screens": "aca5a85c106b788df4cbbaf5eff36ff46aa069a041a03d0dea2abeab31cf03de",
+      "cursors": "c04da289c6c14ab0b1772f0a4edd0b3a9b531d09b17ecd2af493d065967c3537",
+      "calls": "8bd37b1ca12024e529a556fd69f2abfa95902b3bcc6100b110f4eaea38bc7978",
+      "slices": "57dd845033daa4258aa155bd8cc793f5b732670b2f906f64506a3a62c281cf59",
+      "frames": "92fe7f0daa3bc01c46a890290dad684b29157534753b9623d16edf56e94575a2"
+    }
+  }
+}

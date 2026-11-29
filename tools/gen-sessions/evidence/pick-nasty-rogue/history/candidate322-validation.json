@@ -1,0 +1,46 @@
+{
+  "sourcePassed": 127,
+  "sourceTotal": 127,
+  "allOriginalAssertionsPass": true,
+  "producerQualified": 3,
+  "allModesNeutral": true,
+  "nativeExact": [
+    true,
+    true,
+    true
+  ],
+  "ordinaryNegativeRows": [
+    {
+      "index": 1,
+      "expectedSHA256": "4658d91b623ccd0423896d0a538c27a9003cdbd7617f5faa47125062c92a82c1",
+      "actualSHA256": "4658d91b623ccd0423896d0a538c27a9003cdbd7617f5faa47125062c92a82c1",
+      "byteIdentical": true
+    },
+    {
+      "index": 2,
+      "expectedSHA256": "0838c6025db6bbe59bf6282d6b10058e026c04d3255f358e9d094946c462fa1b",
+      "actualSHA256": "0838c6025db6bbe59bf6282d6b10058e026c04d3255f358e9d094946c462fa1b",
+      "byteIdentical": true
+    }
+  ],
+  "nativeNegativeRows": [
+    {
+      "index": 1,
+      "expectedSHA256": "f2942b6834b022640e55627403bd54f2ea6f9ebab2c828bf21f06ec60bfa674a",
+      "actualSHA256": "f2942b6834b022640e55627403bd54f2ea6f9ebab2c828bf21f06ec60bfa674a",
+      "wholeRowEqual": true
+    },
+    {
+      "index": 2,
+      "expectedSHA256": "a379dac36914354e1ed324d04dcc6832338f97408b226a3955a1c936dc22dc0e",
+      "actualSHA256": "a379dac36914354e1ed324d04dcc6832338f97408b226a3955a1c936dc22dc0e",
+      "wholeRowEqual": true
+    }
+  ],
+  "negativeHashesUnchanged": true,
+  "negativeHashCount": 10,
+  "nativeRawSHA256": "f1d00ec3d0923086565eedbb535392079086ded1766d0b4d3a200503718273b4",
+  "nativeUsesFreshPlainOutputs": true,
+  "additionalNativeReplays": 0,
+  "runtimeMapSHA256": "d64bd8117963dd98f199125e30a86f160f7d320b08489a43e4c45be2cb2cc94c"
+}

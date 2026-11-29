@@ -1,6 +1,6 @@
 // wizard.js — Wizard of Yendor strategy and the nasty-summons table.
 // C ref: src/wizard.c
-
+import { def_monsyms } from './drawing_data.js';
 import { newsym } from './display.js';
 import { M_AP_MONSTER, MM_NOWAIT, Is_astralevel, NH_BLACK } from './const.js';
 import { Protection_from_shape_changers, Blind } from './youprop.js';
@@ -680,11 +680,11 @@ export function pick_nasty(difcap) {
 
     /* prefer uppercase on the rogue level, one retry only */
     if (Is_rogue_level(game.u?.uz)) {
-        const sym = game.mons[res]?.mlet;
-        /* monsym A-Z test approximated by def_monsyms — the rogue level
-           is unreachable in any recorded session; the retry still rolls */
-        void sym;
-        res = nasties[rn2(nasties.length)];
+        const sym = def_monsyms[game.mons[res].mlet];
+        /* C checks the initial selection's default symbol before
+           the difficulty, genocide, and Gehennom substitutions. */
+        if (!('A' <= sym && sym <= 'Z'))
+            res = nasties[rn2(nasties.length)];
     }
 
     let alt = res;

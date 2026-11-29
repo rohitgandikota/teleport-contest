@@ -1,0 +1,31 @@
+{
+  "originalProbeSHA256": "499d8dc4b6e7db61f301dc9189099349ba9b6a8b06d8b653bca7e20754f620d3",
+  "candidateProbeSHA256": "df42da833e50e5cc5b26ee1d2ad23af94349239a6b91cf370b56e057a1487a47",
+  "preservedRegions": [
+    {
+      "start": "    check('neutrality', 'observer descriptors restored'",
+      "end": "    row.producerQualified =",
+      "sha256": "3baa5c9a1926401314ae08602e9051b3f7daa753b69ef2014e04fcdbf8f8c6ed",
+      "byteIdentical": true
+    },
+    {
+      "start": "function stateAt(g, step) {",
+      "end": "    check('neutrality', 'observer descriptors restored'",
+      "sha256": "d9f7c48f785547e4584d3693d502568eefd2653e110a5ebc362d3b43b68a18a7",
+      "byteIdentical": true
+    }
+  ],
+  "originalAssertions": 127,
+  "changedInputs": false,
+  "observerChanged": false,
+  "runtimeTraceSiteTranslation": false,
+  "onlyAdaptations": [
+    "mandatory original C preflight before imports",
+    "import unchanged native comparator",
+    "compare each fresh plain output to original C after ordinary report is saved",
+    "additional separate complete-negative/native validation after original summary"
+  ],
+  "metadataRegionDoesNotReplaceOriginalAssertions": true,
+  "recipeSHA256": "74f6c7b1129d3982d43826245fa5683c87ef619e400503991b9b448cfd94e652",
+  "inputLockSHA256": "f794c6fc52abc2bcc73b6802445afa6ab98c5cff12035b6e6602016159bc4302"
+}

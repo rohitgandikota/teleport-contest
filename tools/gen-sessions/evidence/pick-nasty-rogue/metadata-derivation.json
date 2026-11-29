@@ -1,0 +1,110 @@
+{
+  "sourceSealSHA256": "08f55af939dce6c4d9ce57fbe8a0c39705fc9d8654c41950992d8338e33146f9",
+  "sourceManifestSHA256": "58046cd3473c80fcf83951457a2266e292029a1be5a2efc4495124e65dab99b4",
+  "sourceInputLockSHA256": "f794c6fc52abc2bcc73b6802445afa6ab98c5cff12035b6e6602016159bc4302",
+  "originalRecipeSHA256": "74f6c7b1129d3982d43826245fa5683c87ef619e400503991b9b448cfd94e652",
+  "primaryRecipeSHA256": "20a9fb95d17fe36404606507bcd6b39902394a303a891f355fb01c32cb3df813",
+  "minimalInputSHA256": "55bea1cab7881be53c80832641d0067d3f74daaadfa51b9551b5d7fe3f899a1c",
+  "nativeWindowsSHA256": "6da8f321fef9522c2bd4dab43c8a8e7c55235cc66323fd2a90cafee1f5680d66",
+  "fiveFieldPresenceTupleSHA256": "df18e33d4de98470fe1471f5fd6881330eaf838a15e03b0be239c8735e734146",
+  "allKeysSHA256": [
+    "58c56f8376d943e221e219baf284dd31115e62f9e05cc6d9f5e1ec6d84746061",
+    "85ea78bb14afec024a16f48f263c9e98e1ed56ea028489fea0e4bc9b4925d8aa",
+    "54a1b55503bd5de99884c75eeae5aee9f197537e294ca0e607a2903a69f97e7d"
+  ],
+  "cases": 3,
+  "keys": 427,
+  "boundaries": 430,
+  "sameCompleteSegments": true,
+  "changedRootFields": {
+    "name": {
+      "oldPresent": true,
+      "oldValue": "pick-nasty-rogue-four-cohort-proposal",
+      "newValue": "pick-nasty-rogue-four-cohort"
+    },
+    "source": {
+      "oldPresent": true,
+      "oldValue": "proposal",
+      "newValue": "c"
+    },
+    "execution": {
+      "oldPresent": true,
+      "oldValue": "Locked before one source batch; no native or candidate authorization",
+      "newValue": "Prepared after qualified source cohort for parent original C recording; no recording performed here."
+    },
+    "coverage": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": [
+        "forms.polymorph"
+      ]
+    },
+    "branches": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": [
+        "monster.pick-nasty.rogue-uppercase-initial-four",
+        "monster.pick-nasty.ordinary-sandestin-four-negative",
+        "monster.pick-nasty.rogue-kitten-four-negative"
+      ]
+    },
+    "requireBranchAssertions": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": true
+    },
+    "branchAssertions": {
+      "oldPresent": false,
+      "oldValue": null,
+      "newValue": [
+        {
+          "branch": "monster.pick-nasty.rogue-uppercase-initial-four",
+          "segment": 0,
+          "screenIncludes": [
+            "Create what kind of monster? sleeping peaceful sandestin",
+            "appears next to you."
+          ],
+          "rngIncludes": [
+            "pick_nasty(wizard.c:541)",
+            "pick_nasty(wizard.c:551)"
+          ]
+        },
+        {
+          "branch": "monster.pick-nasty.ordinary-sandestin-four-negative",
+          "segment": 1,
+          "screenIncludes": [
+            "Create what kind of monster? sleeping peaceful sandestin",
+            "appears next to you."
+          ],
+          "rngIncludes": [
+            "pick_nasty(wizard.c:541)"
+          ]
+        },
+        {
+          "branch": "monster.pick-nasty.rogue-kitten-four-negative",
+          "segment": 2,
+          "screenIncludes": [
+            "Create what kind of monster? sleeping peaceful kitten",
+            "A kitten appears next to you."
+          ]
+        }
+      ]
+    }
+  },
+  "recordingTZ": "Etc/GMT+4",
+  "newGameplay": false,
+  "newC": false,
+  "runtimeCandidate": false,
+  "historicalEvidence": [
+    {
+      "packet": "source/corrected",
+      "sealSHA256": "86d66bb26175e6963886107152767f201c575af298b43dfb3ef979f1f1208263",
+      "checks": "69/70 missed positive, permitted lowercase-first retry"
+    },
+    {
+      "packet": "source/failed",
+      "sealSHA256": "64c7cfd2b041492e2673d92a5d13983716c5f505779d630c62260dc6717b433c",
+      "checks": "51/70 stale-game observer failure"
+    }
+  ]
+}

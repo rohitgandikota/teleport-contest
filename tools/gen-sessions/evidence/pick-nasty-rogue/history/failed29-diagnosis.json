@@ -1,0 +1,135 @@
+{
+  "classification": "observer implementation failure, not a demonstrated gameplay creation failure",
+  "sourcePins": {
+    "gstate.js": {
+      "path": "js/gstate.js",
+      "sha256": "2cc3a63d188b160a540b0efda5c74e917eac58244bd1eb19aa859a51950a6d2d"
+    },
+    "jsmain.js": {
+      "path": "js/jsmain.js",
+      "sha256": "dda1d824fbd7ea022418b8191aae9bee0adce9ef31b78c1e2a25bc89f2d19f59"
+    },
+    "rng.js": {
+      "path": "js/rng.js",
+      "sha256": "76cbf33ea6450231ddf7b65dd6dc3da7d16e0aa3e7c68b5b79a306fd6644575b"
+    },
+    "wizard.js": {
+      "path": "js/wizard.js",
+      "sha256": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f"
+    },
+    "mon.js": {
+      "path": "js/mon.js",
+      "sha256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1"
+    },
+    "makemon.js": {
+      "path": "js/makemon.js",
+      "sha256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379"
+    },
+    "read.js": {
+      "path": "js/read.js",
+      "sha256": "e13db8755e1f4c12705bb2d18a51627437ecf7383ee898b9adef822c03bde78f"
+    }
+  },
+  "probeSHA256": "4036fa5b9c196321629a40f061c6bca680d6efa69abb26482fe5264d54bd513f",
+  "source39SealSHA256": "b5b22ba9896dff26b8dd5b4353cc0e1be0684d10edfcdadec935e11342f130f0",
+  "firstErrors": [
+    {
+      "case": 0,
+      "exception": "TypeError: Cannot read properties of undefined (reading '58')\n    at Object.cb (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/probe.mjs:102:54)\n    at rn2 (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/rng.js:75:35)\n    at pick_nasty (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/wizard.js:653:23)\n    at select_newcham_form (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4221:20)\n    at selectForm (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4529:28)\n    at newcham (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4729:16)\n    at makemon (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/makemon.js:2425:23)\n    at create_particular_creation (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3013:28)\n    at create_particular (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3070:20)\n    at async wiz_genesis (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3094:9)",
+      "lastInputBoundary": 49,
+      "pendingInput": "Create what kind of monster? sleeping peaceful sandestin",
+      "liveBoundaryUz": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "liveBoundaryRogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "liveBoundaryWizard": true,
+      "preservedLastSelectionTrace": {
+        "step": 49,
+        "logIndex": 2984,
+        "entry": "rn2(7)=6",
+        "owner": "select_newcham_form",
+        "line": 4220,
+        "callChain": [
+          "select_newcham_form",
+          "newcham",
+          "makemon",
+          "create_particular_creation"
+        ],
+        "rogue": true,
+        "wizard": false,
+        "protection": false,
+        "control": false,
+        "selected": null
+      },
+      "errorSubscriptInterpretation": {
+        "classification": "source inference from error property name only, not a saved qualified RNG draw window",
+        "mnum": 58,
+        "nastyTableIndex": 16,
+        "monster": "PM_OCHRE_JELLY",
+        "defaultSymbol": "j",
+        "uppercase": false
+      }
+    },
+    {
+      "case": 1,
+      "exception": "TypeError: Cannot read properties of undefined (reading '205')\n    at Object.cb (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/probe.mjs:102:54)\n    at rn2 (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/rng.js:75:35)\n    at pick_nasty (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/wizard.js:653:23)\n    at select_newcham_form (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4221:20)\n    at selectForm (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4529:28)\n    at newcham (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/mon.js:4729:16)\n    at makemon (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/makemon.js:2425:23)\n    at create_particular_creation (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3013:28)\n    at create_particular (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3070:20)\n    at async wiz_genesis (file:///Users/rohit/research/code/contest/.cache/restart-20261122/pick-nasty-rogue-ordinary-source-audit/js/read.js:3094:9)",
+      "lastInputBoundary": 29,
+      "pendingInput": "Create what kind of monster? sleeping peaceful sandestin",
+      "liveBoundaryUz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "liveBoundaryRogueLevel": {
+        "dnum": 0,
+        "dlevel": 18
+      },
+      "liveBoundaryWizard": true,
+      "preservedLastSelectionTrace": {
+        "step": 29,
+        "logIndex": 2636,
+        "entry": "rn2(7)=2",
+        "owner": "select_newcham_form",
+        "line": 4220,
+        "callChain": [
+          "select_newcham_form",
+          "newcham",
+          "makemon",
+          "create_particular_creation"
+        ],
+        "rogue": false,
+        "wizard": false,
+        "protection": false,
+        "control": false,
+        "selected": null
+      },
+      "errorSubscriptInterpretation": {
+        "classification": "source inference from error property name only, not a saved qualified RNG draw window",
+        "mnum": 205,
+        "nastyTableIndex": 31,
+        "monster": "PM_OGRE_TYRANT",
+        "defaultSymbol": "O",
+        "uppercase": true
+      }
+    }
+  ],
+  "cause": {
+    "source": "probe.mjs:38",
+    "operation": "destructuring a dynamic module namespace snapshots its exported game value",
+    "resetOwner": "gstate.js:8-25 resetGame reassigns export let game; jsmain.js:111 calls it at startup",
+    "failedRead": "probe.mjs:102 reads stale game.mons[mnum]",
+    "mixedObservationWarning": "step snapshots use supplied live g, while RNG callbacks use stale game; callback wizard=false is not actual wizard state"
+  },
+  "qualification": {
+    "actualRogueEntry": true,
+    "actualOffRogueEntry": true,
+    "sandestinCallsEnterPickNasty": true,
+    "sandestinCompletedObservedCreation": false,
+    "uppercaseRogueWindowQualified": false,
+    "kittenQualified": true
+  },
+  "futureReadOnlyProposal": "Use the module namespace and read state.game inside the existing callback, or retain the live g supplied by the boundary hook; make optional diagnostic reads null-safe. Preserve the original probe, assertions, inputs and failures. No correction executed or applied. No rerun authorized."
+}

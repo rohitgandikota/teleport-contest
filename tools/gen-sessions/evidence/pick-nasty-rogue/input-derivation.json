@@ -1,0 +1,59 @@
+[
+  {
+    "case": 0,
+    "originalName": "rogue-sandestin-proposed",
+    "newName": "rogue-sandestin-cohort-four",
+    "originalMovesSHA256": "ea7e7943e39427f43c35f39cb69fb974caeed1a2ce7a50278464b5a398a0248e",
+    "prefix": " \u0016the rogue level\r   ",
+    "creationWithPadding": "\u0007sleeping peaceful sandestin\r   :",
+    "count": 4,
+    "changes": [
+      "segment name",
+      "moves = exact original prefix + exact original suffix repeated four times"
+    ],
+    "sameFields": [
+      "seed",
+      "datetime",
+      "nethackrc"
+    ],
+    "allOriginalFieldPresencePreserved": true
+  },
+  {
+    "case": 1,
+    "originalName": "ordinary-sandestin-negative-proposed",
+    "newName": "ordinary-sandestin-cohort-four",
+    "originalMovesSHA256": "59793034508692f44a2d40baa0865d13b57ef680f1f5bf92dcd8c62ad3283eec",
+    "prefix": " ",
+    "creationWithPadding": "\u0007sleeping peaceful sandestin\r   :",
+    "count": 4,
+    "changes": [
+      "segment name",
+      "moves = exact original prefix + exact original suffix repeated four times"
+    ],
+    "sameFields": [
+      "seed",
+      "datetime",
+      "nethackrc"
+    ],
+    "allOriginalFieldPresencePreserved": true
+  },
+  {
+    "case": 2,
+    "originalName": "rogue-kitten-negative-proposed",
+    "newName": "rogue-kitten-cohort-four",
+    "originalMovesSHA256": "61f85f9a88007720716984af214166f215acae95294ab8cf3cd0a124cfdcdb30",
+    "prefix": " \u0016the rogue level\r   ",
+    "creationWithPadding": "\u0007sleeping peaceful kitten\r   :",
+    "count": 4,
+    "changes": [
+      "segment name",
+      "moves = exact original prefix + exact original suffix repeated four times"
+    ],
+    "sameFields": [
+      "seed",
+      "datetime",
+      "nethackrc"
+    ],
+    "allOriginalFieldPresencePreserved": true
+  }
+]

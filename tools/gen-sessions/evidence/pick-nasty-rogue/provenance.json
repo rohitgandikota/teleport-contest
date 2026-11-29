@@ -1,0 +1,207 @@
+{
+  "packets": {
+    "pick-nasty-rogue-source-audit": {
+      "sealSHA256": "b5b22ba9896dff26b8dd5b4353cc0e1be0684d10edfcdadec935e11342f130f0",
+      "manifestSHA256": "379f78a73ae528aeb60920578818458d8a6293e63049e34af3396dac9f0a2c78"
+    },
+    "pick-nasty-rogue-ordinary-source-audit": {
+      "sealSHA256": "64c7cfd2b041492e2673d92a5d13983716c5f505779d630c62260dc6717b433c",
+      "manifestSHA256": "020c31c2efe263e232fef7cfe9c41622b31e8ed91728719422a358da09a62b82"
+    },
+    "pick-nasty-rogue-corrected-probe": {
+      "sealSHA256": "86d66bb26175e6963886107152767f201c575af298b43dfb3ef979f1f1208263",
+      "manifestSHA256": "b7296dc7582ae025380b2a229909fd23c816cdd3bf9e9aa44ecd609f11275cc5"
+    },
+    "pick-nasty-rogue-four-cohort-source-audit": {
+      "sealSHA256": "08f55af939dce6c4d9ce57fbe8a0c39705fc9d8654c41950992d8338e33146f9",
+      "manifestSHA256": "58046cd3473c80fcf83951457a2266e292029a1be5a2efc4495124e65dab99b4"
+    },
+    "pick-nasty-rogue-four-cohort-recording-metadata": {
+      "sealSHA256": "d1f2d9fc5022a304c05af56241cb1f9dcd84330576606602555438ee9a3024f9",
+      "manifestSHA256": "04761dfeed07a1b324159259fd85d77d22a9b178fdaca41799060681e9fb81ca"
+    },
+    "pick-nasty-rogue-native-baseline": {
+      "sealSHA256": "743b6e2f3c96d5933995ccff292f7481b0aae6194e705d52f98af04a7520af87",
+      "manifestSHA256": "0b30631893669e860cc0dea4ba0e0c5855b75fbaa8e3185d407fc679d5d36170"
+    },
+    "pick-nasty-rogue-candidate": {
+      "sealSHA256": "1b865638e47cc3672a1b3dabfc8d9dc23e1176a46f94cc0a1026797ea5e085d9",
+      "manifestSHA256": "95e9dbe1f7338d2e553257fef0c4582aff7824d48761aa8a390f960d225b24fc"
+    },
+    "pick-nasty-rogue-parent-composed": {
+      "sealSHA256": "dc1a5c4fac8b59c27325bbcd5b53e783af2805f9c26395960878c69b013f7305",
+      "manifestSHA256": "f4c66ac6ec041ae23801a1261c08d2303fec981afd4ed9bb3e42636cf2765c02"
+    }
+  },
+  "sourceRecipeSHA256": "74f6c7b1129d3982d43826245fa5683c87ef619e400503991b9b448cfd94e652",
+  "primaryRecipeSHA256": "20a9fb95d17fe36404606507bcd6b39902394a303a891f355fb01c32cb3df813",
+  "inputLockSHA256": "f794c6fc52abc2bcc73b6802445afa6ab98c5cff12035b6e6602016159bc4302",
+  "candidateRuntimeSHA256": "d64bd8117963dd98f199125e30a86f160f7d320b08489a43e4c45be2cb2cc94c",
+  "compositionRuntimeSHA256": "0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf",
+  "candidateWizardSHA256": "68efbafd5ee3b0968af0d0535012ef9601780dc0de7dfd7276aa921a288743e8",
+  "compositionWizardSHA256": "3329d9bbf2f2a8bcb2ebf277b786cdfdf0bf560cfc22eaea9b0a04dd67e3e79c",
+  "candidatePatchSHA256": "043e0a654acd4cb544a18402b746bb6219302b0fd49e58992d154cf6a62e6895",
+  "compositionPatchSHA256": "c2355546ca27b71f07b4133d19bae8c846db54bc034914f00ba276d2bebde2dc",
+  "originalSites": {
+    "firstPickLine": 653,
+    "retryLine": 661
+  },
+  "composedSites": {
+    "firstPickLine": 679,
+    "retryLine": 687
+  },
+  "historicalOnly": true,
+  "runtimeSnapshotRequiredByPublicGate": false,
+  "CBuildRequiredByPublicGate": false,
+  "originalAssertions": 127,
+  "sourceResult": "126/127",
+  "nativeBaseline": "2/3",
+  "candidate": "127/127 and native3/3",
+  "history": [
+    "failed29:51/70 stale-game observer, not gameplay failure",
+    "corrected33:69/70 permitted lowercase retry, positive missed",
+    "source40:126/127 actual uppercase-first Rogue extra retry"
+  ],
+  "negativeRows": {
+    "1": "source-case-1.json",
+    "2": "source-case-2.json"
+  },
+  "evidenceOrigin": {
+    "source-review.md": {
+      "packetPath": "pick-nasty-rogue-source-audit/SOURCE-REVIEW.md",
+      "sha256": "84ec3846091df4f0097305a8c5b07519f53b22bce8a7ce3c8497873667bed7a1"
+    },
+    "source-pins.json": {
+      "packetPath": "pick-nasty-rogue-source-audit/source-pins.json",
+      "sha256": "dbd99c2a411e577315e0051a34b7d843baaa25c84582b0bb36793593d8d7d33b"
+    },
+    "source-checks.json": {
+      "packetPath": "pick-nasty-rogue-source-audit/review/source-checks.json",
+      "sha256": "cc0d736e473f04150887b7afa8996e79c9d1baaab9c6d222059ff1ecef6f56f8"
+    },
+    "original-single-proposal.json": {
+      "packetPath": "pick-nasty-rogue-source-audit/proposal.json",
+      "sha256": "ecd60719de54e21695c2aebc8a3bb8a635027933d332e2e519a80bbae83e1865"
+    },
+    "original-recipe.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/recipe.json",
+      "sha256": "74f6c7b1129d3982d43826245fa5683c87ef619e400503991b9b448cfd94e652"
+    },
+    "original-probe.mjs": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/probe.mjs",
+      "sha256": "499d8dc4b6e7db61f301dc9189099349ba9b6a8b06d8b653bca7e20754f620d3"
+    },
+    "input-lock.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/input-lock.json",
+      "sha256": "f794c6fc52abc2bcc73b6802445afa6ab98c5cff12035b6e6602016159bc4302"
+    },
+    "predictions.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/predictions.json",
+      "sha256": "6c7a813f24a8d24e9bb0d4ad03c13f890b59d7393cda607ed01e21f5208c1163"
+    },
+    "input-derivation.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/review/input-derivation.json",
+      "sha256": "da9295a1f832b2dda34ae29de19bf46cc5424c59e2a95c2a0d5dc6a7282bad18"
+    },
+    "metadata-derivation.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-recording-metadata/derivation.json",
+      "sha256": "465d2e517c4959eb278ca285134826f00a51bd590c8be7e5b67b8facaf5526d9"
+    },
+    "minimal.session.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-recording-metadata/minimal.session.json",
+      "sha256": "55bea1cab7881be53c80832641d0067d3f74daaadfa51b9551b5d7fe3f899a1c"
+    },
+    "native-windows.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-recording-metadata/native-windows.json",
+      "sha256": "6da8f321fef9522c2bd4dab43c8a8e7c55235cc66323fd2a90cafee1f5680d66"
+    },
+    "original-native-preflight.mjs": {
+      "packetPath": "pick-nasty-rogue-four-cohort-recording-metadata/verify-native.mjs",
+      "sha256": "13d70b3133a25e4ccfdaad509141a5ee5df3c594a88c833c17ddab455729adce"
+    },
+    "native-recording.json": {
+      "packetPath": "pick-nasty-rogue-parent-native-recording.json",
+      "sha256": "8188847600d40219cc30fe55ba727196cc0ae1fb14c0b313a82dd80c729a3faf"
+    },
+    "baseline-native.json": {
+      "packetPath": "pick-nasty-rogue-native-baseline/review/native-baseline.json",
+      "sha256": "d14fb47d089f332f2a42df9e42be30017529c331b36497b8e29ad711989368fb"
+    },
+    "candidate-native.json": {
+      "packetPath": "pick-nasty-rogue-candidate/review/native-candidate.json",
+      "sha256": "ce70977a6957828b1a8037a6f724297c50fd955ee59cfd3febb98c4b79f35138"
+    },
+    "candidate-validation.json": {
+      "packetPath": "pick-nasty-rogue-candidate/review/validation.json",
+      "sha256": "45038830dc60ba71955c487ddca346fcda7b1e1a11861d50fb17973ec7f05aac"
+    },
+    "candidate-adaptation.json": {
+      "packetPath": "pick-nasty-rogue-candidate/review/adaptation-proof.json",
+      "sha256": "71286955e72e94ce22747c24d3052c2ea5147d77f2972d1fa0dd3200545bb3fe"
+    },
+    "negative-hashes.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/review/negative-hashes.json",
+      "sha256": "fca5d46580068c7142e1b16fac55b00bfadd90ab2e4f257dbdea4ecc61c55f01"
+    },
+    "original-compare-native.mjs": {
+      "packetPath": "pick-nasty-rogue-candidate/compare-native.mjs",
+      "sha256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876"
+    },
+    "history/source40-summary.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/review/summary.json",
+      "sha256": "401a97a9c988d1b495ff9dba3ab676dc7b4fd52ee531782dbb022720eb5058f0"
+    },
+    "history/failed29-summary.json": {
+      "packetPath": "pick-nasty-rogue-ordinary-source-audit/review/summary.json",
+      "sha256": "372fcbefa1893634c298b523e395b207b13ba97566a511127720c670f15da35c"
+    },
+    "history/failed29-diagnosis.json": {
+      "packetPath": "pick-nasty-rogue-ordinary-source-audit/review/first-error-diagnosis.json",
+      "sha256": "565ab0aaf58ea2d5f322507ac7f0861b96bca98916b76e1ff9017c654690055e"
+    },
+    "history/failed29-case-0.json": {
+      "packetPath": "pick-nasty-rogue-ordinary-source-audit/review/case-0.json",
+      "sha256": "afe865da4bea90757819cb3bae2415ef98db7e1a14b7d160e82c84d19521a7cb"
+    },
+    "history/failed29-case-1.json": {
+      "packetPath": "pick-nasty-rogue-ordinary-source-audit/review/case-1.json",
+      "sha256": "7da73e485c5f82d158174278f6d9d89491a4f27eb229ed8abe0e1dd73a677fa3"
+    },
+    "history/corrected33-summary.json": {
+      "packetPath": "pick-nasty-rogue-corrected-probe/review/summary.json",
+      "sha256": "5a239e225bc3cbe178bc12759f84982b1383d93e4f4002c8f8e507b8562be0d3"
+    },
+    "history/corrected33-comparison.json": {
+      "packetPath": "pick-nasty-rogue-corrected-probe/review/history-comparison.json",
+      "sha256": "d2d38d23d289ffd4da0bcfbd4a99202ba8ad58306c2e59fe5ef47678d6a2279d"
+    },
+    "history/composed337-comparison.json": {
+      "packetPath": "pick-nasty-rogue-parent-composed/review/report-comparison.json",
+      "sha256": "cf61f819db151279c1bd6aa2bf8463f6ebf2042bb51de5704f7de84a29fdf86e"
+    },
+    "history/composed337-setup-failure.json": {
+      "packetPath": "pick-nasty-rogue-parent-composed/review/pre-execution-setup-failure.json",
+      "sha256": "ba54562908330af3625866f5d1625ea441117c767d1e7338f32d948e8ba923b1"
+    },
+    "history/candidate322-validation.json": {
+      "packetPath": "pick-nasty-rogue-candidate/review/validation.json",
+      "sha256": "45038830dc60ba71955c487ddca346fcda7b1e1a11861d50fb17973ec7f05aac"
+    },
+    "source-case-0.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/review/case-0.json",
+      "sha256": "aa04891d0dcda8bb3f21e2dd90490369b772aa93477a358f9482588e96704436"
+    },
+    "source-case-1.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/review/case-1.json",
+      "sha256": "4658d91b623ccd0423896d0a538c27a9003cdbd7617f5faa47125062c92a82c1"
+    },
+    "source-case-2.json": {
+      "packetPath": "pick-nasty-rogue-four-cohort-source-audit/review/case-2.json",
+      "sha256": "0838c6025db6bbe59bf6282d6b10058e026c04d3255f358e9d094946c462fa1b"
+    },
+    "candidate-case-0.json": {
+      "packetPath": "pick-nasty-rogue-candidate/review/case-0.json",
+      "sha256": "c2fbda13f41d29eb53b9efa1b593f7c3f6b8b86ad14547dd012af68189f0c5f2"
+    }
+  }
+}

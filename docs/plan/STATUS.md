@@ -1,8 +1,31 @@
 # STATUS — live handoff board
 
-## Wizard checkpoint ready to publish
+## Rogue selection verified for publication
 
-Main now has the unpublished four-file Wizard composition, runtime
+Published main is3bc44fddfb9d1bbaa1a05fbee66215346716efc4. All1254 tested
+files match its Git tree; publication receipt SHA
+2df8e1f64c5bd4aded8880f53a4d6100e93084554cd38921acba292e73eeaa98.
+Main now has the unpublished one-file Rogue retry fix, runtime
+0843a1501fc8774a442589508cb0a036bc5ce3abf73153347686fb38907453bf.
+Composition337 sealdc1a5c4fac8b59c27325bbcd5b53e783af2805f9c26395960878c69b013f7305
+passes127/127 andnative3/3. Exact ordinary row differences from candidate322
+are only declared JS draw-site line metadata [7,3,0]; all output/native bytes
+and10 negative hashes are unchanged. Four retained gates and45 strict workers
+pass. Full964 passed964/964 on NFS at artifacts/2026-11-22/pick-nasty-rogue-full964-js-checkpoint01,
+PID4069124, twoCPU, default45s/no retries,1255 files, all-files SHA
+ec101b6609265c9cc434c357ce0cb0310c3a846c675c9a41f06c253c706b6ceb.
+Totals:986207 screens/cursors,21225958 calls,34141 frames. Verification SHA
+1f45452f70cb2d508099773247746e9c9073b216b33c398bf1c10407aec1ca4f.
+Promotion410 is sealed732dad6ed4c1094c9998039f9aa279d103d6307a281210dce31ef6bdd7a99fd0.
+All39 payloads installed, registry4844 to4847, coverage111 unchanged. Installed
+127/127 andnative3/3 report equals promotion byte for byte, SHA
+eb3ce6080bd3e02751539e593baa257523945a27354df68f5c1306569d376470.
+Actual source sites derive from current owner text; every trace-line metadata
+difference is explicit. Source audit is empty. Parent proof SHA
+0b96e6efe17c8b1f7ac20393bca45cb3cb495934277b828a605cefda03c2ec72.
+Commit and push the46 staged paths after reviewing their hashes.
+
+The published four-file Wizard composition uses runtime
 d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad.
 Composition324 seal9005675577b2f542cb9a268b2cf01a48e3215489d0512ace6a07a385a717e6be
 passes23/23, native3/3 and12/12 report comparisons. Ten state/native reports
@@ -19,8 +42,7 @@ Promotion109 is sealed4f8643ae78ea442ebd3c229e32f4ce0e133385986affe73e9b67e969b8
 All82 payloads installed, registry4841 to4844, coverage111 unchanged. Fresh
 installed gate23/23 andnative3/3 equals the promotion report byte for byte,
 SHA370a44d9c0f20ff55ad2bf2e91f252710a005631446ea87b9377d1915b91dc4c.
-Parent proof and92 stage paths are ready. Commit/push and verify all1254
-published blobs before installing another runtime candidate.
+Parent proof and92 paths were published in3bc44fdd and all1254 blobs verified.
 
 Full961 passed961/961:975566 screens/cursors,20942974 random calls and33380
 frames. All1252 files stayed fixed; verification SHA
@@ -79,15 +101,20 @@ Original raw4c0994df615b76b981279555395febe6699d6439f81d4488d167210c86903226;
 followup raw5f7d3dbf33e052eb68f29f1d4baa96745779dd69c6b1a186c19f10d8da287afb.
 The extended diagnostic33/35 retains two failed sleep expectations: even the
 uncursed Wizard wakes on the later turn while its wait strategy remains set.
-Do not require lasting sleep as a C predicate. Euclid owns a separate minimal
-wizard.js candidate using existing dungeon.In_W_tower in all three stub
-callers. Require immediate35/35 and both native families3/3, preserving extended
-diagnostics and both whole controls. The first import-typo packet is retained
+Do not require lasting sleep as a C predicate. The one-file tower candidate
+passes immediate35/35 and both native families3/3, preserving extended33/35
+diagnostics, both whole controls and20 negative hashes. It uses existing
+dungeon.In_W_tower in all three stub callers. Euclid is composing its scoped
+hunks onto Rogue084. The first import-typo packet is retained
 as zero-gameplay failure. mcastu.has_aggravatables remains a separate gap.
 
-Leibniz owns the separately proposed five-case nearby-closeup source batch on
-fixed306. Real camera/ESP/blindfold inputs must qualify before any XP claim or
-C recording. No nearby runtime candidate is authorized yet.
+The five-case nearby-closeup source batch qualifies131/131 producer checks,
+36/45 source checks and10/10 neutrality. Original C confirms XP16 for blind
+ESP and sighted camera cases. Raw57d2481627a06a3432aa46615a289dcc26bfba918aaa87911172cf5b58a25bcd
+has1592 keys1597 boundaries13283 calls50 frames. Native baseline is3/5:
+case1 differs at screen249; case2 retains a separate animation discrepancy.
+All five original JS hashes are reproduced. Leibniz owns the minimal nearby
+and closeup candidate, preserving all inputs and the separate negative failure.
 
 ## Hat tipping regression; burden confirmed; Wizard prerequisites
 

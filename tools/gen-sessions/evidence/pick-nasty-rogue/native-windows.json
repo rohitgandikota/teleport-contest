@@ -1,0 +1,166 @@
+{
+  "status": "source-derived predicates locked before parent C recording",
+  "firstOwnerSite": "pick_nasty(wizard.c:541)",
+  "retryOwnerSite": "pick_nasty(wizard.c:551)",
+  "ownerRollSize": 44,
+  "CCondition": "Rogue && first default symbol not ASCII A-Z permits one extra roll; otherwise only one",
+  "positiveRequirement": {
+    "case": 0,
+    "creation": 1,
+    "minimumUppercaseFirstInvocations": 1,
+    "inputEnterIndex": 82,
+    "firstOutputBoundary": 83,
+    "reason": "First observed source mismatch before trajectories diverge; later JS random indices/forms are not imposed on C"
+  },
+  "permittedLowercaseRequirement": {
+    "case": 0,
+    "creation": 0,
+    "minimumNonuppercaseFirstInvocations": 1
+  },
+  "cases": [
+    {
+      "case": 0,
+      "name": "rogue-sandestin-cohort-four",
+      "actualRogueFromSourceProbe": true,
+      "base": "PM_SANDESTIN",
+      "ownerExpected": true,
+      "createdRequired": 4,
+      "windows": [
+        {
+          "creation": 0,
+          "promptFrom": 22,
+          "promptTo": 49,
+          "outputFrom": 50,
+          "outputTo": 54,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        },
+        {
+          "creation": 1,
+          "promptFrom": 55,
+          "promptTo": 82,
+          "outputFrom": 83,
+          "outputTo": 87,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        },
+        {
+          "creation": 2,
+          "promptFrom": 88,
+          "promptTo": 115,
+          "outputFrom": 116,
+          "outputTo": 120,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        },
+        {
+          "creation": 3,
+          "promptFrom": 121,
+          "promptTo": 148,
+          "outputFrom": 149,
+          "outputTo": 153,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        }
+      ]
+    },
+    {
+      "case": 1,
+      "name": "ordinary-sandestin-cohort-four",
+      "actualRogueFromSourceProbe": false,
+      "base": "PM_SANDESTIN",
+      "ownerExpected": true,
+      "createdRequired": 4,
+      "windows": [
+        {
+          "creation": 0,
+          "promptFrom": 2,
+          "promptTo": 29,
+          "outputFrom": 30,
+          "outputTo": 34,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        },
+        {
+          "creation": 1,
+          "promptFrom": 35,
+          "promptTo": 62,
+          "outputFrom": 63,
+          "outputTo": 67,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        },
+        {
+          "creation": 2,
+          "promptFrom": 68,
+          "promptTo": 95,
+          "outputFrom": 96,
+          "outputTo": 100,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        },
+        {
+          "creation": 3,
+          "promptFrom": 101,
+          "promptTo": 128,
+          "outputFrom": 129,
+          "outputTo": 133,
+          "promptText": "Create what kind of monster? sleeping peaceful sandestin",
+          "appearanceText": "appears next to you."
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "name": "rogue-kitten-cohort-four",
+      "actualRogueFromSourceProbe": true,
+      "base": "PM_KITTEN",
+      "ownerExpected": false,
+      "createdRequired": 4,
+      "windows": [
+        {
+          "creation": 0,
+          "promptFrom": 22,
+          "promptTo": 46,
+          "outputFrom": 47,
+          "outputTo": 51,
+          "promptText": "Create what kind of monster? sleeping peaceful kitten",
+          "appearanceText": "A kitten appears next to you."
+        },
+        {
+          "creation": 1,
+          "promptFrom": 52,
+          "promptTo": 76,
+          "outputFrom": 77,
+          "outputTo": 81,
+          "promptText": "Create what kind of monster? sleeping peaceful kitten",
+          "appearanceText": "A kitten appears next to you."
+        },
+        {
+          "creation": 2,
+          "promptFrom": 82,
+          "promptTo": 106,
+          "outputFrom": 107,
+          "outputTo": 111,
+          "promptText": "Create what kind of monster? sleeping peaceful kitten",
+          "appearanceText": "A kitten appears next to you."
+        },
+        {
+          "creation": 3,
+          "promptFrom": 112,
+          "promptTo": 136,
+          "outputFrom": 137,
+          "outputTo": 141,
+          "promptText": "Create what kind of monster? sleeping peaceful kitten",
+          "appearanceText": "A kitten appears next to you."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Raw output does not expose sleeping/peaceful flags or monster IDs. Those have fresh passive JS proof and C producer-source attribution, not native state snapshots.",
+    "RNG sites prove owner calls within fixed creation windows; no native stack observer is injected.",
+    "All C groups remain subject to the complete condition. Later forms and first-draw values may differ from JS.",
+    "Primary recipe observables are coarse reach checks; this window verifier is additionally required before native comparison."
+  ]
+}

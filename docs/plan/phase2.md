@@ -35,6 +35,11 @@ recorder patches. The normative contracts are in `phase2/`.
 6. Load configured extension sources dynamically in memory. Implement the
    generic API and lifecycle, then validate Quendor through that API. Test
    module identity, saved state and undo; do not hardcode its puzzles.
+   `js/extensions.js` and `js/extension-loader.js` implement metadata,
+   selection rules, JSON state, listener dispatch and source loading. Their
+   117 component checks pass on Node 25.6.0 in the restricted runtime. The
+   selector display and native gameplay integration remain unfinished; static
+   import cycles are an explicit loader limitation.
 
 Run the worked example and additional source-derived cases under the declared
 runtime filesystem sandbox. Use Node 25.6.0 for judge-equivalent verification.

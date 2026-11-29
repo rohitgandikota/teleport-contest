@@ -56,7 +56,16 @@ review confirmed tty_putstr's word break and79-column continuation, and the
 test now checks that behavior. Driver285/nine frames, calendar31 and all42
 new-C color boundaries/six frames also pass. Native configured-path help
 recording is requested from Sartre; no whole new-help-menu parity is claimed.
-Publish this verified path checkpoint next.
+This path checkpoint is pushed as `a526c0c5`.
+
+The extension metadata/state/hooks/loader component now passes all 117 checks
+on Node 25.6.0 with restricted filesystem reads, a 512 MiB heap and string code
+generation disabled. It imports the supplied Quendor and Frobozz sources and
+runs their install functions using real state and listener APIs. Four runtime
+files match the reviewed candidate hashes; the lexer is pinned and MIT licensed.
+This is component verification, not extension gameplay parity. Static import
+cycles, the painted selector, native operations, type and level registration,
+and native hook sites remain unfinished. See tools/phase2/README.md.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

@@ -1,0 +1,30 @@
+{
+  "package": "es-module-lexer",
+  "version": "3.0.5",
+  "metadataURL": "https://registry.npmjs.org/es-module-lexer/3.0.5",
+  "tarballURL": "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-3.0.5.tgz",
+  "integrity": "sha512-RNq2lKJw53c7z9QRHeiKeA6Ez0oikOqiBGdmxQhKDxEiOX1g5QJR4IoFVwicn8uCZcRWNrXC3NZaJihgK7aEbg==",
+  "archiveRetained": false,
+  "license": "MIT",
+  "repository": {
+    "url": "git+https://github.com/guybedford/es-module-lexer.git",
+    "type": "git"
+  },
+  "files": {
+    "es-module-lexer.js": {
+      "source": "package/dist/lexer.minimal.asm.js",
+      "bytes": 26276,
+      "sha256": "5073b4968ec419f657a2fd1f3b2c9bf4fe1b8b7cf0f8574b97396f13f85c416a"
+    },
+    "es-module-lexer.LICENSE": {
+      "source": "package/LICENSE",
+      "bytes": 1085,
+      "sha256": "8a4b6c44eebfb026d23719a348145a661a555568dbfdc11618ff2d0dd9306b00"
+    },
+    "es-module-lexer.minimal.d.ts": {
+      "source": "package/types/lexer.minimal.d.ts",
+      "bytes": 2721,
+      "sha256": "8c8218c37f0d81b067b8f2900e3015c660f3e5d1227a25ddb79d2ba596de7e72"
+    }
+  }
+}

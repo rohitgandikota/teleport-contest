@@ -33,3 +33,28 @@ failed the six thrown-camera frames. The fix matches all 42 screens, cursors,
 RNG slices and six frames, including the two later static-map cases. Local
 and Node 25.6.0 checks pass. These cases establish the covered color behavior,
 not complete Phase Two gameplay, save, undo or extension correctness.
+
+## Extension components
+
+```sh
+node tools/phase2-extension-metadata-test.mjs
+node tools/phase2-extension-hooks-test.mjs
+node tools/phase2-extension-loader-test.mjs
+```
+
+These checks cover static listings and selection, exact JSON state and restore,
+all 19 hook dispatch rules, and loading supplied source files in memory. The
+loader uses native ES modules for live bindings, dependency identity and
+top-level await. Imports resolve only within each configured source tree.
+The supplied Quendor and Frobozz modules are also imported and installed with
+real state and listener APIs. No native gameplay operation is exercised here.
+
+All 117 checks pass on Node 25.6.0 with a 512 MiB heap, restricted filesystem
+reads and string code generation disabled. Static import cycles and source/defer
+import phases remain unsupported; browser execution has not been checked.
+The painted selector, native API operations, types, level construction and
+gameplay hook call sites remain separate work.
+
+The loader vendors the pure JavaScript minimal build of es-module-lexer 3.0.5,
+under its MIT license. `es-module-lexer-source.json` records its upstream source,
+archive integrity and extracted file hashes. The lexer runs without WebAssembly.

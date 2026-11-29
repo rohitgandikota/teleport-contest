@@ -2,6 +2,16 @@
 
 ## Phase Two is now the ranking target
 
+Engravings now retain exact hidden text bytes and independent actual/remembered
+offsets. Native disk reload keeps the written chain order, matching f08 C.
+All eight maintained groups pass under restricted Node 25, including actual
+read, append, wipe, sanitization, save/reload and four continuous reinstalls.
+Two ordinary games match the pinned 18-observation trace exactly. Six selected
+regression suites also pass, including all 453 C boundaries. Receipt:
+p2ref/js-checks/engraving-current-result.json. General document validation still
+defers the suffix relation to the native projector; invalid UTF-8 remains an
+explicit export rejection.
+
 Dungeon topology and level overview now project into actual native owners.
 Canonical dungeon keys remain separate from display names; branch chains,
 shared overview branch links, theme tables, anchors, annotations, visits and
@@ -34,8 +44,8 @@ The native structure guard now reports a missing ordered worm record explicitly.
 This is still component coverage. Retained-level paging, global/context owners
 and full installation remain unfinished. Ordinary getlev/savelev must not serve
 as continuous installers because they reorder, age and randomize saved state.
-Non-space recoverable engraving prefixes and terrain alias transitions remain
-explicit limitations; the engraving owner repair is in progress.
+Terrain alias transitions remain an explicit limitation. Arbitrary recoverable
+engraving prefixes are now supported by the native owner described above.
 
 Extension commands now dispatch admission, step/bump and completed-turn hooks
 through the native owners. Native map/actor operations support Quendor's real

@@ -106,7 +106,8 @@ test('engraving suffixes, original text and completion time survive; unsupported
         const e = projectEngraving(r); assert.deepEqual(captureEngraving(e), r);
         e.engr_time = 42; e.erevealed = 1;
         assert.equal(captureEngraving(e).completionMove, '42'); assert.equal(captureEngraving(e).revealed, true);
-        assert.throws(() => projectEngraving({ ...r, recoverableText: 'x' + r.actualText }), /non-space recoverable prefix/);
+        const prefixed = { ...r, recoverableText: 'x' + r.actualText };
+        assert.deepEqual(captureEngraving(projectEngraving(prefixed)), prefixed);
     }
 });
 

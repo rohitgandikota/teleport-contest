@@ -33,33 +33,38 @@ import { welded } from './wield.js';
 import { bimanual, is_boots } from './obj.js';
 import { sanitize_name } from './bones.js';
 
-// src/engrave.c:1551 save_engravings(). The three text strings
-// replace the C allocation and its pointers into text storage.
+// src/engrave.c:1573 save_engravings(). Prefixes retain the bytes before
+// the independently advanced actual and remembered text pointers.
 export function save_engravings() {
     const saved = [];
     for (const ep of game.level.lev_engr || []) {
         if (!ep.engr_txt)
             continue;
         // C rewinds the text pointers to their allocation before writing,
-        // including spaces skipped by wipe_engr_at or rest_engravings. It
+        // including bytes hidden by either text pointer. It
         // leaves them rewound even for a checkpoint which keeps the level.
-        ep.engr_txt = ' '.repeat(ep.engr_txt_offset || 0) + ep.engr_txt;
-        ep.engr_txt_remembered = ' '.repeat(ep.engr_remembered_offset || 0)
+        ep.engr_txt = (ep.engr_txt_prefix ?? ' '.repeat(ep.engr_txt_offset || 0)) + ep.engr_txt;
+        ep.engr_txt_remembered = (ep.engr_remembered_prefix ?? ' '.repeat(ep.engr_remembered_offset || 0))
             + (ep.engr_txt_remembered || '');
+        ep.engr_txt_prefix = ep.engr_remembered_prefix = '';
         ep.engr_txt_offset = ep.engr_remembered_offset = 0;
         saved.push({...ep});
     }
     return saved;
 }
 
-// src/engrave.c:1584 rest_engravings()
+// src/engrave.c:1606 rest_engravings()
 export function rest_engravings(saved) {
     game.level.lev_engr = [];
     for (const ep of saved || []) {
         const actual = ep.engr_txt.replace(/^ +/, '');
         const remembered = (ep.engr_txt_remembered || '').replace(/^ +/, '');
-        game.level.lev_engr.unshift({...ep, engr_txt: actual,
+        // C reverses its prepended records once to retain the saved order.
+        game.level.lev_engr.push({...ep, engr_txt: actual,
             engr_txt_remembered: remembered,
+            engr_txt_prefix: ep.engr_txt.slice(0, ep.engr_txt.length - actual.length),
+            engr_remembered_prefix: (ep.engr_txt_remembered || '').slice(0,
+                (ep.engr_txt_remembered || '').length - remembered.length),
             engr_txt_offset: ep.engr_txt.length - actual.length,
             engr_remembered_offset: (ep.engr_txt_remembered || '').length - remembered.length,
             engr_time: game.moves});
@@ -278,8 +283,7 @@ export async function read_engr_at(x, y) {
                size counts its terminating NUL) */
             const maxelen = BUFSZ - ('You feel the words: "".'.length + 1);
             let et = ep.engr_txt;
-            /* off: how far actual_text has been advanced past the leading
-               spaces wipe_engr_at() trimmed (engr_text_space) */
+            /* off: actual_text's byte offset from engr_text_space */
             const off = ep.engr_txt_offset || 0;
             if (et.length > maxelen)
                 et = et.slice(0, maxelen);
@@ -369,6 +373,8 @@ export function make_engr_at(x, y, s, pristine_s, e_time, e_type) {
         engr_txt: txt,                          /* actual_text */
         engr_txt_remembered: txt,               /* remembered_text */
         engr_txt_pristine: pristine_s != null ? String(pristine_s) : txt,
+        engr_txt_prefix: '', engr_remembered_prefix: '',
+        engr_txt_offset: 0, engr_remembered_offset: 0,
         engr_time: e_time,
         engr_type: (e_type > 0) ? e_type : rnd(N_ENGRAVE - 1),
         engr_alloc: smem * 3,
@@ -413,7 +419,9 @@ export function wipe_engr_at(x, y, cnt, magical) {
 
     ep.engr_txt = wipeout_text(ep.engr_txt, cnt, 0);
     const trimmed = ep.engr_txt.replace(/^ +/, '');
-    ep.engr_txt_offset = (ep.engr_txt_offset || 0) + ep.engr_txt.length - trimmed.length;
+    ep.engr_txt_prefix = (ep.engr_txt_prefix ?? ' '.repeat(ep.engr_txt_offset || 0))
+        + ep.engr_txt.slice(0, ep.engr_txt.length - trimmed.length);
+    ep.engr_txt_offset = ep.engr_txt_prefix.length;
     ep.engr_txt = trimmed;
     if (!ep.engr_txt) del_engr(ep);
 }

@@ -63,12 +63,14 @@ export function projectEngraving(r) {
     const actual = nativeText(r.actualText), remembered = nativeText(r.rememberedText),
         pristine = nativeText(r.pristineText), recoverable = nativeText(r.recoverableText ?? r.actualText),
         recoverableMemory = nativeText(r.recoverableRememberedText ?? r.rememberedText);
+    check(recoverable.endsWith(actual) && recoverableMemory.endsWith(remembered), r.id,
+        'recoverable engraving text must end with its visible suffix');
     const prefix = recoverable.slice(0, recoverable.length - actual.length),
         memoryPrefix = recoverableMemory.slice(0, recoverableMemory.length - remembered.length);
-    check(/^ *$/.test(prefix) && /^ *$/.test(memoryPrefix), r.id, 'native engraving owner cannot retain a non-space recoverable prefix');
     return { x: r.position[0], y: r.position[1], engr_type: engravings.indexOf(r.type) + 1,
         engr_time: nativeInteger(r.completionMove, r.id), engr_txt: actual, engr_txt_remembered: remembered,
         engr_txt_pristine: pristine, engr_txt_offset: prefix.length, engr_remembered_offset: memoryPrefix.length,
+        engr_txt_prefix: prefix, engr_remembered_prefix: memoryPrefix,
         engr_alloc: 3 * (Math.max(recoverable.length, recoverableMemory.length, pristine.length) + 1),
         guardobjects: +r.guardsObjects, nowipeout: +r.wipeproof, eread: +r.read, erevealed: +r.revealed,
         extensions: ext(r.extensions) };
@@ -81,8 +83,10 @@ export function captureEngraving(e) {
         guardsObjects: !!e.guardobjects, wipeproof: !!e.nowipeout, read: !!e.eread, revealed: !!e.erevealed,
         extensions: ext(e.extensions) };
     check(r.type, id, 'unknown native engraving type');
-    if (e.engr_txt_offset) r.recoverableText = wireText(' '.repeat(e.engr_txt_offset) + actual, id);
-    if (e.engr_remembered_offset) r.recoverableRememberedText = wireText(' '.repeat(e.engr_remembered_offset) + remembered, id);
+    const prefix = e.engr_txt_prefix ?? ' '.repeat(e.engr_txt_offset || 0),
+        memoryPrefix = e.engr_remembered_prefix ?? ' '.repeat(e.engr_remembered_offset || 0);
+    if (prefix) r.recoverableText = wireText(prefix + actual, id);
+    if (memoryPrefix) r.recoverableRememberedText = wireText(memoryPrefix + remembered, id);
     return r;
 }
 

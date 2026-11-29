@@ -13,6 +13,7 @@ node tools/phase2-level-owners-test.mjs
 node tools/phase2-properties-test.mjs
 node tools/phase2-themes-test.mjs
 node tools/phase2-dungeon-test.mjs
+node tools/phase2-engraving-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
 node tools/phase2-adapter-test.mjs
@@ -39,6 +40,13 @@ masks and consistency failures. Ordinary base play matches the full external
 state. Five topology reinstalls preserve 41 following observations. All eight
 groups and six selected regressions pass under restricted Node 25, including
 all 453 C boundaries. Receipt: `p2ref/js-checks/dungeon-current-result.json`.
+
+The engraving suite covers arbitrary UTF-8 backing prefixes, independent byte
+offsets, actual read/append/wipe/sanitize operations, historical save/reload
+order, and continuous reinstalls. Its ordinary 18-observation trace retains
+the pinned pre-change hash across four reinstalls. All eight groups and six
+selected regression suites pass under restricted Node 25, including all 453 C
+boundaries. Receipt: `p2ref/js-checks/engraving-current-result.json`.
 
 The checker and driver suite load the public `phase2-adapter.mjs` entry point.
 Under Node 25.6.0 it preserves all 453 maintained C boundaries and six animation
@@ -85,8 +93,9 @@ stairs, arrival/track data, cemetery/repair records, worm occupancy and exact
 timer/light owner batches. Five reinstalls preserve 78 observations of actual
 lamp, room and fire-trap play without capture/install RNG. The codec, structure,
 world, hero, property and 453-boundary C checks also pass. Full import still
-needs retained-level paging and global/context installation; non-space engraving
-prefixes remain unsupported. Receipt: `p2ref/js-checks/level-owners-current-result.json`.
+needs retained-level paging and global/context installation. Arbitrary engraving
+prefixes are now supported and verified separately above. Original receipt:
+`p2ref/js-checks/level-owners-current-result.json`.
 
 The action and reflection suites now cover native command admission, movement,
 completed turns, map queries/structures, monster stepping, overlays and level

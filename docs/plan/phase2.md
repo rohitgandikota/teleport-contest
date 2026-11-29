@@ -51,6 +51,8 @@ recorder patches. The normative contracts are in `phase2/`.
    including both external records and ordinary base state. Five topology
    reinstalls preserve 41 following observations. Remaining knowledge,
    progress, overlays and context still need native projection.
+   Engravings retain arbitrary recoverable prefixes and independent byte
+   offsets, with eight groups and four live reinstalls passing on Node 25.
 5. Capture command-boundary state for undo and redo. Share state ownership with
    Livesnap, retain exactly the configured window and test counts, canceled
    extended commands, disabled undo, branches and conduct. Restores must use no

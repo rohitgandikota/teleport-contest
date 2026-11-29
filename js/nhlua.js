@@ -79,6 +79,7 @@ export async function load_lua(name) {
 export function l_nhcore_init() {
     game.splev_align = nhl_init();
     game.luacore = true;
+    game.nhcore_call_available = { enter_tutorial: true, leave_tutorial: true };
 }
 
 // src/nhlua.c:1499 restore_luadata(). Hand-ported Lua data is in game state.

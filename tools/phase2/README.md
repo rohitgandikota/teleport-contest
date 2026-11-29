@@ -19,6 +19,7 @@ node tools/phase2-dungeon-test.mjs
 node tools/phase2-progress-test.mjs
 node tools/phase2-identity-test.mjs
 node tools/phase2-knowledge-test.mjs
+node tools/phase2-script-test.mjs
 node tools/phase2-engraving-test.mjs
 node tools/phase2-quest-test.mjs
 node tools/phase2-meat-fill-test.mjs
@@ -56,6 +57,17 @@ masks and consistency failures. Ordinary base play matches the full external
 state. Five topology reinstalls preserve 41 following observations. All eight
 groups and six selected regressions pass under restricted Node 25, including
 all 453 C boundaries. Receipt: `p2ref/js-checks/dungeon-current-result.json`.
+
+The script suite covers both external records, all 64 callback/readiness
+combinations, real command admission, consumed tutorial gates and exact quest
+initialization draws. It distinguishes continuous restoration from C-load
+reset and exercises actual disk save/reload. Three reinstalls preserve 16
+following observations without RNG or screen effects. All eight groups, seven
+selected regression suites and the six-fixture timeout gate pass under restricted
+Node 25, including all 1,296 C boundaries. Receipts:
+`p2ref/js-checks/script-current-result.json` and `script-hang-current-result.json`.
+This component preserves callback state; it does not complete the missing
+tutorial hunger handler or suspended hero projection.
 
 The knowledge suite covers all named object and appearance-only slots in both
 external records, shared descriptions, class-specific direction meanings,

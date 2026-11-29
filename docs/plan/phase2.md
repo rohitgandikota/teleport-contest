@@ -61,8 +61,11 @@ recorder patches. The normative contracts are in `phase2/`.
    reinstalls and all 1,296 C boundaries. Object knowledge and both appearance
    tables now pass eight groups under restricted Node 25, including native
    discovery/price/fruit producers and five reinstalls preserving 20 following
-   observations. Remaining context, scripts, tutorial state and retained-level
-   paging still need native projection.
+   observations. Script callbacks and process readiness now pass eight groups
+   under restricted Node 25, including actual native consumers and disk reload.
+   Fresh core initialization resets tutorial gates; continuous restoration
+   retains them. Remaining context, tutorial state and retained-level paging
+   still need native projection.
    Ordinary level restoration now preserves native chain order, timestamps,
    pet hunger and shop residency. Ten groups pass on restricted Node 25,
    including three real cases with all 15 pre-change stream hashes retained,

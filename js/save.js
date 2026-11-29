@@ -47,7 +47,7 @@ export const SAVE_SKIP_KEYS = new Set([
     'nhDisplay', 'coreCtx', 'dispCtx', 'storage',
     '_preNhgetchHook', '_pendingDisplay', 'coder', 'rc', 'unported',
     'currentSeed', 'fixed_datetime', 'fixed_tzOffset', 'configfile_path', 'animationFrame',
-    'program_state', 'luacore', 'questlua', 'wportal',
+    'program_state', 'luacore', 'questlua', 'nhcore_call_available', 'wportal',
     // The per-dungeon theme interpreters are fresh after a C disk restore.
     'luathemes', '_luathemes_loaded',
     // include/decl.h:536: lastinvnr is never saved or restored.

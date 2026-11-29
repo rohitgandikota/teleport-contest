@@ -2,6 +2,19 @@
 
 ## Phase Two is now the ranking target
 
+Script state now retains native callback registration, consumed tutorial gates
+and quest-text readiness without initializing scripts. Continuous and C-load
+policies remain distinct. The tests exposed a disk-load bug: tutorial gates were
+saved and left closed instead of reset by a new core interpreter. The native
+initializer and save omission now match C. All eight groups pass under restricted
+Node 25, including 64 combinations, actual command filtering, exact quest-cache
+draws, a real disk save/reload and three reinstalls preserving 16 observations.
+All eight selected suites and the six-fixture timeout gate pass, including all
+1,296 C boundaries. Receipts: p2ref/js-checks/script-current-result.json and
+script-hang-current-result.json. Tutorial hunger callback execution and suspended
+hero projection remain unfinished, along with command context and the pure
+retained-level bridge. Full export/import and undo are still unsupported.
+
 Ordinary level reload now preserves written stair/trap/exclusion order, absolute
 stasis deadlines and inactive-copy timestamps. Live pet hunger accounts for
 time away before catch-up, shop residents are installed before floor placement,

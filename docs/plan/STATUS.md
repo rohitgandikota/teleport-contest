@@ -114,6 +114,21 @@ ambiguity and now reproduces both generated files exactly. Node 25.6.0 also
 passes the 42 color boundaries, 285 driver observations and 109 startup checks.
 The maintained version fixture is 54,151 bytes compressed. Current evidence is
 under p2ref/js-checks/version-current-corrected-result.json on NFS.
+The version checkpoint is pushed as `27cc8474`.
+
+The new Meat themed-room fill and sixteenth metadata entry now match three
+new-C games across all 129 boundaries and 92,181 calls. The native initial
+level of seed 6501 qualifies the Meat producer; two other seeds and later
+depths provide controls. All 78 source checks pass, with unchanged Ice room
+and Statuary control hashes. The generator uses patched recorder Lua source
+and reproduces the table with a separately built Lua 5.5.1 CLI on NFS.
+Node 25.6.0 also passes all 62 version and 42 color boundaries, plus 362
+resume observations and 17 frames. The changed level generation produces
+159 command restarts rather than the earlier 160, with exact continuation
+parity. Current receipts are in p2ref/js-checks/meat-current-result.json.
+The maintained native fixture is 291,144 bytes compressed; raw data stays
+on NFS. Native Livesnap ownership and gameplay extension integration remain
+the main adapter blockers.
 
 The official homepage now declares Phase One complete and lists rohitgandikota
 as a wildcard finalist. The frozen phase1-final data confirms overall11,

@@ -5,6 +5,8 @@ Run the maintained color cases with:
 ```sh
 node tools/phase2-reference-check.mjs tools/phase2/terminal-colors.session.json.gz
 node tools/phase2-reference-check.mjs tools/phase2/version.session.json.gz
+node tools/phase2-reference-check.mjs tools/phase2/meat-rooms.session.json.gz
+node tools/phase2-meat-fill-test.mjs
 node tools/phase2-session-test.mjs
 node tools/phase2-calendar-test.mjs
 node tools/phase2-config-path-test.mjs
@@ -49,6 +51,22 @@ reproduce the checked-in output from the patched NFS build. Verification
 caught and fixed a parser that mistook a comment mentioning `#ifndef PORT_ID`
 for the directive. The 54,151-byte compressed fixture retains its original
 recording hashes; raw recordings remain on NFS.
+
+The Meat fixture covers three ordinary C games and 129 boundaries through
+multiple dungeon depths. Seed 6501 produces the new Meat fill on its initial
+level; seeds 1 and 6502 provide controls. All screens, cursors and 92,181 RNG
+calls match on Node 25.6.0. Before the fill and metadata update, the version-fixed
+code matched only 26/129 screens and 108/129 RNG slices. The source controls
+add 78 checks for dice order, one-based meat selection, budget exhaustion,
+the difficulty guard and waiting flesh golems. Ice room and Statuary control
+hashes remain unchanged.
+
+The table generator now reads patched recorder source and its Lua interpreter.
+A separately built Lua 5.5.1 CLI on NFS reproduces the generated table exactly;
+the reference recorder build is unchanged. The maintained fixture is 291,144
+bytes compressed. Raw recordings are under
+`p2ref/recordings/base-owners-20261129-sartre/`; generator and verification
+receipts are under `p2ref/generator-checks/` and `p2ref/js-checks/`.
 
 ## Extension components
 
@@ -107,13 +125,15 @@ This is the resume mechanism for state restoration, not a state serializer.
 
 The check compares uninterrupted play with a restart at every command boundary
 across 15 cases: 362 observations and 17 animation frames remain identical.
-All 160 restarts preserve both ISAAC contexts, including eight while the hero
+All 159 restarts preserve both ISAAC contexts, including eight while the hero
 is hallucinating. Five prompt types refuse restoration without consuming input.
 The inputs in `resume-cases.json` add a maintained hallucination recipe without
 copying its old reference outputs.
 
 Node 25.6.0 passes these checks and the existing driver and new-C color checks.
-Command re-entry alone took a median 0.089 ms and maximum 0.341 ms in that run.
+Command re-entry alone took a median 0.088 ms and maximum 0.182 ms in the run
+with the new Meat fill. That upstream generation change leaves one fewer
+command boundary in the same inputs; all subsequent observations still agree.
 These timings exclude state capture and installation; full import and undo
 remain unfinished.
 

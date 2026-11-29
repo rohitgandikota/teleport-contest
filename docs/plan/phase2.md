@@ -24,7 +24,9 @@ recorder patches. The normative contracts are in `phase2/`.
 3. Port updated C behavior in its existing owners, including generated data.
    Record new C cases on NFS and compare complete observations. Preserve old
    recordings as historical evidence; intentional upstream changes are not
-   regressions against Phase Two.
+   regressions against Phase Two. Version data and the new Meat room now
+   match 62 and 129 native boundaries respectively. The banner, version and
+   theme-table generators reproduce the actual patched reference build.
 4. Implement complete portable Livesnap export and import using `FIELDS.md`,
    its schema, authority rules and RNG-free derivation order. Check external
    reference imports as well as round trips. Input replay is not a save format.
@@ -38,7 +40,7 @@ recorder patches. The normative contracts are in `phase2/`.
    gameplay or RNG. Measure capture cost, restore cost and retained memory.
    The session now has a command-boundary restore entry point that unwinds its
    old reader before calling a state installer. Re-entry skips the already-run
-   turn preamble. Its 160 restart checks preserve 362 subsequent observations,
+   turn preamble. Its 159 restart checks preserve 362 subsequent observations,
    including hallucination and animation cases. State capture remains separate.
 6. Load configured extension sources dynamically in memory. Implement the
    generic API and lifecycle, then validate Quendor through that API. Test

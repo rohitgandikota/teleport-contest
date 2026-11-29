@@ -33,6 +33,7 @@ import { ARTICLE_YOUR } from './const.js';
 import { ARTICLE_A } from './const.js';
 import { KILLED_BY } from './const.js';
 import { WT_TOOMUCH_DIAGONAL } from './const.js';
+import { extension_water_support_at } from './extension-queries.js';
 import { IRONBARS } from './const.js';
 import { IS_TREE } from './const.js';
 import { IS_OBSTRUCTED } from './const.js';
@@ -1816,7 +1817,7 @@ export async function hurtle_step(arg, x, y) {
        has a first-time entry message, or leaving shop with unpaid goods */
     await check_special_room(false);
 
-    if (is_pool(x, y) && !game.u.uinwater) {
+    if (is_pool(x, y) && !game.u.uinwater && !extension_water_support_at(x, y)) {
         if (is_waterwall(x, y) || !(Levitation() || Flying() || Wwalking())) {
             /* couldn't move while hurtling; allow movement now so that
                drown() will give a chance to crawl out of pool and survive */

@@ -86,7 +86,11 @@ recorder patches. The normative contracts are in `phase2/`.
    and completed-turn hooks now run; map/actor operations and reflections pass
    49 groups, including actual Quendor callbacks and native level travel.
    Rectangle permutation now passes 26 controls, including all six refusal
-   reasons and coordinate-owner identity checks. Further hooks, runtime operations and module saves
+   reasons and coordinate-owner identity checks. Floor-object movement, monster
+   shoves, hero hurtling and floating landings pass 24 controls under restricted
+   Node 25, including constructed unchanged Guardian callbacks. All 1,296 C
+   boundaries and the original 59-key prefix remain exact. Further hooks,
+   teleport, cross-level transfer and module saves
    remain unfinished; static import
    cycles are an explicit loader limitation.
 

@@ -108,7 +108,19 @@ node tools/phase2-extension-entry-test.mjs
 node tools/phase2-extension-actions-test.mjs
 node tools/phase2-extension-reflections-test.mjs
 node tools/phase2-extension-permutation-test.mjs
+node tools/phase2-extension-movement-test.mjs
 ```
+
+The movement suite covers stack identity and floor chains, containers, punishment
+refusals, lights/timers, native relocation, perception RNG, forced-flight frames,
+collisions and live module floating support. Unchanged Guardian callbacks pass
+from constructed positions, including a 19-frame hero throw. All 24 groups,
+eight selected regression suites and the six-fixture timeout gate pass under
+restricted Node 25, including all 1,296 C boundaries. Receipts:
+`p2ref/js-checks/movement-current-result.json` and `movement-hang-current-result.json`.
+Native crysknife placement and eel admission RNG are preserved; these source
+paths conflict with the API's general zero-RNG wording. Full module traversal,
+teleport, transfer and undo are not established by these constructed cases.
 
 The public entry test follows the first 59 keys of the official Quendor game,
 including the selector, version pages, wizard dungeon menu, branch arrival,

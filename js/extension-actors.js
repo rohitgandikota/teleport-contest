@@ -7,6 +7,7 @@ import { monsndx, goodpos, remove_monster, place_monster } from './makemon.js';
 import { newsym } from './display.js';
 import { monsterView } from './extension-queries.js';
 import { mapPoint } from './extension-map.js';
+import { rloc_to } from './teleport.js';
 
 function liveMonster(mid) {
     return game.level.monsters.find(mon => mon.m_id === mid && !DEADMONSTER(mon));
@@ -43,5 +44,18 @@ export async function step(mid, x, y) {
     place_monster(mon, bestX, bestY);
     newsym(ox, oy);
     newsym(bestX, bestY);
+    return true;
+}
+
+// phase2/extensions/API.md:1775-1784. Native relocation includes perception,
+// region membership, shop checks and occupation interruption.
+export async function shove(mid, x, y) {
+    if (!Number.isInteger(x) || !Number.isInteger(y)
+        || x < 1 || x > 79 || y < 0 || y > 20) return false;
+    const mon = liveMonster(mid);
+    if (!mon || mon.wormno || mon.mtrapped || mon === game.u.usteed || mon === game.u.ustuck
+        || (x === game.u.ux && y === game.u.uy) || (x === mon.mx && y === mon.my)
+        || !goodpos(x, y, mon, 0)) return false;
+    await rloc_to(mon, x, y);
     return true;
 }

@@ -2,6 +2,7 @@ import { maybe_unhide_at } from './mon.js';
 import { is_rider, locomotion } from './mondata.js';
 import { goodpos } from './makemon.js';
 import { rloc_to, enexto, random_teleport_level, rloco } from './teleport.js';
+import { extension_water_support_at } from './extension-queries.js';
 import { revive_corpse, flooreffects } from './do.js';
 import { obj_ice_effects, add_to_migration, is_weptool } from './mkobj.js';
 import { spot_time_left, spot_stop_timers, MELT_ICE_AWAY } from './timeout.js';
@@ -1572,6 +1573,12 @@ function paranoid_swim() {
 // caller skips the rest of spoteffects then).
 export async function pooleffects(newspot) {
     const u = game.u;
+
+    // phase2/extensions/API.md:919-939. Floating support is module state.
+    if (is_pool(u.ux, u.uy) && extension_water_support_at(u.ux, u.uy)) {
+        await set_uinwater(0);
+        return false;
+    }
 
     /* check for leaving water */
     if (u.uinwater) {

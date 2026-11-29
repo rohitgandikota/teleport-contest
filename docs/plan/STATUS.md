@@ -2,6 +2,18 @@
 
 ## Phase Two is now the ranking target
 
+Extension floor-stack movement, monster shoves and hero hurtling now use the
+native extraction, placement, relocation and forced-flight owners. Registered
+floating support also applies in pool effects and hurtle landings. All 24 new
+groups pass under restricted Node 25, including unchanged Guardian callbacks
+from constructed positions and a 19-frame throw. These are component witnesses,
+not continuation past the official undo boundary. All nine selected suites and
+the six-fixture timeout gate pass, including all 1,296 C boundaries and the
+unchanged 59-key official prefix. Receipts:
+p2ref/js-checks/movement-current-result.json and movement-hang-current-result.json.
+Native crysknife placement and eel admission RNG remain intact despite the
+API's broad zero-RNG wording. Teleport and cross-level transfer are next.
+
 Identity, time, player setup and all 92 gameplay option fields now use native
 owners. Detached command staging reuses the real binding/layout functions;
 fresh games reset imported autocomplete flags. The exact next branch counter

@@ -4,12 +4,12 @@ import { NUM_OBJECTS, ONAMES, obj_descr } from './objects_data.js';
 import { def_oc_syms } from './drawing_data.js';
 import { OBJ_NAME, The, aobjnam } from './objnam.js';
 import { mksobj, bless, curse, uncurse, place_object } from './mkobj.js';
-import { weight, hold_another_object, obfree } from './invent.js';
+import { weight, hold_another_object, obfree, obj_extract_self } from './invent.js';
 import { oname } from './do_name.js';
 import { discover_artifact, exist_artifact, artifact_exists } from './artifact.js';
 import { newsym } from './display.js';
 import { OBJ_FLOOR, OBJ_INVENT } from './obj.js';
-import { ONAME_LEVEL_DEF, ONAME_KNOW_ARTI } from './const.js';
+import { ONAME_LEVEL_DEF, ONAME_KNOW_ARTI, ACCESSIBLE } from './const.js';
 import { extensionObjectType, extensionArtifactType, nativeObjectName,
     materialNames } from './extension-types.js';
 
@@ -33,6 +33,20 @@ export function objects_at(x, y) {
     if (!square(x, y)) return [];
     return (game.level.objects || []).filter(obj => obj.where === OBJ_FLOOR
         && obj.ox === x && obj.oy === y).reverse().map(obj => objectView(obj));
+}
+
+// phase2/extensions/API.md:1786-1791. Move the whole native floor stack.
+export async function moveObject(oid, x, y) {
+    if (!square(x, y) || !ACCESSIBLE(game.level.at(x, y).typ)) return false;
+    const obj = game.level.objects.find(obj => obj.o_id === oid && obj.where === OBJ_FLOOR);
+    if (!obj || obj.otyp === ONAMES.BOULDER || obj === game.u.uball || obj === game.u.uchain)
+        return false;
+    const ox = obj.ox, oy = obj.oy;
+    obj_extract_self(obj);
+    await place_object(obj, x, y);
+    newsym(ox, oy);
+    newsym(x, y);
+    return true;
 }
 
 export async function createObject(spec, x, y) {

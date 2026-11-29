@@ -1,0 +1,20 @@
+{
+  "sealedUTC": "2026-11-29T05:29:19.646299+00:00",
+  "members": 324,
+  "manifestSHA256": "d69dc42f9160ebc3679260a603095c0f7fa5638b648155112ba0f399d9214332",
+  "runtimeSHA256": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad",
+  "baseRuntimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+  "ownedRuntimeFiles": [
+    "js/allmain.js",
+    "js/monmove.js",
+    "js/mthrowu.js",
+    "js/wizard.js"
+  ],
+  "resolvedLinks": 276,
+  "required": "23/23",
+  "native": "3/3",
+  "originalDiagnostic": "59/64",
+  "reportsCompared": "12/12",
+  "oneBatch": true,
+  "parentRegression": "pending"
+}

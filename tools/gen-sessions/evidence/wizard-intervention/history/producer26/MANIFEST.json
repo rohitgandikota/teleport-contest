@@ -1,0 +1,116 @@
+{
+  "files": {
+    "BATCH-CLAIM.json": {
+      "sha256": "923b92543fa49d02a44bb8765a5a6ac3269aee7827f8bfec725987961a0ef200",
+      "bytes": 125
+    },
+    "HANDOFF.json": {
+      "sha256": "22d34936f13228fd22bd3cbb03d087234c6547c726b41489cddf6c080a4e518f",
+      "bytes": 1369
+    },
+    "INPUT-DERIVATION.md": {
+      "sha256": "7471edb112bb1cac1be898d42393a105bbfe97992a5500d8b66af187ad9d6bb2",
+      "bytes": 2562
+    },
+    "OUTCOME.md": {
+      "sha256": "33e33dd82fd9ff60eaf1904d64888e846810cdebed1aa214250fcf44437cb3c9",
+      "bytes": 2755
+    },
+    "README.md": {
+      "sha256": "72d3851d3886a22bc5eb712fac3df01d9e272c5d3104c44f908fd00febb36b7f",
+      "bytes": 1392
+    },
+    "SOURCE-SURVIVAL-REVIEW.md": {
+      "sha256": "1a3be2e3642b142c5668979cb162302ea70ed85505f7db4028dd5898403d3cd7",
+      "bytes": 6799
+    },
+    "STATUS.md": {
+      "sha256": "f28e12405058baebba5a0b1651e06a16169ae9ae870ba4a277cea74b47549837",
+      "bytes": 1382
+    },
+    "baseline-observation.json": {
+      "sha256": "0d6e71902a557c0e7b4def66dfc47c53815547654fce3c75f50cc2a336ebd9d5",
+      "bytes": 114772
+    },
+    "changed-paths.json": {
+      "sha256": "89f4d6ca517343c1612053f218c9a727ced6bb69dc2d40505fd6ac63c877f282",
+      "bytes": 3929
+    },
+    "checks.json": {
+      "sha256": "170ac5c1ed7ee4377ca1e424eb3e4725d9e23d8fbde01448a53a6faaba26d691",
+      "bytes": 2514
+    },
+    "input-lock.json": {
+      "sha256": "29cc11d85e3ac4432d159c634b2b779906432255358268985295c70a902d0da2",
+      "bytes": 46987
+    },
+    "negative-hashes.json": {
+      "sha256": "4b57ad5999d125d613a05def47199aecbdae99d496d2c4439f4520b7ca15d6f8",
+      "bytes": 1008
+    },
+    "outcome-accounting.json": {
+      "sha256": "b439bace9c28c8c33710a566d0a8bce62bbb09b24e6d3f8fcdbad145968d3446",
+      "bytes": 8753
+    },
+    "package.json": {
+      "sha256": "2cf11600dde45377115ca285655e2c049f8a4f1f126e5e0264df1419b094a6e4",
+      "bytes": 316,
+      "linkTarget": "../dofiretrap-chest-floor-parent-composed/package.json"
+    },
+    "predictions.json": {
+      "sha256": "097cb1b527eb602361212da6da192f5610623aa2ce0dbc81846357a05246831a",
+      "bytes": 74075
+    },
+    "preflight-before-batch.json": {
+      "sha256": "b4a08f5c0a88668ee09295956ee91610ee1cdc07df60b42a06104adefca919ef",
+      "bytes": 317
+    },
+    "probe.mjs": {
+      "sha256": "fc79676b86286b86d0fc5d4e2386c1b96c0e65771d355a4c051fef6f0815e5ea",
+      "bytes": 21375
+    },
+    "recipe.json": {
+      "sha256": "dc99529966f7afa5eab06a3b3a02a7bfa74e4565f70abc3bdd87bcdedc105c82",
+      "bytes": 44202
+    },
+    "run-once.py": {
+      "sha256": "1116b0af24ce54d06e95c32d0f1ac4a3f5bdd0335d94b477e16d322016b9271d",
+      "bytes": 1351
+    },
+    "runtime.json": {
+      "sha256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+      "bytes": 24861,
+      "linkTarget": "../dofiretrap-chest-floor-parent-composed/runtime.json"
+    },
+    "source-pins.json": {
+      "sha256": "8144afb4471404aa275f26c562dc1043936a75faffbe9f717f53a0c9efc81606",
+      "bytes": 3712
+    },
+    "source-regions.json": {
+      "sha256": "3340ad9257b1f4908d0e56f4307798d790a0d2f4fa6afa33f3751b84e868fec7",
+      "bytes": 2400
+    },
+    "verification-before-seal.json": {
+      "sha256": "821db16aa4488bda48dff08fa96040f563184cf2de5ec189dc340714c7c80ebd",
+      "bytes": 389
+    },
+    "verify.py": {
+      "sha256": "ec5f0f101f37e1ec749e6fadc04de66ba03c54a2804587d6fc0517e3ed1db8b0",
+      "bytes": 3388
+    },
+    "worker.json": {
+      "sha256": "9adbf9131988da8cdd0368e847271d44f507ea9c0896f753ce9273e4731d3aba",
+      "bytes": 619
+    },
+    "worker.log": {
+      "sha256": "57c380da0be6c21a1438403f4f0437695b23c030a8c9f178b24c193528867d4b",
+      "bytes": 2251
+    }
+  },
+  "linkedDirectories": {
+    "js": "../dofiretrap-chest-floor-parent-composed/js",
+    "prior": "../wizard-intervention-source-audit",
+    "frozen": "../../../frozen"
+  },
+  "runtimeModulesVerified": 280
+}

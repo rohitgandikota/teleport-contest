@@ -983,6 +983,17 @@ async function moveloop_core_turn() {
                 if (!rn2(40 + (ACURR(A_DEX) * 3)))
                     u_wipe_engr(rnd(3));
 
+                // src/allmain.c:362 demigod intervention countdown.
+                if (g.u.uevent?.udemigod && !g.u.uinvulnerable) {
+                    if (g.u.udg_cnt)
+                        g.u.udg_cnt--;
+                    if (!g.u.udg_cnt) {
+                        const { intervene } = await import('./wizard.js');
+                        await intervene();
+                        g.u.udg_cnt = rn1(200, 50);
+                    }
+                }
+
                 /* src/allmain.c:374 — vision will be updated as bubbles
                    move: the Planes of Water and Air redraw their bubbles
                    and clouds every turn, and a fumaroles level (Plane of

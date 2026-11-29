@@ -1,0 +1,30 @@
+{
+  "createdUTC": "2026-11-29T04:42:20.681998+00:00",
+  "beforeRuntimeEdits": true,
+  "baselineRuntimeSHA256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+  "baselineSealSHA256": "85c041e2dc0168b85710cc32785b148050c18bd4761b707b644456d7b7e472db",
+  "nativeInputSealSHA256": "4f4f4a2d8b4eae151b093198e3a99b50ad4dcf1c20b038fbeaa3685e5859b29d",
+  "rawSHA256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+  "owners": {
+    "js/wizard.js": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f",
+    "js/allmain.js": "eaec232835f989d6b0cb5b5a113343ef580f77c1a5868917e97ce21d09ddee01"
+  },
+  "files": {
+    "planned-runtime-changes.json": "ab2298e5bf26e896105d2bf6cb39c7832826c650edbcf37901742d1b6e234afe",
+    "counter-contracts.json": "08fe4b2a1ddd030ec04cdd2150788a85aa352a69b17abc737a0898af66b4d6a9",
+    "probe.mjs": "50924713d00314d32172c035d87ee6182a13d0a12431602ece352d6f94961530",
+    "probe-adaptation.json": "b5f399e04c537bf373dc9bb25f0c7c1be16ed1183056dfb5ac5c05209138a5d3",
+    "compare-native.mjs": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+    "run-once.py": "9f736ac83c7983ae15428914c600b5fbe1f1d5a04ffd63f4a3abc614cd2cff90"
+  },
+  "original64BodySHA256": "f078c3ec682e9e5102a2d84d65e37a9ad1ffb599554749efd5e038fdbaab73e0",
+  "passiveObserverSHA256": "9ebec1b2979ab2682275404f028f24b8084ce3357a186d90ea4e50adf96ee032",
+  "candidateRequirements": [
+    "native all3 exact",
+    "full native/ordinary negative2 unchanged",
+    "all10 original negative stream hashes unchanged",
+    "all9 observer/plain/deferred checks pass",
+    "source counter/prayer contracts pass"
+  ],
+  "diagnostics": "All64 original checks retained, not required as a whole-family producer gate."
+}

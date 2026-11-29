@@ -1,0 +1,39 @@
+{
+  "source": "reports/original64-diagnostic.json",
+  "bodySHA256": "f078c3ec682e9e5102a2d84d65e37a9ad1ffb599554749efd5e038fdbaab73e0",
+  "result": "59/64",
+  "changedExpectations": false,
+  "failures": [
+    {
+      "index": 0,
+      "kind": "producer",
+      "name": "hero survives the complete family without life saving or a death prompt",
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(live.every(s=>s.hp>0&&!s.mortality&&!s.gameover))\n"
+    },
+    {
+      "index": 1,
+      "kind": "producer",
+      "name": "hero survives the complete family without life saving or a death prompt",
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(live.every(s=>s.hp>0&&!s.mortality&&!s.gameover))\n"
+    },
+    {
+      "index": 1,
+      "kind": "producer",
+      "name": "exactly350 fixed wait actions each advance one real turn",
+      "error": "wait 203\n\n2 !== 1\n"
+    },
+    {
+      "index": 1,
+      "kind": "producer",
+      "name": "real forced protected prayer completes in three real turns",
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(text.includes('You finish your prayer.'))\n"
+    },
+    {
+      "index": 1,
+      "kind": "source",
+      "name": "every unprotected wait follows the C decrement-or-reset rule",
+      "error": "wait 203\n\n43 !== 44\n"
+    }
+  ],
+  "interpretation": "Preserved original source predictions on the now C-matched trajectory, not required owner acceptance predicates."
+}

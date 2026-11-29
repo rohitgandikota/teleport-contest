@@ -1,0 +1,13 @@
+{
+  "sealedUTC": "2026-11-26T23:07:29.553780+00:00",
+  "members": 15,
+  "manifestSHA256": "bf9bae817ac9edd11b60664c7a5d8be7ae64f4b923e06c5411742538af257261",
+  "runtimeSHA256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+  "sourceOnly": true,
+  "planOnly": true,
+  "gameplayRuns": 0,
+  "nativeRuns": 0,
+  "runtimeEdits": 0,
+  "newInputsLocked": false,
+  "parentReviewRequiredBeforeProbe": true
+}

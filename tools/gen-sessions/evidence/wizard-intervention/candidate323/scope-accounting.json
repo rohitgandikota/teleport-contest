@@ -1,0 +1,63 @@
+{
+  "fixed369RuntimeSHA256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+  "finalRuntimeSHA256": "5f20b29c7836536e9e78995f9b84eff1cd3d762b6bc2d05a45c2bbb04e0489f9",
+  "runtimeFiles": 280,
+  "unchangedAgainst369": 276,
+  "inheritedUnchangedAgainst319": 278,
+  "changedAgainst369": [
+    "js/allmain.js",
+    "js/monmove.js",
+    "js/mthrowu.js",
+    "js/wizard.js"
+  ],
+  "stages": [
+    {
+      "packet": "../wizard-intervention-candidate",
+      "preEditLock": {
+        "path": "../wizard-intervention-candidate/pre-edit-lock.json",
+        "sha256": "080caaf8dfeb8ae11dc768a2fddda37b89cc9e2c13c63017251b543fb497a9ee"
+      },
+      "patch": {
+        "path": "../wizard-intervention-candidate/scoped-runtime.patch",
+        "sha256": "e8feb2c49d54d4b3b034f28004374ee8678c314445e0784a3a658ffe1ac3bb20"
+      },
+      "owners": [
+        {
+          "path": "js/allmain.js",
+          "beforeSHA256": "eaec232835f989d6b0cb5b5a113343ef580f77c1a5868917e97ce21d09ddee01",
+          "afterSHA256": "121fcd9fa0fa6233b52fb25e1002ef7c3fa51c369f3a8c2dee24842661b24cf1"
+        },
+        {
+          "path": "js/wizard.js",
+          "beforeSHA256": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f",
+          "afterSHA256": "be0b524726e53c6fefc0243d2a78526c5e1d77af8780bebe3707d2fca02c764c"
+        }
+      ]
+    },
+    {
+      "packet": ".",
+      "preEditLock": {
+        "path": "./pre-edit-lock.json",
+        "sha256": "276737231c18503d44aae206e76d48cdbd1b477a0cc5e08aa640ea14e06ae518"
+      },
+      "patch": {
+        "path": "./scoped-runtime.patch",
+        "sha256": "429fa72f062ce3cf7d0962d1b6e5a97c6ea55400ca7e6f9e27a963f65080eb4b"
+      },
+      "owners": [
+        {
+          "path": "js/monmove.js",
+          "beforeSHA256": "ed1a76d40cd3d74840cde68d9aaac2780809c75f58538bd40eab7f35731c4ce4",
+          "afterSHA256": "5e87eb980ba807e7c78da04c6930379213e030420b015dc1dfe5847a7c6376da"
+        },
+        {
+          "path": "js/mthrowu.js",
+          "beforeSHA256": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02",
+          "afterSHA256": "4d37b17c49158044d4f905456209a17b87b6783ee52669cd0c0421e8631a4a3e"
+        }
+      ]
+    }
+  ],
+  "allOriginalInputFieldsAndKeysUnchanged": true,
+  "parentComposition": "pending; preserve current hat/burden and all intervening allmain/trap updates"
+}

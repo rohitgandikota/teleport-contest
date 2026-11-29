@@ -1,0 +1,220 @@
+{
+  "createdUTC": "2026-11-29T04:25:10.023975+00:00",
+  "beforeOriginalC": true,
+  "newGameplayRuns": 0,
+  "nativeRuns": 0,
+  "priorPackets": [
+    {
+      "packet": "../wizard-intervention-source-audit",
+      "seal": {
+        "path": "../wizard-intervention-source-audit/SEAL.json",
+        "sha256": "8b8400846bbdec4505dad99eeb5d5332c5e417c12b6688c56b617f4cb77dbd24",
+        "bytes": 420
+      },
+      "manifest": {
+        "path": "../wizard-intervention-source-audit/MANIFEST.json",
+        "sha256": "bf9bae817ac9edd11b60664c7a5d8be7ae64f4b923e06c5411742538af257261",
+        "bytes": 2393
+      }
+    },
+    {
+      "packet": "../wizard-intervention-producer-source-audit",
+      "seal": {
+        "path": "../wizard-intervention-producer-source-audit/SEAL.json",
+        "sha256": "345e32905bcd7a23ff66a1e4a55673066627a2942db880a4b42ecce380c32056",
+        "bytes": 647
+      },
+      "manifest": {
+        "path": "../wizard-intervention-producer-source-audit/MANIFEST.json",
+        "sha256": "a11bfa5d806f6ef4185f1a452d7322744e6d7c62cd5d2173fda4f95e24b9e42c",
+        "bytes": 3933
+      }
+    },
+    {
+      "packet": "../wizard-intervention-premise-source-review",
+      "seal": {
+        "path": "../wizard-intervention-premise-source-review/SEAL.json",
+        "sha256": "320c1b96947f45f3e1519879e7fe12a28aba1bbb63bb50bb81bf3c742f8949c7",
+        "bytes": 575
+      },
+      "manifest": {
+        "path": "../wizard-intervention-premise-source-review/MANIFEST.json",
+        "sha256": "56100440496b170beb4fcaa78655ac4673c2a70498484a2a948853fc40aa8577",
+        "bytes": 1267
+      }
+    }
+  ],
+  "originalRecipe": {
+    "path": "../wizard-intervention-producer-source-audit/recipe.json",
+    "sha256": "dc99529966f7afa5eab06a3b3a02a7bfa74e4565f70abc3bdd87bcdedc105c82",
+    "bytes": 44202
+  },
+  "originalPredictions": {
+    "path": "../wizard-intervention-producer-source-audit/predictions.json",
+    "sha256": "097cb1b527eb602361212da6da192f5610623aa2ce0dbc81846357a05246831a",
+    "bytes": 74075
+  },
+  "originalInputLock": {
+    "path": "../wizard-intervention-producer-source-audit/input-lock.json",
+    "sha256": "29cc11d85e3ac4432d159c634b2b779906432255358268985295c70a902d0da2",
+    "bytes": 46987
+  },
+  "originalProbe": {
+    "path": "../wizard-intervention-producer-source-audit/probe.mjs",
+    "sha256": "fc79676b86286b86d0fc5d4e2386c1b96c0e65771d355a4c051fef6f0815e5ea",
+    "bytes": 21375
+  },
+  "originalReport": {
+    "path": "../wizard-intervention-producer-source-audit/baseline-observation.json",
+    "sha256": "0d6e71902a557c0e7b4def66dfc47c53815547654fce3c75f50cc2a336ebd9d5",
+    "bytes": 114772
+  },
+  "originalChecks": {
+    "path": "../wizard-intervention-producer-source-audit/checks.json",
+    "sha256": "170ac5c1ed7ee4377ca1e424eb3e4725d9e23d8fbde01448a53a6faaba26d691",
+    "bytes": 2514
+  },
+  "originalNegativeHashes": {
+    "path": "../wizard-intervention-producer-source-audit/negative-hashes.json",
+    "sha256": "4b57ad5999d125d613a05def47199aecbdae99d496d2c4439f4520b7ca15d6f8",
+    "bytes": 1008
+  },
+  "runtime": {
+    "path": "../dofiretrap-chest-floor-parent-composed/runtime.json",
+    "sha256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+    "bytes": 24861
+  },
+  "onlyRootAdditions": [
+    "branches",
+    "requireBranchAssertions",
+    "branchAssertions"
+  ],
+  "rootChanges": [],
+  "segmentChanges": [],
+  "fields": [
+    "name",
+    "seed",
+    "datetime",
+    "nethackrc",
+    "moves"
+  ],
+  "fieldPins": [
+    [
+      {
+        "field": "name",
+        "present": true,
+        "valueSHA256": "f6d2f3991f1b21db15aa782d0e0dd068a87ce197b7d1f799e514d70677ee620b"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "valueSHA256": "422a2344e2cdcb4e5a41bb3af66be3acbddc154a066137f51f803646c1ea7dfd"
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "valueSHA256": "0669783b496202654abeb3bf30b234428f8af4751b9531b405c5e4e51f711f62"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "valueSHA256": "ae4b8817b36c370cff10a7ed66ee853ec77b125edcfb8d0b2c0c00df10f6e12f"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "valueSHA256": "85766ab8abf1aa2a3c2b3d5c5acfc6abf16c0b24f4bb667a55ad4a8be358bee8"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "valueSHA256": "9cd3304f0cf2c25468192280afd66c32f40c1bd0926f8849867a4f3a6574bf49"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "valueSHA256": "422a2344e2cdcb4e5a41bb3af66be3acbddc154a066137f51f803646c1ea7dfd"
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "valueSHA256": "0669783b496202654abeb3bf30b234428f8af4751b9531b405c5e4e51f711f62"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "valueSHA256": "ae4b8817b36c370cff10a7ed66ee853ec77b125edcfb8d0b2c0c00df10f6e12f"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "valueSHA256": "fee01af8d23cf2efe323114689ef5d6448f0c5f406669c8bc3a7e4bd59a2c03b"
+      }
+    ],
+    [
+      {
+        "field": "name",
+        "present": true,
+        "valueSHA256": "c9a223db61471711932bb8eb541cd5571c6e829a20cb7b2defa699064f4b7d0d"
+      },
+      {
+        "field": "seed",
+        "present": true,
+        "valueSHA256": "422a2344e2cdcb4e5a41bb3af66be3acbddc154a066137f51f803646c1ea7dfd"
+      },
+      {
+        "field": "datetime",
+        "present": true,
+        "valueSHA256": "0669783b496202654abeb3bf30b234428f8af4751b9531b405c5e4e51f711f62"
+      },
+      {
+        "field": "nethackrc",
+        "present": true,
+        "valueSHA256": "ae4b8817b36c370cff10a7ed66ee853ec77b125edcfb8d0b2c0c00df10f6e12f"
+      },
+      {
+        "field": "moves",
+        "present": true,
+        "valueSHA256": "203594a3f5386690feb28c4cee9422f1aa8d468065eee0f74e30275d69181f77"
+      }
+    ]
+  ],
+  "keys": [
+    {
+      "segment": 0,
+      "count": 2973,
+      "sha256": "98f64db3815dc144f1fd45135634f969d3373a7d84963adf0ad8113b6a9f259a"
+    },
+    {
+      "segment": 1,
+      "count": 2987,
+      "sha256": "f300fb6e5422f6eadd0ae6eac1123ec16c0513407d355c643fd0f94f93fd9767"
+    },
+    {
+      "segment": 2,
+      "count": 2948,
+      "sha256": "f2f87525873b4a995eb2715d728399ede8bf26aa70b8f92ce6717159327ad39b"
+    }
+  ],
+  "lockedFiles": {
+    "primary-recipe.json": {
+      "sha256": "aaf215a206d3581770b92547283fa613f7719d8950447cac5a8a5511a723fd18",
+      "bytes": 45241
+    },
+    "window-predicates.json": {
+      "sha256": "bef0da3f4e4bfd08428c44261333767e282c152c50867c552469c5dd4aea3782",
+      "bytes": 3133
+    },
+    "source-pins.json": {
+      "sha256": "cc088cef7fd2af8f0a01b7df372111a71deab20598cd937e4fbe4591636e4f68",
+      "bytes": 4072
+    }
+  },
+  "retainedDiagnosticResult": "56/64; producer44/46; strict whole-family producer1/3; source3/9; neutrality9/9",
+  "shieldPredicateUnchanged": true,
+  "prayerBodyUnchanged": true,
+  "nativeStatus": "pending parent review and one original C recording",
+  "coverageRegistryEdits": 0
+}

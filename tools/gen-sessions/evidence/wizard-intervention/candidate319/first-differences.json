@@ -1,0 +1,226 @@
+[
+  {
+    "index": 0,
+    "step": 1848,
+    "offset": 5,
+    "cCalls": [
+      "rnd(21)=14 @ mattacku(mhitu.c:912)",
+      "rnd(22)=8 @ mattacku(mhitu.c:806)",
+      "rn2(5)=0 @ distfleeck(monmove.c:538)",
+      "rn2(20)=0 @ dochug(monmove.c:831)",
+      "rn2(10)=4 @ mind_blast(monmove.c:601)",
+      "rn2(5)=0 @ distfleeck(monmove.c:538)",
+      "rn2(8)=2 @ m_move(monmove.c:1963)",
+      "rn2(5)=0 @ distfleeck(monmove.c:538)",
+      "rnd(29)=29 @ mattacku(mhitu.c:709)",
+      "rn2(5)=4 @ distfleeck(monmove.c:538)",
+      "rn2(5)=4 @ distfleeck(monmove.c:538)",
+      "rnd(29)=28 @ mattacku(mhitu.c:709)",
+      "rn2(5)=2 @ distfleeck(monmove.c:538)",
+      "rn2(5)=1 @ distfleeck(monmove.c:538)",
+      "rnd(29)=4 @ mattacku(mhitu.c:709)",
+      "rn2(5)=0 @ distfleeck(monmove.c:538)",
+      "rn2(5)=0 @ distfleeck(monmove.c:538)",
+      "rnd(29)=23 @ mattacku(mhitu.c:709)",
+      "rn2(5)=3 @ distfleeck(monmove.c:538)",
+      "rn2(16)=2 @ m_move(monmove.c:1963)",
+      "rn2(5)=4 @ distfleeck(monmove.c:538)",
+      "rn2(5)=2 @ distfleeck(monmove.c:538)",
+      "rn2(3)=1 @ linedup(mthrowu.c:1369)"
+    ],
+    "jsCalls": [
+      "rnd(21)=14",
+      "rnd(22)=8",
+      "rn2(5)=0",
+      "rn2(20)=0",
+      "rn2(10)=4",
+      "rn2(10)=5",
+      "rn2(10)=2",
+      "rn2(10)=0",
+      "rnd(15)=11",
+      "rn2(10)=4",
+      "rn2(10)=4",
+      "rn2(10)=3",
+      "rn2(10)=7",
+      "rn2(10)=6",
+      "rn2(10)=5",
+      "rn2(10)=0",
+      "rnd(15)=6",
+      "rn2(10)=3",
+      "rn2(5)=3",
+      "rn2(8)=2",
+      "rn2(5)=4",
+      "rnd(29)=27",
+      "rn2(5)=0"
+    ],
+    "cTop": [
+      "The Aleax swings her long sword named Sunsword.",
+      "",
+      ""
+    ],
+    "jsTop": [
+      "The Aleax swings her long sword named Sunsword.",
+      "",
+      ""
+    ],
+    "firstScreen": {
+      "step": 1854,
+      "frozenEqual": false,
+      "fullStyleEqual": false,
+      "totalCells": 1920,
+      "matchingStyleCells": 1844,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 76,
+      "firstFullStyleDifference": {
+        "x": 4,
+        "y": 0,
+        "c": {
+          "ch": "i",
+          "color": 8,
+          "attr": 0
+        },
+        "js": {
+          "ch": "A",
+          "color": 8,
+          "attr": 0
+        }
+      },
+      "firstFrozenDifference": {
+        "x": 4,
+        "y": 0,
+        "kind": "ch",
+        "c": {
+          "ch": "i",
+          "color": 8,
+          "attr": 0
+        },
+        "js": {
+          "ch": "A",
+          "color": 8,
+          "attr": 0
+        }
+      }
+    },
+    "firstCursor": {
+      "index": 1854,
+      "c": [
+        58,
+        7,
+        1
+      ],
+      "js": [
+        72,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "index": 1,
+    "step": 1813,
+    "offset": 0,
+    "cCalls": [
+      "rn2(100)=45 @ obj_resists(zap.c:1469)",
+      "rn2(5)=4 @ distfleeck(monmove.c:538)",
+      "rn2(5)=0 @ distfleeck(monmove.c:538)",
+      "rnd(29)=3 @ mattacku(mhitu.c:709)",
+      "rn2(5)=4 @ distfleeck(monmove.c:538)",
+      "rn2(3)=2 @ linedup(mthrowu.c:1369)",
+      "rn2(5)=4 @ distfleeck(monmove.c:538)",
+      "rnd(29)=11 @ mattacku(mhitu.c:709)",
+      "rn2(3)=0 @ linedup(mthrowu.c:1369)",
+      "rn2(3)=0 @ linedup(mthrowu.c:1369)",
+      "rnd(1)=1 @ monmulti(mthrowu.c:238)",
+      "rnd(2)=2 @ next_ident(mkobj.c:521)",
+      "rn2(7)=4 @ m_throw(mthrowu.c:622)",
+      "rnd(20)=13 @ ohitmon(mthrowu.c:350)",
+      "rn2(5)=4 @ m_throw(mthrowu.c:798)",
+      "rnd(20)=1 @ ohitmon(mthrowu.c:350)",
+      "rnd(6)=5 @ dmgval(weapon.c:227)",
+      "rn2(4)=3 @ should_mulch_missile(dothrow.c:1991)"
+    ],
+    "jsCalls": [
+      "rnd(25)=21",
+      "rn2(100)=4",
+      "rn2(5)=0",
+      "rn2(5)=0",
+      "rnd(29)=16",
+      "rn2(5)=2",
+      "rn2(3)=1",
+      "rn2(5)=0",
+      "rnd(29)=6",
+      "rn2(3)=0",
+      "rn2(3)=1",
+      "rnd(1)=1",
+      "rnd(2)=1",
+      "rn2(7)=0",
+      "rn2(3)=1",
+      "rn2(3)=2",
+      "rnd(20)=15",
+      "rn2(5)=2"
+    ],
+    "cTop": [
+      "It is hit.",
+      "",
+      ""
+    ],
+    "jsTop": [
+      "It is hit.",
+      "",
+      ""
+    ],
+    "firstScreen": {
+      "step": 1813,
+      "frozenEqual": false,
+      "fullStyleEqual": false,
+      "totalCells": 1920,
+      "matchingStyleCells": 1911,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 9,
+      "firstFullStyleDifference": {
+        "x": 61,
+        "y": 6,
+        "c": {
+          "ch": "5",
+          "color": 13,
+          "attr": 0
+        },
+        "js": {
+          "ch": "1",
+          "color": 1,
+          "attr": 0
+        }
+      },
+      "firstFrozenDifference": {
+        "x": 61,
+        "y": 6,
+        "kind": "ch",
+        "c": {
+          "ch": "5",
+          "color": 13,
+          "attr": 0
+        },
+        "js": {
+          "ch": "1",
+          "color": 1,
+          "attr": 0
+        }
+      }
+    },
+    "firstCursor": {
+      "index": 1819,
+      "c": [
+        66,
+        0,
+        1
+      ],
+      "js": [
+        72,
+        0,
+        1
+      ]
+    }
+  }
+]

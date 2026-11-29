@@ -1,0 +1,18 @@
+{
+  "sealedUTC": "2026-11-27T14:32:01.697450+00:00",
+  "members": 26,
+  "manifestSHA256": "a11bfa5d806f6ef4185f1a452d7322744e6d7c62cd5d2173fda4f95e24b9e42c",
+  "runtimeSHA256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+  "recipeSHA256": "dc99529966f7afa5eab06a3b3a02a7bfa74e4565f70abc3bdd87bcdedc105c82",
+  "inputLockSHA256": "29cc11d85e3ac4432d159c634b2b779906432255358268985295c70a902d0da2",
+  "observedPlainDeferredBatches": 1,
+  "nativeRuns": 0,
+  "runtimeEdits": 0,
+  "sourceOnly": true,
+  "originalChecks": {
+    "passed": 56,
+    "total": 64
+  },
+  "setupFailuresPreserved": 2,
+  "countdownFailuresPreserved": 6
+}

@@ -1,0 +1,42 @@
+{
+  "candidate-observation.json": {
+    "sha256": "1c5fb10b72e334902a595f6ac3689d6b76a54e4349846df67022ffbb6b78499a",
+    "bytes": 138435
+  },
+  "candidate-negative-hashes.json": {
+    "sha256": "4b57ad5999d125d613a05def47199aecbdae99d496d2c4439f4520b7ca15d6f8",
+    "bytes": 1008
+  },
+  "original64-diagnostic.json": {
+    "sha256": "f6f1c8bc80686b86a9368411dc4aa1761392147cf4eeaacbb2d901f5be05a108",
+    "bytes": 1800
+  },
+  "supplemental-observations.json": {
+    "sha256": "1ad5331d5197637a09d23b24a3a3543387ecdbf63b6d92eb8e7b236aa0f6ff59",
+    "bytes": 488934
+  },
+  "native-candidate.json": {
+    "sha256": "2b7c18cfd3dc822b1573828b15ad71dd3ebbf96ddd8475a114f46b462e26573e",
+    "bytes": 7427
+  },
+  "trajectory-accounting.json": {
+    "sha256": "018f93519112260830959b8e4da36ad2a05ee201480694994245453c317e0906",
+    "bytes": 78592
+  },
+  "first-differences.json": {
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3
+  },
+  "clock-0.json": {
+    "sha256": "e7593e33fcbf3a1e7b67da9e795b609f03820a55c21139c5215ead26adeb52c0",
+    "bytes": 6901
+  },
+  "clock-1.json": {
+    "sha256": "73a514e751d4f542fc7e551957d50cd3f02e4714568b892d2652756c1e9f3a06",
+    "bytes": 9558
+  },
+  "clock-2.json": {
+    "sha256": "f8006c39d7d8d817142ccd7ad21828d17c6712550f48a6bec688e65dfde76888",
+    "bytes": 2396
+  }
+}

@@ -11,6 +11,17 @@ Newest first within each section.
 
 ---
 
+## Wizard interventions expose later combat differences
+
+C decrements the demigod timer only outside protected prayer, calls intervene
+at zero, then chooses the next delay. Exact intervention recordings exposed
+two later mismatches: mind_blast compared boolean false with numeric0 as
+different peacefulness values, and thrown venom bypassed can_blnd's target
+checks. Normalize the one-bit comparison and use the existing full helper.
+An eyeless target must reject blindness before rnd(25). All three native
+trajectories now match. Earlier survival and wait-length assumptions remain
+failed diagnostics because C follows the same changed trajectories.
+
 ## Exertion uses the burden captured earlier in the turn
 
 C captures movement burden after moving monsters, then uses that value for

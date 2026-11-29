@@ -1,0 +1,124 @@
+{
+  "reports": [
+    {
+      "path": "reports/preflight.json",
+      "sourceSHA256": "7e80e6cef0769cfcf77a7a4a0cc92890d8842a13b9f52c6494c549574be05da2",
+      "composedSHA256": "441e58e74db5a5f77ff5b7aceacfe030590af969ccb2ccd4fb5f15083ddff1c0",
+      "bytesEqual": false,
+      "mode": "graph-metadata-only",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/clock-0.json",
+      "sourceSHA256": "e7593e33fcbf3a1e7b67da9e795b609f03820a55c21139c5215ead26adeb52c0",
+      "composedSHA256": "e7593e33fcbf3a1e7b67da9e795b609f03820a55c21139c5215ead26adeb52c0",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/clock-1.json",
+      "sourceSHA256": "73a514e751d4f542fc7e551957d50cd3f02e4714568b892d2652756c1e9f3a06",
+      "composedSHA256": "73a514e751d4f542fc7e551957d50cd3f02e4714568b892d2652756c1e9f3a06",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/clock-2.json",
+      "sourceSHA256": "f8006c39d7d8d817142ccd7ad21828d17c6712550f48a6bec688e65dfde76888",
+      "composedSHA256": "f8006c39d7d8d817142ccd7ad21828d17c6712550f48a6bec688e65dfde76888",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/candidate-observation.json",
+      "sourceSHA256": "1c5fb10b72e334902a595f6ac3689d6b76a54e4349846df67022ffbb6b78499a",
+      "composedSHA256": "1c5fb10b72e334902a595f6ac3689d6b76a54e4349846df67022ffbb6b78499a",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/candidate-negative-hashes.json",
+      "sourceSHA256": "4b57ad5999d125d613a05def47199aecbdae99d496d2c4439f4520b7ca15d6f8",
+      "composedSHA256": "4b57ad5999d125d613a05def47199aecbdae99d496d2c4439f4520b7ca15d6f8",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/original64-diagnostic.json",
+      "sourceSHA256": "f6f1c8bc80686b86a9368411dc4aa1761392147cf4eeaacbb2d901f5be05a108",
+      "composedSHA256": "f6f1c8bc80686b86a9368411dc4aa1761392147cf4eeaacbb2d901f5be05a108",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/supplemental-observations.json",
+      "sourceSHA256": "1ad5331d5197637a09d23b24a3a3543387ecdbf63b6d92eb8e7b236aa0f6ff59",
+      "composedSHA256": "1ad5331d5197637a09d23b24a3a3543387ecdbf63b6d92eb8e7b236aa0f6ff59",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/native-candidate.json",
+      "sourceSHA256": "2b7c18cfd3dc822b1573828b15ad71dd3ebbf96ddd8475a114f46b462e26573e",
+      "composedSHA256": "2b7c18cfd3dc822b1573828b15ad71dd3ebbf96ddd8475a114f46b462e26573e",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/first-differences.json",
+      "sourceSHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "composedSHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/trajectory-accounting.json",
+      "sourceSHA256": "018f93519112260830959b8e4da36ad2a05ee201480694994245453c317e0906",
+      "composedSHA256": "018f93519112260830959b8e4da36ad2a05ee201480694994245453c317e0906",
+      "bytesEqual": true,
+      "mode": "byte-identical",
+      "expectedFullValueEqual": true
+    },
+    {
+      "path": "reports/checks.json",
+      "sourceSHA256": "bd703d6e4092433c4eea4ce3809cbaff4abe9cb74dbc125b78faf8129d0950b0",
+      "composedSHA256": "749981d9f8ecca484c69ca8dc2188042bc53c79d630dcd3c243f143ed0e5300e",
+      "bytesEqual": false,
+      "mode": "graph-metadata-only",
+      "expectedFullValueEqual": true
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "metadataChanges": {
+    "changedOwners": {
+      "beforePresent": true,
+      "before": 2,
+      "after": 4
+    },
+    "compositionBaselineRuntimeSHA256": {
+      "beforePresent": false,
+      "after": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019"
+    },
+    "compositionRuntimeSHA256": {
+      "beforePresent": false,
+      "after": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad"
+    },
+    "sourceCandidateRuntimeSHA256": {
+      "beforePresent": false,
+      "after": "5f20b29c7836536e9e78995f9b84eff1cd3d762b6bc2d05a45c2bbb04e0489f9"
+    }
+  },
+  "nativeReportBytesEqual": true,
+  "gameplayRuns": 0,
+  "normalization": "none; only the four prelocked graph metadata fields differ"
+}

@@ -1,0 +1,87 @@
+{
+  "createdUTC": "2026-11-29T05:21:50.005779+00:00",
+  "beforeRuntimeEdits": true,
+  "ownerCopiesAtLock": 0,
+  "baseline": "../turn-burden-candidate",
+  "baselineRuntimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+  "baselineSealSHA256": "87e51ec2633cc0a012abd361ca5e13645ca949de12a6677e33a82b211e057712",
+  "candidate323SealSHA256": "f4d1478a0651def3bbb640f337328f865e9101ab4c68466b96c3844022426cd9",
+  "candidate323RuntimeSHA256": "5f20b29c7836536e9e78995f9b84eff1cd3d762b6bc2d05a45c2bbb04e0489f9",
+  "pins": {
+    "../turn-burden-candidate/SEAL.json": {
+      "sha256": "87e51ec2633cc0a012abd361ca5e13645ca949de12a6677e33a82b211e057712",
+      "bytes": 248
+    },
+    "../turn-burden-candidate/MANIFEST.json": {
+      "sha256": "861192cda49f956d81ccd2d8dd0126e2c9921461166cfc78de91d1c9b506af42",
+      "bytes": 1588
+    },
+    "../turn-burden-candidate/runtime.json": {
+      "sha256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+      "bytes": 24861
+    },
+    "../wizard-intervention-prerequisite-candidate/SEAL.json": {
+      "sha256": "f4d1478a0651def3bbb640f337328f865e9101ab4c68466b96c3844022426cd9",
+      "bytes": 552
+    },
+    "../wizard-intervention-prerequisite-candidate/MANIFEST.json": {
+      "sha256": "0b0be305dc8cd5036367b221a138844c3764afb6e8f7c600a107f3a4ad60916a",
+      "bytes": 66284
+    },
+    "../wizard-intervention-prerequisite-candidate/runtime.json": {
+      "sha256": "5f20b29c7836536e9e78995f9b84eff1cd3d762b6bc2d05a45c2bbb04e0489f9",
+      "bytes": 24861
+    },
+    "../wizard-intervention-candidate/SEAL.json": {
+      "sha256": "ee29ab915ebbd01b7dfd9f986e54ea4a0aad2ad9fb383ae318f7b35d41bcc0e8",
+      "bytes": 391
+    },
+    "../wizard-intervention-candidate/scoped-runtime.patch": {
+      "sha256": "e8feb2c49d54d4b3b034f28004374ee8678c314445e0784a3a658ffe1ac3bb20",
+      "bytes": 2699
+    },
+    "../wizard-intervention-prerequisite-candidate/scoped-runtime.patch": {
+      "sha256": "429fa72f062ce3cf7d0962d1b6e5a97c6ea55400ca7e6f9e27a963f65080eb4b",
+      "bytes": 1505
+    },
+    "../wizard-intervention-parent-native.session.json": {
+      "sha256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+      "bytes": 18819705
+    }
+  },
+  "ownerHashes": {
+    "js/allmain.js": "7d9973803d215e1c0afb04fac051c3607cfda426a49c569b3586d05eae8f555c",
+    "js/wizard.js": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f",
+    "js/monmove.js": "ed1a76d40cd3d74840cde68d9aaac2780809c75f58538bd40eab7f35731c4ce4",
+    "js/mthrowu.js": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02"
+  },
+  "patchOrder": [
+    "../wizard-intervention-candidate/scoped-runtime.patch",
+    "../wizard-intervention-prerequisite-candidate/scoped-runtime.patch"
+  ],
+  "graph": {
+    "modules": 280,
+    "ownerCopies": 4,
+    "resolvedLinks": 276
+  },
+  "batch": {
+    "observed": 3,
+    "plain": 3,
+    "deferred": 3,
+    "nativeComparisonJS": 3,
+    "nativeRecording": 0,
+    "heapMiB": 512,
+    "wallSeconds": 55
+  },
+  "requirements": [
+    "all23 original requirements",
+    "all3 original C exact",
+    "all9 neutrality checks",
+    "all10 negative hashes",
+    "complete ordinary/native negative2 unchanged",
+    "original64 body and59/64 diagnostic preserved",
+    "every state/native report compared with323",
+    "reverse patches recover burden base",
+    "three non-allmain owners equal323"
+  ]
+}

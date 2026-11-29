@@ -1,0 +1,71 @@
+{
+  "sourceBasis": "C allmain362-368, wizard785-822 and original C annotated calls. Removal consumes one eligible turn. Each reset is last in its C slice. Locked before runtime edits.",
+  "rawSHA256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+  "cases": [
+    {
+      "index": 0,
+      "boundaries": [
+        523,
+        530,
+        1469,
+        1470,
+        2660
+      ],
+      "postRemovalCount": 136,
+      "firstWaitDecrements": true,
+      "events": [
+        {
+          "step": 1469,
+          "count": 0,
+          "reason": "C suspended in nasty before reset"
+        },
+        {
+          "step": 1470,
+          "count": 170,
+          "reason": "C rn2(200)=120 then +50"
+        },
+        {
+          "step": 2660,
+          "count": 73,
+          "reason": "C rn2(200)=23 then +50"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "boundaries": [
+        523,
+        531,
+        532,
+        537,
+        544,
+        1484,
+        2254
+      ],
+      "postRemovalCount": 136,
+      "firstWaitDecrements": true,
+      "events": [
+        {
+          "step": 1484,
+          "count": 112,
+          "reason": "C rn2(200)=62 then +50"
+        },
+        {
+          "step": 2254,
+          "count": 186,
+          "reason": "C rn2(200)=136 then +50"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "boundaries": [
+        498,
+        505
+      ],
+      "postRemovalCount": 0,
+      "firstWaitDecrements": false,
+      "events": []
+    }
+  ]
+}

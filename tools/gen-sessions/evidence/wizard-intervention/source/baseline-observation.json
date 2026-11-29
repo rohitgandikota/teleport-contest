@@ -1,0 +1,5152 @@
+[
+  {
+    "index": 0,
+    "name": "wizard-gone-finite-wait",
+    "negative": false,
+    "checks": [
+      {
+        "kind": "producer",
+        "name": "all ordinary keys and output boundaries complete",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "actual level30 normal human Wizard has normal movement",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "first real genocide-star cleanup leaves no live monsters",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "all eight ordinary wished items are really worn with intended enchantments",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "real armor and rings supply survival properties without speed or burden",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "generation hunger and wait mechanics are not suppressed",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "all phases stay on the ordinary starting dungeon level",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "second actual blessed scroll is j before creation",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "force creates an actual live Wizard with count1",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "actual star removal produces demigod clock",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "Wizard leaves through removal without a combat death counter increment",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "setup phases finish with no pending More or incomplete question",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "hero survives the complete family without life saving or a death prompt",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "exactly350 fixed wait actions each advance one real turn",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "waiting retains normal speed full protection and adequate nutrition",
+        "pass": false,
+        "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waitStates.every(s=>!s.polymorphed&&!s.fast&&!s.veryFast\n"
+      },
+      {
+        "kind": "source",
+        "name": "first unprotected actual wait decrements the counter",
+        "pass": false,
+        "error": "Expected values to be strictly equal:\n\n137 !== 136\n"
+      },
+      {
+        "kind": "source",
+        "name": "every unprotected wait follows the C decrement-or-reset rule",
+        "pass": false,
+        "error": "wait 0\n\n137 !== 136\n"
+      },
+      {
+        "kind": "source",
+        "name": "finite wait crosses the initial bound and reaches a natural intervention reset",
+        "pass": false,
+        "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waits.some(w=>w.before&&w.after&&w.after.count>w.before.count\n"
+      },
+      {
+        "kind": "neutrality",
+        "name": "passive observation preserves complete five-stream values",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "deferred input preserves complete five-stream values",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "deferred EOF remains a pending read after every locked key",
+        "pass": true
+      }
+    ],
+    "producer": false,
+    "source": false,
+    "checkpoints": {
+      "cleanup": {
+        "step": 98,
+        "turn": 2,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": 10,
+        "hunger": 899,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": false,
+        "reflection": false,
+        "regeneration": false,
+        "slowDigestion": false,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 23,
+          "toplin": 0,
+          "queue": 2875
+        },
+        "inventory": [],
+        "roster": []
+      },
+      "boots": {
+        "step": 452,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 23,
+          "toplin": 0,
+          "queue": 2521
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "removalWish": {
+        "step": 486,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 7,
+          "toplin": 0,
+          "queue": 2487
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          },
+          {
+            "id": 69,
+            "type": 331,
+            "letter": "j",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 0,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "creation": {
+        "step": 511,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 1,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [
+          71
+        ],
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 127,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "liveCount": 1,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 114,
+          "toplin": 0,
+          "queue": 2462
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          },
+          {
+            "id": 69,
+            "type": 331,
+            "letter": "j",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 0,
+            "artifact": 0
+          }
+        ],
+        "roster": [
+          {
+            "id": 71,
+            "species": 285,
+            "iswiz": true,
+            "hp": 127,
+            "state": 0,
+            "xy": [
+              59,
+              7
+            ]
+          }
+        ]
+      },
+      "removal": {
+        "step": 523,
+        "turn": 16,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 888,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": true,
+        "countPresent": true,
+        "count": 137,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 46,
+          "toplin": 0,
+          "queue": 2450
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "prayer": {
+        "step": 523,
+        "turn": 16,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 888,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": true,
+        "countPresent": true,
+        "count": 137,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 46,
+          "toplin": 0,
+          "queue": 2450
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      }
+    },
+    "final": {
+      "step": 2973,
+      "turn": 366,
+      "hp": 60,
+      "hpmax": 157,
+      "level": 30,
+      "mortality": 0,
+      "gameover": false,
+      "role": "Wizard",
+      "race": "human",
+      "female": false,
+      "form": 343,
+      "polymorphed": false,
+      "movement": 12,
+      "ac": -22,
+      "hunger": 660,
+      "xy": [
+        59,
+        6
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "demigod": true,
+      "countPresent": true,
+      "count": 137,
+      "wizardCount": 0,
+      "wizardDeaths": 0,
+      "protected": false,
+      "timedInvulnerable": 0,
+      "multi": 0,
+      "afterMove": null,
+      "fast": false,
+      "veryFast": false,
+      "capacity": 0,
+      "antimagic": true,
+      "reflection": false,
+      "regeneration": true,
+      "slowDigestion": true,
+      "debugMongen": false,
+      "debugHunger": false,
+      "safeWait": false,
+      "liveWizardIds": [],
+      "trackedWizard": {
+        "id": 71,
+        "species": 285,
+        "iswiz": true,
+        "hp": 0,
+        "state": 2,
+        "xy": [
+          59,
+          7
+        ]
+      },
+      "liveCount": 82,
+      "pending": {
+        "more": false,
+        "surface": [
+          "",
+          "",
+          ""
+        ],
+        "nextKey": null,
+        "toplin": 0,
+        "queue": 0
+      },
+      "inventory": [
+        {
+          "id": 56,
+          "type": 179,
+          "letter": "b",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 131072,
+          "artifact": 0
+        },
+        {
+          "id": 58,
+          "type": 193,
+          "letter": "c",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 262144,
+          "artifact": 0
+        },
+        {
+          "id": 59,
+          "type": 202,
+          "letter": "d",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 65536,
+          "artifact": 0
+        },
+        {
+          "id": 60,
+          "type": 101,
+          "letter": "e",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 1,
+          "artifact": 0
+        },
+        {
+          "id": 62,
+          "type": 158,
+          "letter": "f",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 0,
+          "artifact": 0
+        },
+        {
+          "id": 64,
+          "type": 159,
+          "letter": "g",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 16,
+          "artifact": 0
+        },
+        {
+          "id": 65,
+          "type": 89,
+          "letter": "h",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 4,
+          "artifact": 0
+        },
+        {
+          "id": 67,
+          "type": 163,
+          "letter": "i",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 32,
+          "artifact": 0
+        }
+      ],
+      "roster": [
+        {
+          "id": 218,
+          "species": 322,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            27,
+            8
+          ]
+        },
+        {
+          "id": 216,
+          "species": 14,
+          "iswiz": false,
+          "hp": 8,
+          "state": 0,
+          "xy": [
+            65,
+            3
+          ]
+        },
+        {
+          "id": 215,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            67,
+            4
+          ]
+        },
+        {
+          "id": 213,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            60,
+            10
+          ]
+        },
+        {
+          "id": 212,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            59,
+            10
+          ]
+        },
+        {
+          "id": 210,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            64,
+            3
+          ]
+        },
+        {
+          "id": 209,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            54,
+            10
+          ]
+        },
+        {
+          "id": 208,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            61,
+            7
+          ]
+        },
+        {
+          "id": 206,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            57,
+            7
+          ]
+        },
+        {
+          "id": 203,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            61,
+            6
+          ]
+        },
+        {
+          "id": 202,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            57,
+            13
+          ]
+        },
+        {
+          "id": 201,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            64,
+            4
+          ]
+        },
+        {
+          "id": 200,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            55,
+            10
+          ]
+        },
+        {
+          "id": 198,
+          "species": 14,
+          "iswiz": false,
+          "hp": 6,
+          "state": 0,
+          "xy": [
+            63,
+            7
+          ]
+        },
+        {
+          "id": 196,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            60,
+            13
+          ]
+        },
+        {
+          "id": 194,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            68,
+            4
+          ]
+        },
+        {
+          "id": 192,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            57,
+            8
+          ]
+        },
+        {
+          "id": 190,
+          "species": 14,
+          "iswiz": false,
+          "hp": 6,
+          "state": 0,
+          "xy": [
+            50,
+            12
+          ]
+        },
+        {
+          "id": 189,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            59,
+            13
+          ]
+        },
+        {
+          "id": 188,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            56,
+            13
+          ]
+        },
+        {
+          "id": 187,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            51,
+            10
+          ]
+        },
+        {
+          "id": 186,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            58,
+            8
+          ]
+        },
+        {
+          "id": 184,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            63,
+            4
+          ]
+        },
+        {
+          "id": 183,
+          "species": 14,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            56,
+            10
+          ]
+        },
+        {
+          "id": 182,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            61,
+            10
+          ]
+        },
+        {
+          "id": 180,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            52,
+            10
+          ]
+        },
+        {
+          "id": 179,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            62,
+            5
+          ]
+        },
+        {
+          "id": 177,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            60,
+            15
+          ]
+        },
+        {
+          "id": 175,
+          "species": 14,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            55,
+            13
+          ]
+        },
+        {
+          "id": 171,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            62,
+            7
+          ]
+        },
+        {
+          "id": 170,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            54,
+            13
+          ]
+        },
+        {
+          "id": 168,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            69,
+            5
+          ]
+        },
+        {
+          "id": 167,
+          "species": 14,
+          "iswiz": false,
+          "hp": 7,
+          "state": 0,
+          "xy": [
+            66,
+            5
+          ]
+        },
+        {
+          "id": 165,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            63,
+            6
+          ]
+        },
+        {
+          "id": 163,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            56,
+            6
+          ]
+        },
+        {
+          "id": 161,
+          "species": 14,
+          "iswiz": false,
+          "hp": 5,
+          "state": 0,
+          "xy": [
+            48,
+            12
+          ]
+        },
+        {
+          "id": 160,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            65,
+            6
+          ]
+        },
+        {
+          "id": 159,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            66,
+            6
+          ]
+        },
+        {
+          "id": 158,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            66,
+            7
+          ]
+        },
+        {
+          "id": 157,
+          "species": 14,
+          "iswiz": false,
+          "hp": 8,
+          "state": 0,
+          "xy": [
+            61,
+            15
+          ]
+        },
+        {
+          "id": 155,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            49,
+            12
+          ]
+        },
+        {
+          "id": 153,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            62,
+            6
+          ]
+        },
+        {
+          "id": 152,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            52,
+            13
+          ]
+        },
+        {
+          "id": 151,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            67,
+            6
+          ]
+        },
+        {
+          "id": 149,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            68,
+            5
+          ]
+        },
+        {
+          "id": 148,
+          "species": 13,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            69,
+            6
+          ]
+        },
+        {
+          "id": 147,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            70,
+            4
+          ]
+        },
+        {
+          "id": 146,
+          "species": 14,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            47,
+            12
+          ]
+        },
+        {
+          "id": 143,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            70,
+            5
+          ]
+        },
+        {
+          "id": 142,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            69,
+            3
+          ]
+        },
+        {
+          "id": 140,
+          "species": 12,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            48,
+            10
+          ]
+        },
+        {
+          "id": 139,
+          "species": 13,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            50,
+            16
+          ]
+        },
+        {
+          "id": 137,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            64,
+            6
+          ]
+        },
+        {
+          "id": 135,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            49,
+            10
+          ]
+        },
+        {
+          "id": 134,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            60,
+            17
+          ]
+        },
+        {
+          "id": 133,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            59,
+            16
+          ]
+        },
+        {
+          "id": 130,
+          "species": 43,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            47,
+            10
+          ]
+        },
+        {
+          "id": 129,
+          "species": 14,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            56,
+            9
+          ]
+        },
+        {
+          "id": 127,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            58,
+            15
+          ]
+        },
+        {
+          "id": 125,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            68,
+            7
+          ]
+        },
+        {
+          "id": 123,
+          "species": 14,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            58,
+            10
+          ]
+        },
+        {
+          "id": 121,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            66,
+            4
+          ]
+        },
+        {
+          "id": 119,
+          "species": 206,
+          "iswiz": false,
+          "hp": 13,
+          "state": 0,
+          "xy": [
+            25,
+            8
+          ]
+        },
+        {
+          "id": 118,
+          "species": 10,
+          "iswiz": false,
+          "hp": 25,
+          "state": 0,
+          "xy": [
+            54,
+            12
+          ]
+        },
+        {
+          "id": 116,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            56,
+            15
+          ]
+        },
+        {
+          "id": 115,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            62,
+            4
+          ]
+        },
+        {
+          "id": 114,
+          "species": 13,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            50,
+            13
+          ]
+        },
+        {
+          "id": 113,
+          "species": 230,
+          "iswiz": false,
+          "hp": 35,
+          "state": 0,
+          "xy": [
+            54,
+            11
+          ]
+        },
+        {
+          "id": 111,
+          "species": 12,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            61,
+            8
+          ]
+        },
+        {
+          "id": 110,
+          "species": 14,
+          "iswiz": false,
+          "hp": 6,
+          "state": 0,
+          "xy": [
+            69,
+            7
+          ]
+        },
+        {
+          "id": 109,
+          "species": 12,
+          "iswiz": false,
+          "hp": 3,
+          "state": 0,
+          "xy": [
+            56,
+            8
+          ]
+        },
+        {
+          "id": 106,
+          "species": 63,
+          "iswiz": false,
+          "hp": 40,
+          "state": 0,
+          "xy": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": 104,
+          "species": 163,
+          "iswiz": false,
+          "hp": 23,
+          "state": 0,
+          "xy": [
+            35,
+            7
+          ]
+        },
+        {
+          "id": 102,
+          "species": 210,
+          "iswiz": false,
+          "hp": 43,
+          "state": 0,
+          "xy": [
+            67,
+            5
+          ]
+        },
+        {
+          "id": 93,
+          "species": 173,
+          "iswiz": false,
+          "hp": 55,
+          "state": 0,
+          "xy": [
+            56,
+            7
+          ]
+        },
+        {
+          "id": 91,
+          "species": 15,
+          "iswiz": false,
+          "hp": 12,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        {
+          "id": 89,
+          "species": 328,
+          "iswiz": false,
+          "hp": 30,
+          "state": 0,
+          "xy": [
+            58,
+            6
+          ]
+        },
+        {
+          "id": 87,
+          "species": 166,
+          "iswiz": false,
+          "hp": 21,
+          "state": 0,
+          "xy": [
+            57,
+            16
+          ]
+        },
+        {
+          "id": 85,
+          "species": 324,
+          "iswiz": false,
+          "hp": 15,
+          "state": 0,
+          "xy": [
+            58,
+            7
+          ]
+        },
+        {
+          "id": 83,
+          "species": 24,
+          "iswiz": false,
+          "hp": 40,
+          "state": 0,
+          "xy": [
+            60,
+            6
+          ]
+        },
+        {
+          "id": 81,
+          "species": 68,
+          "iswiz": false,
+          "hp": 22,
+          "state": 0,
+          "xy": [
+            22,
+            6
+          ]
+        },
+        {
+          "id": 74,
+          "species": 47,
+          "iswiz": false,
+          "hp": 27,
+          "state": 0,
+          "xy": [
+            57,
+            15
+          ]
+        }
+      ]
+    },
+    "events": [
+      {
+        "step": 0,
+        "turn": 1,
+        "demigod": false,
+        "count": 0,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": null
+      },
+      {
+        "step": 505,
+        "turn": 15,
+        "demigod": false,
+        "count": 0,
+        "wizardCount": 1,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 127,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      },
+      {
+        "step": 517,
+        "turn": 16,
+        "demigod": true,
+        "count": 137,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      }
+    ],
+    "messages": [
+      {
+        "step": 92,
+        "top": "Eliminated 3 monsters."
+      },
+      {
+        "step": 199,
+        "top": "For what do you wish? blessed amulet of life sav"
+      },
+      {
+        "step": 200,
+        "top": "For what do you wish? blessed amulet of life savi"
+      },
+      {
+        "step": 201,
+        "top": "For what do you wish? blessed amulet of life savin"
+      },
+      {
+        "step": 202,
+        "top": "For what do you wish? blessed amulet of life saving"
+      },
+      {
+        "step": 503,
+        "top": "Create what kind of monster? Wizard of Yendor"
+      },
+      {
+        "step": 504,
+        "top": "Creating doppelganger instead; force Wizard of Yendor? [yn] (n)"
+      },
+      {
+        "step": 505,
+        "top": "The Wizard of Yendor appears next to you."
+      },
+      {
+        "step": 517,
+        "top": "Eliminated 1 monster."
+      }
+    ],
+    "waitSummary": {
+      "requested": 350,
+      "complete": 350,
+      "turnDeltaCounts": {
+        "1": 350
+      },
+      "elapsed": 350,
+      "first": [
+        {
+          "wait": 0,
+          "step": 530,
+          "turn": 17,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 1,
+          "step": 537,
+          "turn": 18,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 2,
+          "step": 544,
+          "turn": 19,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        }
+      ],
+      "last": [
+        {
+          "wait": 347,
+          "step": 2959,
+          "turn": 364,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 348,
+          "step": 2966,
+          "turn": 365,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 349,
+          "step": 2973,
+          "turn": 366,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        }
+      ],
+      "badTurnIndexes": [],
+      "resets": [],
+      "minHP": 54,
+      "minHunger": 660
+    },
+    "actualMortality": 0,
+    "firstDeath": null,
+    "protectedSnapshots": [],
+    "observedStates": 2974,
+    "statesSHA256": "c4b6fdfad14cc0ddfea3a353cc73383114b8425a950e0c8355f19ee77246a14e",
+    "hashes": {
+      "screens": "56d039013826f66b4f1b847a20861d9f0f8cb58a69726c3e32a30de39961006d",
+      "cursors": "a83acb02f5027911feb0ddd2eaeefbad101ddb637f09900800ffa4556edfe0b1",
+      "calls": "98230f2d5eb264eb15d93491038c8b193058f90c7e93d0f987c2f8e6a86d420f",
+      "slices": "1c76b91317bf69f32b65d0f031cc8d8066d4bbd3e78907b60fe3c6f8c356e0e3",
+      "frames": "7e0786dbe17dc3c30bd405c95c759744e7268a0354ef5580390a2f7d8a1637a4"
+    },
+    "plainHashes": {
+      "screens": "56d039013826f66b4f1b847a20861d9f0f8cb58a69726c3e32a30de39961006d",
+      "cursors": "a83acb02f5027911feb0ddd2eaeefbad101ddb637f09900800ffa4556edfe0b1",
+      "calls": "98230f2d5eb264eb15d93491038c8b193058f90c7e93d0f987c2f8e6a86d420f",
+      "slices": "1c76b91317bf69f32b65d0f031cc8d8066d4bbd3e78907b60fe3c6f8c356e0e3",
+      "frames": "7e0786dbe17dc3c30bd405c95c759744e7268a0354ef5580390a2f7d8a1637a4"
+    },
+    "deferredHashes": {
+      "screens": "56d039013826f66b4f1b847a20861d9f0f8cb58a69726c3e32a30de39961006d",
+      "cursors": "a83acb02f5027911feb0ddd2eaeefbad101ddb637f09900800ffa4556edfe0b1",
+      "calls": "98230f2d5eb264eb15d93491038c8b193058f90c7e93d0f987c2f8e6a86d420f",
+      "slices": "1c76b91317bf69f32b65d0f031cc8d8066d4bbd3e78907b60fe3c6f8c356e0e3",
+      "frames": "7e0786dbe17dc3c30bd405c95c759744e7268a0354ef5580390a2f7d8a1637a4"
+    },
+    "deferredEOF": {
+      "outcome": "pending-input",
+      "consumed": 2973,
+      "expected": 2973,
+      "gameover": false,
+      "pending": true
+    },
+    "protectedPrefixHashes": null,
+    "boundaries": 2974,
+    "calls": 89631,
+    "frames": 26,
+    "nativeParityClaimed": false
+  },
+  {
+    "index": 1,
+    "name": "wizard-gone-protected-prayer",
+    "negative": false,
+    "checks": [
+      {
+        "kind": "producer",
+        "name": "all ordinary keys and output boundaries complete",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "actual level30 normal human Wizard has normal movement",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "first real genocide-star cleanup leaves no live monsters",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "all eight ordinary wished items are really worn with intended enchantments",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "real armor and rings supply survival properties without speed or burden",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "generation hunger and wait mechanics are not suppressed",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "all phases stay on the ordinary starting dungeon level",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "second actual blessed scroll is j before creation",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "force creates an actual live Wizard with count1",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "actual star removal produces demigod clock",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "Wizard leaves through removal without a combat death counter increment",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "setup phases finish with no pending More or incomplete question",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "hero survives the complete family without life saving or a death prompt",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "exactly350 fixed wait actions each advance one real turn",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "waiting retains normal speed full protection and adequate nutrition",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "real forced protected prayer completes in three real turns",
+        "pass": false,
+        "error": "The expression evaluated to a falsy value:\n\n  assert.ok(text.includes('You finish your prayer.'))\n"
+      },
+      {
+        "kind": "source",
+        "name": "protected prayer window freezes the existing demigod clock",
+        "pass": true
+      },
+      {
+        "kind": "source",
+        "name": "first unprotected actual wait decrements the counter",
+        "pass": false,
+        "error": "Expected values to be strictly equal:\n\n137 !== 136\n"
+      },
+      {
+        "kind": "source",
+        "name": "every unprotected wait follows the C decrement-or-reset rule",
+        "pass": false,
+        "error": "wait 0\n\n137 !== 136\n"
+      },
+      {
+        "kind": "source",
+        "name": "finite wait crosses the initial bound and reaches a natural intervention reset",
+        "pass": false,
+        "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waits.some(w=>w.before&&w.after&&w.after.count>w.before.count\n"
+      },
+      {
+        "kind": "neutrality",
+        "name": "passive observation preserves complete five-stream values",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "deferred input preserves complete five-stream values",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "deferred EOF remains a pending read after every locked key",
+        "pass": true
+      }
+    ],
+    "producer": false,
+    "source": false,
+    "checkpoints": {
+      "cleanup": {
+        "step": 98,
+        "turn": 2,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": 10,
+        "hunger": 899,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": false,
+        "reflection": false,
+        "regeneration": false,
+        "slowDigestion": false,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 23,
+          "toplin": 0,
+          "queue": 2889
+        },
+        "inventory": [],
+        "roster": []
+      },
+      "boots": {
+        "step": 452,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 23,
+          "toplin": 0,
+          "queue": 2535
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "removalWish": {
+        "step": 486,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 7,
+          "toplin": 0,
+          "queue": 2501
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          },
+          {
+            "id": 69,
+            "type": 331,
+            "letter": "j",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 0,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "creation": {
+        "step": 511,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 1,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [
+          71
+        ],
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 127,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "liveCount": 1,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 114,
+          "toplin": 0,
+          "queue": 2476
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          },
+          {
+            "id": 69,
+            "type": 331,
+            "letter": "j",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 0,
+            "artifact": 0
+          }
+        ],
+        "roster": [
+          {
+            "id": 71,
+            "species": 285,
+            "iswiz": true,
+            "hp": 127,
+            "state": 0,
+            "xy": [
+              59,
+              7
+            ]
+          }
+        ]
+      },
+      "removal": {
+        "step": 523,
+        "turn": 16,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 888,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": true,
+        "countPresent": true,
+        "count": 137,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 35,
+          "toplin": 0,
+          "queue": 2464
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "prayer": {
+        "step": 537,
+        "turn": 19,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 888,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": true,
+        "countPresent": true,
+        "count": 137,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "liveCount": 1,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 46,
+          "toplin": 0,
+          "queue": 2450
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": [
+          {
+            "id": 74,
+            "species": 47,
+            "iswiz": false,
+            "hp": 27,
+            "state": 0,
+            "xy": [
+              58,
+              18
+            ]
+          }
+        ]
+      }
+    },
+    "final": {
+      "step": 2987,
+      "turn": 369,
+      "hp": 27,
+      "hpmax": 28,
+      "level": 3,
+      "mortality": 0,
+      "gameover": false,
+      "role": "Wizard",
+      "race": "human",
+      "female": false,
+      "form": 343,
+      "polymorphed": false,
+      "movement": 12,
+      "ac": -29,
+      "hunger": 664,
+      "xy": [
+        59,
+        6
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "demigod": true,
+      "countPresent": true,
+      "count": 137,
+      "wizardCount": 0,
+      "wizardDeaths": 0,
+      "protected": false,
+      "timedInvulnerable": 0,
+      "multi": 0,
+      "afterMove": null,
+      "fast": false,
+      "veryFast": false,
+      "capacity": 0,
+      "antimagic": true,
+      "reflection": true,
+      "regeneration": true,
+      "slowDigestion": true,
+      "debugMongen": false,
+      "debugHunger": false,
+      "safeWait": false,
+      "liveWizardIds": [],
+      "trackedWizard": {
+        "id": 71,
+        "species": 285,
+        "iswiz": true,
+        "hp": 0,
+        "state": 2,
+        "xy": [
+          59,
+          7
+        ]
+      },
+      "liveCount": 18,
+      "pending": {
+        "more": false,
+        "surface": [
+          "",
+          "",
+          ""
+        ],
+        "nextKey": null,
+        "toplin": 0,
+        "queue": 0
+      },
+      "inventory": [
+        {
+          "id": 56,
+          "type": 179,
+          "letter": "b",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 131072,
+          "artifact": 0
+        },
+        {
+          "id": 58,
+          "type": 193,
+          "letter": "c",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 262144,
+          "artifact": 0
+        },
+        {
+          "id": 59,
+          "type": 202,
+          "letter": "d",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 65536,
+          "artifact": 0
+        },
+        {
+          "id": 60,
+          "type": 101,
+          "letter": "e",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 1,
+          "artifact": 0
+        },
+        {
+          "id": 62,
+          "type": 158,
+          "letter": "f",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 8,
+          "artifact": 0
+        },
+        {
+          "id": 64,
+          "type": 159,
+          "letter": "g",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 16,
+          "artifact": 0
+        },
+        {
+          "id": 65,
+          "type": 89,
+          "letter": "h",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 4,
+          "artifact": 0
+        },
+        {
+          "id": 67,
+          "type": 163,
+          "letter": "i",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 32,
+          "artifact": 0
+        }
+      ],
+      "roster": [
+        {
+          "id": 111,
+          "species": 116,
+          "iswiz": false,
+          "hp": 2,
+          "state": 0,
+          "xy": [
+            52,
+            13
+          ]
+        },
+        {
+          "id": 110,
+          "species": 262,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            51,
+            13
+          ]
+        },
+        {
+          "id": 109,
+          "species": 127,
+          "iswiz": false,
+          "hp": 15,
+          "state": 0,
+          "xy": [
+            57,
+            6
+          ]
+        },
+        {
+          "id": 107,
+          "species": 58,
+          "iswiz": false,
+          "hp": 32,
+          "state": 0,
+          "xy": [
+            58,
+            8
+          ]
+        },
+        {
+          "id": 106,
+          "species": 128,
+          "iswiz": false,
+          "hp": 33,
+          "state": 0,
+          "xy": [
+            57,
+            8
+          ]
+        },
+        {
+          "id": 105,
+          "species": 54,
+          "iswiz": false,
+          "hp": 21,
+          "state": 0,
+          "xy": [
+            57,
+            7
+          ]
+        },
+        {
+          "id": 103,
+          "species": 10,
+          "iswiz": false,
+          "hp": 33,
+          "state": 0,
+          "xy": [
+            59,
+            8
+          ]
+        },
+        {
+          "id": 100,
+          "species": 68,
+          "iswiz": false,
+          "hp": 11,
+          "state": 0,
+          "xy": [
+            10,
+            16
+          ]
+        },
+        {
+          "id": 99,
+          "species": 10,
+          "iswiz": false,
+          "hp": 30,
+          "state": 0,
+          "xy": [
+            56,
+            8
+          ]
+        },
+        {
+          "id": 98,
+          "species": 207,
+          "iswiz": false,
+          "hp": 42,
+          "state": 0,
+          "xy": [
+            60,
+            10
+          ]
+        },
+        {
+          "id": 97,
+          "species": 6,
+          "iswiz": false,
+          "hp": 8,
+          "state": 0,
+          "xy": [
+            72,
+            4
+          ]
+        },
+        {
+          "id": 94,
+          "species": 51,
+          "iswiz": false,
+          "hp": 16,
+          "state": 0,
+          "xy": [
+            62,
+            7
+          ]
+        },
+        {
+          "id": 93,
+          "species": 323,
+          "iswiz": false,
+          "hp": 6,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        {
+          "id": 90,
+          "species": 210,
+          "iswiz": false,
+          "hp": 41,
+          "state": 0,
+          "xy": [
+            61,
+            6
+          ]
+        },
+        {
+          "id": 86,
+          "species": 253,
+          "iswiz": false,
+          "hp": 40,
+          "state": 0,
+          "xy": [
+            54,
+            10
+          ]
+        },
+        {
+          "id": 85,
+          "species": 230,
+          "iswiz": false,
+          "hp": 31,
+          "state": 0,
+          "xy": [
+            58,
+            6
+          ]
+        },
+        {
+          "id": 81,
+          "species": 43,
+          "iswiz": false,
+          "hp": 6,
+          "state": 0,
+          "xy": [
+            60,
+            6
+          ]
+        },
+        {
+          "id": 74,
+          "species": 47,
+          "iswiz": false,
+          "hp": 27,
+          "state": 0,
+          "xy": [
+            58,
+            7
+          ]
+        }
+      ]
+    },
+    "events": [
+      {
+        "step": 0,
+        "turn": 1,
+        "demigod": false,
+        "count": 0,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": null
+      },
+      {
+        "step": 505,
+        "turn": 15,
+        "demigod": false,
+        "count": 0,
+        "wizardCount": 1,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 127,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      },
+      {
+        "step": 517,
+        "turn": 16,
+        "demigod": true,
+        "count": 137,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      },
+      {
+        "step": 531,
+        "turn": 17,
+        "demigod": true,
+        "count": 137,
+        "wizardCount": 0,
+        "protected": true,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      },
+      {
+        "step": 532,
+        "turn": 19,
+        "demigod": true,
+        "count": 137,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      }
+    ],
+    "messages": [
+      {
+        "step": 92,
+        "top": "Eliminated 3 monsters."
+      },
+      {
+        "step": 199,
+        "top": "For what do you wish? blessed amulet of life sav"
+      },
+      {
+        "step": 200,
+        "top": "For what do you wish? blessed amulet of life savi"
+      },
+      {
+        "step": 201,
+        "top": "For what do you wish? blessed amulet of life savin"
+      },
+      {
+        "step": 202,
+        "top": "For what do you wish? blessed amulet of life saving"
+      },
+      {
+        "step": 503,
+        "top": "Create what kind of monster? Wizard of Yendor"
+      },
+      {
+        "step": 504,
+        "top": "Creating doppelganger instead; force Wizard of Yendor? [yn] (n)"
+      },
+      {
+        "step": 505,
+        "top": "The Wizard of Yendor appears next to you."
+      },
+      {
+        "step": 517,
+        "top": "Eliminated 1 monster."
+      },
+      {
+        "step": 530,
+        "top": "Force the gods to be pleased? [yn] (n)"
+      },
+      {
+        "step": 531,
+        "top": "You are surrounded by a shimmering light.--More--"
+      }
+    ],
+    "waitSummary": {
+      "requested": 350,
+      "complete": 350,
+      "turnDeltaCounts": {
+        "1": 350
+      },
+      "elapsed": 350,
+      "first": [
+        {
+          "wait": 0,
+          "step": 544,
+          "turn": 20,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 1,
+          "step": 551,
+          "turn": 21,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 2,
+          "step": 558,
+          "turn": 22,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        }
+      ],
+      "last": [
+        {
+          "wait": 347,
+          "step": 2973,
+          "turn": 367,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 348,
+          "step": 2980,
+          "turn": 368,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        },
+        {
+          "wait": 349,
+          "step": 2987,
+          "turn": 369,
+          "before": 137,
+          "after": 137,
+          "delta": 1
+        }
+      ],
+      "badTurnIndexes": [],
+      "resets": [],
+      "minHP": 24,
+      "minHunger": 664
+    },
+    "actualMortality": 0,
+    "firstDeath": null,
+    "protectedSnapshots": [
+      {
+        "step": 531,
+        "turn": 17,
+        "count": 137,
+        "multi": -3
+      }
+    ],
+    "observedStates": 2988,
+    "statesSHA256": "4b164bf28beb4d1db682dd59ce7ac98a7cfdebda7771a3d5acee9db33d080eab",
+    "hashes": {
+      "screens": "894751e48fd3bb3fe6e128a38339107960aa626596db75340f6f3a49334ccd09",
+      "cursors": "c2de3e9568d818500c8851ecb6b7fdcf6432a0596568fecd29ac43f79b784e12",
+      "calls": "b79f9e8436f4f72ab115c0517e25b7c443842237beee01beb8e218b8159581dd",
+      "slices": "45d2da842efa2f24035b4c051fb671986eaff0f898501e51fb31e2a6f5a77b9a",
+      "frames": "12c40133e35de6cc440b9f495be8f231437242862b1373b886f9bb495fe7cee4"
+    },
+    "plainHashes": {
+      "screens": "894751e48fd3bb3fe6e128a38339107960aa626596db75340f6f3a49334ccd09",
+      "cursors": "c2de3e9568d818500c8851ecb6b7fdcf6432a0596568fecd29ac43f79b784e12",
+      "calls": "b79f9e8436f4f72ab115c0517e25b7c443842237beee01beb8e218b8159581dd",
+      "slices": "45d2da842efa2f24035b4c051fb671986eaff0f898501e51fb31e2a6f5a77b9a",
+      "frames": "12c40133e35de6cc440b9f495be8f231437242862b1373b886f9bb495fe7cee4"
+    },
+    "deferredHashes": {
+      "screens": "894751e48fd3bb3fe6e128a38339107960aa626596db75340f6f3a49334ccd09",
+      "cursors": "c2de3e9568d818500c8851ecb6b7fdcf6432a0596568fecd29ac43f79b784e12",
+      "calls": "b79f9e8436f4f72ab115c0517e25b7c443842237beee01beb8e218b8159581dd",
+      "slices": "45d2da842efa2f24035b4c051fb671986eaff0f898501e51fb31e2a6f5a77b9a",
+      "frames": "12c40133e35de6cc440b9f495be8f231437242862b1373b886f9bb495fe7cee4"
+    },
+    "deferredEOF": {
+      "outcome": "pending-input",
+      "consumed": 2987,
+      "expected": 2987,
+      "gameover": false,
+      "pending": true
+    },
+    "protectedPrefixHashes": {
+      "screens": "356449d295dec9b628a930d07b5133b5fd2f8e9b7cb3647b73cf81cf616c351a",
+      "cursors": "0e3da6a45f17e2a0d2db6778e27455e20b596d9ab2fa70311e35894f9817c308",
+      "slices": "ddf639b35897aa6d9cb5c344175d928e62fbe4f5a6d6af119a6db18081947878",
+      "frames": "f4d329902fc102d72e13b617ecc5f9254e05cbc0844bc0595500dd15c54d7ae3",
+      "calls": "379a17438d9ebe48f9a0a6ab22027db3ec24f804b35c48d27fc5b002408714d1"
+    },
+    "boundaries": 2988,
+    "calls": 23925,
+    "frames": 54,
+    "nativeParityClaimed": false
+  },
+  {
+    "index": 2,
+    "name": "no-demigod-finite-wait",
+    "negative": true,
+    "checks": [
+      {
+        "kind": "producer",
+        "name": "all ordinary keys and output boundaries complete",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "actual level30 normal human Wizard has normal movement",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "first real genocide-star cleanup leaves no live monsters",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "all eight ordinary wished items are really worn with intended enchantments",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "real armor and rings supply survival properties without speed or burden",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "generation hunger and wait mechanics are not suppressed",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "all phases stay on the ordinary starting dungeon level",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "second actual blessed scroll is j before creation",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "negative creates no Wizard",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "negative star removal preserves non-demigod state",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "Wizard leaves through removal without a combat death counter increment",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "setup phases finish with no pending More or incomplete question",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "hero survives the complete family without life saving or a death prompt",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "exactly350 fixed wait actions each advance one real turn",
+        "pass": true
+      },
+      {
+        "kind": "producer",
+        "name": "waiting retains normal speed full protection and adequate nutrition",
+        "pass": true
+      },
+      {
+        "kind": "source",
+        "name": "non-demigod negative never acquires Wizard harassment state",
+        "pass": true
+      },
+      {
+        "kind": "source",
+        "name": "non-demigod negative counter stays absent or zero through350turns",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "passive observation preserves complete five-stream values",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "deferred input preserves complete five-stream values",
+        "pass": true
+      },
+      {
+        "kind": "neutrality",
+        "name": "deferred EOF remains a pending read after every locked key",
+        "pass": true
+      }
+    ],
+    "producer": true,
+    "source": true,
+    "checkpoints": {
+      "cleanup": {
+        "step": 98,
+        "turn": 2,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": 10,
+        "hunger": 899,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": false,
+        "reflection": false,
+        "regeneration": false,
+        "slowDigestion": false,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 23,
+          "toplin": 0,
+          "queue": 2850
+        },
+        "inventory": [],
+        "roster": []
+      },
+      "boots": {
+        "step": 452,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 23,
+          "toplin": 0,
+          "queue": 2496
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "removalWish": {
+        "step": 486,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 114,
+          "toplin": 0,
+          "queue": 2462
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          },
+          {
+            "id": 69,
+            "type": 331,
+            "letter": "j",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 0,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "creation": {
+        "step": 486,
+        "turn": 15,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 114,
+          "toplin": 0,
+          "queue": 2462
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          },
+          {
+            "id": 69,
+            "type": 331,
+            "letter": "j",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 0,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "removal": {
+        "step": 498,
+        "turn": 16,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 46,
+          "toplin": 0,
+          "queue": 2450
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      },
+      "prayer": {
+        "step": 498,
+        "turn": 16,
+        "hp": 157,
+        "hpmax": 157,
+        "level": 30,
+        "mortality": 0,
+        "gameover": false,
+        "role": "Wizard",
+        "race": "human",
+        "female": false,
+        "form": 343,
+        "polymorphed": false,
+        "movement": 12,
+        "ac": -29,
+        "hunger": 889,
+        "xy": [
+          59,
+          6
+        ],
+        "uz": {
+          "dnum": 0,
+          "dlevel": 1
+        },
+        "demigod": false,
+        "countPresent": false,
+        "count": 0,
+        "wizardCount": 0,
+        "wizardDeaths": 0,
+        "protected": false,
+        "timedInvulnerable": 0,
+        "multi": 0,
+        "afterMove": null,
+        "fast": false,
+        "veryFast": false,
+        "capacity": 0,
+        "antimagic": true,
+        "reflection": true,
+        "regeneration": true,
+        "slowDigestion": true,
+        "debugMongen": false,
+        "debugHunger": false,
+        "safeWait": false,
+        "liveWizardIds": [],
+        "trackedWizard": null,
+        "liveCount": 0,
+        "pending": {
+          "more": false,
+          "surface": [
+            "",
+            "",
+            ""
+          ],
+          "nextKey": 46,
+          "toplin": 0,
+          "queue": 2450
+        },
+        "inventory": [
+          {
+            "id": 56,
+            "type": 179,
+            "letter": "b",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 131072,
+            "artifact": 0
+          },
+          {
+            "id": 58,
+            "type": 193,
+            "letter": "c",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 262144,
+            "artifact": 0
+          },
+          {
+            "id": 59,
+            "type": 202,
+            "letter": "d",
+            "quantity": 1,
+            "spe": 0,
+            "blessed": true,
+            "cursed": false,
+            "worn": 65536,
+            "artifact": 0
+          },
+          {
+            "id": 60,
+            "type": 101,
+            "letter": "e",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 1,
+            "artifact": 0
+          },
+          {
+            "id": 62,
+            "type": 158,
+            "letter": "f",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 8,
+            "artifact": 0
+          },
+          {
+            "id": 64,
+            "type": 159,
+            "letter": "g",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 16,
+            "artifact": 0
+          },
+          {
+            "id": 65,
+            "type": 89,
+            "letter": "h",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 4,
+            "artifact": 0
+          },
+          {
+            "id": 67,
+            "type": 163,
+            "letter": "i",
+            "quantity": 1,
+            "spe": 5,
+            "blessed": true,
+            "cursed": false,
+            "worn": 32,
+            "artifact": 0
+          }
+        ],
+        "roster": []
+      }
+    },
+    "final": {
+      "step": 2948,
+      "turn": 366,
+      "hp": 153,
+      "hpmax": 157,
+      "level": 30,
+      "mortality": 0,
+      "gameover": false,
+      "role": "Wizard",
+      "race": "human",
+      "female": false,
+      "form": 343,
+      "polymorphed": false,
+      "movement": 12,
+      "ac": -29,
+      "hunger": 661,
+      "xy": [
+        59,
+        6
+      ],
+      "uz": {
+        "dnum": 0,
+        "dlevel": 1
+      },
+      "demigod": false,
+      "countPresent": false,
+      "count": 0,
+      "wizardCount": 0,
+      "wizardDeaths": 0,
+      "protected": false,
+      "timedInvulnerable": 0,
+      "multi": 0,
+      "afterMove": null,
+      "fast": false,
+      "veryFast": false,
+      "capacity": 0,
+      "antimagic": true,
+      "reflection": true,
+      "regeneration": true,
+      "slowDigestion": true,
+      "debugMongen": false,
+      "debugHunger": false,
+      "safeWait": false,
+      "liveWizardIds": [],
+      "trackedWizard": null,
+      "liveCount": 4,
+      "pending": {
+        "more": false,
+        "surface": [
+          "",
+          "",
+          ""
+        ],
+        "nextKey": null,
+        "toplin": 0,
+        "queue": 0
+      },
+      "inventory": [
+        {
+          "id": 56,
+          "type": 179,
+          "letter": "b",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 131072,
+          "artifact": 0
+        },
+        {
+          "id": 58,
+          "type": 193,
+          "letter": "c",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 262144,
+          "artifact": 0
+        },
+        {
+          "id": 59,
+          "type": 202,
+          "letter": "d",
+          "quantity": 1,
+          "spe": 0,
+          "blessed": true,
+          "cursed": false,
+          "worn": 65536,
+          "artifact": 0
+        },
+        {
+          "id": 60,
+          "type": 101,
+          "letter": "e",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 1,
+          "artifact": 0
+        },
+        {
+          "id": 62,
+          "type": 158,
+          "letter": "f",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 8,
+          "artifact": 0
+        },
+        {
+          "id": 64,
+          "type": 159,
+          "letter": "g",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 16,
+          "artifact": 0
+        },
+        {
+          "id": 65,
+          "type": 89,
+          "letter": "h",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 4,
+          "artifact": 0
+        },
+        {
+          "id": 67,
+          "type": 163,
+          "letter": "i",
+          "quantity": 1,
+          "spe": 5,
+          "blessed": true,
+          "cursed": false,
+          "worn": 32,
+          "artifact": 0
+        }
+      ],
+      "roster": [
+        {
+          "id": 76,
+          "species": 193,
+          "iswiz": false,
+          "hp": 42,
+          "state": 0,
+          "xy": [
+            58,
+            6
+          ]
+        },
+        {
+          "id": 74,
+          "species": 51,
+          "iswiz": false,
+          "hp": 13,
+          "state": 0,
+          "xy": [
+            36,
+            7
+          ]
+        },
+        {
+          "id": 73,
+          "species": 158,
+          "iswiz": false,
+          "hp": 4,
+          "state": 0,
+          "xy": [
+            62,
+            6
+          ]
+        },
+        {
+          "id": 71,
+          "species": 279,
+          "iswiz": false,
+          "hp": 75,
+          "state": 0,
+          "xy": [
+            58,
+            7
+          ]
+        }
+      ]
+    },
+    "events": [
+      {
+        "step": 0,
+        "turn": 1,
+        "demigod": false,
+        "count": 0,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": null
+      }
+    ],
+    "messages": [
+      {
+        "step": 92,
+        "top": "Eliminated 3 monsters."
+      },
+      {
+        "step": 199,
+        "top": "For what do you wish? blessed amulet of life sav"
+      },
+      {
+        "step": 200,
+        "top": "For what do you wish? blessed amulet of life savi"
+      },
+      {
+        "step": 201,
+        "top": "For what do you wish? blessed amulet of life savin"
+      },
+      {
+        "step": 202,
+        "top": "For what do you wish? blessed amulet of life saving"
+      },
+      {
+        "step": 492,
+        "top": "Eliminated 0 monsters."
+      }
+    ],
+    "waitSummary": {
+      "requested": 350,
+      "complete": 350,
+      "turnDeltaCounts": {
+        "1": 350
+      },
+      "elapsed": 350,
+      "first": [
+        {
+          "wait": 0,
+          "step": 505,
+          "turn": 17,
+          "before": 0,
+          "after": 0,
+          "delta": 1
+        },
+        {
+          "wait": 1,
+          "step": 512,
+          "turn": 18,
+          "before": 0,
+          "after": 0,
+          "delta": 1
+        },
+        {
+          "wait": 2,
+          "step": 519,
+          "turn": 19,
+          "before": 0,
+          "after": 0,
+          "delta": 1
+        }
+      ],
+      "last": [
+        {
+          "wait": 347,
+          "step": 2934,
+          "turn": 364,
+          "before": 0,
+          "after": 0,
+          "delta": 1
+        },
+        {
+          "wait": 348,
+          "step": 2941,
+          "turn": 365,
+          "before": 0,
+          "after": 0,
+          "delta": 1
+        },
+        {
+          "wait": 349,
+          "step": 2948,
+          "turn": 366,
+          "before": 0,
+          "after": 0,
+          "delta": 1
+        }
+      ],
+      "badTurnIndexes": [],
+      "resets": [],
+      "minHP": 149,
+      "minHunger": 661
+    },
+    "actualMortality": 0,
+    "firstDeath": null,
+    "protectedSnapshots": [],
+    "observedStates": 2949,
+    "statesSHA256": "63d4ee3cea6ded9b902d5da2d3a1bfdae2f4181cddd3fe7f0ef0467f86d9e6df",
+    "hashes": {
+      "screens": "b3deb15d80c5f1aa5b235a54641df1d78ac5b7dd2a06905b675bfda76eefcfef",
+      "cursors": "5cb57abeeacf091c98ead252089dc716f3859381282297f5595f4238ac117949",
+      "calls": "d3e70ffab1df38c2d1f5bc4da3ce526a7e903387acd1e8bca3fea8aedecd582b",
+      "slices": "8b6810428e1514a224faf7f0fc6219966a11a2724559d183044e4e69be12cba0",
+      "frames": "3fe13ce2c7193b6be0801817d87d2821f046980215a4c5c9d979f895598e5f7f"
+    },
+    "plainHashes": {
+      "screens": "b3deb15d80c5f1aa5b235a54641df1d78ac5b7dd2a06905b675bfda76eefcfef",
+      "cursors": "5cb57abeeacf091c98ead252089dc716f3859381282297f5595f4238ac117949",
+      "calls": "d3e70ffab1df38c2d1f5bc4da3ce526a7e903387acd1e8bca3fea8aedecd582b",
+      "slices": "8b6810428e1514a224faf7f0fc6219966a11a2724559d183044e4e69be12cba0",
+      "frames": "3fe13ce2c7193b6be0801817d87d2821f046980215a4c5c9d979f895598e5f7f"
+    },
+    "deferredHashes": {
+      "screens": "b3deb15d80c5f1aa5b235a54641df1d78ac5b7dd2a06905b675bfda76eefcfef",
+      "cursors": "5cb57abeeacf091c98ead252089dc716f3859381282297f5595f4238ac117949",
+      "calls": "d3e70ffab1df38c2d1f5bc4da3ce526a7e903387acd1e8bca3fea8aedecd582b",
+      "slices": "8b6810428e1514a224faf7f0fc6219966a11a2724559d183044e4e69be12cba0",
+      "frames": "3fe13ce2c7193b6be0801817d87d2821f046980215a4c5c9d979f895598e5f7f"
+    },
+    "deferredEOF": {
+      "outcome": "pending-input",
+      "consumed": 2948,
+      "expected": 2948,
+      "gameover": false,
+      "pending": true
+    },
+    "protectedPrefixHashes": null,
+    "boundaries": 2949,
+    "calls": 6863,
+    "frames": 2,
+    "nativeParityClaimed": false
+  }
+]

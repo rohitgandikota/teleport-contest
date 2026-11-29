@@ -1,13 +1,9 @@
 // wizard.js — Wizard of Yendor strategy and the nasty-summons table.
 // C ref: src/wizard.c
-//
-// Only pick_nasty() is live so far: select_newcham_form() uses it for
-// sandestin and doppelganger shapes. The Wizard's own strategy engine
-// (tactics, intervene, resurrection) is not ported.
 
 import { newsym } from './display.js';
-import { M_AP_MONSTER, MM_NOWAIT } from './const.js';
-import { Protection_from_shape_changers } from './youprop.js';
+import { M_AP_MONSTER, MM_NOWAIT, Is_astralevel, NH_BLACK } from './const.js';
+import { Protection_from_shape_changers, Blind } from './youprop.js';
 import { mksobj, add_to_minv } from './mkobj.js';
 import { makemon } from './makemon.js';
 import { game } from './gstate.js';
@@ -545,6 +541,36 @@ const random_malediction = [
     'Thy fate is sealed,',
     'Verily, thou shalt be one dead',
 ];
+
+// src/wizard.c:785 intervene()
+export async function intervene() {
+    const { You, You_feel } = await import('./pline.js');
+    const { hcolor } = await import('./do_name.js');
+    const { rndcurse } = await import('./sit.js');
+    const which = Is_astralevel(game.u.uz) ? rnd(4) : rn2(6);
+
+    /* Cases 0 and 5 do not apply on the Astral level. */
+    switch (which) {
+    case 0:
+    case 1:
+        await You_feel('vaguely nervous.');
+        break;
+    case 2:
+        if (!Blind())
+            await You(`notice a ${hcolor(NH_BLACK)} glow surrounding you.`);
+        await rndcurse();
+        break;
+    case 3:
+        aggravate();
+        break;
+    case 4:
+        await nasty(null);
+        break;
+    case 5:
+        await resurrect();
+        break;
+    }
+}
 
 // src/wizard.c:815 wizdeadorgone() — the Wizard of Yendor died or left:
 // one fewer Wizard about, and the demigod harassment clock starts.

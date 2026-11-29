@@ -1,0 +1,16 @@
+{
+  "sealedUTC": "2026-11-29T04:28:19.587571+00:00",
+  "members": 9,
+  "manifestSHA256": "7cac4d010bdfeb413c62c2610a768a50694b165794794aedce745e1049e45ca7",
+  "primaryRecipeSHA256": "aaf215a206d3581770b92547283fa613f7719d8950447cac5a8a5511a723fd18",
+  "windowPredicatesSHA256": "bef0da3f4e4bfd08428c44261333767e282c152c50867c552469c5dd4aea3782",
+  "derivationLockSHA256": "d6bf66a45ea5495951e7c3dda413ca140a79a2530bf61fd665bfd8425ac729df",
+  "runtimeSHA256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+  "metadataOnly": true,
+  "newInputs": 0,
+  "newGameplayRuns": 0,
+  "nativeRuns": 0,
+  "runtimeEdits": 0,
+  "originalResultPreserved": "56/64",
+  "nativeStatus": "pending parent review and original C"
+}

@@ -1,0 +1,40 @@
+{
+  "files": {
+    "README.md": {
+      "sha256": "ffe46ee6d737dcc84be3b430cb540f29423f75eeb7d9f717f52fb7b189d887fd",
+      "bytes": 2653
+    },
+    "SOURCE-REVIEW.md": {
+      "sha256": "9df9c3a3ece6bd805ce51ba03ba56dbebfb97162b1e77d4fe344870e6cd8e96f",
+      "bytes": 7104
+    },
+    "STATUS.md": {
+      "sha256": "48ce012c3a7183c7dff056e64014799c4962674b733cadf4ffc8f960fc63d987",
+      "bytes": 1310
+    },
+    "changed-paths.json": {
+      "sha256": "c359df86c3eda318a371696d0bd2dc4653c157ac56b4f540400594837c3337c7",
+      "bytes": 1081
+    },
+    "dependency-pins.json": {
+      "sha256": "0302b84cdf9ca7ee7bc66395c51db3d03ed2761c6cafcff4b6556cf582d73df2",
+      "bytes": 2408
+    },
+    "observed-evidence.json": {
+      "sha256": "5de11a0227bc7d5fc68633275c96429a8c22f603aa1ff1374fe288a68205318b",
+      "bytes": 12240
+    },
+    "prayer-predicate-proposal.json": {
+      "sha256": "e3327f996d18a0f772b522bc7b447ffc62c1e57855292592591cb3ca5bb4d421",
+      "bytes": 1418
+    },
+    "source-pins.json": {
+      "sha256": "e174e92b5a9d42ef28577b55aea359226c21fb91f0dc29efa83f8a01def87678",
+      "bytes": 12044
+    },
+    "verify-review.py": {
+      "sha256": "d73c6616349ad3af5c98ee1ac759835369ff6e451b948a78444221178243ec99",
+      "bytes": 5723
+    }
+  }
+}

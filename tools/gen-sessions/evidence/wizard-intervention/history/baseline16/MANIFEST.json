@@ -1,0 +1,73 @@
+{
+  "files": {
+    "BATCH-CLAIM.json": {
+      "sha256": "e41a06152c65f51de369673766b7abc7987486c7f1baee9a03717f3b20dca308",
+      "bytes": 125
+    },
+    "README.md": {
+      "sha256": "d861a0154b4cc541bef249db23d4c64fd8f00b017b958c12181a5a4e20dc2441",
+      "bytes": 648
+    },
+    "STATUS.md": {
+      "sha256": "2e76c83d1568689a65f49c840d20add4a74c5256a4efed300692f13256258b27",
+      "bytes": 510
+    },
+    "batch.mjs": {
+      "sha256": "c91e3c69413c0bdf087a14ab6df32c2a188ca2aa1bafddbd14abb2916fcd000c",
+      "bytes": 4514
+    },
+    "checks.json": {
+      "sha256": "566659cd3bd69e535743c6209170dc57444eb4e4d3fe20aea501ceb09257f9d1",
+      "bytes": 465
+    },
+    "compare-native.mjs": {
+      "sha256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+      "bytes": 5559
+    },
+    "first-differences.json": {
+      "sha256": "761ebf273d3e2aba2ce4d82eb92106f53b5d2a93e8d6508f459e2f58fbf2a83f",
+      "bytes": 5518
+    },
+    "native-baseline.json": {
+      "sha256": "e28fbaa946ddb6cb809fbe4c29cd9bed56344cb9377d2d418f657aab6fc29b5f",
+      "bytes": 15259
+    },
+    "native.session.json": {
+      "sha256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+      "bytes": 18819705
+    },
+    "package.json": {
+      "sha256": "2cf11600dde45377115ca285655e2c049f8a4f1f126e5e0264df1419b094a6e4",
+      "bytes": 316
+    },
+    "preflight.json": {
+      "sha256": "9458da88ed62bc797d4a1f111f5413e13211ce51ed3769ce4d91446c6a439334",
+      "bytes": 247
+    },
+    "run-lock.json": {
+      "sha256": "068891fc98f9960e9f5f7fece4d0d0cbbfc53d35a754314eb0dc5ad7f72f181e",
+      "bytes": 1075
+    },
+    "run-once.py": {
+      "sha256": "f36b99ca0f85e5cb65c8ce0070f847044a9636b5bf7d10ba210b3076da34b034",
+      "bytes": 1156
+    },
+    "runtime.json": {
+      "sha256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+      "bytes": 24861
+    },
+    "worker.json": {
+      "sha256": "ba2cf73fb60559699f4992badd9f14fd0e014511842a8db1bdcad4c4ef856ec3",
+      "bytes": 447
+    },
+    "worker.log": {
+      "sha256": "16bc24d85736167535c3dd289fc35f31a61d3b48e8487ddbe5e735295448044a",
+      "bytes": 1377
+    }
+  },
+  "linkedDirectories": {
+    "js": "../dofiretrap-chest-floor-parent-composed/js",
+    "source": "../wizard-intervention-producer-source-audit",
+    "frozen": "../../../frozen"
+  }
+}

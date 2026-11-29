@@ -1,0 +1,10 @@
+{
+  "beforeGameplay": true,
+  "gameplayRuns": 0,
+  "failedGateSHA256": "6cc56409c1803263d64a70e7b65052d48d0d9c97040700bed77e0dd632e92e23",
+  "failedPreflightLogSHA256": "9d52100c8d462c4203435144e6e1a00a080ec3d16d4c20715bcfa57702661989",
+  "failedPreflightReceiptSHA256": "24412a8ebbcb14cfe5353631b9f456563b23f37722cddbbf58323c0009bb4bb0",
+  "before": "assert.deepEqual(recipe.segments.map(s=>Array.from(s.moves,ch=>ch.charCodeAt(0))),lock.keys);",
+  "after": "assert.deepEqual(recipe.segments.map(s=>({count:s.moves.length,sha256:sha(s.moves)})),lock.keys);",
+  "reason": "Original source key lock stores count and SHA256 of the unchanged moves string, not an array of key codes. Complete recorded keys are still checked individually by the unchanged native preflight."
+}

@@ -1,0 +1,132 @@
+{
+  "passed": 23,
+  "total": 23,
+  "checks": [
+    {
+      "name": "case0: native full style/cursor/RNG/slices/frames",
+      "pass": true
+    },
+    {
+      "name": "case0: native comparison replay equals passive observation streams",
+      "pass": true
+    },
+    {
+      "name": "case1: native full style/cursor/RNG/slices/frames",
+      "pass": true
+    },
+    {
+      "name": "case1: native comparison replay equals passive observation streams",
+      "pass": true
+    },
+    {
+      "name": "case2: native full style/cursor/RNG/slices/frames",
+      "pass": true
+    },
+    {
+      "name": "case2: native comparison replay equals passive observation streams",
+      "pass": true
+    },
+    {
+      "name": "all64 original checks executed",
+      "pass": true
+    },
+    {
+      "name": "all9 original observation/deferred/pending-EOF checks",
+      "pass": true
+    },
+    {
+      "name": "complete ordinary negative2 unchanged",
+      "pass": true
+    },
+    {
+      "name": "complete native negative2 unchanged",
+      "pass": true
+    },
+    {
+      "name": "all10 original negative stream hashes unchanged",
+      "pass": true
+    },
+    {
+      "name": "case0: source removal counter",
+      "pass": true
+    },
+    {
+      "name": "case0: first real wait counter",
+      "pass": true
+    },
+    {
+      "name": "case0: C counter boundary1469",
+      "pass": true
+    },
+    {
+      "name": "case0: C counter boundary1470",
+      "pass": true
+    },
+    {
+      "name": "case0: C counter boundary2660",
+      "pass": true
+    },
+    {
+      "name": "case1: source removal counter",
+      "pass": true
+    },
+    {
+      "name": "case1: first real wait counter",
+      "pass": true
+    },
+    {
+      "name": "case1: C counter boundary1484",
+      "pass": true
+    },
+    {
+      "name": "case1: C counter boundary2254",
+      "pass": true
+    },
+    {
+      "name": "case2: source removal counter",
+      "pass": true
+    },
+    {
+      "name": "case2: first real wait counter",
+      "pass": true
+    },
+    {
+      "name": "case1: real protected prayer freezes counter through callback",
+      "pass": true
+    }
+  ],
+  "nativeExact": [
+    true,
+    true,
+    true
+  ],
+  "original64Diagnostic": {
+    "passed": 59,
+    "total": 64,
+    "exitCode": 1
+  },
+  "nativeRuns": 0,
+  "observedPlainDeferredRuns": 9,
+  "nativeComparisonJSRuns": 3,
+  "sourcePreflight": {
+    "rawSHA256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+    "source": "c",
+    "version": 5,
+    "rawBytes": 18819705,
+    "keys": 8908,
+    "boundaries": 8911,
+    "primaryWindows": 3,
+    "fiveFieldPresencesAndKeys": true,
+    "integrity": true,
+    "sourceSeals": true,
+    "original64BodyUnchanged": true,
+    "passiveObserverUnchanged": false,
+    "passiveObserverCoreUnchanged": true,
+    "supplementalReadOnlyBoundaries": 24,
+    "baselineModules": 280,
+    "candidateModules": 280,
+    "changedOwners": 2,
+    "beforeGameplayImports": true
+  },
+  "scope": "fixed369 + intervention319; only monmove.js and mthrowu.js additional"
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "index": 0,
+    "step": 1469,
+    "offset": 32,
+    "calls": {
+      "step": 1469,
+      "expected": 158,
+      "actual": 32,
+      "first": {
+        "index": 32,
+        "c": "rn2(6)=4",
+        "js": null
+      }
+    },
+    "cCalls": [
+      "rn2(25)=7 @ maybe_generate_rnd_mon(allmain.c:166)",
+      "rn2(100)=99 @ regen_hp(allmain.c:659)",
+      "rn2(400)=284 @ dosounds(sounds.c:213)",
+      "rn2(200)=81 @ dosounds(sounds.c:238)",
+      "rn2(20)=19 @ gethungry(eat.c:3191)",
+      "rn2(85)=80 @ moveloop_core(allmain.c:360)",
+      "rn2(6)=4 @ intervene(wizard.c:787)",
+      "rn2(10)=4 @ nasty(wizard.c:607)",
+      "rnd(10)=10 @ nasty(wizard.c:620)",
+      "rn2(44)=32 @ pick_nasty(wizard.c:541)",
+      "rn2(8)=1 @ collect_coords(teleport.c:700)",
+      "rn2(7)=1 @ collect_coords(teleport.c:700)",
+      "rn2(6)=1 @ collect_coords(teleport.c:700)",
+      "rn2(5)=3 @ collect_coords(teleport.c:700)",
+      "rn2(4)=3 @ collect_coords(teleport.c:700)",
+      "rn2(3)=1 @ collect_coords(teleport.c:700)",
+      "rn2(2)=0 @ collect_coords(teleport.c:700)",
+      "rn2(16)=13 @ collect_coords(teleport.c:700)",
+      "rn2(15)=5 @ collect_coords(teleport.c:700)",
+      "rn2(14)=7 @ collect_coords(teleport.c:700)",
+      "rn2(13)=1 @ collect_coords(teleport.c:700)",
+      "rn2(12)=9 @ collect_coords(teleport.c:700)",
+      "rn2(11)=2 @ collect_coords(teleport.c:700)",
+      "rn2(10)=0 @ collect_coords(teleport.c:700)"
+    ],
+    "jsCalls": [
+      "rn2(25)=7",
+      "rn2(100)=99",
+      "rn2(400)=284",
+      "rn2(200)=81",
+      "rn2(20)=19",
+      "rn2(85)=80"
+    ],
+    "cTop": [
+      "The crocodile bites!  The crocodile misses!  The winter wolf misses!--More--",
+      "",
+      ""
+    ],
+    "jsTop": [
+      "The crocodile bites!  The crocodile misses!  The winter wolf misses!",
+      "",
+      ""
+    ],
+    "firstScreen": {
+      "step": 1469,
+      "frozenEqual": false,
+      "fullStyleEqual": false,
+      "totalCells": 1920,
+      "matchingStyleCells": 1911,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 9,
+      "firstFullStyleDifference": {
+        "x": 68,
+        "y": 0,
+        "c": {
+          "ch": "-",
+          "color": 8,
+          "attr": 0
+        },
+        "js": {
+          "ch": " ",
+          "color": 8,
+          "attr": 0
+        }
+      },
+      "firstFrozenDifference": {
+        "x": 68,
+        "y": 0,
+        "kind": "ch",
+        "c": {
+          "ch": "-",
+          "color": 8,
+          "attr": 0
+        },
+        "js": {
+          "ch": " ",
+          "color": 8,
+          "attr": 0
+        }
+      }
+    },
+    "firstCursor": {
+      "index": 1469,
+      "c": [
+        76,
+        0,
+        1
+      ],
+      "js": [
+        58,
+        7,
+        1
+      ]
+    }
+  },
+  {
+    "index": 1,
+    "step": 1484,
+    "offset": 17,
+    "calls": {
+      "step": 1484,
+      "expected": 74,
+      "actual": 17,
+      "first": {
+        "index": 17,
+        "c": "rn2(6)=5",
+        "js": null
+      }
+    },
+    "cCalls": [
+      "rn2(25)=13 @ maybe_generate_rnd_mon(allmain.c:166)",
+      "rn2(100)=56 @ regen_hp(allmain.c:659)",
+      "rn2(400)=283 @ dosounds(sounds.c:213)",
+      "rn2(200)=115 @ dosounds(sounds.c:238)",
+      "rn2(20)=10 @ gethungry(eat.c:3191)",
+      "rn2(85)=34 @ moveloop_core(allmain.c:360)",
+      "rn2(6)=5 @ intervene(wizard.c:787)",
+      "rn2(8)=6 @ collect_coords(teleport.c:700)",
+      "rn2(7)=3 @ collect_coords(teleport.c:700)",
+      "rn2(6)=3 @ collect_coords(teleport.c:700)",
+      "rn2(5)=3 @ collect_coords(teleport.c:700)",
+      "rn2(4)=0 @ collect_coords(teleport.c:700)",
+      "rn2(3)=0 @ collect_coords(teleport.c:700)",
+      "rn2(2)=1 @ collect_coords(teleport.c:700)",
+      "rn2(16)=11 @ collect_coords(teleport.c:700)",
+      "rn2(15)=8 @ collect_coords(teleport.c:700)",
+      "rn2(14)=13 @ collect_coords(teleport.c:700)",
+      "rn2(13)=8 @ collect_coords(teleport.c:700)",
+      "rn2(12)=6 @ collect_coords(teleport.c:700)",
+      "rn2(11)=1 @ collect_coords(teleport.c:700)",
+      "rn2(10)=5 @ collect_coords(teleport.c:700)",
+      "rn2(9)=2 @ collect_coords(teleport.c:700)",
+      "rn2(8)=6 @ collect_coords(teleport.c:700)",
+      "rn2(7)=2 @ collect_coords(teleport.c:700)"
+    ],
+    "jsCalls": [
+      "rn2(25)=13",
+      "rn2(100)=56",
+      "rn2(400)=283",
+      "rn2(200)=115",
+      "rn2(20)=10",
+      "rn2(85)=34"
+    ],
+    "cTop": [
+      "The dwarf queen misses!",
+      "",
+      ""
+    ],
+    "jsTop": [
+      "The dwarf queen misses!",
+      "",
+      ""
+    ],
+    "firstScreen": {
+      "step": 1484,
+      "frozenEqual": false,
+      "fullStyleEqual": false,
+      "totalCells": 1920,
+      "matchingStyleCells": 1919,
+      "blankStyleMismatches": 0,
+      "nonblankStyleMismatches": 0,
+      "glyphMismatches": 1,
+      "firstFullStyleDifference": {
+        "x": 56,
+        "y": 9,
+        "c": {
+          "ch": "@",
+          "color": 13,
+          "attr": 0
+        },
+        "js": {
+          "ch": "·",
+          "color": 8,
+          "attr": 0
+        }
+      },
+      "firstFrozenDifference": {
+        "x": 56,
+        "y": 9,
+        "kind": "ch",
+        "c": {
+          "ch": "@",
+          "color": 13,
+          "attr": 0
+        },
+        "js": {
+          "ch": "·",
+          "color": 8,
+          "attr": 0
+        }
+      }
+    },
+    "firstCursor": {
+      "index": 1497,
+      "c": [
+        58,
+        7,
+        1
+      ],
+      "js": [
+        56,
+        0,
+        1
+      ]
+    }
+  }
+]

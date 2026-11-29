@@ -1,6 +1,26 @@
 # STATUS — live handoff board
 
-## Hat checkpoint pushed; burden ready to publish
+## Wizard checkpoint ready to publish
+
+Main now has the unpublished four-file Wizard composition, runtime
+d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad.
+Composition324 seal9005675577b2f542cb9a268b2cf01a48e3215489d0512ace6a07a385a717e6be
+passes23/23, native3/3 and12/12 report comparisons. Ten state/native reports
+are byte-identical to323; two differ only in locked graph metadata. Original
+64 diagnostic remains59/64, including five incorrect survival/time/text
+expectations after C-exact intervention trajectories. Preserve those failures.
+Five retained gates and45 strict workers pass. Full963 passed963/963 on NFS at
+artifacts/2026-11-22/wizard-intervention-full963-js-checkpoint01, PID4059921,
+twoCPU, default45s/no retries,1254 files, all-files SHA:
+507a80f6291070668888f0b3b25de9da2cdf3a09ab3d34580ff072fb2cbfbad0.
+Totals:985777 screens/cursors,21216916 calls,34141 frames. Verification SHA
+ca39cefe63822022e4dd22e0002391d751245dd92ce3a2d8bc713b224bd434da.
+Promotion109 is sealed4f8643ae78ea442ebd3c229e32f4ce0e133385986affe73e9b67e969b8cd0448.
+All82 payloads installed, registry4841 to4844, coverage111 unchanged. Fresh
+installed gate23/23 andnative3/3 equals the promotion report byte for byte,
+SHA370a44d9c0f20ff55ad2bf2e91f252710a005631446ea87b9377d1915b91dc4c.
+Parent proof and92 stage paths are ready. Commit/push and verify all1254
+published blobs before installing another runtime candidate.
 
 Full961 passed961/961:975566 screens/cursors,20942974 random calls and33380
 frames. All1252 files stayed fixed; verification SHA
@@ -20,12 +40,13 @@ artifacts/2026-11-22/turn-burden-full962-js-checkpoint01:976866 screens/cursors,
 ede067babaf0cb6e49bcb9a367876125e1d557ba3984fc0cc5499c80358cf96d.
 Promotion65 is sealed0f80606cb1a64fa7a8eb34b58f4f0f82cee80d353f52002fdfbd030b8221dc03.
 Its39 payloads andfour rows are installed, registry4841, coverage111 unchanged.
-Main contains the exact306ff0a candidate in allmain/hack. Four retained gates
+The burden checkpoint uses exact306ff0a in allmain/hack. Four retained gates
 and45 strict workers passed. The installed184/184 andnative4/4 report equals
 the promotion report. Full962 verification SHA:
 41bb233be4304d56176119e39d98f8f1915ef2db7305628d490ba13eced7e570.
-Parent proof and47 exact staged paths complete the checkpoint. Commit and
-push immediately, then verify all1253 published blobs before another edit.
+Commitf77e69b407d6a7d0aa5906e7fe4f653feabfdcd7 is pushed with47 paths.
+All1253 tested files match the published tree. Publication receipt SHA:
+996db4657145424aa920afebdd4d0ab4725f872c8a763a400e421360b678c789.
 Prayer, changing capacity, natural Pw, polymorph and fainting remain untested
 by the four new cases. Leibniz now audits nearby-monster close sightings.
 
@@ -33,8 +54,8 @@ Wizard prerequisite candidate now passes23/23 andnative3/3 in13.981s, retaining
 original64 diagnostic59/64. It confirms actual numeric0 mind flayer130 and
 booleanfalse targets, plus venom389 aimed at eyeless ochre jelly347. Exact
 first target order remains unobserved. Candidate323 is sealedf4d1478a0651def3bbb640f337328f865e9101ab4c68466b96c3844022426cd9.
-Euclid owns isolated composition of all four owners onto burden306ff0a,
-preserving all newer fixes and the original inputs, assertions and negatives.
+Composition onto burden306ff0a is verified as described above, preserving all
+newer fixes and the original inputs, assertions and negatives.
 
 Rogue four-creation source40 is126/127, retaining its expected retry failure.
 All12 creations and3 mode controls qualify; three uppercase-first choices
@@ -43,9 +64,30 @@ pass. Raw f1d00ec3d0923086565eedbb535392079086ded1766d0b4d3a200503718273b4,
 550279 bytes,427 keys430 boundaries9042 calls0 frames. Source40 seal
 08f55af939dce6c4d9ce57fbe8a0c39705fc9d8654c41950992d8338e33146f9;
 metadata14 d1f2d9fc5022a304c05af56241cb1f9dcd84330576606602555438ee9a3024f9.
-Sartre owns native baseline, then a separately locked one-file candidate if
-the baseline confirms the first mismatch and both complete controls. Earlier
+Native baseline is2/3, first difference83, both complete controls exact.
+Candidate322 passes127/127 andnative3/3; seal
+1b865638e47cc3672a1b3dabfc8d9dc23e1176a46f94cc0a1026797ea5e085d9.
+Sartre owns composition onto Wizardd2a94, preserving all inputs/assertions
+and recording any source-derived stack-site metadata shift explicitly. Earlier
 failed29 and corrected33 remain immutable. No adaptive input or seed search.
+
+The separate tower-boundary audit now has two recorded families. Immediate
+source34/35 proves the cross-boundary sleeping-state gap, but all three C
+outputs already match at that endpoint. The separately locked one-wait
+extension exposes a native difference at118: baseline2/3, both controls exact.
+Original raw4c0994df615b76b981279555395febe6699d6439f81d4488d167210c86903226;
+followup raw5f7d3dbf33e052eb68f29f1d4baa96745779dd69c6b1a186c19f10d8da287afb.
+The extended diagnostic33/35 retains two failed sleep expectations: even the
+uncursed Wizard wakes on the later turn while its wait strategy remains set.
+Do not require lasting sleep as a C predicate. Euclid owns a separate minimal
+wizard.js candidate using existing dungeon.In_W_tower in all three stub
+callers. Require immediate35/35 and both native families3/3, preserving extended
+diagnostics and both whole controls. The first import-typo packet is retained
+as zero-gameplay failure. mcastu.has_aggravatables remains a separate gap.
+
+Leibniz owns the separately proposed five-case nearby-closeup source batch on
+fixed306. Real camera/ESP/blindfold inputs must qualify before any XP claim or
+C recording. No nearby runtime candidate is authorized yet.
 
 ## Hat tipping regression; burden confirmed; Wizard prerequisites
 

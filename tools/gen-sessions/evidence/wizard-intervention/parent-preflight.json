@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "--max-old-space-size=512",
+    ".cache/restart-20261122/wizard-intervention-native-input-lock/verify.mjs",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-intervention-parent-native.session.json"
+  ],
+  "exit": 0,
+  "seconds": 0.332,
+  "rawSHA256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+  "logSHA256": "ce1032e522668d86d140897334cbcc2a056782173ac61fbfad85772b81d82053",
+  "beforeGameplayImports": true
+}

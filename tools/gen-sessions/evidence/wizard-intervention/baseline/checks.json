@@ -1,0 +1,27 @@
+{
+  "exact": [
+    false,
+    false,
+    true
+  ],
+  "originalJSHashesUnchanged": true,
+  "negative2FullExact": true,
+  "rawSHA256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+  "boundaries": [
+    {
+      "expected": 2974,
+      "actual": 2974
+    },
+    {
+      "expected": 2988,
+      "actual": 2988
+    },
+    {
+      "expected": 2949,
+      "actual": 2949
+    }
+  ],
+  "gameplayRuns": 3,
+  "nativeExecutions": 0,
+  "runtimeEdits": 0
+}

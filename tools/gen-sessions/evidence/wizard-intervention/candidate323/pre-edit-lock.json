@@ -1,0 +1,35 @@
+{
+  "createdUTC": "2026-11-29T05:00:46.429366+00:00",
+  "beforeRuntimeEdits": true,
+  "baselineRuntimeSHA256": "5b843203f3abb1a3c2fd6f5f3221610342d734ca4981df4ac1835f4a86021eaf",
+  "baselineSealSHA256": "85c041e2dc0168b85710cc32785b148050c18bd4761b707b644456d7b7e472db",
+  "priorCandidateSealSHA256": "ee29ab915ebbd01b7dfd9f986e54ea4a0aad2ad9fb383ae318f7b35d41bcc0e8",
+  "reviewSealSHA256": "0ae35c5561e5a4ca2a28f2d94c6731c87184caf3729d953d44bdaecdf95c229d",
+  "nativeInputSealSHA256": "4f4f4a2d8b4eae151b093198e3a99b50ad4dcf1c20b038fbeaa3685e5859b29d",
+  "rawSHA256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+  "owners": {
+    "js/monmove.js": "ed1a76d40cd3d74840cde68d9aaac2780809c75f58538bd40eab7f35731c4ce4",
+    "js/mthrowu.js": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02"
+  },
+  "files": {
+    "planned-runtime-changes.json": "a78bd2c569933c6061b6a804e78e9d789b3a2de63385a871c5b7bcb3c700c14f",
+    "counter-contracts.json": "08fe4b2a1ddd030ec04cdd2150788a85aa352a69b17abc737a0898af66b4d6a9",
+    "probe.mjs": "fd096fe73cf88aaf0647d6b9aecf0201589295b458e38000b7e51c8288df324c",
+    "probe-adaptation.json": "6056d2c577a8238a455ab4c18a99d92c2959c2693481d3403a55e95cecbbf434",
+    "batch.mjs": "51f910cb5f51af8b112c6200b9945a16dceeafd86db1e3ca14f0b2843466a2e9",
+    "batch-adaptation.json": "df0ed9f0d7f9b56d898e289f27d591fc076cd441a3844dbab416ea8c83f92cea",
+    "supplemental-observation-lock.json": "ca8f128868423bdfd1e7c5a37d29662849ef00b781cd7e3ba3732933a7b520b5",
+    "compare-native.mjs": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+    "run-once.py": "9f736ac83c7983ae15428914c600b5fbe1f1d5a04ffd63f4a3abc614cd2cff90"
+  },
+  "original64BodySHA256": "f078c3ec682e9e5102a2d84d65e37a9ad1ffb599554749efd5e038fdbaab73e0",
+  "passiveObserverSHA256": "9ebec1b2979ab2682275404f028f24b8084ce3357a186d90ea4e50adf96ee032",
+  "candidateRequirements": [
+    "native all3 exact",
+    "full native/ordinary negative2 unchanged",
+    "all10 original negative stream hashes unchanged",
+    "all9 observer/plain/deferred checks pass",
+    "source counter/prayer contracts pass"
+  ],
+  "diagnostics": "All64 original checks retained, not required as a whole-family producer gate."
+}

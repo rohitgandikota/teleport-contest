@@ -21,13 +21,18 @@ files verified against its published tree.
 
 The burden candidate passes all four C cases,184 focused checks and all962
 maintained recordings. Four retained gates and45 strict workers also pass.
-The installed gate reproduces the isolated report; publication is next.
+The installed gate reproduces the isolated report. Commit `f77e69b4` is
+pushed, with all1,253 tested files verified against the published tree.
 The Wizard intervention candidate now matches all three
 original C recordings after fixing peacefulness comparison and target-aware
-blinding. Its composition onto the burden runtime is in progress. The Rogue summon
+blinding. Its composition onto the burden runtime passes all three recordings
+and five retained gates. All963 recordings and45 strict workers pass. The
+installed portable gate reproduces the full verified report; publication is
+next. The Rogue summon
 audit now reaches three uppercase-first choices in a fixed cohort of four
 creations per case. Original C confirms that JS makes an extra retry draw.
-Its baseline and isolated fix are next. See STATUS for exact evidence and limits.
+Its isolated fix passes127 checks and all three C recordings, versus two
+before. Composition is in progress. See STATUS for exact evidence and limits.
 
 Master Key warnings are pushed as `e036e6c0`. That checkpoint restores the
 Master Key's nearby-trap warnings, following C location counts, equipment

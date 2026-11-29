@@ -1,0 +1,72 @@
+{
+  "files": {
+    "HANDOFF.md": {
+      "sha256": "f67ef5be40eb00c3913402af8d6984c74ebf2609e71b00f61424e3fae0a861a7",
+      "bytes": 1624
+    },
+    "PLAN.md": {
+      "sha256": "a83f25e9d31c4984639c9a336e3291da23888fd3f4b7527f1fa202c93fec2273",
+      "bytes": 4002
+    },
+    "PREPARATION-DIAGNOSTICS.md": {
+      "sha256": "fd51e7dc2be50d22a5b815bedbedfd7469156137f250df27b8b8a535b1eb871d",
+      "bytes": 1087
+    },
+    "README.md": {
+      "sha256": "bb7f838051db37b21fbf18d91529bc21c046f130e4c6615d4310118e8f2bba23",
+      "bytes": 1371
+    },
+    "SOURCE-REVIEW.md": {
+      "sha256": "90646cfbe97461ad31b84fa9da291de147667964b6d10a9195ac95515e313baf",
+      "bytes": 6917
+    },
+    "STATUS.md": {
+      "sha256": "6b4b0452a7a7ce9ff761522b101107915e2daf55da703305c5ab18b12797261d",
+      "bytes": 1447
+    },
+    "caller-census.json": {
+      "sha256": "b3e5d0ae07eaf92c9284df036e9ee5eb3e25427acb7216f55dfda30cfc995fb0",
+      "bytes": 1461
+    },
+    "changed-paths.json": {
+      "sha256": "122ca7b42a2f8d6930dd9a230edb75bb5d0788af9b36dec72631b5a132f6e696",
+      "bytes": 2285
+    },
+    "history-pins.json": {
+      "sha256": "6831103424154147075d1879696a2cb3138cfef8a1fda8eae69e4c672ed0ef7c",
+      "bytes": 1059
+    },
+    "maintained-producer-evidence.json": {
+      "sha256": "b7dee3412ef116d5fa415c43e4910250154c0fbf1778d07cdf77e9d919dbf250",
+      "bytes": 6241
+    },
+    "package.json": {
+      "sha256": "2cf11600dde45377115ca285655e2c049f8a4f1f126e5e0264df1419b094a6e4",
+      "bytes": 316,
+      "linkTarget": "../dofiretrap-chest-floor-parent-composed/package.json"
+    },
+    "runtime.json": {
+      "sha256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+      "bytes": 24861,
+      "linkTarget": "../dofiretrap-chest-floor-parent-composed/runtime.json"
+    },
+    "source-ranges.json": {
+      "sha256": "acb48eb8273ba770d154574866c064f36abac7364616c004db6afdbb918f8bce",
+      "bytes": 15734
+    },
+    "verification.json": {
+      "sha256": "50d8de60dc48894dc8d37bc9b67d251eac7934bf06a733689c4ec9bd48b341b1",
+      "bytes": 245
+    },
+    "verify-audit.py": {
+      "sha256": "eb12d5da274883f3c6c662763d08642ca5bb3276119e5c87b6e0a43ae646f15c",
+      "bytes": 3398
+    }
+  },
+  "linkedRuntimeDirectory": {
+    "path": "js",
+    "linkTarget": "../dofiretrap-chest-floor-parent-composed/js",
+    "map": "runtime.json",
+    "modules": 280
+  }
+}

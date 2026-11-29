@@ -1,0 +1,80 @@
+{
+  "packet": "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-intervention-parent-composed",
+  "runtimeSHA256": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad",
+  "baseRuntimeSHA256": "306ff0a01b3415b754b36dc5116721cfaab6d639cc241d6342455f8017e0a019",
+  "baseSealSHA256": "87e51ec2633cc0a012abd361ca5e13645ca949de12a6677e33a82b211e057712",
+  "candidate323SealSHA256": "f4d1478a0651def3bbb640f337328f865e9101ab4c68466b96c3844022426cd9",
+  "preEditLockSHA256": "bc176bfd930390dcda9a4bca4e61cf428b7e40b244b479d31f733005eeab1790",
+  "runLockSHA256": "3940dc41ac270d47b2b3e566a9e065fe5fc5db0ca83bf99fa5160a92e56bde1b",
+  "compositionReceiptSHA256": "ab6dca3f7129f3c99b5e1f1d01572442f0c6f52ea35201376903a1a0f0db3f7e",
+  "nativeReportSHA256": "2b7c18cfd3dc822b1573828b15ad71dd3ebbf96ddd8475a114f46b462e26573e",
+  "reportComparisonSHA256": "eefd60f4b8515022345db73a444d8c40dc9cd5975e67f9f3df090b88dae20ad3",
+  "result": {
+    "required": "23/23",
+    "native": "3/3",
+    "originalDiagnostic": "59/64",
+    "neutrality": "9/9",
+    "negativeHashes": 10,
+    "completeNegativeRows": [
+      "ordinary2",
+      "native2"
+    ],
+    "boundaries": 8911,
+    "calls": 264604,
+    "frames": 761,
+    "workerSeconds": 18.678,
+    "soleBatch": true,
+    "nativeExecutions": 0
+  },
+  "ownedRuntimeFiles": [
+    {
+      "path": "js/allmain.js",
+      "beforeSHA256": "7d9973803d215e1c0afb04fac051c3607cfda426a49c569b3586d05eae8f555c",
+      "afterSHA256": "0420b97b96759d2c23f91c3ba99bd064d82bb9b7cd70454ca635efd442a8823e"
+    },
+    {
+      "path": "js/monmove.js",
+      "beforeSHA256": "ed1a76d40cd3d74840cde68d9aaac2780809c75f58538bd40eab7f35731c4ce4",
+      "afterSHA256": "5e87eb980ba807e7c78da04c6930379213e030420b015dc1dfe5847a7c6376da"
+    },
+    {
+      "path": "js/mthrowu.js",
+      "beforeSHA256": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02",
+      "afterSHA256": "4d37b17c49158044d4f905456209a17b87b6783ee52669cd0c0421e8631a4a3e"
+    },
+    {
+      "path": "js/wizard.js",
+      "beforeSHA256": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f",
+      "afterSHA256": "be0b524726e53c6fefc0243d2a78526c5e1d77af8780bebe3707d2fca02c764c"
+    }
+  ],
+  "resolvedLinks": 276,
+  "reversePatchesRecoverBase": true,
+  "threeNonAllmainOwnersEqual323": true,
+  "harnessBytesUnchanged": true,
+  "reportComparison": {
+    "total": 12,
+    "byteIdentical": 10,
+    "graphMetadataOnly": 2,
+    "metadataFields": [
+      "changedOwners",
+      "compositionBaselineRuntimeSHA256",
+      "compositionRuntimeSHA256",
+      "sourceCandidateRuntimeSHA256"
+    ]
+  },
+  "verifyCommand": "python3 /Users/rohit/research/code/contest/.cache/restart-20261122/wizard-intervention-parent-composed/verify-composition.py",
+  "history": "All original inputs,64 assertion bodies,24 supplemental snapshots,59/64 diagnostic failures and sealed319/323 packets remain unchanged. Probe and batch bookkeeping labels retain323 origin; graph metadata identifies current composition.",
+  "nextOwner": "Parent",
+  "remaining": [
+    "Review composed four-owner scope and immutable receipt",
+    "Run full963 and parent-selected regression checks",
+    "Prepare or authorize portable promotion, then publication"
+  ],
+  "prohibitedActionsTaken": {
+    "mainEdits": 0,
+    "GitWrites": 0,
+    "NFSAccess": 0,
+    "CRecordings": 0
+  }
+}

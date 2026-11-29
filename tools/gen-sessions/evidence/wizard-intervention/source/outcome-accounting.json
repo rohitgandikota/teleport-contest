@@ -1,0 +1,322 @@
+{
+  "method": "Read-only attribution from the one stored batch; no replay, input change, assertion correction or new C. Original56/64 remains authoritative for the locked body.",
+  "reportSHA256": "0d6e71902a557c0e7b4def66dfc47c53815547654fce3c75f50cc2a336ebd9d5",
+  "checksSHA256": "170ac5c1ed7ee4377ca1e424eb3e4725d9e23d8fbde01448a53a6faaba26d691",
+  "strictAccounting": {
+    "cases": 3,
+    "producers": 1,
+    "producerChecks": {
+      "passed": 44,
+      "total": 46
+    },
+    "sourceChecks": {
+      "passed": 3,
+      "total": 9
+    },
+    "neutrality": {
+      "passed": 9,
+      "total": 9
+    },
+    "passed": 56,
+    "total": 64,
+    "negativeControls": [
+      {
+        "index": 2,
+        "scope": "whole"
+      },
+      {
+        "index": 1,
+        "scope": "through-prayer-before-first-wait"
+      }
+    ],
+    "negativeHashes": 10,
+    "nativeRuns": 0,
+    "runtimeEdits": 0,
+    "failures": [
+      {
+        "index": 0,
+        "failed": [
+          {
+            "kind": "producer",
+            "name": "waiting retains normal speed full protection and adequate nutrition",
+            "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waitStates.every(s=>!s.polymorphed&&!s.fast&&!s.veryFast\n"
+          },
+          {
+            "kind": "source",
+            "name": "first unprotected actual wait decrements the counter",
+            "error": "Expected values to be strictly equal:\n\n137 !== 136\n"
+          },
+          {
+            "kind": "source",
+            "name": "every unprotected wait follows the C decrement-or-reset rule",
+            "error": "wait 0\n\n137 !== 136\n"
+          },
+          {
+            "kind": "source",
+            "name": "finite wait crosses the initial bound and reaches a natural intervention reset",
+            "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waits.some(w=>w.before&&w.after&&w.after.count>w.before.count\n"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "failed": [
+          {
+            "kind": "producer",
+            "name": "real forced protected prayer completes in three real turns",
+            "error": "The expression evaluated to a falsy value:\n\n  assert.ok(text.includes('You finish your prayer.'))\n"
+          },
+          {
+            "kind": "source",
+            "name": "first unprotected actual wait decrements the counter",
+            "error": "Expected values to be strictly equal:\n\n137 !== 136\n"
+          },
+          {
+            "kind": "source",
+            "name": "every unprotected wait follows the C decrement-or-reset rule",
+            "error": "wait 0\n\n137 !== 136\n"
+          },
+          {
+            "kind": "source",
+            "name": "finite wait crosses the initial bound and reaches a natural intervention reset",
+            "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waits.some(w=>w.before&&w.after&&w.after.count>w.before.count\n"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "failed": []
+      }
+    ]
+  },
+  "actualRemoval": [
+    {
+      "case": 0,
+      "classification": "ordinary star removal, not a combat kill",
+      "created": {
+        "step": 511,
+        "turn": 15,
+        "wizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 127,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "count": 1
+      },
+      "gone": {
+        "step": 523,
+        "turn": 16,
+        "wizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "count": 0,
+        "wizardDeaths": 0,
+        "demigod": true,
+        "clock": 137
+      },
+      "firstDemigodEvent": {
+        "step": 517,
+        "turn": 16,
+        "demigod": true,
+        "count": 137,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "case": 1,
+      "classification": "ordinary star removal, not a combat kill",
+      "created": {
+        "step": 511,
+        "turn": 15,
+        "wizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 127,
+          "state": 0,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "count": 1
+      },
+      "gone": {
+        "step": 523,
+        "turn": 16,
+        "wizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        },
+        "count": 0,
+        "wizardDeaths": 0,
+        "demigod": true,
+        "clock": 137
+      },
+      "firstDemigodEvent": {
+        "step": 517,
+        "turn": 16,
+        "demigod": true,
+        "count": 137,
+        "wizardCount": 0,
+        "protected": false,
+        "mortality": 0,
+        "gameover": false,
+        "trackedWizard": {
+          "id": 71,
+          "species": 285,
+          "iswiz": true,
+          "hp": 0,
+          "state": 2,
+          "xy": [
+            59,
+            7
+          ]
+        }
+      }
+    }
+  ],
+  "waits": [
+    {
+      "case": 0,
+      "actualWaitTurns": 350,
+      "firstCount": 137,
+      "finalCount": 137,
+      "resets": [],
+      "mortality": 0,
+      "minHP": 54,
+      "minHunger": 660,
+      "deferredEOF": {
+        "outcome": "pending-input",
+        "consumed": 2973,
+        "expected": 2973,
+        "gameover": false,
+        "pending": true
+      }
+    },
+    {
+      "case": 1,
+      "actualWaitTurns": 350,
+      "firstCount": 137,
+      "finalCount": 137,
+      "resets": [],
+      "mortality": 0,
+      "minHP": 24,
+      "minHunger": 664,
+      "deferredEOF": {
+        "outcome": "pending-input",
+        "consumed": 2987,
+        "expected": 2987,
+        "gameover": false,
+        "pending": true
+      }
+    },
+    {
+      "case": 2,
+      "actualWaitTurns": 350,
+      "firstCount": 0,
+      "finalCount": 0,
+      "resets": [],
+      "mortality": 0,
+      "minHP": 149,
+      "minHunger": 661,
+      "deferredEOF": {
+        "outcome": "pending-input",
+        "consumed": 2948,
+        "expected": 2948,
+        "gameover": false,
+        "pending": true
+      }
+    }
+  ],
+  "additionalFailures": [
+    {
+      "case": 0,
+      "lockedCheck": "waiting retains normal speed full protection and adequate nutrition",
+      "finding": "Shield of reflection remains in inventory but is no longer worn at the end. Reflection is false. This is a real failed equipment-persistence premise; no mortality or missed turn occurred.",
+      "beforeShield": {
+        "id": 62,
+        "type": 158,
+        "letter": "f",
+        "quantity": 1,
+        "spe": 5,
+        "blessed": true,
+        "cursed": false,
+        "worn": 8,
+        "artifact": 0
+      },
+      "finalShield": {
+        "id": 62,
+        "type": 158,
+        "letter": "f",
+        "quantity": 1,
+        "spe": 5,
+        "blessed": true,
+        "cursed": false,
+        "worn": 0,
+        "artifact": 0
+      },
+      "initialAC": -29,
+      "finalAC": -22,
+      "triggerAttribution": "Exact action and first loss boundary were not retained by the compact observer. No monster or helper cause is guessed and no replay is authorized."
+    },
+    {
+      "case": 1,
+      "lockedCheck": "real forced protected prayer completes in three real turns",
+      "failedSubpredicate": "Decoded screen text includes You finish your prayer.",
+      "actualProtectedSnapshot": {
+        "step": 531,
+        "turn": 17,
+        "count": 137,
+        "multi": -3
+      },
+      "inputAtLightMore": {
+        "step": 531,
+        "keyCode": 27
+      },
+      "actualElapsedTurns": 3,
+      "beforeCount": 137,
+      "afterCount": 137,
+      "finalProtected": false,
+      "sourceAttribution": "more() sets WIN_STOP on the literal Escape at light More. No input capture occurs between step531/turn17 and step532/turn19. update_topl buffers ordinary messages without painting while WIN_STOP is set, including unmul finish feedback. The next nhgetch clears it. The expected finish-text visibility was therefore an incorrect source prediction for this fixed suffix.",
+      "classification": "Original failed predicate retained; no body/expectation correction or success reclassification. Actual protection/elapsed-turn evidence is reported separately."
+    }
+  ],
+  "newNativeRuns": 0,
+  "reruns": 0
+}

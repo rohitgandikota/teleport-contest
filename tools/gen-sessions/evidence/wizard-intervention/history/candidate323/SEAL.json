@@ -1,0 +1,25 @@
+{
+  "sealedUTC": "2026-11-29T05:08:46.472326+00:00",
+  "members": 323,
+  "manifestSHA256": "0b0be305dc8cd5036367b221a138844c3764afb6e8f7c600a107f3a4ad60916a",
+  "nativeExact": [
+    true,
+    true,
+    true
+  ],
+  "required": "23/23",
+  "originalDiagnostic": "59/64",
+  "oneBatch": true,
+  "ownedRuntimeFiles": [
+    "js/monmove.js",
+    "js/mthrowu.js"
+  ],
+  "cumulativeChangedAgainst369": [
+    "js/allmain.js",
+    "js/monmove.js",
+    "js/mthrowu.js",
+    "js/wizard.js"
+  ],
+  "isolatedNativeAcceptance": true,
+  "parentComposition": "pending"
+}

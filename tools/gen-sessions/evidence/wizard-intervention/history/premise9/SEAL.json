@@ -1,0 +1,14 @@
+{
+  "sealedUTC": "2026-11-29T04:19:15.674446+00:00",
+  "members": 9,
+  "manifestSHA256": "56100440496b170beb4fcaa78655ac4673c2a70498484a2a948853fc40aa8577",
+  "priorProducerSealSHA256": "345e32905bcd7a23ff66a1e4a55673066627a2942db880a4b42ecce380c32056",
+  "runtimeSHA256": "36978614de358d9ff69f659f4ce5fc11e8c7170ffca2973674135a3c88c16264",
+  "readOnlySourceReview": true,
+  "newGameplayRuns": 0,
+  "nativeRuns": 0,
+  "runtimeEdits": 0,
+  "originalResultPreserved": "56/64",
+  "shieldCauseAndFirstBoundary": "unresolved",
+  "prayerPredicate": "separate unapplied proposal"
+}

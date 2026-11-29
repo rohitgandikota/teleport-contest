@@ -1,0 +1,19 @@
+{
+  "command": [
+    "node",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    "--max-old-space-size=512",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-intervention-producer-source-audit/probe.mjs"
+  ],
+  "cwd": "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-intervention-producer-source-audit",
+  "seconds": 5.021,
+  "exitCode": 1,
+  "timedOut": false,
+  "heapMiB": 512,
+  "wallLimitSeconds": 55,
+  "logSHA256": "57c380da0be6c21a1438403f4f0437695b23c030a8c9f178b24c193528867d4b",
+  "observedPlainDeferredBatches": 1,
+  "CExecutions": 0,
+  "runtimeEdits": 0
+}

@@ -1,0 +1,46 @@
+{
+  "beforeGameplay": true,
+  "source": "existing passive __step_snapshot, no mutating helper calls",
+  "cases": [
+    {
+      "index": 0,
+      "steps": [
+        1469,
+        1470,
+        1840,
+        1841,
+        1842,
+        1843,
+        1844,
+        1845,
+        1846,
+        1847,
+        1848,
+        1849
+      ]
+    },
+    {
+      "index": 1,
+      "steps": [
+        1484,
+        1805,
+        1806,
+        1807,
+        1808,
+        1809,
+        1810,
+        1811,
+        1812,
+        1813,
+        1814,
+        2254
+      ]
+    },
+    {
+      "index": 2,
+      "steps": []
+    }
+  ],
+  "purpose": "raw peacefulness and target eye/blind/visor state if present at existing input boundaries; exact causal attribution remains unproved when target is unavailable",
+  "inputsChanged": false
+}

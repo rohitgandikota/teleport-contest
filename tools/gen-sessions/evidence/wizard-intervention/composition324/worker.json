@@ -1,0 +1,16 @@
+{
+  "command": [
+    "node",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    "--max-old-space-size=512",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-intervention-parent-composed/batch.mjs"
+  ],
+  "seconds": 18.678,
+  "exitCode": 0,
+  "timedOut": false,
+  "heapMiB": 512,
+  "wallLimitSeconds": 55,
+  "nativeExecutions": 0,
+  "logSHA256": "e225e11a5e53fa09848a6cb13cb6b3d6b31798d52e91259ba4dd91e9886d2521"
+}

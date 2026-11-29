@@ -1,0 +1,68 @@
+{
+  "createdUTC": "2026-11-29T05:22:49.305464+00:00",
+  "preEditLockSHA256": "bc176bfd930390dcda9a4bca4e61cf428b7e40b244b479d31f733005eeab1790",
+  "procedureSHA256": "caffc873fe7f7cf6035b93c1fdf58e78153ce00aa1e571e7e085ead14406575b",
+  "patchParserSHA256": "5155cdca0ad5f217b6f148a7b3b16511fe4bdc8eeafe54430f65f06259f29cc3",
+  "patchesAppliedInOrder": [
+    "../wizard-intervention-candidate/scoped-runtime.patch",
+    "../wizard-intervention-prerequisite-candidate/scoped-runtime.patch"
+  ],
+  "applications": [
+    [
+      {
+        "path": "js/wizard.js",
+        "actualLine": 1,
+        "patchLine": 1,
+        "reverse": false,
+        "exactContext": true
+      },
+      {
+        "path": "js/wizard.js",
+        "actualLine": 542,
+        "patchLine": 546,
+        "reverse": false,
+        "exactContext": true
+      },
+      {
+        "path": "js/allmain.js",
+        "actualLine": 983,
+        "patchLine": 974,
+        "reverse": false,
+        "exactContext": true
+      }
+    ],
+    [
+      {
+        "path": "js/monmove.js",
+        "actualLine": 1244,
+        "patchLine": 1244,
+        "reverse": false,
+        "exactContext": true
+      },
+      {
+        "path": "js/mthrowu.js",
+        "actualLine": 382,
+        "patchLine": 382,
+        "reverse": false,
+        "exactContext": true
+      },
+      {
+        "path": "js/mthrowu.js",
+        "actualLine": 411,
+        "patchLine": 408,
+        "reverse": false,
+        "exactContext": true
+      }
+    ]
+  ],
+  "reverseExactlyReproducesBurdenBase": true,
+  "threeNonAllmainOwnersEqual323": true,
+  "parserReproducesBothSealedSourceResults": true,
+  "ownedRuntimeFiles": [
+    "js/allmain.js",
+    "js/monmove.js",
+    "js/mthrowu.js",
+    "js/wizard.js"
+  ],
+  "resolvedLinks": 276
+}

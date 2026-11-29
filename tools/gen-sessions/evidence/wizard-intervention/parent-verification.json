@@ -1,0 +1,203 @@
+{
+  "runtimeSHA256": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad",
+  "compositionSealSHA256": "9005675577b2f542cb9a268b2cf01a48e3215489d0512ace6a07a385a717e6be",
+  "prerequisiteSealSHA256": "f4d1478a0651def3bbb640f337328f865e9101ab4c68466b96c3844022426cd9",
+  "promotionSealSHA256": "4f8643ae78ea442ebd3c229e32f4ce0e133385986affe73e9b67e969b8cd0448",
+  "nativeSHA256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+  "installedGateReportSHA256": "370a44d9c0f20ff55ad2bf2e91f252710a005631446ea87b9377d1915b91dc4c",
+  "installedWholeReportEqualsPromotion": true,
+  "focused": {
+    "required": "23/23",
+    "nativeCases": "3/3",
+    "neutrality": 9,
+    "supplementalSnapshots": 24,
+    "completeNegativeCases": 1,
+    "negativeStreamHashes": 10,
+    "exactReportDigests": 10
+  },
+  "originalDiagnostics": {
+    "sourceChecks": "56/64",
+    "candidate319Required": "19/23",
+    "candidate319Native": "1/3",
+    "currentOriginalChecks": "59/64",
+    "retainedUnchanged": true
+  },
+  "fullRegression": {
+    "verifiedAt": "2026-11-29T05:41:01.906542+00:00",
+    "sessions": 963,
+    "passed": 963,
+    "failures": [],
+    "totals": {
+      "screens": 985777,
+      "cursors": 985777,
+      "rngCalls": 21216916,
+      "animFrames": 34141
+    },
+    "missingMetrics": {},
+    "runtimeFilesFixed": 280,
+    "rawFilesFixed": 963,
+    "allFilesFixed": 1254,
+    "allFilesSHA256": "507a80f6291070668888f0b3b25de9da2cdf3a09ab3d34580ff072fb2cbfbad0",
+    "defaultWorkerTimeoutMs": 45000,
+    "retries": 0,
+    "started": {
+      "startedAt": "2026-11-29T05:30:12.917030+00:00",
+      "workers": 2,
+      "pid": 4059921,
+      "cpuCount": 24,
+      "loadAverage": [
+        1.0859375,
+        1.23828125,
+        1.89990234375
+      ],
+      "timeoutOverride": false,
+      "retries": 0,
+      "node": {
+        "version": "v26.3.0",
+        "archive": "node-v26.3.0-linux-x64.tar.xz",
+        "sha256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "officialURL": "https://nodejs.org/dist/v26.3.0/node-v26.3.0-linux-x64.tar.xz",
+        "checksumsURL": "https://nodejs.org/dist/v26.3.0/SHASUMS256.txt",
+        "binary": "/share/NFS/u/rohit/research/contest/artifacts/2026-11-22/text-history-full858-js-20261125/node-v26.3.0-linux-x64/bin/node",
+        "archiveSHA256": "0ce210831380ab75a5fec0d3fb6b5af0958898016b2cae51cc2fa11057d2f77e",
+        "binarySHA256": "5325ac9da58541494afcc136f0880279a2a853609bf4dae7755e04fb682b6926"
+      },
+      "allFilesSHA256": "507a80f6291070668888f0b3b25de9da2cdf3a09ab3d34580ff072fb2cbfbad0"
+    },
+    "logs": {
+      "shard-0.log": "7476ac023dcf54bc92f8155095613390ea69157ce1a059e765dc3216592bf43f",
+      "shard-1.log": "8d379c1571bc6888abee42fe71cea1be4700440409ebb131e6eea753bff7b580"
+    },
+    "limits": [
+      "Scored corpus parity, not literal serialized-byte or whole-port proof.",
+      "No held-out result is inferred from these fixtures."
+    ]
+  },
+  "fullVerificationSHA256": "ca39cefe63822022e4dd22e0002391d751245dd92ce3a2d8bc713b224bd434da",
+  "retained": [
+    {
+      "name": "covetous-goal-attack-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/covetous-goal-attack-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 1.588,
+      "log": ".cache/restart-20261122/wizard-intervention-retained-covetous-goal-attack-input-gate.log",
+      "sha256": "4f090dd8c773ceeba07df81db963e9fbad5e3cae311270ac05a67bd66f85026a"
+    },
+    {
+      "name": "wizard-amulet-wake-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/wizard-amulet-wake-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.511,
+      "log": ".cache/restart-20261122/wizard-intervention-retained-wizard-amulet-wake-gate.log",
+      "sha256": "15964582d3a6b1e850e984955b42c0c64dd5a32cfb0834c10ef6046cf9f179bc"
+    },
+    {
+      "name": "prayer-recovery-state-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/prayer-recovery-state-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.038,
+      "log": ".cache/restart-20261122/wizard-intervention-retained-prayer-recovery-state-gate.log",
+      "sha256": "90a7265279606ceac5a1523f584d55b2aa05b5b9c3b0433b1c69ecb8f79a658b"
+    },
+    {
+      "name": "mcureblindness-input-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/mcureblindness-input-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.784,
+      "log": ".cache/restart-20261122/wizard-intervention-retained-mcureblindness-input-gate.log",
+      "sha256": "0205539d8cc0bd379fff05e63ff5cc1ba9d308845636658ff756de39ef2d013d"
+    },
+    {
+      "name": "turn-burden-gate",
+      "command": [
+        "node",
+        "--max-old-space-size=512",
+        "tools/turn-burden-gate.mjs"
+      ],
+      "exit": 0,
+      "seconds": 2.686,
+      "log": ".cache/restart-20261122/wizard-intervention-retained-turn-burden-gate.log",
+      "sha256": "e45f83fc04a929c5f135e5542e6bbf5901979f157291a56d04e02a71b77543cc"
+    }
+  ],
+  "strict": {
+    "command": [
+      "node",
+      "tools/hang-gate.mjs",
+      "sessions/seed0002-healer-reflection-drummer.session.json",
+      "sessions/seed0004-feeding-pony.session.json",
+      "sessions/seed0006-wizard-water-demon.session.json",
+      "sessions/seed0007-rogue-snake-swamp.session.json",
+      "sessions/seed0009-swimmer-mforce.session.json",
+      "sessions/seed0012-monk-vault-escort.session.json",
+      "sessions/seed0013-friday13-save-then-fullmoon-restore.session.json",
+      "sessions/seed0013-rogue-friday13-combat.session.json",
+      "sessions/seed0014-dequa-fountain-explore.session.json",
+      "sessions/seed0015-valk-level2-pit-dog-wait.session.json",
+      "sessions/seed0016-healer-newmoon-eat-zap.session.json",
+      "sessions/seed0017-samurai-altar-pray.session.json",
+      "sessions/seed0030-ten-diverse-deaths.session.json",
+      "sessions/seed0060-orc-rogue-kick-search.session.json",
+      "sessions/seed0077-rogue-chargen.session.json",
+      "sessions/seed0101-ranger-quiver-throw-travel-engrave.session.json",
+      "sessions/seed0102-ranger-name-cancel.session.json",
+      "sessions/seed0103-knight-ride-pony.session.json",
+      "sessions/seed0104-knight-ride-combat.session.json",
+      "sessions/seed0105-valk-chat-lamp-ration.session.json",
+      "sessions/seed0106-priest-extcmd-sweep.session.json",
+      "sessions/seed0107-samurai-twoweapon-enhance.session.json",
+      "sessions/seed0108-wizard-extcmd-wishlist.session.json",
+      "sessions/seed0116-wizard-wear-shop.session.json",
+      "sessions/seed0200-monk-north-search.session.json",
+      "sessions/seed0360-wizard-world-tour.session.json",
+      "sessions/seed0361-archeologist-tour.session.json",
+      "sessions/seed0367-priest-quest-tour.session.json",
+      "sessions/seed0373-barbarian-quest-tour.session.json",
+      "sessions/seed0383-wizard-hallucinate.session.json",
+      "sessions/seed0398-wizard-wandpoly-pile.session.json",
+      "sessions/seed0399-wizard-hallu-actions.session.json",
+      "sessions/seed0501-priest-cast-read-turn.session.json",
+      "sessions/seed0700-samurai-explore-descend.session.json",
+      "sessions/seed0900-tourist-explore-actions.session.json",
+      "sessions/seed1150-caveman-explore-move.session.json",
+      "sessions/seed1500-rogue-explore-move.session.json",
+      "sessions/seed1800-tourist-eat-throw.session.json",
+      "sessions/seed2200-wizard-quaff-zap-read.session.json",
+      "sessions/seed2600-wizard-custom-binds.session.json",
+      "sessions/seed4500-knight-coverage.session.json",
+      "sessions/seed5002-wizard-coverage-pair.session.json",
+      "sessions/seed5006-tourist-stress-disaster.session.json",
+      "sessions/seed8000-tourist-starter.session.json",
+      "tools/gen-sessions/generated/wizard-intervention.session.json"
+    ],
+    "exit": 0,
+    "seconds": 37.864,
+    "targets": 45,
+    "budgetMs": 8000,
+    "log": ".cache/restart-20261122/wizard-intervention-public45-strict.log",
+    "sha256": "8d5b5c1946094092d19693ee75a43de11c09df50ea6700e35beef83c3d080de9"
+  },
+  "sourceAuditFindings": [],
+  "limits": [
+    "Original diagnostic59/64 is not reported as passing64-check coverage. Five historical survival/time/text expectations remain explicit failures on C-exact trajectories.",
+    "Astral, nervous and aggravation intervention arms, Tower footprint and Rogue retry are not claimed as ordinary coverage by this checkpoint.",
+    "The exact first mind-blast target order and native internal monster IDs were not directly observed.",
+    "Corpus parity does not establish held-out parity or complete port coverage."
+  ]
+}

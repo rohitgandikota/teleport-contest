@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "stepMeaning": "step0 precedes all keys; step k follows moves[k-1]. Screen windows inclusive; action RNG windows (start,end].",
+  "initialization": {
+    "cExpression": "rn1(250, 50)",
+    "expansion": "rn2(250) + 50",
+    "callPattern": "^rn2\\(250\\)=(\\d+) @ wizdeadorgone\\(wizard\\.c:\\d+\\)$",
+    "resultMinimum": 0,
+    "resultMaximum": 249,
+    "offset": 50,
+    "assignedCountRange": [
+      50,
+      299
+    ],
+    "noExactResult": true
+  },
+  "cases": [
+    {
+      "segment": 0,
+      "name": "wizard-gone-finite-wait",
+      "createsWizard": true,
+      "protectedPrayer": false,
+      "windows": {
+        "creation": {
+          "start": 486,
+          "end": 511
+        },
+        "removal": {
+          "start": 511,
+          "end": 523
+        },
+        "prayer": {
+          "start": 523,
+          "end": 523
+        }
+      },
+      "creationMessage": "The Wizard of Yendor appears next to you.",
+      "removalMessage": "Eliminated 1 monster.",
+      "initializationCallsInRemoval": 1,
+      "initializationCallsThroughRemoval": 1,
+      "prayerPrompt": null,
+      "prayerLight": null,
+      "forceAnswerCode": null,
+      "lightMoreNextKeyCode": null
+    },
+    {
+      "segment": 1,
+      "name": "wizard-gone-protected-prayer",
+      "createsWizard": true,
+      "protectedPrayer": true,
+      "windows": {
+        "creation": {
+          "start": 486,
+          "end": 511
+        },
+        "removal": {
+          "start": 511,
+          "end": 523
+        },
+        "prayer": {
+          "start": 523,
+          "end": 537
+        }
+      },
+      "creationMessage": "The Wizard of Yendor appears next to you.",
+      "removalMessage": "Eliminated 1 monster.",
+      "initializationCallsInRemoval": 1,
+      "initializationCallsThroughRemoval": 1,
+      "prayerPrompt": "Force the gods to be pleased?",
+      "prayerLight": "You are surrounded by a shimmering light.",
+      "forceAnswerCode": 121,
+      "lightMoreNextKeyCode": 27
+    },
+    {
+      "segment": 2,
+      "name": "no-demigod-finite-wait",
+      "createsWizard": false,
+      "protectedPrayer": false,
+      "windows": {
+        "creation": {
+          "start": 486,
+          "end": 486
+        },
+        "removal": {
+          "start": 486,
+          "end": 498
+        },
+        "prayer": {
+          "start": 498,
+          "end": 498
+        }
+      },
+      "creationMessage": null,
+      "removalMessage": "Eliminated 0 monsters.",
+      "initializationCallsInRemoval": 0,
+      "initializationCallsThroughRemoval": 0,
+      "prayerPrompt": null,
+      "prayerLight": null,
+      "forceAnswerCode": null,
+      "lightMoreNextKeyCode": null
+    }
+  ],
+  "postRemovalNonClaims": [
+    "No intervention arm, later RNG result, survival, continuous reflection, actual elapsed C wait count or complete input execution is predicted.",
+    "Prayer visible finish text is not required. Source26 whole-family producer remains failed.",
+    "No direct C internal-state observation is available in standard recorder output. Initialization is inferred from the pinned caller and its structural RNG call."
+  ]
+}

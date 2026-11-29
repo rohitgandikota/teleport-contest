@@ -1,0 +1,210 @@
+[
+  {
+    "path": "../../../nethack-c/upstream/src/monmove.c",
+    "first": 583,
+    "last": 645,
+    "contract": "complete mind_blast",
+    "fileSHA256": "a7dae4554a30b51e0971ae32086c7494da8e3b8c18ee0e6d4a875f4a8baaf613",
+    "rangeSHA256": "8a97429d7e96f3322f85c5963112dc34c8b31f182f674dee4e197a737af30336"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/monmove.js",
+    "first": 1213,
+    "last": 1260,
+    "contract": "complete mind_blast",
+    "fileSHA256": "ed1a76d40cd3d74840cde68d9aaac2780809c75f58538bd40eab7f35731c4ce4",
+    "rangeSHA256": "b09766544431d9606f5ae58f48fd958a4d1a8323a557d44c16dcdc7501eaedb7"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/monmove.c",
+    "first": 690,
+    "last": 989,
+    "contract": "complete dochug",
+    "fileSHA256": "a7dae4554a30b51e0971ae32086c7494da8e3b8c18ee0e6d4a875f4a8baaf613",
+    "rangeSHA256": "c50da392b87808c466c2f7f7335b4c24ae9cd46c450cc5033c2f9376f457bc1d"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/monmove.js",
+    "first": 1336,
+    "last": 1625,
+    "contract": "complete dochug",
+    "fileSHA256": "ed1a76d40cd3d74840cde68d9aaac2780809c75f58538bd40eab7f35731c4ce4",
+    "rangeSHA256": "a075f1f7a11d113262b5d8848cefb8f4b357e13aba61c14d052bacef5f44fce3"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/mthrowu.c",
+    "first": 321,
+    "last": 502,
+    "contract": "complete ohitmon",
+    "fileSHA256": "7d08630d431de26d9b9c504334176be77e5fa26ae7f7415e493edcda964b5d7f",
+    "rangeSHA256": "3740cb88e71bc9766432b27e7495bc1a0c0353bf4f772227ba72d8f0b8d16a25"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/mthrowu.js",
+    "first": 243,
+    "last": 411,
+    "contract": "complete ohitmon",
+    "fileSHA256": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02",
+    "rangeSHA256": "1e223c1dbb1718cd40b5f7379a8806ac627b1fca5ea9a53e2b6f3932e677b74f"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/mondata.c",
+    "first": 305,
+    "last": 398,
+    "contract": "complete can_blnd",
+    "fileSHA256": "c7a19d003c169fed7dde555ecad9069627f059309142b7d8104314572f90a685",
+    "rangeSHA256": "ab59c124a6eb0486aa17aad914d8dde3631a1214289215a9b097f0734f562c65"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/mondata.js",
+    "first": 1177,
+    "last": 1267,
+    "contract": "complete can_blnd",
+    "fileSHA256": "d057b4d8fbccd625638ebf9f3f3035dab138a1c61c6e558057b8d085c649cdb5",
+    "rangeSHA256": "26922f5c1a68eaba18bcae5e3f78fc797343ee9da00d7f676a5013747714476c"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/mthrowu.c",
+    "first": 572,
+    "last": 845,
+    "contract": "complete m_throw",
+    "fileSHA256": "7d08630d431de26d9b9c504334176be77e5fa26ae7f7415e493edcda964b5d7f",
+    "rangeSHA256": "c28d08a970a3af7061c60222efb7c78e08334b125f282d4d779bcb27c344cf36"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/mthrowu.js",
+    "first": 492,
+    "last": 761,
+    "contract": "complete m_throw",
+    "fileSHA256": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02",
+    "rangeSHA256": "431c29200c3e30590b219ec540a070fcf80224309447b5c5b1d09171b375dfd6"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/mthrowu.c",
+    "first": 1016,
+    "last": 1077,
+    "contract": "complete spitmm",
+    "fileSHA256": "7d08630d431de26d9b9c504334176be77e5fa26ae7f7415e493edcda964b5d7f",
+    "rangeSHA256": "cbc04d98c9d425607c62cca3637352bfeba425b05c8455f89dbdff8a75ccdb31"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/mthrowu.js",
+    "first": 966,
+    "last": 1026,
+    "contract": "complete spitmm",
+    "fileSHA256": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02",
+    "rangeSHA256": "4a6d7c81bd58c92140a6d044ef8b86192c296e8fff1c7add58beb798966e2e60"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/mthrowu.c",
+    "first": 162,
+    "last": 196,
+    "contract": "complete drop_throw",
+    "fileSHA256": "7d08630d431de26d9b9c504334176be77e5fa26ae7f7415e493edcda964b5d7f",
+    "rangeSHA256": "4b45286b13a554a9b4c47cc80ed568fa83e8f5fd516d95de65c0b66bfa76a8f0"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/mthrowu.js",
+    "first": 205,
+    "last": 234,
+    "contract": "complete drop_throw",
+    "fileSHA256": "294e3ecdcb593b3dc1c6a43a27e1acfcf9c37468c7f2b94546a65152d84f0a02",
+    "rangeSHA256": "5ad617358dbae491ee902a8ae4a7f731d00b585f2fcb82d2a1881f3c7a9dcec9"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/invent.c",
+    "first": 1430,
+    "last": 1433,
+    "contract": "complete delobj",
+    "fileSHA256": "0b93d6ce1abb5b63ed7ea07c26a57e1016c6cef0fc2ef0e4016e6622054524b5",
+    "rangeSHA256": "cc426467a270307671976081c09009f8d635b4ad21b8b1c8cdba34678f256c3b"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/invent.c",
+    "first": 1438,
+    "last": 1462,
+    "contract": "complete delobj_core",
+    "fileSHA256": "0b93d6ce1abb5b63ed7ea07c26a57e1016c6cef0fc2ef0e4016e6622054524b5",
+    "rangeSHA256": "ef220282cda62dc33fabeb9b2635c8eff39dec9cfecd9619f597f3c333c9c48a"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/mon.js",
+    "first": 1378,
+    "last": 1380,
+    "contract": "complete delobj",
+    "fileSHA256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+    "rangeSHA256": "905cc5cea6ec02061c3051f1c2bcece39dc8f44967750a721de5a4aef2b04988"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/mon.js",
+    "first": 1384,
+    "last": 1407,
+    "contract": "complete delobj_core",
+    "fileSHA256": "dc2799f4c6cc3b33f49f5f34b6ccb585fc9328cf1ce8b95eec4c2fc2f4ab43c1",
+    "rangeSHA256": "f950187bdd663559df9e7f452b4ad6279a551438aefbd4c72b74fce19ef36d6b"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/zap.c",
+    "first": 1459,
+    "last": 1473,
+    "contract": "complete obj_resists",
+    "fileSHA256": "8ee02bd7aa29b026d6b5a2e0017ddf402fcfc6fc81037e35ceda2d86467547cb",
+    "rangeSHA256": "eccdff67ebc44793be2c817baeccc80d3d817185d9712d08c1022b0dbaee8fb1"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/zap.js",
+    "first": 410,
+    "last": 422,
+    "contract": "complete obj_resists",
+    "fileSHA256": "45ef0a3d639924ae698a4b2860accc082d1e9669dcd0080a9f8fb662d1280f24",
+    "rangeSHA256": "c7e536cc857da54b652c9b05eea0b9cc18fa1567733ed6685acb32dc18403c34"
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/makemon.c",
+    "first": 2268,
+    "last": 2308,
+    "contract": "complete peace_minded",
+    "fileSHA256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3",
+    "rangeSHA256": "3cf15baff0787ce9739e82fd0172c41fbefe6655c4b6cbfc9eda6bd1e47f0ffd"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/makemon.js",
+    "first": 700,
+    "last": 733,
+    "contract": "complete peace_minded",
+    "fileSHA256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379",
+    "rangeSHA256": "b7261c4acf0ab4404341d85f8a5bcdbf262d54f872bbcf51a3f99ff2811fd6b3"
+  },
+  {
+    "path": "../../../nethack-c/upstream/include/monst.h",
+    "first": 145,
+    "last": 155,
+    "contract": "one-bit peacefulness declaration",
+    "fileSHA256": "08e9e2251ac5c3beedb8700dd56287f9f397b506851ceb44a37e41b6d80067a6",
+    "rangeSHA256": "18e944f78bdcb507a1b141acb18520ace0a192a144fc0a718617c8fd25d56fb5"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/makemon.js",
+    "first": 2348,
+    "last": 2357,
+    "contract": "actual normal peacefulness assignment",
+    "fileSHA256": "7c70082fb1e1f53adfae8f0f285b4db3905d521f3eb058f35436ae1d37c70379",
+    "rangeSHA256": "4be94d4201a88125be518d5af88e60bfb3fe86e6776bfdd81edbaca1712d4237"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/wizard.js",
+    "first": 739,
+    "last": 749,
+    "contract": "actual nasty numeric assignment",
+    "fileSHA256": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f",
+    "rangeSHA256": "516526c8b28e352c0ea94ba921592b56ba78b1b34a181b1028b24e3e94609083"
+  },
+  {
+    "path": "../../../.cache/restart-20261122/dofiretrap-chest-floor-parent-composed/js/wizard.js",
+    "first": 510,
+    "last": 518,
+    "contract": "actual resurrect numeric assignment",
+    "fileSHA256": "217ea3bd85317b4fc00e3507fb72e7cdd8851941b0eb3d3fbe32e89d90221f4f",
+    "rangeSHA256": "179e3621d77717529ef8efcf54f7cd4e4c4f5095b2c80aa9272a1be0eef27736"
+  }
+]

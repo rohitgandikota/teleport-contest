@@ -1,0 +1,12 @@
+{
+  "sealedUTC": "2026-11-29T04:38:33.135818+00:00",
+  "members": 16,
+  "manifestSHA256": "299baf0d7afab04a525e21142dbaab3427aaa717af8f2dfc55c5e5efea155d5f",
+  "nativeExact": [
+    false,
+    false,
+    true
+  ],
+  "oneBatch": true,
+  "runtimeEdits": 0
+}

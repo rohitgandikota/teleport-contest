@@ -1,0 +1,40 @@
+{
+  "files": {
+    "README.md": {
+      "sha256": "13497080feec283de35bd5bead5e73cf7cd50e7290daebb542316a587fb2a4d2",
+      "bytes": 3733
+    },
+    "SOURCE-GROUNDS.md": {
+      "sha256": "489b488f785b550a872727a202a010060d6e9ca9d196e3f6e711c7e61152a926",
+      "bytes": 2782
+    },
+    "STATUS.md": {
+      "sha256": "65243f989545211adfa62e0f8bf865d7906b192b63d9290f12737285ced4b27b",
+      "bytes": 951
+    },
+    "changed-paths.json": {
+      "sha256": "31fd0cf56e21b2327b9686bb664ec6de03ad9a169ecd391b46c10e986e408664",
+      "bytes": 1006
+    },
+    "derivation-lock.json": {
+      "sha256": "d6bf66a45ea5495951e7c3dda413ca140a79a2530bf61fd665bfd8425ac729df",
+      "bytes": 7076
+    },
+    "primary-recipe.json": {
+      "sha256": "aaf215a206d3581770b92547283fa613f7719d8950447cac5a8a5511a723fd18",
+      "bytes": 45241
+    },
+    "source-pins.json": {
+      "sha256": "cc088cef7fd2af8f0a01b7df372111a71deab20598cd937e4fbe4591636e4f68",
+      "bytes": 4072
+    },
+    "verify.mjs": {
+      "sha256": "fc8f592d62b0de9db415578e048b4ea623a6b51826df5e169d13cfa94fa2e7da",
+      "bytes": 7704
+    },
+    "window-predicates.json": {
+      "sha256": "bef0da3f4e4bfd08428c44261333767e282c152c50867c552469c5dd4aea3782",
+      "bytes": 3133
+    }
+  }
+}

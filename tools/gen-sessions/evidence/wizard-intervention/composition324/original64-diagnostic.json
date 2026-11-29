@@ -1,0 +1,72 @@
+{
+  "cases": 3,
+  "producers": 1,
+  "producerChecks": {
+    "passed": 42,
+    "total": 46
+  },
+  "sourceChecks": {
+    "passed": 8,
+    "total": 9
+  },
+  "neutrality": {
+    "passed": 9,
+    "total": 9
+  },
+  "passed": 59,
+  "total": 64,
+  "negativeControls": [
+    {
+      "index": 2,
+      "scope": "whole"
+    },
+    {
+      "index": 1,
+      "scope": "through-prayer-before-first-wait"
+    }
+  ],
+  "negativeHashes": 10,
+  "nativeRuns": 0,
+  "runtimeEdits": 0,
+  "failures": [
+    {
+      "index": 0,
+      "failed": [
+        {
+          "kind": "producer",
+          "name": "hero survives the complete family without life saving or a death prompt",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(live.every(s=>s.hp>0&&!s.mortality&&!s.gameover))\n"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "failed": [
+        {
+          "kind": "producer",
+          "name": "hero survives the complete family without life saving or a death prompt",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(live.every(s=>s.hp>0&&!s.mortality&&!s.gameover))\n"
+        },
+        {
+          "kind": "producer",
+          "name": "exactly350 fixed wait actions each advance one real turn",
+          "error": "wait 203\n\n2 !== 1\n"
+        },
+        {
+          "kind": "producer",
+          "name": "real forced protected prayer completes in three real turns",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(text.includes('You finish your prayer.'))\n"
+        },
+        {
+          "kind": "source",
+          "name": "every unprotected wait follows the C decrement-or-reset rule",
+          "error": "wait 203\n\n43 !== 44\n"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "failed": []
+    }
+  ]
+}

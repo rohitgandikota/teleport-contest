@@ -1,0 +1,87 @@
+{
+  "cases": 3,
+  "producers": 1,
+  "producerChecks": {
+    "passed": 44,
+    "total": 46
+  },
+  "sourceChecks": {
+    "passed": 3,
+    "total": 9
+  },
+  "neutrality": {
+    "passed": 9,
+    "total": 9
+  },
+  "passed": 56,
+  "total": 64,
+  "negativeControls": [
+    {
+      "index": 2,
+      "scope": "whole"
+    },
+    {
+      "index": 1,
+      "scope": "through-prayer-before-first-wait"
+    }
+  ],
+  "negativeHashes": 10,
+  "nativeRuns": 0,
+  "runtimeEdits": 0,
+  "failures": [
+    {
+      "index": 0,
+      "failed": [
+        {
+          "kind": "producer",
+          "name": "waiting retains normal speed full protection and adequate nutrition",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waitStates.every(s=>!s.polymorphed&&!s.fast&&!s.veryFast\n"
+        },
+        {
+          "kind": "source",
+          "name": "first unprotected actual wait decrements the counter",
+          "error": "Expected values to be strictly equal:\n\n137 !== 136\n"
+        },
+        {
+          "kind": "source",
+          "name": "every unprotected wait follows the C decrement-or-reset rule",
+          "error": "wait 0\n\n137 !== 136\n"
+        },
+        {
+          "kind": "source",
+          "name": "finite wait crosses the initial bound and reaches a natural intervention reset",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waits.some(w=>w.before&&w.after&&w.after.count>w.before.count\n"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "failed": [
+        {
+          "kind": "producer",
+          "name": "real forced protected prayer completes in three real turns",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(text.includes('You finish your prayer.'))\n"
+        },
+        {
+          "kind": "source",
+          "name": "first unprotected actual wait decrements the counter",
+          "error": "Expected values to be strictly equal:\n\n137 !== 136\n"
+        },
+        {
+          "kind": "source",
+          "name": "every unprotected wait follows the C decrement-or-reset rule",
+          "error": "wait 0\n\n137 !== 136\n"
+        },
+        {
+          "kind": "source",
+          "name": "finite wait crosses the initial bound and reaches a natural intervention reset",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(waits.some(w=>w.before&&w.after&&w.after.count>w.before.count\n"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "failed": []
+    }
+  ]
+}

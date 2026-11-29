@@ -1,0 +1,78 @@
+{
+  "ordinary": {
+    "source": "composed-probe.mjs",
+    "start": "const outputs = run=>",
+    "end": "if(all.some(c=>!c.pass))process.exitCode=1;",
+    "changes": [
+      [
+        "    console.log(JSON.stringify({case:index,name:part.name,producer:rows.at(-1).producer,\n        checks:checks.filter(c=>c.pass).length,total:checks.length,wait:rows.at(-1).waitSummary.elapsed,\n        count:removed?.count,finalCount:last?.count,mortality:rows.at(-1).actualMortality}));",
+        "    compareObserved(index,out);"
+      ],
+      [
+        "verifyRuntime();\n",
+        ""
+      ],
+      [
+        "save('reports/original64-diagnostic.json',report);console.log(JSON.stringify(report));",
+        "save('reports/original64-diagnostic.json',report);"
+      ],
+      [
+        "if(all.some(c=>!c.pass))process.exitCode=1;",
+        "// The original failures remain diagnostics; the separate23 decide exit status."
+      ]
+    ],
+    "originalSHA256": "73bde666ff56d7c97f08c18fb16764ae587ab8b59156d969376d65b11f25e498",
+    "portableSHA256": "c6bc333aa82695d8b29b9c8e7da767dad7c71a4d83cc885c0a6e359a515ed3cd"
+  },
+  "required": {
+    "source": "composed-batch.mjs",
+    "start": "const exact=",
+    "end": "verifyRuntime();",
+    "changes": [
+      [
+        "    const run=await runSegment({...part,storage:new InMemoryStorage()});\n    const j={screens:run.getScreens(),cursors:run.getCursors(),calls:run.getRngLog(),\n        slices:run.getRngSlices(),frames:run.getAnimationFramesByStep()};\n    const r=compareSegment(index,part,j);",
+        "    const r=nativeComparisons[index];"
+      ],
+      [
+        "native comparison replay equals passive observation streams",
+        "native comparison reuses passive observation streams"
+      ],
+      [
+        "    const slice=r.slices.differences[0];\n    if (slice) {\n        const step=slice.step,offset=slice.first.index;\n        const top=s=>decodeScreen(s).slice(0,3).map(row=>row.map(renderCell).join('').trimEnd());\n        firstDifferences.push({index,step,offset,\n            cCalls:part.steps[step].rng.slice(Math.max(0,offset-6),offset+18),\n            jsCalls:(j.slices[step]||[]).slice(Math.max(0,offset-6),offset+18),\n            cTop:top(part.steps[step].screen),jsTop:top(j.screens[step]),\n            firstScreen:r.screenDifferences[0]??null,firstCursor:r.cursors.firstDifference});\n    }\n    console.log(JSON.stringify({nativeCase:index,exact:exact(r),firstSlice:slice??null}));",
+        "    firstDifferences.push(...nativeFirstDifferences.filter(d=>d.index===index));"
+      ]
+    ],
+    "originalSHA256": "389e4542ccd3440a6703b841fcd762c41afd3571dd9f46824be9c936a6a2eb5d",
+    "portableSHA256": "43691ef58f78bf405ff4f1e9386d52a5fb34bdb51d0cb1d1afa251df7c166c15"
+  },
+  "assertions": {
+    "start": "    check('producer','all ordinary keys",
+    "end": "    const deltaCounts={};",
+    "sha256": "f078c3ec682e9e5102a2d84d65e37a9ad1ffb599554749efd5e038fdbaab73e0",
+    "total": 64
+  },
+  "observer": {
+    "start": "        globalThis.__step_snapshot={step:'*'",
+    "end": "        run=await runSegment",
+    "sha256": "983bad76b581f62b61a69a6cf2fb1bdfc971b699d88b12cd3136ffd77c86704b",
+    "supplementalBoundaries": 24
+  },
+  "nativePreflight": {
+    "source": "original-native-preflight.mjs",
+    "start": "    assert.equal(raw.source, 'c'); assert.equal(raw.version, 5);",
+    "end": "    report.nativeDataValidation = 'three producer windows PASS; later behavior unasserted';",
+    "sha256": "8dbc9a2e6df3eafd1dd0e2f16e2eb8def45490eef59d60ac276f70f5b9819c92"
+  },
+  "comparison": {
+    "source": "original-compare-native.mjs",
+    "changes": [
+      [
+        "from './frozen/screen-decode.mjs'",
+        "from '../frozen/screen-decode.mjs'"
+      ]
+    ],
+    "sha256": "14e2d72e7e3c459725fa5677eac5a8cb27b746698f2b4b35f9a0820efa4c804d"
+  },
+  "nativeReuse": "compareObserved consumes the same structuredClone(outputs(run)) already used by all original predicates. No extra runSegment, output mask or state edit.",
+  "serialization": "save/read use JSON serialization in memory, matching the original report file roundtrip. Assertions and values are unchanged."
+}

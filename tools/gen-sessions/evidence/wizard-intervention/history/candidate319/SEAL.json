@@ -1,0 +1,18 @@
+{
+  "sealedUTC": "2026-11-29T04:52:23.189114+00:00",
+  "members": 319,
+  "manifestSHA256": "0a3c40b473a0461b2877a64ebb2fa4568be635ea20c2562298351a9da810f8f9",
+  "nativeExact": [
+    false,
+    false,
+    true
+  ],
+  "required": "19/23",
+  "originalDiagnostic": "59/64",
+  "oneBatch": true,
+  "ownedRuntimeFiles": [
+    "js/allmain.js",
+    "js/wizard.js"
+  ],
+  "readyForPromotion": false
+}

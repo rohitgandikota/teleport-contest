@@ -1,0 +1,92 @@
+[
+  {
+    "path": "../../../nethack-c/upstream/src/wizard.c",
+    "sha256": "65f20a287adad40f033be2b93bad8fa98abd56fb6330225547864988db993845",
+    "bytes": 32207,
+    "sourceGround": "Complete wizdeadorgone814-822 and intervene784-811. rn1 initialization is not intervention reset."
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/mon.c",
+    "sha256": "0ab56f908ac2147a5e57970250b99f90d47f2ec32fbdfb1a6fab04c33167bd01",
+    "bytes": 220281,
+    "sourceGround": "Complete mongone3266-3284 and m_detach2733-2803 already read in source15; removal calls wizdeadorgone even alive."
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/read.c",
+    "sha256": "ec15ad773e50f5d466ddc20515b441c9ddb4e99449abd1f34fa43a14e6a8b2c4",
+    "bytes": 121733,
+    "sourceGround": "do_class_genocide2682-2720 selected wizard-star removal branch; complete owner in source15."
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/makemon.c",
+    "sha256": "04bb46b793cb7a724544ed5860f57116e4661ce5d052a1321d90dc0167d3ffc3",
+    "bytes": 92978,
+    "sourceGround": "Actual Wizard setup and appearance1478-1501; selected creation branch read in source15."
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/u_init.c",
+    "sha256": "64a85cf484189ef817da3f3e913e2f9a4c4a6e2f31588632387c43d45ab2ec71",
+    "bytes": 47592,
+    "sourceGround": "Initial udemigod0 and udg_cnt0 at975-977."
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/spell.c",
+    "sha256": "db3d0148ecfe49c89d56381b028606c02c65a7657489006efdc81f239f38181c",
+    "bytes": 83809,
+    "sourceGround": "Invocation is the separate producer275-299; absent from these tuples."
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/pray.c",
+    "sha256": "6d9729fb4c9e7fbed44f355f85a241ccc527e73d53913ca4efb904e23f999f03",
+    "bytes": 95286,
+    "sourceGround": "Complete dopray2198-2273 and prayer_done2275-2343 read in premise9."
+  },
+  {
+    "path": "../../../nethack-c/upstream/src/allmain.c",
+    "sha256": "6ce44a662ad3d180b9dcbf7660a1899b8d1356c8ef83e7787b21b39c6b2a35e4",
+    "bytes": 33124,
+    "sourceGround": "Complete turn loop in source15; countdown362-368 and prayer completion order385."
+  },
+  {
+    "path": "../../../nethack-c/upstream/include/hack.h",
+    "sha256": "2840a9bd41fb0c09384839fafdbd427a5d8705ad8d3eb5e2a0308cccea36813b",
+    "bytes": 56429,
+    "sourceGround": "rn1 macro1535: rn2(x)+y."
+  },
+  {
+    "path": "../../../nethack-c/upstream/win/tty/topl.c",
+    "sha256": "7abe4855c351b90048261752bab6bcc329f6fa236da1cca0cc48e362b6ff5d6d",
+    "bytes": 23521,
+    "sourceGround": "Complete More/update_topl204-302 read in premise9; Escape does not require painted finish message."
+  },
+  {
+    "path": "../../../nethack-c/recorder/include/hack.h",
+    "sha256": "5743a1707ce05e7a9a90e61657fde0ac066d48591f5d4fe80b1bdf959d94bce9",
+    "bytes": 58384,
+    "sourceGround": "Recorder rn2 macro1596-1598 records __FILE__,__LINE__,__func__; historical source provenance only, no rebuild."
+  },
+  {
+    "path": "../../../nethack-c/recorder/src/rnd.c",
+    "sha256": "77adb14810de4e9580c0ced9bb6a48ef8bb15daf818fcfb9c78a0a8516121087",
+    "bytes": 11521,
+    "sourceGround": "rng_log_write72-94 and rn2 197-216; structural call format and result bounds."
+  },
+  {
+    "path": "../../../scripts/record-session.mjs",
+    "sha256": "b129caee2ca3941b30c36f5c26644bd37ff610344332eb511c474b8709b70648",
+    "bytes": 27548,
+    "sourceGround": "parseRngLines288-305; boundary key568 and input metadata copying686-722. Read only, never executed here."
+  },
+  {
+    "path": "../../../tools/gen-sessions/assertions.mjs",
+    "sha256": "aed2dfe01e18cb2e8b0d62e389ab9d8a9c02b0e3e98d4e427fcead4c228e3adc",
+    "bytes": 6550,
+    "sourceGround": "Complete branchAssertionErrors and recordingIntegrityErrors, metadata/data helpers only."
+  },
+  {
+    "path": "../../../tools/gen-sessions/screen-decode.mjs",
+    "sha256": "0831fd4db121dab1d3c8f80efac29c68ce50f67fedbb49f2bd7c21371244dae0",
+    "bytes": 1629,
+    "sourceGround": "Complete maintained ANSI/DEC decoder, query only; raw bytes never changed."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "node",
+    "--preserve-symlinks",
+    "--preserve-symlinks-main",
+    "--max-old-space-size=512",
+    "/Users/rohit/research/code/contest/.cache/restart-20261122/wizard-intervention-native-baseline/batch.mjs"
+  ],
+  "seconds": 4.972,
+  "exitCode": 1,
+  "timedOut": false,
+  "heapMiB": 512,
+  "wallLimitSeconds": 55,
+  "nativeExecutions": 0,
+  "logSHA256": "16bc24d85736167535c3dd289fc35f31a61d3b48e8487ddbe5e735295448044a"
+}

@@ -1,0 +1,400 @@
+{
+  "copies": {
+    "history/source15/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-source-audit/SEAL.json",
+      "sha256": "8b8400846bbdec4505dad99eeb5d5332c5e417c12b6688c56b617f4cb77dbd24",
+      "bytes": 420
+    },
+    "history/source15/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-source-audit/MANIFEST.json",
+      "sha256": "bf9bae817ac9edd11b60664c7a5d8be7ae64f4b923e06c5411742538af257261",
+      "bytes": 2393
+    },
+    "history/producer26/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/SEAL.json",
+      "sha256": "345e32905bcd7a23ff66a1e4a55673066627a2942db880a4b42ecce380c32056",
+      "bytes": 647
+    },
+    "history/producer26/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/MANIFEST.json",
+      "sha256": "a11bfa5d806f6ef4185f1a452d7322744e6d7c62cd5d2173fda4f95e24b9e42c",
+      "bytes": 3933
+    },
+    "history/premise9/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-premise-source-review/SEAL.json",
+      "sha256": "320c1b96947f45f3e1519879e7fe12a28aba1bbb63bb50bb81bf3c742f8949c7",
+      "bytes": 575
+    },
+    "history/premise9/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-premise-source-review/MANIFEST.json",
+      "sha256": "56100440496b170beb4fcaa78655ac4673c2a70498484a2a948853fc40aa8577",
+      "bytes": 1267
+    },
+    "history/native-input9/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/SEAL.json",
+      "sha256": "4f4f4a2d8b4eae151b093198e3a99b50ad4dcf1c20b038fbeaa3685e5859b29d",
+      "bytes": 730
+    },
+    "history/native-input9/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/MANIFEST.json",
+      "sha256": "7cac4d010bdfeb413c62c2610a768a50694b165794794aedce745e1049e45ca7",
+      "bytes": 1249
+    },
+    "history/baseline16/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-baseline/SEAL.json",
+      "sha256": "85c041e2dc0168b85710cc32785b148050c18bd4761b707b644456d7b7e472db",
+      "bytes": 255
+    },
+    "history/baseline16/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-baseline/MANIFEST.json",
+      "sha256": "299baf0d7afab04a525e21142dbaab3427aaa717af8f2dfc55c5e5efea155d5f",
+      "bytes": 2353
+    },
+    "history/candidate319/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/SEAL.json",
+      "sha256": "ee29ab915ebbd01b7dfd9f986e54ea4a0aad2ad9fb383ae318f7b35d41bcc0e8",
+      "bytes": 391
+    },
+    "history/candidate319/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/MANIFEST.json",
+      "sha256": "0a3c40b473a0461b2877a64ebb2fa4568be635ea20c2562298351a9da810f8f9",
+      "bytes": 67983
+    },
+    "history/helper-review7/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-source-review/SEAL.json",
+      "sha256": "0ae35c5561e5a4ca2a28f2d94c6731c87184caf3729d953d44bdaecdf95c229d",
+      "bytes": 203
+    },
+    "history/helper-review7/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-source-review/MANIFEST.json",
+      "sha256": "a859d80570628b8307d5b9ee72328a6083c930e25023efacdeb7e444860c9c6c",
+      "bytes": 891
+    },
+    "history/candidate323/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/SEAL.json",
+      "sha256": "f4d1478a0651def3bbb640f337328f865e9101ab4c68466b96c3844022426cd9",
+      "bytes": 552
+    },
+    "history/candidate323/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/MANIFEST.json",
+      "sha256": "0b0be305dc8cd5036367b221a138844c3764afb6e8f7c600a107f3a4ad60916a",
+      "bytes": 66284
+    },
+    "history/composition324/SEAL.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/SEAL.json",
+      "sha256": "9005675577b2f542cb9a268b2cf01a48e3215489d0512ace6a07a385a717e6be",
+      "bytes": 632
+    },
+    "history/composition324/MANIFEST.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/MANIFEST.json",
+      "sha256": "d69dc42f9160ebc3679260a603095c0f7fa5638b648155112ba0f399d9214332",
+      "bytes": 68962
+    },
+    "original-recipe.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/recipe.json",
+      "sha256": "dc99529966f7afa5eab06a3b3a02a7bfa74e4565f70abc3bdd87bcdedc105c82",
+      "bytes": 44202
+    },
+    "source/input-lock.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/input-lock.json",
+      "sha256": "29cc11d85e3ac4432d159c634b2b779906432255358268985295c70a902d0da2",
+      "bytes": 46987
+    },
+    "predictions.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/predictions.json",
+      "sha256": "097cb1b527eb602361212da6da192f5610623aa2ce0dbc81846357a05246831a",
+      "bytes": 74075
+    },
+    "original-probe.mjs": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/probe.mjs",
+      "sha256": "fc79676b86286b86d0fc5d4e2386c1b96c0e65771d355a4c051fef6f0815e5ea",
+      "bytes": 21375
+    },
+    "source/checks.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/checks.json",
+      "sha256": "170ac5c1ed7ee4377ca1e424eb3e4725d9e23d8fbde01448a53a6faaba26d691",
+      "bytes": 2514
+    },
+    "source/baseline-observation.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/baseline-observation.json",
+      "sha256": "0d6e71902a557c0e7b4def66dfc47c53815547654fce3c75f50cc2a336ebd9d5",
+      "bytes": 114772
+    },
+    "source/negative-hashes.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/negative-hashes.json",
+      "sha256": "4b57ad5999d125d613a05def47199aecbdae99d496d2c4439f4520b7ca15d6f8",
+      "bytes": 1008
+    },
+    "source/outcome-accounting.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/outcome-accounting.json",
+      "sha256": "b439bace9c28c8c33710a566d0a8bce62bbb09b24e6d3f8fcdbad145968d3446",
+      "bytes": 8753
+    },
+    "source/survival-review.md": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/SOURCE-SURVIVAL-REVIEW.md",
+      "sha256": "1a3be2e3642b142c5668979cb162302ea70ed85505f7db4028dd5898403d3cd7",
+      "bytes": 6799
+    },
+    "source/worker.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-producer-source-audit/worker.json",
+      "sha256": "9adbf9131988da8cdd0368e847271d44f507ea9c0896f753ce9273e4731d3aba",
+      "bytes": 619
+    },
+    "metadata-derivation.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/derivation-lock.json",
+      "sha256": "d6bf66a45ea5495951e7c3dda413ca140a79a2530bf61fd665bfd8425ac729df",
+      "bytes": 7076
+    },
+    "window-predicates.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/window-predicates.json",
+      "sha256": "bef0da3f4e4bfd08428c44261333767e282c152c50867c552469c5dd4aea3782",
+      "bytes": 3133
+    },
+    "original-native-preflight.mjs": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/verify.mjs",
+      "sha256": "fc8f592d62b0de9db415578e048b4ea623a6b51826df5e169d13cfa94fa2e7da",
+      "bytes": 7704
+    },
+    "reviewed-c-source-pins.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/source-pins.json",
+      "sha256": "cc088cef7fd2af8f0a01b7df372111a71deab20598cd937e4fbe4591636e4f68",
+      "bytes": 4072
+    },
+    "metadata-source-grounds.md": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/SOURCE-GROUNDS.md",
+      "sha256": "489b488f785b550a872727a202a010060d6e9ca9d196e3f6e711c7e61152a926",
+      "bytes": 2782
+    },
+    "baseline/native-baseline.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-baseline/native-baseline.json",
+      "sha256": "e28fbaa946ddb6cb809fbe4c29cd9bed56344cb9377d2d418f657aab6fc29b5f",
+      "bytes": 15259
+    },
+    "baseline/first-differences.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-baseline/first-differences.json",
+      "sha256": "761ebf273d3e2aba2ce4d82eb92106f53b5d2a93e8d6508f459e2f58fbf2a83f",
+      "bytes": 5518
+    },
+    "baseline/checks.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-baseline/checks.json",
+      "sha256": "566659cd3bd69e535743c6209170dc57444eb4e4d3fe20aea501ceb09257f9d1",
+      "bytes": 465
+    },
+    "baseline/worker.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-native-baseline/worker.json",
+      "sha256": "ba2cf73fb60559699f4992badd9f14fd0e014511842a8db1bdcad4c4ef856ec3",
+      "bytes": 447
+    },
+    "candidate319/checks.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/reports/checks.json",
+      "sha256": "27256b6e42f2922ff42490e7f164aa4ac63b548e183f27c3f710f61d4c1381ec",
+      "bytes": 3225
+    },
+    "candidate319/native.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/reports/native-candidate.json",
+      "sha256": "07475f7aba412c87c0d8c1e5cbde0bee93a1ccf7ecbc3a883aaded77110bf549",
+      "bytes": 18170
+    },
+    "candidate319/first-differences.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/reports/first-differences.json",
+      "sha256": "b5f2de8348ed7e3193cc7f6551e8da1e2bbe270ffacd1d899e48a7cfa76387de",
+      "bytes": 5048
+    },
+    "candidate319/original64-diagnostic.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/reports/original64-diagnostic.json",
+      "sha256": "991ec0ce91a2e9adc4d72694424734c570218077d0592a9c68249ffc22430083",
+      "bytes": 1802
+    },
+    "candidate319/pre-edit-lock.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/pre-edit-lock.json",
+      "sha256": "080caaf8dfeb8ae11dc768a2fddda37b89cc9e2c13c63017251b543fb497a9ee",
+      "bytes": 1767
+    },
+    "candidate319/REMAINING.md": {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/REMAINING.md",
+      "sha256": "d1c1ca72495c420ebf32a49384c01e9ab6eb9013f1ee4e6e6bda0d6116a91f0b",
+      "bytes": 3353
+    },
+    "helper-source-review.md": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-source-review/SOURCE-REVIEW.md",
+      "sha256": "4ede4fd59368de7cf3293a4276c132fce9799196f5fcd1ca879b7a4452b64db3",
+      "bytes": 4653
+    },
+    "helper-source-ranges.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-source-review/source-ranges.json",
+      "sha256": "f4ed8f55a36359d0283ddbc48db94bb493ae0bd2735427987800bdceb94a4f9f",
+      "bytes": 8763
+    },
+    "candidate323/pre-edit-lock.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/pre-edit-lock.json",
+      "sha256": "276737231c18503d44aae206e76d48cdbd1b477a0cc5e08aa640ea14e06ae518",
+      "bytes": 2248
+    },
+    "candidate323/scope-accounting.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/scope-accounting.json",
+      "sha256": "480f4fa5c4fb212c47df3aeabccb5dcd157e338ee4aa0944d117c64e87b1f471",
+      "bytes": 2364
+    },
+    "candidate323/ACCOUNTING.md": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/ACCOUNTING.md",
+      "sha256": "1e4b07902a7fe862e253db6c15335eb4c5525c3a9bbe07af7f0f9f8953714ce7",
+      "bytes": 3786
+    },
+    "candidate323/preserved-diagnostic-failures.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/reports/preserved-diagnostic-failures.json",
+      "sha256": "e7b61da232b0950466999895dd6f5ff496c10cc43a8c7c4a595f07f678526363",
+      "bytes": 1488
+    },
+    "candidate323/supplemental-accounting.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/reports/supplemental-accounting.json",
+      "sha256": "1dbc94d836ad711cf8ae61bcc6df0d284060807680559369c9c24d71f86dc2b1",
+      "bytes": 6650
+    },
+    "candidate323/checks.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/reports/checks.json",
+      "sha256": "bd703d6e4092433c4eea4ce3809cbaff4abe9cb74dbc125b78faf8129d0950b0",
+      "bytes": 3044
+    },
+    "composed-probe.mjs": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/probe.mjs",
+      "sha256": "fd096fe73cf88aaf0647d6b9aecf0201589295b458e38000b7e51c8288df324c",
+      "bytes": 21737
+    },
+    "composed-batch.mjs": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/batch.mjs",
+      "sha256": "51f910cb5f51af8b112c6200b9945a16dceeafd86db1e3ca14f0b2843466a2e9",
+      "bytes": 6904
+    },
+    "original-compare-native.mjs": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/compare-native.mjs",
+      "sha256": "c2663cfbb2c30e5b114d8e64a0519ec70e2a86580ab9add67d7646e89f87b876",
+      "bytes": 5559
+    },
+    "counter-contracts.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/counter-contracts.json",
+      "sha256": "08fe4b2a1ddd030ec04cdd2150788a85aa352a69b17abc737a0898af66b4d6a9",
+      "bytes": 1503
+    },
+    "supplemental-observation-lock.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/supplemental-observation-lock.json",
+      "sha256": "ca8f128868423bdfd1e7c5a37d29662849ef00b781cd7e3ba3732933a7b520b5",
+      "bytes": 817
+    },
+    "composition324/pre-edit-lock.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/pre-edit-lock.json",
+      "sha256": "bc176bfd930390dcda9a4bca4e61cf428b7e40b244b479d31f733005eeab1790",
+      "bytes": 3431
+    },
+    "composition324/composition-receipt.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/composition-receipt.json",
+      "sha256": "ab6dca3f7129f3c99b5e1f1d01572442f0c6f52ea35201376903a1a0f0db3f7e",
+      "bytes": 1760
+    },
+    "composition324/report-comparison.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/report-comparison.json",
+      "sha256": "eefd60f4b8515022345db73a444d8c40dc9cd5975e67f9f3df090b88dae20ad3",
+      "bytes": 4828
+    },
+    "composition324/HANDOFF.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/HANDOFF.json",
+      "sha256": "82263fec713d2a8210eceb0f98a08dc552fe9f444d7cebf0296854caacd84b16",
+      "bytes": 3365
+    },
+    "composition324/checks.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/reports/checks.json",
+      "sha256": "749981d9f8ecca484c69ca8dc2188042bc53c79d630dcd3c243f143ed0e5300e",
+      "bytes": 3356
+    },
+    "composition324/worker.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/reports/worker.json",
+      "sha256": "9455db03545ddb193499443796d00efd7e368929f5c8ce50d92256c136573ff4",
+      "bytes": 448
+    },
+    "composition324/native.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/reports/native-candidate.json",
+      "sha256": "2b7c18cfd3dc822b1573828b15ad71dd3ebbf96ddd8475a114f46b462e26573e",
+      "bytes": 7427
+    },
+    "composition324/original64-diagnostic.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-composed/reports/original64-diagnostic.json",
+      "sha256": "f6f1c8bc80686b86a9368411dc4aa1761392147cf4eeaacbb2d901f5be05a108",
+      "bytes": 1800
+    },
+    "source-review.md": {
+      "source": ".cache/restart-20261122/wizard-intervention-source-audit/SOURCE-REVIEW.md",
+      "sha256": "90646cfbe97461ad31b84fa9da291de147667964b6d10a9195ac95515e313baf",
+      "bytes": 6917
+    },
+    "source-ranges.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-source-audit/source-ranges.json",
+      "sha256": "acb48eb8273ba770d154574866c064f36abac7364616c004db6afdbb918f8bce",
+      "bytes": 15734
+    },
+    "premise-review.md": {
+      "source": ".cache/restart-20261122/wizard-intervention-premise-source-review/README.md",
+      "sha256": "ffe46ee6d737dcc84be3b430cb540f29423f75eeb7d9f717f52fb7b189d887fd",
+      "bytes": 2653
+    },
+    "parent-recording.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-native-recording.json",
+      "sha256": "17e096c5bdb3ffeabb62749c51aee56dd3da259c5672a99e53d6841226041baa",
+      "bytes": 1693
+    },
+    "parent-recording.log": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-native-recording.log",
+      "sha256": "305fbb3f83ac4ae21dc257c75ac9a59dfff06bb3282c5d07be4ac53b6540691a",
+      "bytes": 213
+    },
+    "parent-preflight.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-preflight.json",
+      "sha256": "419f6ae7cf366cfffd4e527b40409f09bf51fe8b67987a74d7c1b2a7b2b56e31",
+      "bytes": 491
+    },
+    "parent-preflight.log": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-preflight.log",
+      "sha256": "ce1032e522668d86d140897334cbcc2a056782173ac61fbfad85772b81d82053",
+      "bytes": 969
+    },
+    "parent-input-lock.json": {
+      "source": ".cache/restart-20261122/wizard-intervention-parent-input-lock.json",
+      "sha256": "394d7712c8f722a1d795f26916e19cdcd926ccb3c05f51a93a1e17d6b65985af",
+      "bytes": 452
+    }
+  },
+  "primaryRecipe": {
+    "source": ".cache/restart-20261122/wizard-intervention-native-input-lock/primary-recipe.json",
+    "target": "tools/gen-sessions/recipes/wizard-intervention.json",
+    "sha256": "aaf215a206d3581770b92547283fa613f7719d8950447cac5a8a5511a723fd18",
+    "bytes": 45241
+  },
+  "raw": {
+    "target": "tools/gen-sessions/generated/wizard-intervention.session.json",
+    "sha256": "711b7dfd651d158ae0dcf2a16a910ad7f74743ea67aef3e502881a9aaf787d8a",
+    "bytes": 18819705,
+    "installedByParent": true,
+    "payloadCopy": false
+  },
+  "runtime": {
+    "source": ".cache/restart-20261122/wizard-intervention-parent-composed/runtime.json",
+    "sha256": "d2a94b8d52bfe850d37da111b79479eef71ffc633a54f4546e00fdfc4a889cad",
+    "bytes": 24861,
+    "payloadCopy": false
+  },
+  "historicalPatches": [
+    {
+      "source": ".cache/restart-20261122/wizard-intervention-candidate/scoped-runtime.patch",
+      "sha256": "e8feb2c49d54d4b3b034f28004374ee8678c314445e0784a3a658ffe1ac3bb20",
+      "bytes": 2699
+    },
+    {
+      "source": ".cache/restart-20261122/wizard-intervention-prerequisite-candidate/scoped-runtime.patch",
+      "sha256": "429fa72f062ce3cf7d0962d1b6e5a97c6ea55400ca7e6f9e27a963f65080eb4b",
+      "bytes": 1505
+    }
+  ],
+  "limits": [
+    "C files and original snapshot paths are historical provenance only, never public gate dependencies.",
+    "Original64 checks remain diagnostic. No survival, gear, prayer-text or one-turn wait premise is rewritten.",
+    "Astral, nervous and aggravation branches, Tower footprint and Rogue retry remain outside ordinary claims."
+  ]
+}

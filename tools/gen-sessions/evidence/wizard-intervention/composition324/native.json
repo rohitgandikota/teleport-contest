@@ -1,0 +1,227 @@
+[
+  {
+    "segment": 0,
+    "name": "wizard-gone-finite-wait",
+    "boundaries": {
+      "expected": 2974,
+      "actual": 2974
+    },
+    "frozenScreens": 2974,
+    "fullStyleScreens": 2974,
+    "matchingStyleCells": 5710080,
+    "totalCells": 5710080,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 2974,
+      "actual": 2974,
+      "matched": 2974,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 58720,
+      "rawActual": 58720,
+      "discardedEntries": 0,
+      "expected": 58720,
+      "actual": 58720,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 2974,
+      "actual": 2974,
+      "matched": 2974,
+      "differences": []
+    },
+    "frames": {
+      "expected": 185,
+      "actual": 185,
+      "expectedSlices": 2974,
+      "actualSlices": 2974,
+      "countMismatches": [],
+      "fullStyleMatches": 185,
+      "cursorMatches": 185
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "3c39f802c7bbe8b73780c1cbbf52f49f29cf4f45dd0aeb2a77747e04025c4a96",
+        "cursors": "b7c79593e03ca4dc4cdf233b5d1d2c05a1c24b223bec7d1ff553484f26b0b015",
+        "calls": "7bce560bcd05cd35ebafed60ae1e5b4fa77e24566f158e5204886ff6de20a78e",
+        "slices": "e0a263ba0cd36597f1a2846a01f25405bd344a903416de85f86425a3a1b11528",
+        "frames": "0200530e311e8b7c15f898a3739747064ec0645f35923239b25d1a416e2316df"
+      },
+      "js": {
+        "screens": "82f767667a962e9729eaec587d5750151fa5780947930698550c543b1d79e2c2",
+        "cursors": "b7c79593e03ca4dc4cdf233b5d1d2c05a1c24b223bec7d1ff553484f26b0b015",
+        "calls": "d8db80a76da75a07f9638f6154545eb5345683ae94763f705436bfba225aaafc",
+        "slices": "deb318caee93812e102ab61422256d8feb3b8b477795fc16a44bac4fe5648024",
+        "frames": "9a525966a362e2d0810e953d235f4e345c49f805098add1bd83a88bbe1246b60"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "d8db80a76da75a07f9638f6154545eb5345683ae94763f705436bfba225aaafc",
+        "slices": "deb318caee93812e102ab61422256d8feb3b8b477795fc16a44bac4fe5648024"
+      },
+      "js": {
+        "calls": "d8db80a76da75a07f9638f6154545eb5345683ae94763f705436bfba225aaafc",
+        "slices": "deb318caee93812e102ab61422256d8feb3b8b477795fc16a44bac4fe5648024"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 1,
+    "name": "wizard-gone-protected-prayer",
+    "boundaries": {
+      "expected": 2988,
+      "actual": 2988
+    },
+    "frozenScreens": 2988,
+    "fullStyleScreens": 2988,
+    "matchingStyleCells": 5736960,
+    "totalCells": 5736960,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 2988,
+      "actual": 2988,
+      "matched": 2988,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 199021,
+      "rawActual": 199021,
+      "discardedEntries": 0,
+      "expected": 199021,
+      "actual": 199021,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 2988,
+      "actual": 2988,
+      "matched": 2988,
+      "differences": []
+    },
+    "frames": {
+      "expected": 574,
+      "actual": 574,
+      "expectedSlices": 2988,
+      "actualSlices": 2988,
+      "countMismatches": [],
+      "fullStyleMatches": 574,
+      "cursorMatches": 574
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "6b33a6f5ff5da099d5acdd7c72200218b1092d2bcfff3833d6cd5938304fb76d",
+        "cursors": "f49d6aa775d28420e5d5a7417301f22ddfefd8f6ea4490944bf790f5c0447f2a",
+        "calls": "ef46ba16c47656742c309233b40e4ec3c9442288071e510a8e4d17a55bdcdcfa",
+        "slices": "f3ecff25d2945b7b3098ced7b1d17bb31e576dd885a7323acd7e375ccb3807d9",
+        "frames": "2c89fd4ea7f6d8295b117eab882b12a656830d26af2ceac4ce247cbf4605a1ee"
+      },
+      "js": {
+        "screens": "4b7a0c369c33ffb2d2d5cd8b2adfc7d5d427380920bdfa05b29837108a217959",
+        "cursors": "f49d6aa775d28420e5d5a7417301f22ddfefd8f6ea4490944bf790f5c0447f2a",
+        "calls": "118a0e824f41f80c1726b00a7ba89184feb477320cf021cb62e6f278a0696597",
+        "slices": "44912df3b4a6b37148acea7985605465c58c405868ff5271bbab6008039d872f",
+        "frames": "83e3beb528e3ac9ca9315b900f34fbbb669218ec2405ab7e058bc80e3a4541c8"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "118a0e824f41f80c1726b00a7ba89184feb477320cf021cb62e6f278a0696597",
+        "slices": "44912df3b4a6b37148acea7985605465c58c405868ff5271bbab6008039d872f"
+      },
+      "js": {
+        "calls": "118a0e824f41f80c1726b00a7ba89184feb477320cf021cb62e6f278a0696597",
+        "slices": "44912df3b4a6b37148acea7985605465c58c405868ff5271bbab6008039d872f"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  },
+  {
+    "segment": 2,
+    "name": "no-demigod-finite-wait",
+    "boundaries": {
+      "expected": 2949,
+      "actual": 2949
+    },
+    "frozenScreens": 2949,
+    "fullStyleScreens": 2949,
+    "matchingStyleCells": 5662080,
+    "totalCells": 5662080,
+    "blankStyleMismatches": 0,
+    "nonblankStyleMismatches": 0,
+    "glyphMismatches": 0,
+    "screenDifferences": [],
+    "cursors": {
+      "expected": 2949,
+      "actual": 2949,
+      "matched": 2949,
+      "firstDifference": null
+    },
+    "calls": {
+      "rawExpected": 6863,
+      "rawActual": 6863,
+      "discardedEntries": 0,
+      "expected": 6863,
+      "actual": 6863,
+      "firstDifference": null
+    },
+    "slices": {
+      "expected": 2949,
+      "actual": 2949,
+      "matched": 2949,
+      "differences": []
+    },
+    "frames": {
+      "expected": 2,
+      "actual": 2,
+      "expectedSlices": 2949,
+      "actualSlices": 2949,
+      "countMismatches": [],
+      "fullStyleMatches": 2,
+      "cursorMatches": 2
+    },
+    "rawHashes": {
+      "c": {
+        "screens": "127123f420977c61897ef3a4abf72e92049e32167ed633dab787c6998aa9cee9",
+        "cursors": "5cb57abeeacf091c98ead252089dc716f3859381282297f5595f4238ac117949",
+        "calls": "0fb21eec420c98afc6f95b5731a1acbbc1f5dc98d6fb86bc1766b85ac5515903",
+        "slices": "efda66bdc78d05cbfee4ad1bf13e5fc27824341bf77745772f11a0c194464c12",
+        "frames": "ebb7b8739f68ddd09968a8bafa7e0c7a6c37a0f329d923ca512258cbc38292bb"
+      },
+      "js": {
+        "screens": "b3deb15d80c5f1aa5b235a54641df1d78ac5b7dd2a06905b675bfda76eefcfef",
+        "cursors": "5cb57abeeacf091c98ead252089dc716f3859381282297f5595f4238ac117949",
+        "calls": "d3e70ffab1df38c2d1f5bc4da3ce526a7e903387acd1e8bca3fea8aedecd582b",
+        "slices": "8b6810428e1514a224faf7f0fc6219966a11a2724559d183044e4e69be12cba0",
+        "frames": "3fe13ce2c7193b6be0801817d87d2821f046980215a4c5c9d979f895598e5f7f"
+      }
+    },
+    "normalizedHashes": {
+      "c": {
+        "calls": "d3e70ffab1df38c2d1f5bc4da3ce526a7e903387acd1e8bca3fea8aedecd582b",
+        "slices": "8b6810428e1514a224faf7f0fc6219966a11a2724559d183044e4e69be12cba0"
+      },
+      "js": {
+        "calls": "d3e70ffab1df38c2d1f5bc4da3ce526a7e903387acd1e8bca3fea8aedecd582b",
+        "slices": "8b6810428e1514a224faf7f0fc6219966a11a2724559d183044e4e69be12cba0"
+      }
+    },
+    "frozenScreenCursorExact": true,
+    "fullRngExact": true,
+    "fullStyleExact": true,
+    "animationExact": true
+  }
+]

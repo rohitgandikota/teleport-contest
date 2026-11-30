@@ -125,6 +125,15 @@ polymorph C fixtures retain all 488 exact boundaries. This is specification-
 backed extension coverage, not an independent extension reference recording.
 Receipts: p2ref/water-names-checks/{baseline,candidate}-result.json.
 
+The overview now reads each extension level's completionState directly from
+its module state for both annotation and interest filtering. An unfinished
+Quendor floor was previously labeled Solved because it did not use native
+boulder rules. Only boolean true now marks it solved; false, null and the
+string "true" remain unsolved. All four real overview commands from the
+supplied Quendor save pass, without RNG or module-state changes. The unchanged
+native world tour still matches all 833 boundaries. Native Sokoban keeps its
+existing solved flag. Receipts: p2ref/overview-completion-checks/.
+
 Eleven composed suites pass, including 159 import checks, 129 checks across
 eight ordinary views, reflections, undo and five quest imports. Four final
 restricted Node 25 checks pass. All 44 original public recipes retain exactly

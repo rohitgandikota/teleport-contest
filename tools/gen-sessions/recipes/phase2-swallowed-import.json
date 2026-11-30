@@ -1,0 +1,70 @@
+{
+  "version": 5,
+  "source": "js-source-proposal",
+  "name": "phase2-swallowed-import",
+  "segments": [
+    {
+      "name": "invisible-hostile-dust",
+      "seed": 7401,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Desired,role:Archeologist,race:dwarf,gender:male,align:lawful,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": "\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0007invisible hostile dust vortex\r\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b",
+      "tzOffset": 0
+    },
+    {
+      "name": "visible-hostile-dust",
+      "seed": 7401,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Desired,role:Archeologist,race:dwarf,gender:male,align:lawful,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": "\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0007hostile dust vortex\r\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b",
+      "tzOffset": 0
+    },
+    {
+      "name": "invisible-peaceful-dust",
+      "seed": 7401,
+      "datetime": "20000110090000",
+      "nethackrc": "OPTIONS=name:Desired,role:Archeologist,race:dwarf,gender:male,align:lawful,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!safe_wait,pauper,nudist\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": "\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0007invisible peaceful dust vortex\r\u001b\u001b\u001b\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b.\u001b\u001b\u001b",
+      "tzOffset": 0
+    }
+  ],
+  "description": "Actual invisible dust-vortex movement with visible-hostile and invisible-peaceful controls. Compare same-process supplied/no-list imports with uninterrupted four-key suffixes.",
+  "checkpoints": [
+    82,
+    80,
+    75
+  ],
+  "beforePositions": [
+    [
+      16,
+      10
+    ],
+    [
+      16,
+      10
+    ],
+    [
+      16,
+      10
+    ]
+  ],
+  "afterPositions": [
+    [
+      16,
+      9
+    ],
+    [
+      16,
+      10
+    ],
+    [
+      16,
+      10
+    ]
+  ],
+  "swallowed": [
+    true,
+    true,
+    false
+  ]
+}

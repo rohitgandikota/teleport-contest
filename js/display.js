@@ -1663,6 +1663,15 @@ function mapped_object_glyphs(obj, x, y, piletop = true) {
 /* swallowed() state: last drawn position (C statics) */
 let swallowed_lastx = 0, swallowed_lasty = 0;
 
+// FIELDS drawnGlyphs: install the position saved by swallowed(1), without
+// redrawing the box or advancing display RNG during portable restoration.
+export function restore_swallowed_view() {
+    if (game.u.uswallow) {
+        swallowed_lastx = game.u.ux;
+        swallowed_lasty = game.u.uy;
+    }
+}
+
 // src/display.c:1332 swallowed() — display the hero surrounded by the
 // engulfer's interior. first=1 clears the screen and redraws the status
 // line; later calls just erase the old 3x3 patch.

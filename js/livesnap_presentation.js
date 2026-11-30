@@ -19,7 +19,7 @@ import { adjust_menu_promptstyle, new_status_window } from './tty/wintty.js';
 import { addtopl } from './tty/topl.js';
 import { stored_glyph_image, show_glyph_image, paint_saved_glyphs, glyphmap,
     map_description_style, update_darkroom_symbol, reconstructed_glyph, reconstructed_reflection,
-    restore_underwater_view } from './display.js';
+    restore_underwater_view, restore_swallowed_view } from './display.js';
 import { cmap_names as S } from './drawing_data.js';
 import { COLNO, ROWNO, BL_TIME, GLYPH_SWALLOW_OFF, GLYPH_MON_FEM_OFF, GLYPH_MON_MALE_OFF,
     GLYPH_UNEXPLORED_OFF, custom_ureps, custom_nhcolor, NH_BASIC_COLOR,
@@ -262,6 +262,7 @@ export function installPresentationWindow(stage, tables, { paintStatus = true, w
         }
         paint_saved_glyphs();
         restore_underwater_view();
+        restore_swallowed_view();
     }
     if (paintStatus) {
         if (game.blinit) new_status_window(); else status_initialize(false);

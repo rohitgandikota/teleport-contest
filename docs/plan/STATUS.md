@@ -223,6 +223,18 @@ All 31 existing extension-action checks, four map-description groups and 833
 C world-tour boundaries pass. Receipts: p2ref/map-operations-checks/.
 The ten other absent object/monster methods remain separate work.
 
+Portable import now restores the swallowed display's previous hero coordinate
+after painting the saved view. An actual invisible dust vortex moves the
+swallowed hero from 16,10 to 16,9; the old import left three stale screen cells
+from the source session's later position. The fixed probe improves from 91/99
+to 99/99 checks, with uninterrupted forwards and both complete negative cases
+unchanged. The maintained public test compares 30 full observations across
+supplied and omitted drawn-glyph lists. On current main it passes alongside
+the underwater-import test and all 218 undo checks, with all 325 runtime files
+pinned. Receipts: p2ref/swallowed-current/ and the isolated dust packet's
+NFS-ARTIFACTS.json. The original stationary fog case remains unqualified; this
+adds no new C recording and does not cover hallucinated missing-list imports.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

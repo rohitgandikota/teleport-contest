@@ -697,6 +697,12 @@ export async function pick_lock(pick, rx, ry, container) {
             } else if (autounlock && !await touch_artifact(pick, game.youmonst)) {
                 return PICKLOCK_DID_SOMETHING;
             }
+            // phase2/extensions/API.md:1347-1350, after native admission.
+            if (await game.extensionHost?.dispatch('pick_lock', {
+                tool: pick === dummypick ? null : objectView(pick),
+                target: 'box', x: cc.x, y: cc.y, object: objectView(otmp),
+            }) === false)
+                return PICKLOCK_DID_NOTHING;
             switch (picktyp) {
             case ONAMES.CREDIT_CARD:
                 ch = ACURR(A_DEX) + 20 * (Role_if_rogue() ? 1 : 0);
@@ -808,6 +814,12 @@ export async function pick_lock(pick, rx, ry, container) {
         if (autounlock && !await touch_artifact(pick, game.youmonst))
             return PICKLOCK_DID_SOMETHING;
 
+        // phase2/extensions/API.md:1347-1350, before chance and occupation.
+        if (await game.extensionHost?.dispatch('pick_lock', {
+            tool: pick === dummypick ? null : objectView(pick),
+            target: 'door', x: cc.x, y: cc.y,
+        }) === false)
+            return PICKLOCK_DID_NOTHING;
         switch (picktyp) {
         case ONAMES.CREDIT_CARD:
             ch = 2 * ACURR(A_DEX) + 20 * (Role_if_rogue() ? 1 : 0);

@@ -176,6 +176,33 @@ test('map description fields are semantic data with exact row order', () => {
     assert.throws(() => decodeLivesnap(repeated, contract), LivesnapError);
 });
 
+test('map descriptions preserve map symbols and native color-option names', () => {
+    const key = 'ai.mazesofmenace.phase2.map-descriptions.v1';
+    const record = copy(originals.quendor);
+    const level = Object.values(record.game.parts).find(p => p.extensions?.[key]);
+    const entry = level.extensions[key].descriptions[0];
+    for (const glyph of ['S_stone', 'S_vwall', 'S_hwall', 'S_bars', 'S_corr', 'S_tree', 'S_expl_br']) {
+        entry.glyph = glyph;
+        const out = JSON.parse(encodeLivesnap(decodeLivesnap(record, contract), contract));
+        assert.deepEqual(out.game.parts[level.partId].extensions[key], level.extensions[key]);
+    }
+    for (const color of ['light green', 'light blue', 'light magenta', 'light cyan',
+        'transparent', 'purple', 'light purple', 'bright purple', 'grey', 'bright red']) {
+        entry.color = color;
+        const out = JSON.parse(encodeLivesnap(decodeLivesnap(record, contract), contract));
+        assert.deepEqual(out.game.parts[level.partId].extensions[key], level.extensions[key]);
+    }
+    for (const glyph of ['S_weapon', 'S_venom', 'S_missing', ' ', null]) {
+        entry.glyph = glyph;
+        assert.throws(() => decodeLivesnap(record, contract), LivesnapError);
+    }
+    entry.glyph = 'S_bars';
+    for (const color of ['ultraviolet', '', null]) {
+        entry.color = color;
+        assert.throws(() => decodeLivesnap(record, contract), LivesnapError);
+    }
+});
+
 test('timezone and birthday are preserved independently of legacy defaults', () => {
     const record = copy(originals.base);
     record.config.tzOffset = -330;

@@ -235,6 +235,27 @@ pinned. Receipts: p2ref/swallowed-current/ and the isolated dust packet's
 NFS-ARTIFACTS.json. The original stationary fog case remains unqualified; this
 adds no new C recording and does not cover hallucinated missing-list imports.
 
+Module containers now emit observation-only object_used/loot events after
+actual use or inspection, empty tipping and completed tipping. Inspected known
+containers still notify when canceled; untouched cancellations and native
+containers do not. All listeners receive independent views, and their return
+values do not change native time or results. Six controls improve from 2/6 to
+6/6. Their first setup omitted mandatory empty monster/artifact declarations;
+that failed setup and the corrected baseline remain separate.
+
+A new fixed Quendor route walks four squares from the White House arrival to
+its trophy case, then inspects it. The old 64-key teleport route crossed the
+declared arrival exclusion and correctly failed C's tele_jump_ok rule. The new
+route first proved native inspection with no stash event, then exposed a real
+save rejection: registry mapSymbol cToken aliases S_bars to S_venom. Description
+validation now uses defsyms names and native color-option names, without
+changing the registry or saved payload. The complete supplied-module route now
+passes through public save/reexport, continuation, undo/redo, real Amulet
+endgame travel and a fresh import of the retained migrating trophy case.
+The save-schema suite and all 833 native world-tour boundaries pass. Receipts:
+p2ref/container-loot-checks/descriptions-result.json. This is actual Quendor
+gameplay through public controls, not an independent C extension recording.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

@@ -20,6 +20,9 @@ import { MAY_HIT, MAY_DESTROY } from './const.js';
 import { scatter } from './explode.js';
 import { def_oc_syms } from './drawing_data.js';
 import { game } from './gstate.js';
+import { extensionObjectType } from './extension-types.js';
+import { objectView } from './extension-objects.js';
+import { OBJ_FREE, OBJ_DELETED } from './const.js';
 import { back_on_ground } from './trap.js';
 import { remote_burglary } from './shk.js';
 import { PLNMSG_BACK_ON_GROUND } from './const.js';
@@ -1423,6 +1426,13 @@ export async function tipcontainer_gettarget(box, cancelled, onlyCountTargets = 
     return otmp;
 }
 
+// API.md:1331-1345. Loot events observe surviving module containers only.
+async function notify_container_loot(box) {
+    if (box && box.where !== OBJ_FREE && box.where !== OBJ_DELETED
+        && extensionObjectType(box.otyp))
+        await game.extensionHost.dispatch('object_used', { ...objectView(box), how: 'loot' });
+}
+
 // src/pickup.c:3954 tipcontainer_checks(), shared by source and destination.
 export async function tipcontainer_checks(box, targetbox, allowempty) {
     const { bagotricks } = await import('./apply.js');
@@ -1492,6 +1502,7 @@ export async function tipcontainer_checks(box, targetbox, allowempty) {
     } else if (!allowempty && !Has_contents(box)) {
         box.cknown = 1;
         await pline(`${upstart(thesimpleoname(box))} is empty.`);
+        await notify_container_loot(box);
         return TIPCHECK_EMPTY;
     }
     return TIPCHECK_OK;
@@ -1592,6 +1603,7 @@ export async function tipcontainer(box) {
         await encumber_msg();
         update_inventory();
     }
+    await notify_container_loot(box);
 }
 
 // src/pickup.c:3562 dotip(): floor-container selection and carried horn of
@@ -2291,6 +2303,7 @@ function stash_ok(obj) {
 export async function use_container(objp, held, more_containers) {
     const obj = objp.o;
     let used = ECMD_OK, emptymsg = '';
+    let inspected = false;
     game.abort_looting = false;
     game.sellobj_first = true;
     if (!await u_handsy()) return ECMD_OK;
@@ -2362,6 +2375,7 @@ export async function use_container(objp, held, more_containers) {
         if (c === '?') {
             await explain_container_prompt(more_containers);
         } else if (c === ':') {
+            inspected = true;
             if (!game.current_container.cknown) used = ECMD_TIME;
             await container_contents([game.current_container], false, false, true);
         } else break;
@@ -2428,6 +2442,7 @@ export async function use_container(objp, held, more_containers) {
     objp.o = game.current_container;
     if (game.current_container) game.current_container = null;
     else game.abort_looting = true;
+    if (used || inspected) await notify_container_loot(objp.o);
     return used;
 }
 

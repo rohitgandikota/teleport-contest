@@ -1,0 +1,19 @@
+{
+  "sourceInputSHA256": "965db680688672a8e63106c3c40a48156a98828fd5e957751863c39497d0d0f8",
+  "cases": [
+    {
+      "name": "current-trophy-case",
+      "endgame": false,
+      "importBeforeQuit": false
+    },
+    {
+      "name": "migrating-trophy-case-after-import",
+      "endgame": true,
+      "importBeforeQuit": true
+    }
+  ],
+  "quit": "#quit\ryny",
+  "acknowledgement": " ",
+  "maxAcknowledgements": 24,
+  "noChangesToOriginalKeys": true
+}

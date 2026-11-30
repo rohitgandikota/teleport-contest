@@ -1,3 +1,6 @@
+import { Is_box } from './obj.js';
+import { extensionObjectType } from './extension-types.js';
+import { objectView } from './extension-objects.js';
 // lock.js — locks, doors and the commands that operate on them.
 // C ref: src/lock.c
 //
@@ -846,9 +849,6 @@ function Role_if_rogue() {
    already out of C's order; these go at the end rather than reshuffling
    working code. */
 
-/* include/obj.h:338 Is_box() */
-const Is_box = (o) => o.otyp === ONAMES.LARGE_BOX || o.otyp === ONAMES.CHEST;
-
 /* include/skills.h — the ranks u_have_forceable_weapon() compares against. */
 
 /* include/objclass.h — the materials chest_shatter_msg() switches on. */
@@ -961,6 +961,10 @@ export async function breakchestlock(box, destroyit) {
         box.olocked = 0;
         box.obroken = 1;
         box.lknown = 1;
+        // phase2/extensions/API.md:1336-1345: observation, no admission result.
+        if (Is_box(box) && extensionObjectType(box.otyp))
+            await game.extensionHost.dispatch('object_used',
+                { ...objectView(box), how: 'broken' });
     } else { /* #force has destroyed this box (at <u.ux,u.uy>) */
         let otmp;
         const shkp = (game.u.ushops && costly_spot(game.u.ux, game.u.uy))

@@ -2,8 +2,8 @@
 import { game } from './gstate.js';
 import { DEADMONSTER } from './monst.js';
 import { NUMMONS } from './monst_data.js';
-import { IS_DOOR } from './const.js';
-import { monsndx, goodpos, remove_monster, place_monster, set_malign } from './makemon.js';
+import { IS_DOOR, GP_AVOID_MONPOS, NO_MINVENT, MM_NOMSG, MM_ANGRY, MIGR_EXACT_XY } from './const.js';
+import { monsndx, goodpos, remove_monster, place_monster, set_malign, makemon } from './makemon.js';
 import { newsym } from './display.js';
 import { monsterView } from './extension-queries.js';
 import { mapPoint } from './extension-map.js';
@@ -13,18 +13,21 @@ import { freeinv, obj_extract_self, weight } from './invent.js';
 import { mpickobj, relobj } from './steal.js';
 import { OBJ_INVENT, OBJ_FLOOR, Is_container } from './obj.js';
 import { ONAMES } from './objects_data.js';
-import { objectView } from './extension-objects.js';
+import { objectView, objectCreationSpec } from './extension-objects.js';
 import { extensionObjectType } from './extension-types.js';
 import { christen_monst } from './do_name.js';
 import { mongone } from './mon.js';
-import { add_to_container } from './mkobj.js';
+import { add_to_container, mksobj, bless, curse, uncurse } from './mkobj.js';
+import { tamedog, migrate_to_level } from './dog.js';
+import { transferDestination } from './extension-travel.js';
+import { ledger_no } from './dungeon.js';
 
 function liveMonster(mid) {
     return game.level.monsters.find(mon => mon.m_id === mid && !DEADMONSTER(mon));
 }
 
-function ownedMonster(mid, owner) {
-    const mon = liveMonster(mid);
+function ownedMonster(mid, owner, chain = game.level.monsters) {
+    const mon = chain.find(mon => mon.m_id === mid && !DEADMONSTER(mon));
     if (!mon) return null;
     const type = game.extensionHost.types.monsters[monsndx(mon.data) - NUMMONS];
     return type?.owners.includes(owner) ? mon : null;
@@ -52,6 +55,44 @@ export function createMonsterAPI(owner) {
             christen_monst(mon, text);
             newsym(mon.mx, mon.my);
             return true;
+        },
+        // API.md:2076-2090. Native placement, creation, taming, then inventory.
+        async create(spec, x, y) {
+            if (!spec || typeof spec !== 'object' || Array.isArray(spec))
+                throw new TypeError('create requires a monster specification');
+            const type = game.extensionHost.types.monsters.find(type => type.id === spec?.id);
+            if (!type?.owners.includes(owner)) throw new TypeError('create requires an owned monster type');
+            mapPoint(x, y);
+            for (const key of ['peaceful', 'tame'])
+                if (spec[key] !== undefined && typeof spec[key] !== 'boolean')
+                    throw new TypeError(`${key} must be boolean`);
+            const inventory = spec.inventory === undefined ? [] : spec.inventory;
+            if (!Array.isArray(inventory)) throw new TypeError('monster inventory must be an array');
+            const items = Array.from(inventory, item => ({ ...objectCreationSpec(item), spec: item }));
+            const data = game.mons[type.index];
+            if (!goodpos(x, y, { data, wormno: 0 }, GP_AVOID_MONPOS)) return null;
+            const mon = await makemon(data, x, y, NO_MINVENT | MM_NOMSG
+                | (spec.peaceful === false ? MM_ANGRY : 0));
+            if (!mon) return null;
+            if (spec.peaceful === true && spec.tame !== true) {
+                mon.mpeaceful = 1;
+                set_malign(mon);
+            }
+            if (spec.tame === true && !await tamedog(mon, null, false)) {
+                await mongone(mon);
+                return null;
+            }
+            for (const { otyp, quantity, spec: item } of items) {
+                const obj = mksobj(otyp, false, false);
+                obj.quan = quantity;
+                if (item.spe !== undefined) obj.spe = item.spe;
+                if (item.buc === 'blessed') await bless(obj);
+                else if (item.buc === 'cursed') await curse(obj);
+                else if (item.buc === 'uncursed') await uncurse(obj);
+                obj.owt = weight(obj);
+                await mpickobj(mon, obj);
+            }
+            return monsterView(mon);
         },
         // API.md:2092-2099; src/steal.c:881 relobj(), mon.c:3280 mongone().
         async remove(mid, drop) {
@@ -108,6 +149,23 @@ export function createMonsterAPI(owner) {
             const mon = ownedMonster(mid, owner);
             if (!mon) return false;
             await monflee(mon, turns, true, false);
+            return true;
+        },
+        // API.md:2130-2142; src/dog.c:896 migrate_to_level().
+        async transfer(mid, levelId, x, y) {
+            if (!Number.isInteger(x) || !Number.isInteger(y)
+                || x < 1 || x > 79 || y < 0 || y > 20) return false;
+            const migrating = game.migrating_mons || [];
+            const mon = ownedMonster(mid, owner) || ownedMonster(mid, owner, migrating);
+            if (!mon) return false;
+            const to = transferDestination(owner, levelId);
+            if (migrating.includes(mon)) {
+                mon.mux = to.dnum; mon.muy = to.dlevel;
+                mon.mtrack[0].x = MIGR_EXACT_XY;
+                mon.mtrack[1] = { x, y };
+            } else {
+                await migrate_to_level(mon, ledger_no(to), MIGR_EXACT_XY, { x, y });
+            }
             return true;
         },
     };

@@ -153,11 +153,10 @@ export function markPrize(owner, oid) {
     return true;
 }
 
-export async function createObject(spec, x, y) {
+// Shared validation happens before either floor creation or monster placement.
+export function objectCreationSpec(spec) {
     if (!spec || typeof spec !== 'object' || typeof spec.id !== 'string')
         throw new TypeError('createObject requires an object id');
-    const floor = x !== undefined || y !== undefined;
-    if (floor && !square(x, y)) throw new TypeError('invalid object square');
     const types = game.extensionHost?.types;
     let otyp = types?.objects.find(type => type.id === spec.id)?.index;
     if (otyp === undefined) {
@@ -180,6 +179,16 @@ export async function createObject(spec, x, y) {
         throw new TypeError('spe must fit the native signed byte');
     if (spec.buc !== undefined && !['blessed', 'uncursed', 'cursed'].includes(spec.buc))
         throw new TypeError('invalid object beatitude');
+    return { otyp, quantity };
+}
+
+export async function createObject(spec, x, y) {
+    if (!spec || typeof spec !== 'object' || typeof spec.id !== 'string')
+        throw new TypeError('createObject requires an object id');
+    const floor = x !== undefined || y !== undefined;
+    if (floor && !square(x, y)) throw new TypeError('invalid object square');
+    const { otyp, quantity } = objectCreationSpec(spec);
+    const types = game.extensionHost?.types;
     const artifact = spec.artifact === undefined ? null
         : types?.artifacts.find(type => type.id === spec.artifact);
     if (spec.artifact !== undefined && (!artifact || artifact.otyp !== otyp))

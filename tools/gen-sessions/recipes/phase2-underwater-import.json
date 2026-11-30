@@ -1,0 +1,17 @@
+{
+  "version": 5,
+  "source": "js-source-proposal",
+  "name": "phase2-underwater-import",
+  "segments": [
+    {
+      "name": "east-three-pool-edge",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:female,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist,!safe_wait\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": "\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed blindfold\r\u001b\u001b\u001b#polyself\rwater nymph\r\u001b\u001b\u001b\u0017pool\r\u001b\u001b\u001bl\u0017pool\r\u001b\u001b\u001bmh\u001b\u001b\u001b\u0012\u001b\u001b\u001bll\u001b\u001b\u001b\u0017pool\r\u001b\u001b\u001bmh\u001b\u001b\u001bl\u001b\u001b\u001bh\u001b\u001b\u001b"
+    }
+  ],
+  "checkpoint": 135,
+  "description": "Real female water-nymph movement: restore at61,15 after the source finishes at60,15, then clear a trailing underwater cell. Four unchanged suffix keys; no C claim for the extension."
+}

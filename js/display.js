@@ -1725,6 +1725,16 @@ export async function swallowed(first) {
 let underwater_lastx = 0, underwater_lasty = 0;
 let underwater_delayed = false;
 
+// FIELDS drawnGlyphs: restore the cache set by display.c under_water(1),
+// without redrawing, changing remembered state, or consuming display RNG.
+export function restore_underwater_view() {
+    if (Underwater() && !Is_waterlevel(game.u.uz) && !game.u.uswallow) {
+        underwater_lastx = game.u.ux;
+        underwater_lasty = game.u.uy;
+        underwater_delayed = false;
+    }
+}
+
 // src/display.c:1490 under_ground() — very restricted display: you can
 // only see yourself. Swallowing has a higher precedence than under ground.
 let underground_delayed = false;

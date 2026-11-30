@@ -134,6 +134,18 @@ supplied Quendor save pass, without RNG or module-state changes. The unchanged
 native world tour still matches all 833 boundaries. Native Sokoban keeps its
 existing solved flag. Receipts: p2ref/overview-completion-checks/.
 
+Underwater imports now restore the renderer's last visible position after
+installing the saved map. Moving after import previously left one old pool
+tile visible through four later observations, with either supplied or missing
+drawn glyphs. The maintained 139-key producer now preserves all ten complete
+import/continuation observations and saved RNG contexts. The current composition
+passes that regression, all four missing-map groups, 304 polymorph checks and
+the 85-check undo route on restricted Node 25; all 324 JavaScript hashes match.
+This is a continuation differential grounded in C's full-redraw postconditions,
+not a new native recording. The isolated candidate also preserves 92 retained
+checks and four status-free repaints. Receipts: p2ref/underwater-import-current/
+and p2ref/special-view-movement-audit/; failed baselines remain there.
+
 Eleven composed suites pass, including 159 import checks, 129 checks across
 eight ordinary views, reflections, undo and five quest imports. Four final
 restricted Node 25 checks pass. All 44 original public recipes retain exactly

@@ -134,6 +134,16 @@ supplied Quendor save pass, without RNG or module-state changes. The unchanged
 native world tour still matches all 833 boundaries. Native Sokoban keeps its
 existing solved flag. Receipts: p2ref/overview-completion-checks/.
 
+Known branch stairs, annotation descriptions, wall refusals and high-score
+text now use the declared replacement branch name. The existing display-name
+resolver leaves native dungeon IDs and score records unchanged. Nine controls
+cover native Sokoban, Quendor and leading-article names; all six extension
+failures now pass while the three native controls stay exact. The full native
+world tour and menu fixtures preserve all 1,286 boundaries. An initial test
+setup assigned a level onto the previous game's hero across an await; that
+failed setup remains separate from the corrected baseline and candidate.
+Receipts: p2ref/branch-text-checks/.
+
 Underwater imports now restore the renderer's last visible position after
 installing the saved map. Moving after import previously left one old pool
 tile visible through four later observations, with either supplied or missing

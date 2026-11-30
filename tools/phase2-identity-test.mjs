@@ -168,7 +168,8 @@ await test('canonical control keys, real parameter command and RC pet disambigua
         assert.equal(captureIdentityState(target, registry).player.preferredPet, wire);
     }
     root.u = { umonnum: 1, umonster: 2, mfemale: true }; root.flags.female = false;
-    assert.throws(() => captureIdentityState(root, registry), /distinct active polymorph gender/);
+    assert.equal(captureIdentityState(root, registry).player.gender, 'male');
+    assert.equal(root.u.mfemale, true, 'capture preserves the separate parked human gender');
 });
 
 await test('invalid data rejects before installation and leaves the live table untouched', () => {

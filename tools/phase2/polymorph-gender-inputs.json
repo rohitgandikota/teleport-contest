@@ -1,0 +1,35 @@
+{
+  "inputs": [
+    {
+      "name": "underwater-blind",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:male,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist,!safe_wait\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": "\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed blindfold\r\u001b\u001b\u001b#polyself\rwater nymph\r\u001b\u001b\u001b\u0017pool\r\u001b\u001b\u001bl\u0017pool\r\u001b\u001b\u001bmh\u001b\u001b\u001b\u0012\u001b\u001b\u001bPa\u001b\u001b\u001b\u0012\u001b\u001b\u001b"
+    },
+    {
+      "name": "underwater-blind",
+      "seed": 31,
+      "datetime": "20000112093000",
+      "tzOffset": 0,
+      "nethackrc": "OPTIONS=name:wizard,role:Wizard,race:human,gender:female,align:neutral,playmode:debug\nOPTIONS=!autopickup,!legacy,!tutorial,!tips,pettype:none,!autoquiver,pauper,nudist,!safe_wait\nOPTIONS=suppress_alert:3.4.3\nOPTIONS=symset:DECgraphics\n",
+      "moves": "\u001b\u001b\u001b#optionsfull\r:debug_mongen\r\r\u001b\u001b\u001b\u001b\u001b\u001b\u0017blessed blindfold\r\u001b\u001b\u001b#polyself\rwater nymph\r\u001b\u001b\u001b\u0017pool\r\u001b\u001b\u001bl\u0017pool\r\u001b\u001b\u001bmh\u001b\u001b\u001b\u0012\u001b\u001b\u001bPa\u001b\u001b\u001b\u0012\u001b\u001b\u001b"
+    }
+  ],
+  "labels": [
+    "original-male",
+    "existing-female-control"
+  ],
+  "originalRecipeSHA256": "0b266a3f620e81f0197d0e59341b4b92b871460525644c7a71f4b83551f6fdb5",
+  "femaleRecipeSHA256": "5834441557eaefd7bd20c14a4cd9f87a7ae59116e17b4ea6ab3e657f884c9ee8",
+  "originalFailureSHA256": "9aa0bceefa9792b10726d6ebc3c3749ffa4e0aa963ddc47f757ab96038c8ea13",
+  "checkpoints": [
+    59,
+    112,
+    121
+  ],
+  "followingKeys": "\u0012s.",
+  "baseline": "p2ref/ludios-current, published51fd8e61",
+  "newCRecordings": 0
+}

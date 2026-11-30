@@ -101,6 +101,21 @@ before replacing the current game; missing historical random images remain an
 explicit unsupported case. Reconstructed ordinary imports emit their actual
 drawn list on export; null-input presentation byte identity is not claimed.
 
+Polymorph saves now preserve the active form's gender independently of the
+parked human gender. The previous equality guards rejected a male hero's
+ordinary change into a water nymph during automatic history capture. Removing
+those guards preserves both existing native field mappings. The original
+121-key male recipe now matches all 122 C boundaries and 2,317 RNG calls.
+The maintained corpus has 8,430 boundaries. Six actual save/import checkpoints
+pass 304 checks; the independent female control and four existing C routes
+(695 boundaries) remain exact. The current composition passes identity,
+polymorph, undo integration, missing-map imports and the male C comparison on
+restricted Node 25. Receipts: p2ref/polymorph-gender-51fd/ and
+p2ref/gender-current/{result,final-result}.json. The first composed no-list
+run lacked a test input; its failure remains, and the missing subtest passes
+after supplying that unchanged fixture. Return-to-human gameplay and other
+form-sex branches are source-reviewed, not newly covered by this recording.
+
 Eleven composed suites pass, including 159 import checks, 129 checks across
 eight ordinary views, reflections, undo and five quest imports. Four final
 restricted Node 25 checks pass. All 44 original public recipes retain exactly

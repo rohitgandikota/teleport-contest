@@ -1,0 +1,18 @@
+{
+  "reference": "f08b2abe387955a52602b0e2e9495f402bd9b703",
+  "binarySHA256": "7ac7f0046f0c76450a3d0dc91f4bf405ea05c132b2abe7bb9d03cd78f9d3f919",
+  "recorderSHA256": "446ee6cd92a2f4ec3b9f218d259a9be61b2c8d242dfdade205a37f34d605322d",
+  "recipeSHA256": "b7ac3ddd95e38bd404a813f063e36d67d23ac5cbf70b275499cc1658d35af9d6",
+  "rawSHA256": "3975cf3741b1de5e1a286934b3a49dca44037626a1e83333ffc25f4b2af57700",
+  "gzipSHA256": "12df832ba5fef12ed8b473a6b2c019b609d8e172b752b75a22ed04d2ae775ac4",
+  "rawBytes": 158468,
+  "gzipBytes": 10583,
+  "rawPath": "/share/NFS/u/rohit/research/contest/p2ref/recordings/original-male-water-nymph-51fd/native.session.json",
+  "boundaries": 122,
+  "rngCalls": 2317,
+  "animationFrames": 0,
+  "originalInput": "Unchanged 121-key male segment from the missing-glyph branch audit. Only root recording name and selected segment differ.",
+  "baselineFailure": "History capture rejects distinct active and parked genders at key 82.",
+  "verification": "/share/NFS/u/rohit/research/contest/p2ref/gender-current/final-1.log",
+  "limits": "Native gender-field meanings are source-derived. No private C state was instrumented; the independent reference checks complete screens, cursors, RNG and frames."
+}

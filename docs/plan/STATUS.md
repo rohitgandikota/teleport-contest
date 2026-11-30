@@ -182,6 +182,16 @@ p2ref/map-description-checks/; that complete failed route remains in
 composed-white-house.log. Fresh official API and README downloads match the
 local kit; the omitted method was already specified at API.md1936.
 
+Character background, achievement disclosure and entry/prize log messages now
+use the replacement branch's declared name. Native achievement IDs and saved
+keys remain unchanged. The supplied Quendor save independently confirms the
+entry log wording. Five focused cases improve from 69/86 to 86/86 checks;
+native control observations and all 833 C world-tour boundaries remain exact.
+Composition with current main passes those 86 checks, all 140 conduct checks
+and 218 undo checks. Receipts: p2ref/insight-naming-checks/ and
+p2ref/insight-current/composed-result.json. Two wrapper setup failures are
+retained: omitted payload before imports and an omitted unchanged undo input.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

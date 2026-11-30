@@ -33,7 +33,7 @@ import { MONSYMS } from './monst_data.js';
 
 import { You, livelog_printf } from './pline.js';
 
-import { ceiling, surface, Is_bigroom } from './dungeon.js';
+import { ceiling, surface, Is_bigroom, dungeon_display_name } from './dungeon.js';
 
 import { hides_under, is_clinger } from './mondata.js';
 
@@ -305,10 +305,10 @@ function show_achievements_into(put, cmsg, have_X, final) {
             have_X('read from a Discworld novel');
             break;
         case ACH_SOKO:
-            have_X('entered Sokoban');
+            have_X(`entered ${dungeon_display_name(game.sokoban_dnum)}`);
             break;
         case ACH_SOKO_PRIZE: /* hard to reach guaranteed bag or amulet */
-            have_X('completed Sokoban');
+            have_X(`completed ${dungeon_display_name(game.sokoban_dnum)}`);
             break;
         case ACH_MINE_PRIZE: /* hidden guaranteed luckstone */
             have_X('completed the Gnomish Mines');
@@ -431,10 +431,15 @@ export function record_achievement(achidx) {
         const achieveo = game.context.achieveo;
         const otyp = achidx === ACH_SOKO_PRIZE
             ? achieveo.soko_prize_otyp : achieveo.mines_prize_otyp;
+        const msg = achidx === ACH_SOKO_PRIZE
+            ? `acquired the ${dungeon_display_name(game.sokoban_dnum)}`
+            : achieve_msg[achidx][1];
         livelog_printf(achieve_msg[achidx][0],
-                       `${achieve_msg[achidx][1]} ${OBJ_NAME(game.objects[otyp])}`);
+                       `${msg} ${OBJ_NAME(game.objects[otyp])}`);
     } else {
-        livelog_printf(achieve_msg[absidx][0], achieve_msg[absidx][1]);
+        livelog_printf(achieve_msg[absidx][0], absidx === ACH_SOKO
+                       ? `entered ${dungeon_display_name(game.sokoban_dnum)}`
+                       : achieve_msg[absidx][1]);
     }
 }
 
@@ -636,7 +641,7 @@ function background_enlightenment() {
         /* "in %s, on %s" — dungeon name with a leading "The " LOWERCASED,
            not stripped, so the sentence reads "in the Dungeons of Doom"
            (src/insight.c:152) */
-        let dgnbuf = game.dungeons[u.uz.dnum].dname;
+        let dgnbuf = dungeon_display_name(u.uz.dnum);
         if (/^the /i.test(dgnbuf))
             dgnbuf = dgnbuf[0].toLowerCase() + dgnbuf.slice(1);
         let tmpbuf = `level ${In_quest(u.uz) ? dunlev(u.uz) : depth(u.uz)}`;

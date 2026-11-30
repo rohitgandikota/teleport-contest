@@ -209,6 +209,20 @@ unchanged shop recipe; supplying it and rerunning only that case passed.
 Receipts: p2ref/stash-current/composed-result.json and
 p2ref/stash-state-f7/review/. Ending disclosure and scoring remain separate.
 
+The loaded Quendor API audit found 12 missing methods among its 64 called
+methods. Runtime map.reveal and map.setTerrain are now implemented. Reveal
+uses native premapping, preserves visible waslit and redraws visible occupants
+without granting vision. Terrain changes use the existing liquid-flow, hero
+water-exit and monster-liquid owners, including their native RNG and damage.
+Seven focused groups cover invalid/no-op edits, mapping memory, flood effects,
+draining and a complete public save/undo/redo continuation. Baseline fails all
+seven; six candidate groups passed immediately. The remaining test needed to
+await native monster creation before checking the actual eel; that single
+case then passed without a runtime change. Original test and reports remain.
+All 31 existing extension-action checks, four map-description groups and 833
+C world-tour boundaries pass. Receipts: p2ref/map-operations-checks/.
+The ten other absent object/monster methods remain separate work.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

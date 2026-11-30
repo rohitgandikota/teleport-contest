@@ -2,8 +2,13 @@
 import { game } from './gstate.js';
 import { Blind } from './youprop.js';
 import { cansee, vision_recalc, recalc_block_point, TEMP_LIT } from './vision.js';
-import { m_at, t_at } from './mon.js';
-import { newsym, cmap_to_glyph, reflect_glyph, unreflect_glyph } from './display.js';
+import { m_at, t_at, minliquid } from './mon.js';
+import { newsym, cmap_to_glyph, reflect_glyph, unreflect_glyph,
+    map_background, map_object, map_trap } from './display.js';
+import { skip_premap_detect } from './detect.js';
+import { liquid_flow } from './dig.js';
+import { pooleffects } from './hack.js';
+import { ONAMES } from './objects_data.js';
 import { levltyp } from './cmd.js';
 import { splev_typ2chr } from './sp_lev.js';
 import { stairway_at } from './stairs.js';
@@ -17,7 +22,7 @@ import { STONE, VWALL, HWALL, SDOOR, DOOR, IRONBARS, ROOM, CORR, POOL, MOAT,
     D_NODOOR, D_BROKEN, D_ISOPEN, D_CLOSED, D_LOCKED, D_TRAPPED,
     AM_SHRINE, T_LOOTED, TREE_LOOTED, TREE_SWARM, F_LOOTED, F_WARNED,
     S_LPUDDING, S_LDWASHER, S_LRING, GLYPH_INVIS_OFF, GLYPH_NOTHING_OFF, GLYPH_CMAP_STONE_OFF,
-    GLYPH_UNEXPLORED_OFF } from './const.js';
+    GLYPH_UNEXPLORED_OFF, SVALL } from './const.js';
 
 export function mapPoint(x, y) {
     if (!Number.isInteger(x) || !Number.isInteger(y) || x < 1 || x > 79 || y < 0 || y > 20)
@@ -109,6 +114,56 @@ export async function canSee(x, y) {
 export function isLit(x, y) {
     mapPoint(x, y);
     return !!(game.level.at(x, y).lit || (game.viz_array?.[y]?.[x] & TEMP_LIT));
+}
+
+// API.md:1915-1934. Premapping changes memory, not continued visibility.
+export async function reveal(x1, y1, x2, y2) {
+    mapPoint(x1, y1); mapPoint(x2, y2);
+    if (x1 > x2 || y1 > y2) throw new TypeError('invalid reveal rectangle');
+    for (let x = x1; x <= x2; x++) for (let y = y1; y <= y2; y++) {
+        if (skip_premap_detect(x, y)) continue;
+        const loc = game.level.at(x, y);
+        loc.seenv = SVALL;
+        if (!cansee(x, y)) loc.waslit = true;
+        if (loc.typ === SDOOR) loc.wall_info = 0;
+        map_background(x, y, 1);
+        const boulder = game.level.objectsAt(x, y).find(obj => obj.otyp === ONAMES.BOULDER);
+        if (boulder) map_object(boulder, 1);
+    }
+    for (const trap of game.level.traps || []) {
+        if (trap.tx < x1 || trap.tx > x2 || trap.ty < y1 || trap.ty > y2) continue;
+        trap.tseen = 1;
+        map_trap(trap, 1);
+    }
+    for (let x = x1; x <= x2; x++) for (let y = y1; y <= y2; y++)
+        if (cansee(x, y) || (game.u.ux === x && game.u.uy === y)) newsym(x, y);
+}
+
+// API.md:1971-1979. Native liquid handling owns damage, messages and RNG.
+export async function setTerrain(x, y, kind) {
+    mapPoint(x, y);
+    const types = { floor: ROOM, pool: POOL, moat: MOAT };
+    if (typeof kind !== 'string' || !Object.hasOwn(types, kind))
+        throw new TypeError('invalid terrain kind');
+    const loc = game.level.at(x, y), typ = types[kind];
+    if (![STONE, ROOM, CORR, POOL, MOAT, VWALL, HWALL].includes(loc.typ) || loc.typ === typ)
+        return false;
+    set_levltyp(x, y, typ);
+    loc.flags = loc.wall_info = loc.doormask = 0;
+    loc.horizontal = false;
+    recalc_block_point(x, y);
+    game.vision_full_recalc = 1;
+    if (typ === POOL || typ === MOAT) {
+        await liquid_flow(x, y, typ, t_at(x, y), null);
+    } else if (game.u.ux === x && game.u.uy === y) {
+        await pooleffects(false);
+    } else {
+        const mon = m_at(x, y);
+        if (mon) await minliquid(mon);
+    }
+    vision_recalc(0);
+    newsym(x, y);
+    return true;
 }
 
 export async function reflect(sx, sy, x, y) {

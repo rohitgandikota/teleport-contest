@@ -8,7 +8,7 @@ import * as core from './extension-core.js';
 import { createObject, objects_at, moveObject } from './extension-objects.js';
 import { hero, monsters, monsterAt, currentExtensionLevel } from './extension-queries.js';
 import { createBuilders } from './extension-builders.js';
-import { getmap, canSee, isLit, setDescription, setStructure, reflect, unreflect } from './extension-map.js';
+import { getmap, canSee, isLit, reveal, setDescription, setStructure, setTerrain, reflect, unreflect } from './extension-map.js';
 import { createMonsterAPI, step, shove } from './extension-actors.js';
 import { permuteRectangles } from './extension-permutation.js';
 import { hurtle } from './dothrow.js';
@@ -30,7 +30,7 @@ export async function installGameExtensions() {
         const api = { ...core, state: state.api,
             on: (event, callback) => hooks.on(choice.id, event, callback),
             hero, monsters, monsterAt, createObject, objects_at, moveObject, ...createBuilders(),
-            map: { getmap, canSee, isLit, setDescription, setStructure, reflect, unreflect, permuteRectangles },
+            map: { getmap, canSee, isLit, reveal, setDescription, setStructure, setTerrain, reflect, unreflect, permuteRectangles },
             monster: createMonsterAPI(choice.id), step, shove, teleport,
             transfer: (levelId, message, at) => transfer(choice.id, levelId, message, at),
             hurtle: (dx, dy, distance) => hurtle(dx, dy, distance, false) };

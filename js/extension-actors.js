@@ -9,9 +9,15 @@ import { monsterView } from './extension-queries.js';
 import { mapPoint } from './extension-map.js';
 import { rloc_to } from './teleport.js';
 import { monflee } from './monmove.js';
-import { freeinv, obj_extract_self } from './invent.js';
-import { mpickobj } from './steal.js';
-import { OBJ_INVENT, OBJ_FLOOR } from './obj.js';
+import { freeinv, obj_extract_self, weight } from './invent.js';
+import { mpickobj, relobj } from './steal.js';
+import { OBJ_INVENT, OBJ_FLOOR, Is_container } from './obj.js';
+import { ONAMES } from './objects_data.js';
+import { objectView } from './extension-objects.js';
+import { extensionObjectType } from './extension-types.js';
+import { christen_monst } from './do_name.js';
+import { mongone } from './mon.js';
+import { add_to_container } from './mkobj.js';
 
 function liveMonster(mid) {
     return game.level.monsters.find(mon => mon.m_id === mid && !DEADMONSTER(mon));
@@ -38,6 +44,41 @@ export function createMonsterAPI(owner) {
         current(mid) {
             const mon = ownedMonster(mid, owner);
             return mon ? { ...monsterView(mon), hp: mon.mhp, max_hp: mon.mhpmax } : null;
+        },
+        // API.md:2071-2074; src/do_name.c:133 christen_monst().
+        async name(mid, text) {
+            const mon = ownedMonster(mid, owner);
+            if (!mon || !text) return false;
+            christen_monst(mon, text);
+            newsym(mon.mx, mon.my);
+            return true;
+        },
+        // API.md:2092-2099; src/steal.c:881 relobj(), mon.c:3280 mongone().
+        async remove(mid, drop) {
+            const mon = ownedMonster(mid, owner);
+            if (!mon) return false;
+            if (drop === true) await relobj(mon, 1, false);
+            await mongone(mon);
+            return true;
+        },
+        inventory(mid) {
+            const mon = ownedMonster(mid, owner);
+            return mon ? (mon.minvent || []).map(obj => objectView(obj)) : [];
+        },
+        // API.md:2104-2110; src/mkobj.c:2575,2694 native chain ownership.
+        async stow(mid, oid, containerOid) {
+            const mon = ownedMonster(mid, owner);
+            if (!mon || oid === containerOid) return false;
+            const obj = mon.minvent?.find(obj => obj.o_id === oid);
+            const container = mon.minvent?.find(obj => obj.o_id === containerOid);
+            if (!obj || !container || obj.owornmask || !Is_container(container)
+                || container.otyp === ONAMES.BAG_OF_TRICKS
+                || extensionObjectType(container.otyp)?.holds === false) return false;
+            await obj_extract_self(obj);
+            await add_to_container(container, obj);
+            container.owt = weight(container);
+            newsym(mon.mx, mon.my);
+            return true;
         },
         // API.md:2112-2119; invent.c freeinv, mkobj.c obj_extract_self,
         // steal.c:618 mpickobj. Only the hero and active floor are reachable.

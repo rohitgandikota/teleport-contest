@@ -144,6 +144,16 @@ setup assigned a level onto the previous game's hero across an await; that
 failed setup remains separate from the corrected baseline and candidate.
 Receipts: p2ref/branch-text-checks/.
 
+Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
+event. The ordinal counts from the branch entrance; replacement names use
+their declared title with a leading "The " dropped before the noun. Fourteen
+controls cover the first four floors, native and replacement names, remaining
+hero-made pits, duplicate suppression and level creation. The twelve missing
+events now pass with no RNG or turn cost. The current runtime also retains
+all 85 undo-route checks and 833 exact native world-tour boundaries.
+Receipts: p2ref/puzzle-journal-checks/. These focused trap-owner controls are
+source-backed; they do not add a new C recording of a completed puzzle.
+
 Underwater imports now restore the renderer's last visible position after
 installing the saved map. Moving after import previously left one old pool
 tile visible through four later observations, with either supplied or missing

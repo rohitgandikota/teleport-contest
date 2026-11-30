@@ -144,6 +144,17 @@ setup assigned a level onto the previous game's hero across an await; that
 failed setup remains separate from the corrected baseline and candidate.
 Receipts: p2ref/branch-text-checks/.
 
+First-visit journal entries and the ending summary now use the same branch
+name resolver. The original public 59-key entry now matches the supplied
+Quendor save's "entered level 9, Quendor" event. Actual quit commands verify
+Quendor, a constructed "The Foo" declaration and the native dungeon name.
+All four checks, nine previous name controls and 833 C world-tour boundaries
+pass. The first test used the wizard core-dump default, which suppresses the
+ending, and lacked module source files; the corrected test explicitly declines
+the dump and uses the unchanged source map already supplied in the save.
+Both setup failures and qualified baselines remain in
+p2ref/branch-ending-checks/.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

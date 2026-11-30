@@ -111,7 +111,7 @@ import { mpickobj } from './steal.js';
 import { newcham, healmon, mcureblindness, delobj } from './mon.js';
 import { minstapetrify } from './trap.js';
 import { grow_up } from './makemon.js';
-import { ledger_no, dunlevs_in_dungeon } from './dungeon.js';
+import { ledger_no, dunlevs_in_dungeon, dungeon_display_name } from './dungeon.js';
 import { notice_mon_off, notice_mon_on, notice_all_mons, notice_all_mons_flush } from './hack.js';
 import { Is_airlevel, Upolyd, Is_stronghold, LADDER, STAIRS, TT_PIT } from './const.js';
 import { surface, Can_fall_thru, on_level, goto_hell } from './dungeon.js';
@@ -1539,7 +1539,7 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
 
         /* src/botl.c describe_level(dloc, 2) */
         if (Is_knox_level(uz)) {
-            dloc = game.dungeons[uz.dnum].dname;
+            dloc = dungeon_display_name(uz.dnum);
             addbranch = false;
         } else if (In_quest(uz)) {
             dloc = `Home ${uz.dlevel}`;
@@ -1550,7 +1550,7 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
             dloc = `level ${depth_do(uz)}`;
         }
         if (addbranch) {
-            dloc += `, ${game.dungeons[uz.dnum].dname}`;
+            dloc += `, ${dungeon_display_name(uz.dnum)}`;
             dloc = dloc.replace('The ', 'the ');
         }
 

@@ -15,7 +15,7 @@ import { In_tutorial, UTOTYPE_ATSTAIRS, has_ebones } from './const.js';
 import { pline, canspotmon, tty_clear_nhwindow_message } from './display.js';
 import { You, Your, You_feel, pline_The } from './pline.js';
 import { carrying, hidden_gold, money_cnt, useup, obfree, currency } from './invent.js';
-import { depth, dunlevs_in_dungeon, single_level_branch } from './dungeon.js';
+import { depth, dunlevs_in_dungeon, single_level_branch, dungeon_display_name } from './dungeon.js';
 import { G_GENOD, G_UNIQ, In_endgame, In_quest, Is_astralevel,
          KILLED_BY_AN, KILLED_BY, A_CURRENT, A_ORIGINAL,
          LOW_PM, M_AP_MONSTER, M_AP_TYPE, MGIVENNAME, NHW_TEXT, NHW_MENU,
@@ -914,7 +914,7 @@ async function really_done(how) {
                        + ' beyond the confines of the dungeon';
             } else {
                 const where = Is_astralevel(u.uz) ? 'The Astral Plane'
-                    : game.dungeons[u.uz.dnum].dname;
+                    : dungeon_display_name(u.uz.dnum);
                 pbuf = `You ${ends[how]} in ${where}`;
                 if (!In_endgame(u.uz) && !single_level_branch(u.uz))
                     pbuf += ` on dungeon level ${

@@ -62,6 +62,7 @@ import { obfree, stackobj, useupf } from './invent.js';
 // the first draw the new level makes; the missing piece is everything above it.
 
 import { game } from './gstate.js';
+import { retain_extension_stashes } from './extension-stash.js';
 import { paranoid_ynq, reset_occupations, reset_trapset, set_move_cmd } from './cmd.js';
 import { welded } from './wield.js';
 import { ONAMES } from './objects_data.js';
@@ -1164,6 +1165,8 @@ export async function goto_level(newlevel, at_stairs, falling, portal) {
            is freed rather than saved: entering the endgame from another
            dungeon, or leaving the tutorial */
         const cant_go_back = (newdungeon && In_endgame(newlevel)) || leaving_tutorial;
+        if (newdungeon && In_endgame(newlevel))
+            retain_extension_stashes();
         (game.saved_levels ||= new Map());
         const record = savelev(ledger_no(game.u.uz), true);
         if (!cant_go_back)

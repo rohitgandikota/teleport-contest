@@ -1,0 +1,11 @@
+{
+  "config": {
+    "seed": 1,
+    "datetime": "20000110090000",
+    "tzOffset": 0,
+    "nethackrc": "OPTIONS=name:Stasher,role:Wizard,race:human,gender:male,align:neutral,playmode:debug,!legacy,!tutorial,!tips,!autopickup,pettype:none,mods:stash,undo\n"
+  },
+  "enter": " m\u0016:stash home\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+  "leave": "m\u0016:oracle\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+  "endgame": "m\u0016:earth\r\r\u001b\u001b\u001b\u001b\u001b\u001b"
+}

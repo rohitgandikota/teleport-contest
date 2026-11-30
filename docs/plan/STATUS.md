@@ -192,6 +192,23 @@ and 218 undo checks. Receipts: p2ref/insight-naming-checks/ and
 p2ref/insight-current/composed-result.json. Two wrapper setup failures are
 retained: omitted payload before imports and an omitted unchanged undo input.
 
+Entering the endgame now retains declared extension stash containers before
+discarding unreachable levels. Resolution accepts floor, buried or already
+migrating containers with valid state IDs, without callbacks. Nested timers
+stop against their actual level owner; untimed lights migrate without lighting
+the current level. Native disposal and delivery preserve each stash's original
+branch destination. Six ownership groups, two inactive-owner edge groups and
+ten public portability checks pass on the composed runtime. The constructed
+extension route uses real keys and retains all 62 original observation hashes;
+its save/import, undo/redo and endgame import are exact. This is not a C
+extension recording or a successful Quendor trophy-case route.
+
+All 34 existing object-disposal checks, the outgoing-save suite and 833 native
+C world-tour boundaries pass. The broader object suite initially lacked its
+unchanged shop recipe; supplying it and rerunning only that case passed.
+Receipts: p2ref/stash-current/composed-result.json and
+p2ref/stash-state-f7/review/. Ending disclosure and scoring remain separate.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

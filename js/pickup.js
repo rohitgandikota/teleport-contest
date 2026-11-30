@@ -1019,6 +1019,9 @@ export async function pickup_object(obj, count, telekinesis) {
         obj = splitobj(obj, count);
     obj = await pick_obj(obj);
     await pickup_prinv(obj, count, 'lifting');
+    // The inventory stack may have merged; report only the amount just lifted.
+    await game.extensionHost?.dispatch('pickup',
+        { ...objectView(obj), quantity: count });
     if (obj.ghostly) {
         const { fix_ghostly_obj } = await import('./bones.js');
         await fix_ghostly_obj(obj);

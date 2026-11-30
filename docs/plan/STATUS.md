@@ -256,6 +256,20 @@ The save-schema suite and all 833 native world-tour boundaries pass. Receipts:
 p2ref/container-loot-checks/descriptions-result.json. This is actual Quendor
 gameplay through public controls, not an independent C extension recording.
 
+Non-panic endings now identify stash containers and nested contents after
+inventory identification. Possessions disclosure includes a nonempty stash
+even with an empty inventory, without following unrelated sibling containers.
+Stash gold, gems, amulets and artifacts enter the existing ending arithmetic
+and listings. Nine constructed ending groups pass, including death, escape,
+ascension, panic exclusion and two identical dead quantum-cat resolutions.
+Three whole negative reports remain byte-identical to baseline. A separate
+keyboard fixture qualifies current, inactive and migrating stashes and improves
+from 15/24 to 24/24 checks with no added RNG or turns. Current-main composition
+passes all these checks plus four branch-ending controls. Receipt:
+p2ref/stash-ending-main/candidate-result.json. Live quantum-cat carryover has
+not been reproduced, so no speculative reset was added. Actual Quendor ending
+coverage remains separate from the already passing stash portability route.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

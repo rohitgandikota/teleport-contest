@@ -1,0 +1,43 @@
+{
+  "source": "documented extension with ordinary keyboard traversal; not supplied Quendor or C native oracle",
+  "cases": [
+    {
+      "name": "current",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Stasher,role:Wizard,race:human,gender:male,align:neutral,playmode:debug,!legacy,!tutorial,!tips,!autopickup,pettype:none,mods:stash,undo\n"
+      },
+      "prefix": " m\u0016:stash home\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+      "quit": "#quit\ryny",
+      "maxAcknowledgements": 24
+    },
+    {
+      "name": "inactive",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Stasher,role:Wizard,race:human,gender:male,align:neutral,playmode:debug,!legacy,!tutorial,!tips,!autopickup,pettype:none,mods:stash,undo\n"
+      },
+      "prefix": " m\u0016:stash home\r\r\u001b\u001b\u001b\u001b\u001b\u001bm\u0016:oracle\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+      "quit": "#quit\ryny",
+      "maxAcknowledgements": 24
+    },
+    {
+      "name": "migrating",
+      "config": {
+        "seed": 1,
+        "datetime": "20000110090000",
+        "tzOffset": 0,
+        "nethackrc": "OPTIONS=name:Stasher,role:Wizard,race:human,gender:male,align:neutral,playmode:debug,!legacy,!tutorial,!tips,!autopickup,pettype:none,mods:stash,undo\n"
+      },
+      "prefix": " m\u0016:stash home\r\r\u001b\u001b\u001b\u001b\u001b\u001bm\u0016:oracle\r\r\u001b\u001b\u001b\u001b\u001b\u001bm\u0016:earth\r\r\u001b\u001b\u001b\u001b\u001b\u001b",
+      "quit": "#quit\ryny",
+      "maxAcknowledgements": 24
+    }
+  ],
+  "acknowledgement": " ",
+  "termination": "Stop supplying acknowledgements at terminal, because PhaseTwoSession.step rejects terminal input. This is protocol termination, not key/seed selection."
+}

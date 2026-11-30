@@ -155,6 +155,18 @@ the dump and uses the unchanged source map already supplied in the save.
 Both setup failures and qualified baselines remain in
 p2ref/branch-ending-checks/.
 
+Conduct disclosure now reads optional extension rulesName and conducts from
+the enabled module. It retains the native entered-branch gate and tense/count
+helpers; only boolean true marks a module challenge broken. The supplied
+Quendor save now shows its rules and xyzzyless challenge. All 140 focused
+checks pass, including actual quit disclosure, strict state values, native
+fallback and counts one through four. Four unchanged control traces and all
+366 selected C boundaries remain exact. Current composition also passes the
+four ending checks and 218 undo checks. Receipts:
+p2ref/extension-conduct-checks/ and p2ref/conduct-current/. The first two test
+attempts remain, including an omitted-achievements setup error and the wizard
+core-dump default that suppressed the requested disclosure.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

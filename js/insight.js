@@ -2238,17 +2238,24 @@ export async function show_conduct(final) {
 
     /* only report Sokoban conduct if the Sokoban branch has been entered */
     if (sokoban_in_play()) {
+        // phase2/extensions/API.md:905-918, replacement rules and challenges.
+        const branch = game.extensionHost?.registry.definitions.find(
+            item => item.definition.nativeRole === 'sokoban');
+        const rulesName = branch?.definition.rulesName;
         let presentverb = 'have violated', pastverb = 'violated';
         let buf;
 
         if (!c.sokocheat) {
             presentverb = 'have not violated';
             pastverb = 'did not violate';
-            buf = 'any of the special Sokoban rules';
+            buf = rulesName ? `any ${rulesName} rules` : 'any of the special Sokoban rules';
         } else {
-            buf = 'the special Sokoban rules ' + N_times(c.sokocheat);
+            buf = `the ${rulesName ?? 'special Sokoban'} rules ` + N_times(c.sokocheat);
         }
         cmsg(presentverb + ' ', pastverb + ' ', buf);
+        for (const conduct of branch?.definition.conducts ?? [])
+            if (game.extensionHost.states.get(branch.owner).api.get(conduct.state) !== true)
+                have_been(conduct.text);
     }
 
     // phase2/UNDO.md: the branch marker is the last voluntary conduct.

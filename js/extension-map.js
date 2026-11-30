@@ -10,6 +10,8 @@ import { stairway_at } from './stairs.js';
 import { obstructed } from './lock.js';
 import { set_levltyp } from './mkmaze.js';
 import { extension_water_support_at } from './extension-queries.js';
+import { colors } from './extension-types.js';
+import { defsyms } from './drawing_data.js';
 import { STONE, VWALL, HWALL, SDOOR, DOOR, IRONBARS, ROOM, CORR, POOL, MOAT,
     ALTAR, THRONE, TREE, FOUNTAIN, SINK, STAIRS, LADDER, IS_WALL,
     D_NODOOR, D_BROKEN, D_ISOPEN, D_CLOSED, D_LOCKED, D_TRAPPED,
@@ -20,6 +22,50 @@ import { STONE, VWALL, HWALL, SDOOR, DOOR, IRONBARS, ROOM, CORR, POOL, MOAT,
 export function mapPoint(x, y) {
     if (!Number.isInteger(x) || !Number.isInteger(y) || x < 1 || x > 79 || y < 0 || y > 20)
         throw new TypeError('coordinates must name a map square');
+}
+
+// API.md:1581-1592. Builders and runtime edits share the stored fields.
+export function mapDescriptionEntry({ x, y, text, glyph, color }) {
+    if (!Number.isInteger(x) || !Number.isInteger(y) || x < 1 || x > 79 || y < 0 || y > 20)
+        throw new TypeError('map_description requires an in-map square');
+    if (typeof text !== 'string' || !text.length || text.length > 160
+        || /[\0\r\n]/.test(text)) throw new TypeError('invalid map description text');
+    if (glyph !== undefined && (typeof glyph !== 'string'
+        || (!/^[!-~]$/.test(glyph) && !defsyms.some(symbol => symbol.name === glyph))))
+        throw new TypeError('invalid map description glyph');
+    if (color !== undefined && (typeof color !== 'string'
+        || (!Object.hasOwn(colors, color) && color !== 'no color' && color !== 'transparent')))
+        throw new TypeError('invalid map description color');
+    const entry = { position: [x, y], text };
+    if (glyph !== undefined) entry.glyph = glyph;
+    if (color !== undefined) entry.color = color;
+    return entry;
+}
+
+// API.md:1936-1942. Validate before editing; no-ops do not redraw.
+export async function setDescription(x, y, text, color, glyph) {
+    mapPoint(x, y);
+    if (text === null && (color != null || glyph != null))
+        throw new TypeError('a cleared map description cannot have a color or glyph');
+    const entry = text === null ? null
+        : mapDescriptionEntry({ x, y, text, color: color ?? undefined, glyph: glyph ?? undefined });
+    const entries = game.level.mapDescriptions ?? [];
+    const index = entries.findIndex(item => item.position[0] === x && item.position[1] === y);
+    if (entry === null) {
+        if (index < 0) return false;
+        entries.splice(index, 1);
+    } else if (index < 0) {
+        entries.push(entry);
+        entries.sort((a, b) => a.position[1] - b.position[1] || a.position[0] - b.position[0]);
+        game.level.mapDescriptions = entries;
+    } else {
+        const previous = entries[index];
+        if (previous.text === entry.text && previous.color === entry.color && previous.glyph === entry.glyph)
+            return false;
+        entries[index] = entry;
+    }
+    newsym(x, y);
+    return true;
 }
 
 // src/nhlua.c:525 nhl_getmap(), without its special-level origin conversion.

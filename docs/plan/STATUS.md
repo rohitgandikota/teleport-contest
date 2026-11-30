@@ -167,6 +167,21 @@ p2ref/extension-conduct-checks/ and p2ref/conduct-current/. The first two test
 attempts remain, including an omitted-achievements setup error and the wizard
 core-dump default that suppressed the requested disclosure.
 
+Runtime api.map.setDescription is now installed. It replaces or clears the
+existing level description, omits null styles, rejects invalid edits before
+mutation and avoids redraw on no-ops. Builders share the same field validator;
+the existing native display, farlook and save owners remain authoritative.
+Four new groups pass, including ordinary module turns followed by undo, redo
+and fresh import. All 19 existing builder checks pass. The public Quendor
+entry test retains 120 exact screens and all RNG and frame checks, with its
+existing ten version-banner exclusions unchanged. The unchanged 64-key White
+House route no longer throws the missing-method error, but remains unqualified:
+its teleport ends at 69,3 instead of 36,13, before registering the trophy case.
+No successful Quendor stash travel is claimed. Receipts:
+p2ref/map-description-checks/; that complete failed route remains in
+composed-white-house.log. Fresh official API and README downloads match the
+local kit; the omitted method was already specified at API.md1936.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

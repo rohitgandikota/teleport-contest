@@ -116,6 +116,15 @@ run lacked a test input; its failure remains, and the missing subtest passes
 after supplying that unchanged fixture. Return-to-human gameplay and other
 form-sex branches are source-reviewed, not newly covered by this recording.
 
+Extension deep-water descriptions now read each level's ordered waterNames
+declaration, including inclusive absolute areas and raised drawbridges. The
+previous code always used native moat names. Two failing metadata controls
+now pass; all four groups preserve native special-level names, other terrain,
+and hallucinated descriptions with their display RNG. The Medusa and male
+polymorph C fixtures retain all 488 exact boundaries. This is specification-
+backed extension coverage, not an independent extension reference recording.
+Receipts: p2ref/water-names-checks/{baseline,candidate}-result.json.
+
 Eleven composed suites pass, including 159 import checks, 129 checks across
 eight ordinary views, reflections, undo and five quest imports. Four final
 restricted Node 25 checks pass. All 44 original public recipes retain exactly

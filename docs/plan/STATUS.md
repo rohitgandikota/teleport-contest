@@ -270,6 +270,22 @@ p2ref/stash-ending-main/candidate-result.json. Live quantum-cat carryover has
 not been reproduced, so no speculative reset was added. Actual Quendor ending
 coverage remains separate from the already passing stash portability route.
 
+The extension host now implements consume, setLock, sendObject and markPrize.
+Native object owners handle consumption, container weights, migration and
+inventory entry. Consumed module artifacts retain their existence/knowledge
+and lose origin bits so the module can recreate them. Lock changes remain
+limited to the calling module's boxes. Prize entry uses the API's object-before-
+branch wording while native Sokoban and Mines messages remain unchanged.
+Fifteen focused groups improve from 1/15 to 15/15; existing object and travel
+suites retain 23/23 and 25/25 checks. The isolated C comparison preserves all
+366 boundaries and 21 frames. Current composition also passes all 86 naming
+checks, 11 actual Quendor stash checks and the same 366 C boundaries. The older
+constructed replacement-bag expectation is corrected under API.md1728-1730;
+its original evidence remains in history. Receipts:
+p2ref/extension-object-methods-checks/ and p2ref/object-methods-main/.
+The remaining six absent monster methods and non-loot object-use events are
+being handled separately; callable API coverage alone is not gameplay fidelity.
+
 Finishing a boulder puzzle now records C's missing minor-achievement/dumplog
 event. The ordinal counts from the branch entrance; replacement names use
 their declared title with a leading "The " dropped before the noun. Fourteen

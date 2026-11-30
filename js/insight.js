@@ -434,8 +434,13 @@ export function record_achievement(achidx) {
         const msg = achidx === ACH_SOKO_PRIZE
             ? `acquired the ${dungeon_display_name(game.sokoban_dnum)}`
             : achieve_msg[achidx][1];
-        livelog_printf(achieve_msg[achidx][0],
-                       `${msg} ${OBJ_NAME(game.objects[otyp])}`);
+        const branch = achidx === ACH_SOKO_PRIZE
+            && game.extensionHost?.registry.definitions.find(
+                item => item.definition.nativeRole === 'sokoban');
+        // phase2/extensions/API.md:1728-1730. The module's prize precedes its branch.
+        livelog_printf(achieve_msg[achidx][0], branch
+            ? `acquired the ${OBJ_NAME(game.objects[otyp])} of ${branch.definition.displayName}`
+            : `${msg} ${OBJ_NAME(game.objects[otyp])}`);
     } else {
         livelog_printf(achieve_msg[absidx][0], absidx === ACH_SOKO
                        ? `entered ${dungeon_display_name(game.sokoban_dnum)}`

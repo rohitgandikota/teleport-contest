@@ -79,7 +79,9 @@ for (const spec of specs) {
             record_achievement(11); // include/you.h ACH_SOKO_PRIZE
             check('Sokoban prize event', game.gamelog.at(-1), {
                 flags: LL_ACHIEVE | LL_SPOILER, turn: game.moves,
-                text: `acquired the ${title} bag of holding` });
+                // API.md:1728-1730 puts a replacement prize before its branch.
+                text: spec.source === 'quendor' ? `acquired the bag of holding of ${title}`
+                    : `acquired the ${title} bag of holding` });
             game.context.achieveo.mines_prize_otyp = ONAMES.LUCKSTONE;
             record_achievement(10); // unchanged Mines prize control
             check('Mines prize event unchanged', game.gamelog.at(-1), {
